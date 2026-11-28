@@ -1,0 +1,1928 @@
+{
+ "zweck": "Schaetzung->Recherche: je Gruppe (Art) Felder mit sources=schaetzung durch belegte Recherche ersetzen",
+ "offen": [],
+ "erledigt": [
+  {
+   "gruppe": "cima",
+   "ids": [
+    "cima-di-rapa-40-fasanese-fuscello",
+    "cima-di-rapa-60-fasanese-fuscello",
+    "cima-di-rapa-90-fasanese-fuscello"
+   ],
+   "felder_umgestellt": 48,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "kuerbis-maxima",
+   "ids": [
+    "zucca-mammouth-gold-larosa",
+    "zucca-mammouth-gold-larosa-2",
+    "zucca-weisser-hokkaido-handnotiz"
+   ],
+   "felder_umgestellt": 71,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "kuerbis-weitere",
+   "ids": [
+    "zucca-rondini-handnotiz",
+    "zucca-mini-muscat-handnotiz",
+    "zucca-carnival-handnotiz",
+    "zucca-mikrowellenkuerbis-handnotiz",
+    "zucca-baked-potato-handnotiz"
+   ],
+   "felder_umgestellt": 94,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "paprika-chili",
+   "ids": [
+    "peperone-ciliegia-piccante-larosa",
+    "paprika-california-wonder-staro-action",
+    "spitzpaprika-sakura-sperli"
+   ],
+   "felder_umgestellt": 78,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "buschbohne-stangenbohne",
+   "ids": [
+    "fagiolo-rampicante-metro-seme-nero-semimel",
+    "stangenbohne-markant-floraself"
+   ],
+   "felder_umgestellt": 30,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "kopfkohl",
+   "ids": [
+    "cavolo-cappuccio-brunswick-larosa",
+    "rotkohl-roodkop-floraself"
+   ],
+   "felder_umgestellt": 32,
+   "datum": "2026-11-20"
+  },
+  {
+   "gruppe": "tomate",
+   "ids": [
+    "pomodoro-roma-vf-larosa",
+    "pomodoro-cuor-di-bue-orto-grande",
+    "pomodoro-petomech-golden-seeds"
+   ],
+   "felder_umgestellt": 77,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "artischocke",
+   "ids": [
+    "carciofo-romanesco-larosa"
+   ],
+   "felder_umgestellt": 29,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "wassermelone",
+   "ids": [
+    "anguria-crimson-sweet-larosa"
+   ],
+   "felder_umgestellt": 30,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "zuckermelone",
+   "ids": [
+    "melon-charentais-graines-hubert"
+   ],
+   "felder_umgestellt": 16,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "endivie-scarola",
+   "ids": [
+    "indivia-scarola-cardoncello-barese-larosa",
+    "indivia-scarola-bionda-a-cuore-pieno-isemidelsole"
+   ],
+   "felder_umgestellt": 60,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "kopfsalat",
+   "ids": [
+    "lattuga-signorella-larosa",
+    "kopfsalat-maikoenig-kiepenkerl",
+    "laitue-merveille-d-hiver-graines-hubert"
+   ],
+   "felder_umgestellt": 67,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "basilikum",
+   "ids": [
+    "basilico-foglia-di-lattuga-fuscello",
+    "basilico-italiano-classico-fuscello",
+    "basilikum-grosser-gruener-genoveser-sperli"
+   ],
+   "felder_umgestellt": 66,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "spinat",
+   "ids": [
+    "spinacio-matador-isemidelsole",
+    "spinacio-america-isemidelsole",
+    "epinard-geant-d-hiver-graines-hubert",
+    "spinat-monnopa-sperli",
+    "spinat-monnopa-sperli-2"
+   ],
+   "felder_umgestellt": 94,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "pflueck-schnittsalat",
+   "ids": [
+    "pfluecksalat-australische-gele-floraself",
+    "pfluecksalat-lollo-rossa-floraself"
+   ],
+   "felder_umgestellt": 44,
+   "datum": "2026-11-21"
+  },
+  {
+   "gruppe": "mangold",
+   "ids": [
+    "bietola-egitto-migliorata-larosa"
+   ],
+   "felder_umgestellt": 17,
+   "datum": "2026-11-22"
+  },
+  {
+   "gruppe": "ackerbohne",
+   "ids": [
+    "fava-aguadulce-supersimonia-fuscello",
+    "puffbohne-perla-kiepenkerl"
+   ],
+   "felder_umgestellt": 49,
+   "datum": "2026-11-22"
+  },
+  {
+   "gruppe": "erbse",
+   "ids": [
+    "pisello-utrillo-zagaria",
+    "pisello-progress-n9-coop-vivi-verde",
+    "schalerbse-kleine-rheinlaenderin-floraself",
+    "pois-primavil-graines-hubert"
+   ],
+   "felder_umgestellt": 85,
+   "datum": "2026-11-22"
+  },
+  {
+   "gruppe": "salatgurke",
+   "ids": [
+    "salatgurke-delikatess-kiepenkerl",
+    "salatgurke-delikatess-floraself",
+    "salatgurke-freiland-sperli"
+   ],
+   "felder_umgestellt": 66,
+   "datum": "2026-11-22"
+  },
+  {
+   "gruppe": "zucchini",
+   "ids": [
+    "courgette-verte-non-coureuse-d-italie-teragile"
+   ],
+   "felder_umgestellt": 17,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "sojabohne",
+   "ids": [
+    "sojabohne-chiba-green-samenliebe"
+   ],
+   "felder_umgestellt": 14,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "feldsalat",
+   "ids": [
+    "feldsalat-verte-de-cambrai-floraself",
+    "mache-a-grosse-graine-graines-hubert"
+   ],
+   "felder_umgestellt": 7,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "kohlrabi",
+   "ids": [
+    "kohlrabi-superschmelz-floraself",
+    "kohlrabi-delikatess-witte-floraself"
+   ],
+   "felder_umgestellt": 34,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "salbei",
+   "ids": [
+    "salbei-mehrjaehrig-kiepenkerl"
+   ],
+   "felder_umgestellt": 20,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "brokkoli",
+   "ids": [
+    "brokkoli-ramoso-kiepenkerl"
+   ],
+   "felder_umgestellt": 24,
+   "datum": "2026-11-23"
+  },
+  {
+   "gruppe": "kamille",
+   "ids": [
+    "kamille-ceres-penny"
+   ],
+   "felder_umgestellt": 10,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "sonnenblume",
+   "ids": [
+    "sonnenblume-giant-staro-action"
+   ],
+   "felder_umgestellt": 27,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "zwiebel",
+   "ids": [
+    "zwiebel-stuttgarter-riesen-floraself"
+   ],
+   "felder_umgestellt": 18,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "gruenkohl",
+   "ids": [
+    "gruenkohl-halbhoher-gruener-krauser-penny",
+    "gruenkohl-westlandse-herfst-sluis-garden",
+    "chou-frise-vert-demi-nain-caillard"
+   ],
+   "felder_umgestellt": 38,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "petersilie",
+   "ids": [
+    "petersilie-moskrul-2-chrestensen",
+    "petersilie-einfache-schnitt-3-penny"
+   ],
+   "felder_umgestellt": 25,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "schnittlauch",
+   "ids": [
+    "schnittlauch-nelly-floraself"
+   ],
+   "felder_umgestellt": 20,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "liebstoeckel",
+   "ids": [
+    "maggikraut-liebstoeckel-floraself"
+   ],
+   "felder_umgestellt": 17,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "moehre",
+   "ids": [
+    "moehre-berkos-f1-sperli"
+   ],
+   "felder_umgestellt": 13,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "rosenkohl",
+   "ids": [
+    "rosenkohl-roodnerf-floraself"
+   ],
+   "felder_umgestellt": 17,
+   "datum": "2026-11-24"
+  },
+  {
+   "gruppe": "radieschen",
+   "ids": [
+    "radis-de-18-jours-willemse"
+   ],
+   "felder_umgestellt": 17,
+   "datum": "2026-11-25"
+  },
+  {
+   "gruppe": "kraeutermischung",
+   "ids": [
+    "kuechenkraeuter-mischung-sperli"
+   ],
+   "felder_umgestellt": 8,
+   "datum": "2026-11-25"
+  },
+  {
+   "gruppe": "rukola",
+   "ids": [
+    "rukola-wilde-rauke-chrestensen"
+   ],
+   "felder_umgestellt": 11,
+   "datum": "2026-11-25"
+  },
+  {
+   "gruppe": "aubergine",
+   "ids": [
+    "aubergine-violette-de-barbentane-graines-hubert",
+    "aubergine-black-beauty-staro-action"
+   ],
+   "felder_umgestellt": 22,
+   "datum": "2026-11-25"
+  },
+  {
+   "gruppe": "oregano",
+   "ids": [
+    "oregano-kleiner-italiener-sperli"
+   ],
+   "felder_umgestellt": 8,
+   "datum": "2026-11-25"
+  },
+  {
+   "gruppe": "stielmus",
+   "ids": [
+    "stielmus-namenia-kiepenkerl"
+   ],
+   "felder_umgestellt": 15,
+   "datum": "2026-11-25"
+  }
+ ],
+ "ungeklaert": [
+  {
+   "tuete": "cima-di-rapa-40-fasanese-fuscello",
+   "felder": [
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "seed.harvest_months",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.saat_nordelsass",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "cima-di-rapa-60-fasanese-fuscello",
+   "felder": [
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "seed.harvest_months",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.saat_nordelsass",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "cima-di-rapa-90-fasanese-fuscello",
+   "felder": [
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "seed.harvest_months",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.saat_nordelsass",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "zucca-mammouth-gold-larosa",
+   "felder": [
+    "origin",
+    "care.light",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "peperone-ciliegia-piccante-larosa",
+   "felder": [
+    "care.pruning",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.saat_feuchte",
+    "anbau.ernte_reife"
+   ]
+  },
+  {
+   "tuete": "fagiolo-rampicante-metro-seme-nero-semimel",
+   "felder": [
+    "care.light",
+    "care.watering",
+    "care.soil",
+    "care.soil_ph",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "anbau.temp_keimung",
+    "anbau.bodentemp",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.boden_art",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.saat_umgebung",
+    "anbau.saat_nordelsass",
+    "anbau.pflege",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland",
+    "anbau.abraeumen",
+    "anbau.krankheiten",
+    "anbau.vorbeugung",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "cavolo-cappuccio-brunswick-larosa",
+   "felder": [
+    "care.light",
+    "care.fertilization",
+    "care.pruning",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.depth_cm",
+    "seed.days_to_harvest",
+    "anbau.temp_keimung",
+    "anbau.bodentemp",
+    "anbau.naehrstoffe",
+    "anbau.saat_feuchte",
+    "anbau.saat_umgebung",
+    "anbau.saat_nordelsass",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.ernte_reife",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "carciofo-romanesco-larosa",
+   "felder": [
+    "care.soil_ph",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "pomodoro-roma-vf-larosa",
+   "felder": [
+    "care.soil",
+    "care.soil_ph",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.depth_cm",
+    "seed.row_spacing_cm",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.boden_art",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.ernte_zeit"
+   ]
+  },
+  {
+   "tuete": "anguria-crimson-sweet-larosa",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "indivia-scarola-cardoncello-barese-larosa",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "pomodoro-cuor-di-bue-orto-grande",
+   "felder": [
+    "care.soil",
+    "care.soil_ph",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.depth_cm",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.boden_art",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.ernte_zeit",
+    "category"
+   ]
+  },
+  {
+   "tuete": "lattuga-signorella-larosa",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "pomodoro-petomech-golden-seeds",
+   "felder": [
+    "care.soil",
+    "care.soil_ph",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.depth_cm",
+    "seed.row_spacing_cm",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.boden_art",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.ernte_zeit",
+    "category"
+   ]
+  },
+  {
+   "tuete": "zucca-mammouth-gold-larosa-2",
+   "felder": [
+    "origin",
+    "care.light",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "indivia-scarola-bionda-a-cuore-pieno-isemidelsole",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "basilico-foglia-di-lattuga-fuscello",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.harvest_months",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "basilico-italiano-classico-fuscello",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.harvest_months",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "spinacio-matador-isemidelsole",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "spinacio-america-isemidelsole",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "bietola-egitto-migliorata-larosa",
+   "felder": [
+    "category",
+    "care.watering",
+    "care.pruning",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.hardiness",
+    "anbau.temp_pflanze",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.boden_art",
+    "anbau.saat_umgebung",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.ernte_reife",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "fava-aguadulce-supersimonia-fuscello",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.temp_keimung",
+    "anbau.saat_umgebung",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "pisello-utrillo-zagaria",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.plant_spacing_cm",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.saat_umgebung",
+    "anbau.saat_nordelsass",
+    "anbau.pflege",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "stangenbohne-markant-floraself",
+   "felder": [
+    "care.soil_ph",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "pid",
+    "category",
+    "alias",
+    "anbau.saat_feuchte",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "salatgurke-delikatess-kiepenkerl",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "anbau.saat_umgebung",
+    "anbau.saat_nordelsass",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "courgette-verte-non-coureuse-d-italie-teragile",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "care.pruning",
+    "seed.depth_cm",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodenfeuchte",
+    "anbau.saat_feuchte"
+   ]
+  },
+  {
+   "tuete": "basilikum-grosser-gruener-genoveser-sperli",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "zucca-weisser-hokkaido-handnotiz",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "seed.brand",
+    "seed.harvest_months",
+    "origin",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "zucca-rondini-handnotiz",
+   "felder": [
+    "pid",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.massnahmen",
+    "seed.days_to_harvest",
+    "seed.harvest_months",
+    "seed.brand"
+   ]
+  },
+  {
+   "tuete": "sojabohne-chiba-green-samenliebe",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "zucca-mini-muscat-handnotiz",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland",
+    "anbau.massnahmen",
+    "seed.row_spacing_cm",
+    "seed.plant_spacing_cm",
+    "seed.days_to_harvest",
+    "seed.harvest_months",
+    "seed.brand",
+    "scientific_name"
+   ]
+  },
+  {
+   "tuete": "zucca-carnival-handnotiz",
+   "felder": [
+    "pid",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland",
+    "anbau.massnahmen",
+    "seed.row_spacing_cm",
+    "seed.plant_spacing_cm",
+    "seed.harvest_months",
+    "seed.brand"
+   ]
+  },
+  {
+   "tuete": "feldsalat-verte-de-cambrai-floraself",
+   "felder": [
+    "pid",
+    "origin",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.watering",
+    "care.soil",
+    "care.soil_ph",
+    "care.fertilization",
+    "care.pruning",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.boden_art",
+    "anbau.boden_struktur",
+    "anbau.naehrstoffe",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.ernte_reife",
+    "anbau.standort_freiland",
+    "anbau.abraeumen",
+    "anbau.schaedlinge",
+    "anbau.massnahmen",
+    "seed.harvest_months",
+    "seed.days_to_harvest"
+   ]
+  },
+  {
+   "tuete": "epinard-geant-d-hiver-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "care.soil_ph",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "mache-a-grosse-graine-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "care.light",
+    "care.watering",
+    "care.soil",
+    "care.soil_ph",
+    "care.fertilization",
+    "care.pruning",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "seed.plant_spacing_cm",
+    "seed.days_to_harvest",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.boden_art",
+    "anbau.naehrstoffe",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.ernte_reife",
+    "anbau.standort_freiland",
+    "anbau.abraeumen",
+    "anbau.schaedlinge",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "laitue-merveille-d-hiver-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "thresholds.min_temp",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "kohlrabi-superschmelz-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "care.light",
+    "care.pruning",
+    "thresholds.min_temp",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "salbei-mehrjaehrig-kiepenkerl",
+   "felder": [
+    "pid",
+    "category",
+    "thresholds.max_temp",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "brokkoli-ramoso-kiepenkerl",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "pfluecksalat-australische-gele-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "kamille-ceres-penny",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.watering",
+    "care.soil_ph",
+    "care.pruning",
+    "seed.depth_cm",
+    "seed.hardiness",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "salatgurke-delikatess-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "anbau.saat_nordelsass",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "zucca-mikrowellenkuerbis-handnotiz",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland",
+    "anbau.massnahmen",
+    "seed.row_spacing_cm",
+    "seed.plant_spacing_cm",
+    "seed.days_to_harvest",
+    "seed.harvest_months",
+    "seed.brand",
+    "scientific_name"
+   ]
+  },
+  {
+   "tuete": "zucca-baked-potato-handnotiz",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.stuetzen",
+    "anbau.ernte_zeit",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland",
+    "anbau.massnahmen",
+    "seed.row_spacing_cm",
+    "seed.plant_spacing_cm",
+    "seed.days_to_harvest",
+    "seed.harvest_months",
+    "seed.brand",
+    "scientific_name"
+   ]
+  },
+  {
+   "tuete": "pisello-progress-n9-coop-vivi-verde",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.saat_umgebung",
+    "anbau.saat_nordelsass",
+    "anbau.pflege",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "sonnenblume-giant-staro-action",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.pruning",
+    "anbau.temp_pflanze",
+    "anbau.saat_feuchte",
+    "anbau.pflege"
+   ]
+  },
+  {
+   "tuete": "zwiebel-stuttgarter-riesen-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.pruning",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "rotkohl-roodkop-floraself",
+   "felder": [
+    "care.light",
+    "care.fertilization",
+    "care.pruning",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "pid",
+    "category",
+    "alias",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "gruenkohl-halbhoher-gruener-krauser-penny",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "gruenkohl-westlandse-herfst-sluis-garden",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.sow_indoor_months",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "chou-frise-vert-demi-nain-caillard",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "petersilie-moskrul-2-chrestensen",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.harvest_months",
+    "seed.plant_spacing_cm",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "petersilie-einfache-schnitt-3-penny",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.plant_spacing_cm",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "schnittlauch-nelly-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.harvest_months",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "maggikraut-liebstoeckel-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.days_to_harvest",
+    "anbau.saat_nordelsass",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.boden_struktur",
+    "anbau.stuetzen",
+    "anbau.krankheiten"
+   ]
+  },
+  {
+   "tuete": "schalerbse-kleine-rheinlaenderin-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.temp_pflanze",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "kohlrabi-delikatess-witte-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.pruning",
+    "seed.days_to_harvest",
+    "seed.hardiness",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "moehre-berkos-f1-sperli",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.light",
+    "care.soil",
+    "care.pruning",
+    "seed.days_to_harvest",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "salatgurke-freiland-sperli",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.sow_outdoor_months",
+    "seed.days_to_harvest",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "melon-charentais-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.pruning",
+    "seed.days_to_harvest",
+    "anbau.saat_feuchte",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "rosenkohl-roodnerf-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "origin",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.stuetzen",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "radis-de-18-jours-willemse",
+   "felder": [
+    "pid",
+    "scientific_name",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.days_to_harvest",
+    "seed.hardiness",
+    "anbau.temp_keimung",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "kuechenkraeuter-mischung-sperli",
+   "felder": [
+    "pid",
+    "scientific_name",
+    "category",
+    "origin",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.hardiness",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.bodenfeuchte",
+    "anbau.stuetzen",
+    "anbau.ernte_reife",
+    "anbau.standort_gewaechshaus"
+   ]
+  },
+  {
+   "tuete": "rukola-wilde-rauke-chrestensen",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "anbau.temp_pflanze",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.abraeumen"
+   ]
+  },
+  {
+   "tuete": "pfluecksalat-lollo-rossa-floraself",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.days_to_harvest",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "kopfsalat-maikoenig-kiepenkerl",
+   "felder": [
+    "pid",
+    "display_pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.bodentemp",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "aubergine-violette-de-barbentane-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.depth_cm",
+    "seed.hardiness",
+    "anbau.bodentemp",
+    "anbau.saat_feuchte",
+    "anbau.abraeumen",
+    "anbau.krankheiten",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "pois-primavil-graines-hubert",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "seed.hardiness",
+    "anbau.temp_pflanze",
+    "anbau.standort_gewaechshaus",
+    "anbau.standort_freiland"
+   ]
+  },
+  {
+   "tuete": "oregano-kleiner-italiener-sperli",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "care.fertilization",
+    "seed.sow_indoor_months",
+    "seed.sow_outdoor_months",
+    "seed.harvest_months",
+    "seed.days_to_harvest",
+    "anbau.naehrstoffe",
+    "anbau.stuetzen",
+    "anbau.standort_gewaechshaus",
+    "anbau.schaedlinge",
+    "anbau.krankheiten",
+    "anbau.vorbeugung",
+    "anbau.massnahmen",
+    "thresholds.max_light_mmol",
+    "thresholds.min_light_mmol",
+    "thresholds.max_soil_ec",
+    "thresholds.min_soil_ec"
+   ]
+  },
+  {
+   "tuete": "spinat-monnopa-sperli",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "spinat-monnopa-sperli-2",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.soil_ph",
+    "seed.sow_outdoor_months",
+    "seed.harvest_months",
+    "anbau.stuetzen"
+   ]
+  },
+  {
+   "tuete": "puffbohne-perla-kiepenkerl",
+   "felder": [
+    "category",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "anbau.standort_gewaechshaus",
+    "anbau.abraeumen",
+    "pid",
+    "alias"
+   ]
+  },
+  {
+   "tuete": "stielmus-namenia-kiepenkerl",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.pruning",
+    "anbau.bodentemp",
+    "anbau.stuetzen",
+    "anbau.schaedlinge",
+    "anbau.krankheiten",
+    "anbau.massnahmen",
+    "thresholds.max_light_mmol",
+    "thresholds.min_light_mmol",
+    "thresholds.max_soil_ec",
+    "thresholds.min_soil_ec"
+   ]
+  },
+  {
+   "tuete": "paprika-california-wonder-staro-action",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "pid",
+    "category",
+    "alias",
+    "anbau.saat_feuchte",
+    "anbau.ernte_reife"
+   ]
+  },
+  {
+   "tuete": "aubergine-black-beauty-staro-action",
+   "felder": [
+    "pid",
+    "category",
+    "alias",
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_temp",
+    "thresholds.min_temp",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "care.watering",
+    "care.soil_ph",
+    "care.pruning",
+    "seed.depth_cm",
+    "seed.hardiness",
+    "anbau.bodentemp",
+    "anbau.giessen",
+    "anbau.bodenfeuchte",
+    "anbau.boden_struktur",
+    "anbau.saat_feuchte",
+    "anbau.pflege",
+    "anbau.abraeumen",
+    "anbau.krankheiten",
+    "anbau.massnahmen"
+   ]
+  },
+  {
+   "tuete": "spitzpaprika-sakura-sperli",
+   "felder": [
+    "thresholds.max_light_lux",
+    "thresholds.min_light_lux",
+    "thresholds.max_env_humid",
+    "thresholds.min_env_humid",
+    "thresholds.max_soil_moist",
+    "thresholds.min_soil_moist",
+    "pid",
+    "category",
+    "alias"
+   ]
+  }
+ ],
+ "abschluss_erledigt": true
+}

@@ -1,0 +1,182 @@
+{
+ "id": "kuechenkraeuter-mischung-sperli",
+ "fotos": [
+  "PXL_20261115_000700407",
+  "PXL_20261115_000705332"
+ ],
+ "pid": "kuechenkraeuter-mischung-sperli",
+ "display_pid": "Küchenkräuter Kombination (5 Saatscheiben: Petersilie, Basilikum, Schnittlauch, Salatrauke, Dill)",
+ "alias": "kraeuter-saatscheiben",
+ "scientific_name": "Petroselinum crispum, Ocimum basilicum, Allium schoenoprasum, Eruca sativa, Anethum graveolens",
+ "category": "Kräutermischung (Apiaceae, Lamiaceae, Amaryllidaceae, Brassicaceae)",
+ "origin": "Mittelmeerraum/Europa",
+ "common_names": [
+  {
+   "name": "Küchenkräuter",
+   "lang": "de"
+  },
+  {
+   "name": "Mélange d'herbes aromatiques",
+   "lang": "fr"
+  },
+  {
+   "name": "Erbe aromatiche",
+   "lang": "it"
+  },
+  {
+   "name": "Keukenkruiden",
+   "lang": "nl"
+  },
+  {
+   "name": "Køkkenurter",
+   "lang": "da"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 80000,
+  "min_light_lux": 15000,
+  "max_temp": 28,
+  "min_temp": 5,
+  "max_env_humid": 75,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig bis halbschattig; Kräuter benötigen lockeren, durchlässigen, humosen Boden (Tüte)",
+  "watering": "Regelmäßige Wassergaben sind empfohlen (Tüte), Scheiben angießen",
+  "soil": "Lockerer, durchlässiger, humoser Boden (Tüte)",
+  "soil_ph": "6.0-7.0",
+  "fertilization": "Regelmäßig nach jedem Schnitt Hornmehl oder flüssiger Universaldünger",
+  "pruning": "Laufend ernten; Schnittlauch und Rauke wachsen nach und vertragen kräftigen Rückschnitt (Schnittlauch-Rost: zurückschneiden)"
+ },
+ "seed": {
+  "brand": "Sperli (Sperli GmbH, Deutschland)",
+  "variety": "Mischung: Petersilie 'Gigante d'Italia', Basilikum 'Genoveser', Schnittlauch 'Staro', Salatrauke 'Ruca', Dill 'Ella'",
+  "ean": "4001523848557",
+  "lot": "P1S",
+  "packed": "WJ 2025/2026",
+  "expiry": "2028-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "harvest_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "row_spacing_cm": 10,
+  "plant_spacing_cm": null,
+  "depth_cm": 0.75,
+  "days_to_harvest": null,
+  "quantity": "5 Saatscheiben à 8 cm",
+  "hardiness": "Gemischt: Petersilie/Schnittlauch/Rauke/Dill robust, Basilikum frostempfindlich"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C, 14-21 Tage (Tüte)",
+  "temp_pflanze": "Wachstum 12-25 °C; Basilikum nicht unter 10 °C",
+  "bodentemp": "Direktsaat ab Boden 10 °C, Basilikum ab 15 °C",
+  "giessen": "Regelmäßig, morgens, Scheiben angießen (Tüte); Basilikum nicht über Blätter",
+  "bodenfeuchte": "Gleichmäßig leicht feucht, keine Staunässe",
+  "boden_art": "Lockerer, durchlässiger, humoser Boden (Tüte), pH 6-7",
+  "boden_struktur": "Locker, durchlässig (Tüte), auch Topf 10-12 cm (Tüte)",
+  "naehrstoffe": "Regelmäßig nach jedem Schnitt Hornmehl oder flüssiger Universaldünger",
+  "saat_feuchte": "Scheibe angießen, andrücken, dünn mit Erde bedecken (Tüte), feucht halten",
+  "saat_umgebung": "Jede Saatscheibe einzeln in 10-12 cm Topf auslegen, angießen, dünn mit Erde bedecken, gut andrücken (Tüte); Vorkultur nicht erforderlich (Tüte)",
+  "saat_nordelsass": "Kalender: Direktsaat März-Juni (Tüte); im Nordelsass Basilikum erst nach den Eisheiligen (Mitte Mai) draußen; frühe Saat im Haus (hell, 18-20 °C) möglich; jetzt (November) nur auf der Fensterbank",
+  "pflege": "Laufend ernten, Basilikum und Dill ausblüten verhindern, Wasser regelmäßig (Tüte)",
+  "stuetzen": "Keine",
+  "ernte_zeit": "Mai/Juni-November (Tüte: Erntebalken ca. Mai-Nov), laufend",
+  "ernte_reife": "Blätter handgroß, frisch grün; Petersilie/Dill vor Blüte, Rauke jung ernten",
+  "standort_gewaechshaus": "Fensterbank/Gewächshaus hell möglich (Basilikum)",
+  "standort_freiland": "Sonnig bis halbschattig, Topf, Balkon oder Kräuterbeet auf kleinem Raum (Tüte)",
+  "abraeumen": "Basilikum und Dill einjährig, Petersilie zweijährig (einjährig geführt), Schnittlauch mehrjährig, Rauke einjährig",
+  "schaedlinge": "Petersilie: Wurzelläuse; Basilikum: Blattläuse, Spinnmilben (bei Trockenheit); Dill: Blattläuse; Rauke: Erdflöhe",
+  "krankheiten": "Schnittlauch: Rost; Petersilie: Pythium (Auflaufprobleme)",
+  "vorbeugung": "Gut wasserdurchlässiges Substrat/Kräutererde, Topf mit Abzugslöchern; sonniger bis leicht schattiger Platz",
+  "massnahmen": "Läuse abduschen, Wurzelhals der Petersilie abreiben, Schnittlauch zurückschneiden, Erdflöhe: hacken, wässern, Klebetafel; keine Pflanzenschutzmittel"
+ },
+ "urls": [
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+ ],
+ "notes": "Tüte Sperli 'Küchenkräuter' (Kombination für Kräutergarten auf kleinem Raum), Art. 84855, Preisgruppe F, EAN 4001523848557, Haltbar bis Jan. 2028, Code P1S, Abgefüllt WJ 2025/2026. Inhalt 5 Saatscheiben à 8 cm: Petersilie 'Gigante d'Italia', Basilikum 'Genoveser', Schnittlauch 'Staro', Salatrauke 'Ruca', Dill 'Ella'. Kalender (aus Balkengrafik gelesen): Vorkultur nicht erforderlich, Direktsaat ca. März-Juni, Ernte ca. Mai-November. 14-21 Tage bei 15-20 °C, Reihe 10 cm, Saattiefe 0,5-1 cm. Text: jede Saatscheibe einzeln in 10-12 cm Topf auslegen, angießen, dünn mit Erde bedecken und fest andrücken; Kräuter benötigen lockeren, durchlässigen, humosen Boden; regelmäßige Wassergaben. Mehrsprachig DE/FR/IT/NL/DK. Keine Websuche (Mischung; Daten teils von Tüte, Rest Schätzung). Balkenablesung Direktsaat/Ernte unsicher. Pflanzabstand nicht angegeben.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "schaetzung",
+  "category": "schaetzung",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "tuete",
+  "care.soil": "tuete",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "schaetzung",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "tuete",
+  "anbau.bodenfeuchte": "schaetzung",
+  "anbau.boden_art": "tuete",
+  "anbau.boden_struktur": "tuete",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "schaetzung",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "tuete",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.fertilization": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "care.pruning": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.naehrstoffe": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.abraeumen": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.schaedlinge": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.krankheiten": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.vorbeugung": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.massnahmen": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+ }
+}

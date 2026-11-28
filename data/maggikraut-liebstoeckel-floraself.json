@@ -1,0 +1,214 @@
+{
+ "id": "maggikraut-liebstoeckel-floraself",
+ "fotos": [
+  "PXL_20261114_235628096",
+  "PXL_20261114_235634970"
+ ],
+ "pid": "maggikraut-liebstoeckel-floraself",
+ "display_pid": "Maggikraut (Liebstöckel)",
+ "alias": "liebstöckel",
+ "scientific_name": "Levisticum officinale",
+ "category": "Apiaceae, Levisticum",
+ "origin": "Südwestasien (Iran, Afghanistan), Mittelmeerraum",
+ "common_names": [
+  {
+   "name": "Maggikraut",
+   "lang": "de"
+  },
+  {
+   "name": "Liebstöckel",
+   "lang": "de"
+  },
+  {
+   "name": "Livèche",
+   "lang": "fr"
+  },
+  {
+   "name": "Levistico",
+   "lang": "it"
+  },
+  {
+   "name": "Lavas",
+   "lang": "nl"
+  },
+  {
+   "name": "Libbsticka",
+   "lang": "sv"
+  },
+  {
+   "name": "Libeček",
+   "lang": "cs"
+  },
+  {
+   "name": "Ligurček",
+   "lang": "sk"
+  },
+  {
+   "name": "Leuștean",
+   "lang": "ro"
+  },
+  {
+   "name": "Lovage",
+   "lang": "en"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 30,
+  "min_temp": -25,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig bis halbschattig, Halbschatten wird bevorzugt, volle Sonne ist ebenfalls möglich",
+  "watering": "Gleichmäßig feucht halten, nicht staunass; bei Hitze zusätzlich gießen (früh morgens oder abends)",
+  "soil": "Die meisten Böden geeignet, am besten nährstoffreich und feucht, aber nicht durchnässt; gut durchlässige Sand- oder Lehmböden",
+  "soil_ph": "6.0-7.5",
+  "fertilization": "Kräuter allgemein: im Frühjahr ca. 3 l Kompost/m², zu starke Düngung macht mastig; nach dem Anwachsen laut RHS meist keine Düngung nötig",
+  "pruning": "Blütenstängel im Sommer entfernen (mehr Blattertrag); bei nachlassender Blattbildung altes Laub abschneiden; abgestorbene Stängel nach starkem Frost oder im zeitigen Frühjahr entfernen"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach Baumarkt AG)",
+  "variety": "Maggikraut",
+  "ean": "4306517985387",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": "2027-01",
+  "sow_indoor_months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "sow_outdoor_months": [],
+  "harvest_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 50,
+  "plant_spacing_cm": 50,
+  "depth_cm": 0.25,
+  "days_to_harvest": 90,
+  "quantity": "ca. 50 Pflanzen",
+  "hardiness": "mehrjährig (Staude), winterhart; zieht im Herbst oberirdisch ein"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 18-22 °C, 14-21 Tage (Tüte)",
+  "temp_pflanze": "Wachstum 10-25 °C, winterhart bis ca. -25 °C, Staude zieht im Winter ein",
+  "bodentemp": "Auspflanzen ab Boden ca. 8-10 °C (nach Frösten)",
+  "giessen": "Neupflanzungen im ersten Jahr regelmäßig gießen; bei Hitze zusätzlich, früh morgens oder abends, möglichst mit Regenwasser",
+  "bodenfeuchte": "Gleichmäßig feucht, nicht staunass; in Trockenperioden nachgießen",
+  "boden_art": "Nährstoffreiche, feuchte, aber gut durchlässige Sand- oder Lehmböden; die meisten Böden werden vertragen",
+  "boden_struktur": "Locker, tiefgründig (Pfahlwurzel)",
+  "naehrstoffe": "Anspruchslos nach dem Anwachsen (laut RHS keine Düngung nötig); bei Kräutern allgemein maßvoll mit Kompost düngen",
+  "saat_feuchte": "Substrat feucht halten, nur 0-0,5 cm bedecken (Tüte), Dunkelheit meiden",
+  "saat_umgebung": "Anzucht im Haus März-Juni (Tüte: Indoor III-VI), pikieren, Auspflanzen mit 50 x 50 cm (Tüte)",
+  "saat_nordelsass": "Vorkultur im Haus März-April (15-20 °C), Auspflanzen nach den Eisheiligen; Ernte ab Juni; erste Ernte im Aussaatjahr schwach, voller Ertrag ab 2. Jahr",
+  "pflege": "Abstand 50 x 50 cm (Tüte); Blütentriebe entfernen (verlängert Blattbildung); Samen und Wurzeln nutzbar (Tüte)",
+  "stuetzen": "Keine; Pflanze wird sehr groß (1-2 m, bei Blüte höher)",
+  "ernte_zeit": "Blätter ab ca. 8-12 Wochen nach Saat, laufend Mai-September (Tüte: V-IX)",
+  "ernte_reife": "Blätter vor der Blüte ernten (bei Blütenbildung werden sie bitter); Samen reif, wenn die Blütenköpfe braun werden (Herbst); Wurzeln im Winter von etablierten Pflanzen (ab 2.-3. Jahr)",
+  "standort_gewaechshaus": "Nur Anzucht im Haus (Spätwinter/Frühjahr), nach dem Abhärten ins Freiland pflanzen",
+  "standort_freiland": "Sonnig bis halbschattig (Halbschatten bevorzugt), nährstoffreicher feuchter Platz; im Kübel schwerer Topf, da hohe Blütenstängel (bis ca. 2 m) leichte Töpfe kippen",
+  "abraeumen": "Staude: stirbt im Herbst oberirdisch ab und treibt im Frühjahr neu aus; nicht abräumen, abgestorbene Stängel nach starkem Frost oder im Frühjahr entfernen",
+  "schaedlinge": "Selleriefliege (Minierfliege), Schnecken (Jungpflanzen), Blattläuse und Thripse",
+  "krankheiten": "Septoria-Blattflecken, Falscher Mehltau, Wurzelfäule bei Staunässe",
+  "vorbeugung": "Junge Pflanzen vor Schnecken schützen; Selbstaussaat jäten bzw. Samenstände vor der Reife entfernen",
+  "massnahmen": "Von Selleriefliege befallene Blätter entfernen; bei Kräutern keine Pflanzenschutzmittel wegen der laufenden Ernte"
+ },
+ "sources": {
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.quantity": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.ernte_zeit": "tuete",
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.hardiness": "recherche",
+  "anbau.saat_nordelsass": "schaetzung",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "schaetzung",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "urls": [
+  "https://www.gartenjournal.net/liebstoeckel-pflanzen",
+  "https://www.rhs.org.uk/herbs/lovage",
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html"
+ ],
+ "notes": "Tüte: Würz- und Teekraut mit Maggi-Aroma, Blätter und Samen nutzbar, insektenfreundlich (Insect-Friendly-Zeichen), mehrjährig, vielseitig für Suppen, Eintöpfe, Soßen und Käse, Wurzeln als Tee. Symbole: Indoor III-VI, 14-21 d bei 18-22 °C, 0-0,5 cm, 50 x 50 cm, Topfsymbol V-IX (als Erntezeit gedeutet). Art.-Nr. 12011271, DE05-560, Abgefüllt 2023/2024, Code P1W, Haltbarkeit Jan. 2027. Tüte oben eingerissen. Menge ~50 Pflanzen. Tage bis Ernte geschätzt.\nNordelsass 7b: Anzucht im Haus März-April, Auspflanzen nach Mitte Mai; jetzt (November) keine Aussaat.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "care.light": "https://www.rhs.org.uk/herbs/lovage https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "care.watering": "https://www.rhs.org.uk/herbs/lovage",
+  "care.soil": "https://www.rhs.org.uk/herbs/lovage https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+  "care.fertilization": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf https://www.rhs.org.uk/herbs/lovage",
+  "care.pruning": "https://www.rhs.org.uk/herbs/lovage",
+  "seed.hardiness": "https://www.rhs.org.uk/herbs/lovage",
+  "anbau.giessen": "https://www.rhs.org.uk/herbs/lovage",
+  "anbau.bodenfeuchte": "https://www.rhs.org.uk/herbs/lovage",
+  "anbau.boden_art": "https://www.rhs.org.uk/herbs/lovage https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+  "anbau.naehrstoffe": "https://www.rhs.org.uk/herbs/lovage https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.ernte_reife": "https://www.rhs.org.uk/herbs/lovage https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+  "anbau.standort_gewaechshaus": "https://www.rhs.org.uk/herbs/lovage https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+  "anbau.standort_freiland": "https://www.rhs.org.uk/herbs/lovage https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+  "anbau.abraeumen": "https://www.rhs.org.uk/herbs/lovage",
+  "anbau.schaedlinge": "https://www.rhs.org.uk/herbs/lovage https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+  "anbau.vorbeugung": "https://www.rhs.org.uk/herbs/lovage",
+  "anbau.massnahmen": "https://www.rhs.org.uk/herbs/lovage https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+ }
+}

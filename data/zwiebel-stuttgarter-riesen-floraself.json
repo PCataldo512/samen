@@ -1,0 +1,197 @@
+{
+ "id": "zwiebel-stuttgarter-riesen-floraself",
+ "fotos": [
+  "PXL_20261114_235021046",
+  "PXL_20261114_235025707"
+ ],
+ "pid": "allium cepa stuttgarter riesen",
+ "display_pid": "Zwiebel Stuttgarter Riesen",
+ "alias": "Speisezwiebel",
+ "scientific_name": "Allium cepa L.",
+ "category": "Amaryllidaceae, Allium",
+ "origin": "Bergland Zentralasiens (Raum Afghanistan, Iran, Pakistan)",
+ "common_names": [
+  {
+   "name": "Stuttgarter Riesen",
+   "lang": "de"
+  },
+  {
+   "name": "Zwiebel",
+   "lang": "de"
+  },
+  {
+   "name": "Stuttgart Giant",
+   "lang": "en"
+  },
+  {
+   "name": "Oignon",
+   "lang": "fr"
+  },
+  {
+   "name": "Cipolla",
+   "lang": "it"
+  },
+  {
+   "name": "Ui",
+   "lang": "nl"
+  },
+  {
+   "name": "Lök",
+   "lang": "sv"
+  },
+  {
+   "name": "Cebolă",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 28,
+  "min_temp": -5,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 65,
+  "min_soil_moist": 30,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Viel Licht in der Hauptwachstumszeit; Zwiebelbildung wird von der Tageslänge gesteuert",
+  "watering": "Bedarf am höchsten zwischen 8-Blatt-Stadium und Zwiebelbildung; nach dem Umknicken des Laubs nicht mehr gießen",
+  "soil": "Mittelschwer, humos, nährstoffreich, gutes Wasserhaltevermögen und Drainage; vernässte Senken, leichter Sand und schwerer Ton ungeeignet",
+  "soil_ph": "6,5-7,2",
+  "fertilization": "Schwachzehrer (Fachquelle), geringer N-Bedarf; späte hohe N-Gaben verzögern Abreife; ausreichend Kalium für Lagerfähigkeit",
+  "pruning": "Nicht nötig"
+ },
+ "seed": {
+  "brand": "FloraSelf (HORNBACH Baumarkt AG)",
+  "variety": "Stuttgarter Riesen",
+  "ean": "4306517122386",
+  "lot": "P2 W W4/R5+6/H10",
+  "packed": "2023/2024",
+  "expiry": "2026-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   3,
+   4
+  ],
+  "harvest_months": [
+   9,
+   10
+  ],
+  "row_spacing_cm": 25,
+  "plant_spacing_cm": 8,
+  "depth_cm": 1,
+  "days_to_harvest": 170,
+  "quantity": "",
+  "hardiness": "einjährig kultiviert; Keimlinge vertragen leichten Frost"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C (Tüte), 14-21 Tage; ab 5 °C möglich",
+  "temp_pflanze": "Liebt warmes Sommerwetter; kühle Phase fördert frühe Blattbildung, höhere Temperaturen die Zwiebelbildung",
+  "bodentemp": "Direktsaat ab Boden 5-8 °C",
+  "giessen": "Zusatzwasser 50-100 mm in 3-5 Gaben, höchstens 20 mm je Gabe; vormittags beregnen (nasse Blätter am Abend fördern Mehltau); nach dem Knicken des Laubs aufhören",
+  "bodenfeuchte": "Gleichmäßig feucht während der Wachstumszeit; Staunässe fördert Krankheiten",
+  "boden_art": "Lockerer, kräftiger Humusboden (Tüte), nicht frisch gedüngt; pH 6-7",
+  "boden_struktur": "Locker, feinkrümelig, nach der Saat andrücken (Tüte)",
+  "naehrstoffe": "Mittelzehrer: im Vorjahr gedüngter Boden/reifer Kompost, keine frische Düngung (Tüte), ab Juli keinen Stickstoff mehr",
+  "saat_feuchte": "Gut andrücken und feucht halten (Tüte)",
+  "saat_umgebung": "Direktsaat ins Freiland in Reihen (Tüte), Saat in 2-facher Samenstärke mit Erde bedecken, Keimschutz-Vlies hilfreich",
+  "saat_nordelsass": "Direktsaat März-April (Tüte: III-IV), Boden bearbeitbar; Ernte September-Oktober",
+  "pflege": "Auf 8 cm vereinzeln (Tüte), regelmäßig hacken, nicht anhäufeln; Zwiebeln dürfen oben aufliegen",
+  "stuetzen": "Keine",
+  "ernte_zeit": "Ernte September (Tüte: IX), bis Oktober; ca. 160-190 Tage nach Saat",
+  "ernte_reife": "Roden, wenn 30-50 % der Röhren liegen (mind. 1/3 des Laubs am Boden); Röhren 7-10 cm über der Zwiebel abschneiden, im Lager nachtrocknen",
+  "standort_gewaechshaus": "Nicht nötig; Anzucht in Presstöpfen im Gewächshaus (7-8 Korn je Topf) möglich",
+  "standort_freiland": "Sonnig, mittelschwerer humoser Boden mit guter Drainage; vernässte Senken meiden",
+  "abraeumen": "Putzabfälle nicht auf oder neben dem Beet ausbringen oder kompostieren; Folgekultur Gründüngung oder Getreide; Anbaupause mind. 4 Jahre",
+  "schaedlinge": "Zwiebelfliege, Zwiebelthrips, Lauchminierfliege, Zwiebelrüsselkäfer, Stängel-/Wurzelnematoden",
+  "krankheiten": "Falscher Mehltau (nach Nächten >90 % Luftfeuchte und nassen Blättern), Zwiebelhalsfäule (Botrytis), Zwiebelbasalfäule (Fusarium), Weiße Fäule",
+  "vorbeugung": "Anbaupause nach Zwiebelgewächsen mind. 4 Jahre; Bestand nicht zu dicht (unter 70 Pflanzen/m² verzögert Mehltau); vormittags beregnen",
+  "massnahmen": "Putzabfälle nicht kompostieren, Altbestände nach der Ernte rasch einarbeiten; Anzucht im Gewächshaus mindert Mehltau-Risiko"
+ },
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "recherche",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "recherche",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.hardiness": "recherche",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "tuete",
+  "anbau.boden_struktur": "tuete",
+  "anbau.naehrstoffe": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "urls": [
+  "https://www.hornbach.ch/de/p/zwiebel-stuttgarter-riesen-floraself-samenfestes-saatgut-gemuesesamen/12011112/",
+  "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551",
+  "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+ ],
+ "notes": "ABGELAUFEN: Haltbar bis Jan 2026. Hornbach-Art-Nr. 7120960; Pflanzenpass A Allium cepa L., B DE-NW-2100086. Tüte: Plattrunde, sehr große, dunkelgelbe Zwiebel mit reinweißem Fleisch, mittelspäte Reife, gute Haltbarkeit für den Winter; in Reihen säen, in 2-facher Samenstärke mit Erde bedecken, gut andrücken und feucht halten; liebt lockeren, kräftigen Boden, nicht frisch gedüngt. Symbole: Aussaat III-IV, Keimung 15-20 °C, 8 x 25 cm, Ernte IX. Chargencode 'P2 W W4/R5+6/H10' (Bedeutung nicht erklärt). Recherche Hornbach: Saattiefe 0,5-1 cm, Keimdauer 14-21 Tage, Ernte Sept-Okt, Packung für ca. 6 m Reihe, auch für Steckzwiebeln. Keine Menge auf der Tüte. Keimfähigkeit nach Ablauf prüfen (Keimprobe). Anbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert. Fachquelle (FiBL) stuft die Zwiebel als Schwachzehrer ein, Tüte nennt Mittelzehrer; Tage bis Ernte (170) bleibt Schätzung, Quellen nennen 13-20 Wochen (Direktsaat) bzw. 85-175 Tage.",
+ "quellen": {
+  "origin": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551",
+  "care.light": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "care.watering": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "care.soil": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "care.soil_ph": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "care.fertilization": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "seed.hardiness": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.temp_pflanze": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551",
+  "anbau.giessen": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.bodenfeuchte": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551",
+  "anbau.ernte_reife": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.standort_gewaechshaus": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.standort_freiland": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.abraeumen": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.schaedlinge": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.krankheiten": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.vorbeugung": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+  "anbau.massnahmen": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+ }
+}

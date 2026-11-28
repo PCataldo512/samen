@@ -1,0 +1,215 @@
+{
+ "id": "kohlrabi-delikatess-witte-floraself",
+ "fotos": [
+  "PXL_20261115_000522731",
+  "PXL_20261115_000537649"
+ ],
+ "pid": "kohlrabi-delikatess-witte-floraself",
+ "display_pid": "Kohlrabi Delikatess Witte (Weißer Kohlrabi)",
+ "alias": "delikatess weiß",
+ "scientific_name": "Brassica oleracea var. gongylodes",
+ "category": "Brassicaceae, Brassica",
+ "origin": "Nord-/Westeuropa",
+ "common_names": [
+  {
+   "name": "Delikatess Witte",
+   "lang": "de"
+  },
+  {
+   "name": "Kohlrabi",
+   "lang": "de"
+  },
+  {
+   "name": "Chou-rave",
+   "lang": "fr"
+  },
+  {
+   "name": "Cavolo rapa",
+   "lang": "it"
+  },
+  {
+   "name": "Koolrabi",
+   "lang": "nl"
+  },
+  {
+   "name": "Kålrabbi",
+   "lang": "sv"
+  },
+  {
+   "name": "Kedluben",
+   "lang": "cs"
+  },
+  {
+   "name": "Kaleráb",
+   "lang": "sk"
+  },
+  {
+   "name": "Gulii",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 24,
+  "min_temp": -5,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig",
+  "watering": "Gleichmäßig; ab Beginn des Knollenwachstums regelmäßig wässern; Hitze-/Trockenstress macht Knollen bitter, faserig und rissig",
+  "soil": "Tiefgründig, gutes Wasserhaltevermögen, stabile Struktur, mittlerer Humusgehalt; lehmig und gut drainiert, viel organische Substanz",
+  "soil_ph": "6,0-7,5; zur Kohlhernie-Vorbeugung nicht unter 7",
+  "fertilization": "Stallmist im Herbst, Kompost im Frühjahr; Stickstoff-Kopfdüngung alle 3 Wochen",
+  "pruning": "Keiner; Knollen vor der Holzigkeit ernten"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach Baumarkt AG)",
+  "variety": "Delikatess Witte",
+  "ean": "4306517984748",
+  "lot": "P1 W",
+  "packed": "2023/2024",
+  "expiry": null,
+  "sow_indoor_months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "sow_outdoor_months": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "harvest_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": 25,
+  "plant_spacing_cm": 25,
+  "depth_cm": 0.75,
+  "days_to_harvest": 70,
+  "quantity": "ca. 100 Pflanzen",
+  "hardiness": "vertragen leichten Frost"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C, 7-14 Tage (Tüte)",
+  "temp_pflanze": "Gutes Wachstum bei 18-24 °C; Hitze- oder Trockenstress macht Knollen bitter, faserig, rissig; Jungpflanzen frostempfindlich, Kälte (Woche mit Nächten unter 10 °C) kann zum Schossen führen",
+  "bodentemp": "Auspflanzen/Direktsaat ab Boden 8-10 °C",
+  "giessen": "Gleichmäßig, ca. 25 mm/Woche (Regen plus Gießen); auf Sandboden öfter",
+  "bodenfeuchte": "Gleichmäßig frisch; Staunässe und feucht-warme Witterung fördern Kohlhernie",
+  "boden_art": "Lehmig, gut drainiert, viel organische Substanz; schwerer Boden nur bei guter Drainage; pH um 7",
+  "boden_struktur": "Gute stabile Struktur; vor der Pflanzung tiefenlockern",
+  "naehrstoffe": "Mittel- bis Starkzehrer: Kompost vorab, späte Nachdüngung (Tüte) mit organischem Dünger",
+  "saat_feuchte": "Substrat feucht halten, 0,5-1 cm bedecken (Tüte)",
+  "saat_umgebung": "Voranzucht im Haus (Tüte: Indoor III-VI) oder Direktsaat im Freiland IV-VII (Tüte); Pflanzen nicht zu tief setzen (Knolle sitzt oberirdisch)",
+  "saat_nordelsass": "Sommersorten: Aussaat April, Ernte Juni/Juli; Frühpflanzungen (März/April) mit Vlies oder Lochfolie schützen; Direktsaat nach 1. Mai bei Hitze nicht empfohlen; Folgesaaten im Sommer (Tüte) für Herbsternte",
+  "pflege": "25 x 25 cm (Tüte), flach pflanzen, Unkraut hacken, mulchen, Kulturschutznetz",
+  "stuetzen": "Keine",
+  "ernte_zeit": "Mittelfrühe Sorte (Tüte), ca. 8-12 Wochen nach Pflanzung; Ernte Juni-Oktober (Tüte: VI-X, schlecht lesbar)",
+  "ernte_reife": "Ab ca. 6 cm Knollendurchmesser (5-7,5 cm); größer werdende Knollen werden zäh, holzig, bitter",
+  "standort_gewaechshaus": "Anzucht oder Früh-/Herbstanbau im Folientunnel möglich",
+  "standort_freiland": "Sonnig, bei Sommerhitze Halbschatten günstig; Freilandsorte (Tüte)",
+  "abraeumen": "Nach der Ernte Strünke/Wurzeln entfernen; bei Kohlhernie-Verdacht nie auf den Kompost; zu spät geerntete Knollen werden zäh, holzig, bitter",
+  "schaedlinge": "Gefleckter Kohltriebrüssler (Knollen platzen), Mehlige Kohlblattlaus, Erdflöhe, Kohlfliege, Raupen von Kohlweißling, Kohleule und Kohlmotte",
+  "krankheiten": "Kohlhernie (besonders wichtig), Falscher Mehltau; auch Alternaria und Schwarzfäule",
+  "vorbeugung": "Mind. 3-4 Jahre Anbaupause nach Kreuzblütlern (Kohlhernie-Flächen länger); pH-Wert prüfen, ca. 1 Woche vor Pflanzung kalken; Kulturschutznetze oder Manschetten gegen Kohlfliege",
+  "massnahmen": "Raupen und befallene Blätter entfernen, Nützlinge fördern; befallene Strünke beseitigen"
+ },
+ "urls": [
+  "https://toom.de/p/kohlrabi-delikatess-witte/2011975",
+  "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+ ],
+ "notes": "Tüte (Handnotiz 'März' oben, Aussaat/Pflanzzeit): ausgezeichnete mittelfrühe Freilandsorte mit mittelgroßen runden Knollen, gut für Folgesaaten im Sommer; reichlich Wasser und späte Nachdüngung garantieren zarte Knollen (DE-Text). Symbole: Indoor/Outdoor III-VI / IV-VII, 7-14 d bei 15-20 °C, 0,5-1 cm, 25 x 25 cm, Ernte (VI-X, schlecht lesbar). Art.-Nr. 12011109, DE05-560, Abgefüllt 2023/2024, Code P1 W. Haltbarkeit: Stempel 'Jan. …', Jahr durch Finger verdeckt, daher leer (andere 2023/2024-Tüten: Jan. 2026 bzw. 2027; vermutlich abgelaufen). Menge ~100 Pflanzen. Tage bis Ernte geschätzt (nicht belegt).\nNordelsass 7b: Anzucht ab Februar/März; jetzt (November) keine Aussaat.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "schaetzung",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "schaetzung",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "schaetzung",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.watering": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "care.soil": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "care.soil_ph": "https://extension.umn.edu/vegetables/growing-kohlrabi | https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "thresholds.max_temp": "https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "anbau.temp_pflanze": "https://extension.umn.edu/vegetables/growing-kohlrabi | https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.giessen": "https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "anbau.bodenfeuchte": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "anbau.boden_art": "https://extension.umn.edu/vegetables/growing-kohlrabi | https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.boden_struktur": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.abraeumen": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "anbau.schaedlinge": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.krankheiten": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "anbau.vorbeugung": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "anbau.massnahmen": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "care.fertilization": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.saat_nordelsass": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi",
+  "anbau.ernte_reife": "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf | https://extension.umn.edu/vegetables/growing-kohlrabi"
+ }
+}

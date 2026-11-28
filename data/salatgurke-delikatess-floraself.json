@@ -1,0 +1,204 @@
+{
+ "id": "salatgurke-delikatess-floraself",
+ "fotos": [
+  "PXL_20261114_234855455",
+  "PXL_20261114_234900478"
+ ],
+ "pid": "cucumis sativus delikatess floraself",
+ "display_pid": "Salatgurke Delikatess (FloraSelf)",
+ "alias": "Delikatess",
+ "scientific_name": "Cucumis sativus",
+ "category": "Cucurbitaceae, Cucumis",
+ "origin": "Indien (vermutlich Wildform Cucumis hardwickii), seit ca. 3000 Jahren kultiviert",
+ "common_names": [
+  {
+   "name": "Salatgurke",
+   "lang": "de"
+  },
+  {
+   "name": "Concombre",
+   "lang": "fr"
+  },
+  {
+   "name": "Cetriolo da insalata",
+   "lang": "it"
+  },
+  {
+   "name": "Komkommer",
+   "lang": "nl"
+  },
+  {
+   "name": "Salladsgurka",
+   "lang": "sv"
+  },
+  {
+   "name": "Salátová okurka",
+   "lang": "cs"
+  },
+  {
+   "name": "Uhorka",
+   "lang": "sk"
+  },
+  {
+   "name": "Castravete pentru salată",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 33,
+  "min_temp": 12,
+  "max_env_humid": 90,
+  "min_env_humid": 50,
+  "max_soil_moist": 75,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Vollsonnig bis leicht halbschattig, warm",
+  "watering": "Hoher Wasserbedarf, gleichmäßig; Tropfbewässerung günstig (letzter Gang bis ca. 15 Uhr, Blätter über Nacht trocken); Wassermangel mittags führt zu Fruchtabwurf",
+  "soil": "Humoser Lehm bzw. Löss, leicht erwärmbar, guter Wasserhaushalt; Gartenboden mit Kompost/Mist verbessern",
+  "soil_ph": "6,0-7,3",
+  "fertilization": "Hoher Nährstoffbedarf: Kompost/Mist als Grunddüngung, bei Bedarf organisch nachdüngen; Leguminosen-Vorkultur oder Gründüngung günstig",
+  "pruning": "Gewächshaus: Seitentriebe ausbrechen, Haupttrieb am Schnurende stutzen; Freiland: zu große und deformierte Früchte entfernen, Ranken nicht verletzen"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach; Art. 12011103)",
+  "variety": "Delikatess",
+  "ean": "4306517983789",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": "2027-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   5,
+   6
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 100,
+  "plant_spacing_cm": 50,
+  "depth_cm": 2.5,
+  "days_to_harvest": null,
+  "quantity": "ca. 60 Pflanzen",
+  "hardiness": "Frostempfindlich; physiologische Schäden schon bei 3-4 °C, Nachttemperaturen unter 12 °C hemmen das Wachstum"
+ },
+ "urls": [
+  "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+  "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
+ ],
+ "notes": "Bildet bitterfreie, kernarme Früchte; gemischt blühende, robuste Freilandsorte; junge Früchte zum Einlegen, reife als Salat-, Schmor- oder Senfgurke (Tüte, 8 Sprachen). Indoor/Outdoor III-V / V-VI, Keimung 7-14 d bei 15-20 °C, Saattiefe 2-3 cm, 100x50 cm, Ernte VII-IX, ~60 Pflanzen, robust. DE05-560. Abgefüllt 2023/2024, haltbar bis Jan. 2027, Code P1W. Zweite Delikatess-Tüte (andere als Kiepenkerl). Tüte oben eingerissen. Handnotiz Vorderseite 'April' + eine unleserliche Zeile. Saattiefe als Mittel 2,5 cm (Tüte 2-3). Anbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C, 7-14 Tage (Tüte); ideal um 22-25 °C schneller",
+  "temp_pflanze": "Optimal 18-33 °C tagsüber, nachts über 12 °C; unter 12 °C gehemmt, Schäden ab 3-4 °C",
+  "bodentemp": "Feldaufgang bei Boden über 12 °C; Wurzelbereich ideal ca. 18 °C",
+  "giessen": "Tropfbewässerung unerlässlich, letzter Gang möglichst bis 15 Uhr; im Gewächshaus 1,5-3 l je Pflanze und Tag",
+  "bodenfeuchte": "Gleichmäßig gut wasserversorgt; nasskalte wie sehr trockene Böden mindern den Ertrag",
+  "boden_art": "Humoser Lehm bzw. Löss, leicht erwärmbar; pH 6,0-7,3; tonige Böden bringen Mindererträge",
+  "boden_struktur": "Gute Durchlüftung; Flachwurzler, Bodenbearbeitung max. 5 cm tief; Dämme von ca. 30 cm zur Erwärmung",
+  "naehrstoffe": "Hoher Nährstoffbedarf: Mist/Kompost als Grunddüngung (bei Humus mind. 3 %), Nachdüngung nach Bedarf; Leguminosen-Vorkultur günstig",
+  "saat_feuchte": "Samen 2-3 cm tief (Tüte), andrücken, gleichmäßig feucht halten",
+  "saat_umgebung": "Indoor/Outdoor III-V bzw. V-VI (Tüte): Vorkultur im Haus bei 20-25 °C oder Direktsaat im Freiland; Vlies in den ersten Wochen",
+  "saat_nordelsass": "Vorkultur Mitte April-Anfang Mai im Haus (Handnotiz 'April'), Auspflanzen/Direktsaat ab Mitte Mai nach den Eisheiligen; Ernte Juli-September",
+  "pflege": "Mulchfolie und Vlies verfrühen die Ernte; zu große und deformierte Früchte entfernen, Ranken nicht verletzen",
+  "stuetzen": "Aufleiten an ca. 2 m hohen Schnüren (Gewächshaus); Freiland als Spalier mit Maschengitter",
+  "ernte_zeit": "Juli-September (Tüte), ca. 55-70 Tage nach Saat",
+  "ernte_reife": "Junge Früchte zum Einlegen (6-10 cm), reife als Salat-, Schmor- oder Senfgurke (Tüte); grün und fest, nicht gelb werden lassen",
+  "standort_gewaechshaus": "Kaltes Gewächshaus: Pflanzung nicht vor Mitte Mai; Lüften ab 26-28 °C, Kondenswasser auf Blättern vermeiden",
+  "standort_freiland": "Warmer, sonniger, windgeschützter Platz; robuste Freilandsorte (Tüte)",
+  "abraeumen": "Nach der Ernte bei ersten Nachtfrösten (Oktober), ca. 120-150 Tage nach Saat",
+  "schaedlinge": "Spinnmilben (ab Juni), Gurkenblattlaus, Wiesenwanzen (ab Ende Juli), Schnecken bei Direktsaat; im Gewächshaus Weiße Fliege",
+  "krankheiten": "Falscher Mehltau (ab Juni), Echter Mehltau (ab Juli), Eckige Blattfleckenkrankheit, Alternaria, Gurkenkrätze, Grauschimmel",
+  "vorbeugung": "Anbaupause mind. 3 Jahre, gesundes Saatgut, rasch abtrocknende Standorte, Tropfstelle nachts trocken, resistente Sorten (v.a. gegen Mehltau)",
+  "massnahmen": "Falscher Mehltau: Kupferhydroxid bzw. phosphorige Säure bei ersten Symptomen (nur nach Zulassungsstand); Echter Mehltau: Lecithin oder Netzschwefel; Spinnmilben Kaliseife (wenig wirksam); Schnecken Eisen-III-phosphat; befallene Blätter entfernen"
+ },
+ "sources": {
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.quantity": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "tuete",
+  "anbau.standort_freiland": "tuete",
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "recherche",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "schaetzung",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.hardiness": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_nordelsass": "schaetzung",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "origin": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf",
+  "thresholds.max_temp": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "thresholds.min_temp": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "care.watering": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "care.soil": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "care.soil_ph": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "care.fertilization": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "care.pruning": "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+  "seed.hardiness": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.temp_pflanze": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.bodentemp": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.giessen": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.bodenfeuchte": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.boden_art": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.boden_struktur": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.naehrstoffe": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.pflege": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.stuetzen": "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+  "anbau.standort_gewaechshaus": "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+  "anbau.schaedlinge": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.krankheiten": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.vorbeugung": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf",
+  "anbau.massnahmen": "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf"
+ }
+}

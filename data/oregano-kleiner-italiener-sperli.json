@@ -1,0 +1,192 @@
+{
+ "id": "oregano-kleiner-italiener-sperli",
+ "fotos": [
+  "PXL_20261115_001347975",
+  "PXL_20261115_001353099"
+ ],
+ "pid": "oregano-kleiner-italiener-sperli",
+ "display_pid": "Oregano 'Kleiner Italiener' (Origanum vulgare)",
+ "alias": "kleiner italiener",
+ "scientific_name": "Origanum vulgare",
+ "category": "Lamiaceae, Origanum",
+ "origin": "Mittelmeerraum und Nordwestafrika, heute in ganz Europa verbreitet (BOKU); in Mitteleuropa heimisch auf warmen, kalkhaltigen Standorten (LfU Brandenburg)",
+ "common_names": [
+  {
+   "name": "Oregano",
+   "lang": "de"
+  },
+  {
+   "name": "Dost",
+   "lang": "de"
+  },
+  {
+   "name": "Wilder Majoran",
+   "lang": "de"
+  },
+  {
+   "name": "Origan",
+   "lang": "fr"
+  },
+  {
+   "name": "Origano",
+   "lang": "it"
+  },
+  {
+   "name": "Oregano",
+   "lang": "en"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 80000,
+  "min_light_lux": 20000,
+  "max_temp": 35,
+  "min_temp": -20,
+  "max_env_humid": 70,
+  "min_env_humid": 30,
+  "max_soil_moist": 50,
+  "min_soil_moist": 15,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Vollsonnig",
+  "watering": "Sparsam: trockenheitsverträglich (BOKU), empfindlich gegen Nässe (LfU Brandenburg)",
+  "soil": "Trockener, durchlässiger, kalkhaltiger Boden (Tüte: trockene Böden)",
+  "soil_ph": "6.0-8.0",
+  "fertilization": "Kaum düngen, nur sparsam Kompost",
+  "pruning": "Im Frühjahr vor dem Neuaustrieb um etwa zwei Drittel zurückschneiden (BOKU); Triebspitzen laufend ernten"
+ },
+ "seed": {
+  "brand": "Sperli (IVK/Sperli GmbH, Everswinkel, Deutschland)",
+  "variety": "Kleiner Italiener (Sperli's)",
+  "ean": "4001523842548",
+  "lot": "P1S; Art.-Nr. 84254",
+  "packed": "2025/2026",
+  "expiry": "2029-01",
+  "sow_indoor_months": [
+   3,
+   4
+  ],
+  "sow_outdoor_months": [
+   5
+  ],
+  "harvest_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": 30,
+  "plant_spacing_cm": 25,
+  "depth_cm": 0,
+  "days_to_harvest": null,
+  "quantity": "ca. 80 Pflanzen",
+  "hardiness": "Mehrjährig, winterhart (Tüte)"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 16-20 °C, 7-14 Tage (Tüte: Vorkultur)",
+  "temp_pflanze": "Winterhart in gemäßigten Breiten (LfU Brandenburg); Aroma entfaltet sich nur an warmen, vollsonnigen Standorten (LfU Brandenburg)",
+  "bodentemp": "Direktsaat/Auspflanzen ab Boden ca. 12 °C, ab Mitte Mai frostfrei (Tüte)",
+  "giessen": "Trockenheitsverträglich (BOKU), empfindlich gegen Nässe (LfU Brandenburg): sparsam gießen",
+  "bodenfeuchte": "Trocken bis mäßig trocken; Nässe wird nicht vertragen (LfU Brandenburg)",
+  "boden_art": "Trockener, kalkhaltiger, magerer bis humoser Boden in sonniger Lage (Tüte: trockene Böden), pH 6-8",
+  "boden_struktur": "Trocken, durchlässig und leicht erwärmbar (LfU Brandenburg)",
+  "naehrstoffe": "Schwachzehrer: kaum düngen, Kompost nur sparsam; zu viel Stickstoff mindert das Aroma",
+  "saat_feuchte": "Lichtkeimer: Samen nur andrücken, nicht abdecken (Tüte Saattiefe 0 cm), gleichmäßig feucht halten",
+  "saat_umgebung": "Vorkultur im Haus bei 16-20 °C, Pflanzen ab Mitte Mai ins Freiland (Tüte); Direktsaat ebenfalls möglich",
+  "saat_nordelsass": "Direktsaat ab April möglich, Lichtkeimer (LfU Brandenburg); oder Vorkultur im Haus und Auspflanzen ab Mitte Mai nach den Eisheiligen (Tüte)",
+  "pflege": "Reihe 30 cm, Pflanze 25 cm (Tüte); nach der Blüte zurückschneiden, Triebspitzen laufend ernten, im Frühjahr bodennah schneiden",
+  "stuetzen": "Keine nötig",
+  "ernte_zeit": "Ab etwa 10-12 Wochen nach Saat, laufend junge Triebspitzen und Blätter ernten (Tüte: junge Blätter und Triebspitzen, Blüten ebenfalls essbar)",
+  "ernte_reife": "Junge runde Blätter und Triebspitzen; Aroma am stärksten kurz vor und zu Beginn der Blüte, morgens ernten",
+  "standort_gewaechshaus": "Nur für die Anzucht; im Gewächshaus zu feucht und aromaärmer",
+  "standort_freiland": "Vollsonnig, warm, windgeschützt; kübelgeeignet (Tüte), nützlingsfreundlich (Blüten für Bienen)",
+  "abraeumen": "Mehrjährig (Tüte): nicht abräumen; Pflanze 4-6 Jahre nutzen, dann erneuern; im Kübel leichter Winterschutz",
+  "schaedlinge": "Blattläuse, Spinnmilben, Blattflöhe, Schnecken (Jungpflanzen)",
+  "krankheiten": "Wurzelfäule bei Staunässe, Echter Mehltau, Rost",
+  "vorbeugung": "Durchlässiger Standort, Abstand halten, nach dem Winter Rückschnitt, nicht zu feucht kultivieren",
+  "massnahmen": "Befallene Triebe entfernen, Läuse abbrausen, Staunässe beseitigen"
+ },
+ "urls": [
+  "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+ ],
+ "notes": "Sperli Oregano 'Kleiner Italiener', mediterraner Kräuterklassiker, Art.-Nr. 84254, Preisgruppe F; Symbole: kübelgeeignet, nützlingsfreundlich, mehrjährig. Rückseite: Inhalt ca. 80 Pflanzen; Vorkultur 7-14 Tage bei 16-20 °C; Reihe 30 cm, Pflanze 25 cm, Saattiefe 0 cm; Ab Mitte Mai (frostfrei) ins Freiland. Haltbar bis Jan. 2029, abgefüllt WJ 2025/2026, P1S. Standard-Saatgut DE05-560. EAN 4001523842548 (Prüfsumme stimmt). Aussaat-/Erntekalender (Balkenband) auf dem Foto schlecht lesbar: Monate sind Schätzung. Nicht abgelaufen. Quellen: LfU Brandenburg und BOKU nennen keine Zahlen zu Temperatur, pH, Dünger, Schädlingen.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "recherche",
+  "care.soil": "tuete",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "schaetzung",
+  "care.pruning": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "schaetzung",
+  "seed.sow_outdoor_months": "schaetzung",
+  "seed.harvest_months": "schaetzung",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "tuete",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "tuete",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "schaetzung",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "tuete",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "tuete",
+  "anbau.abraeumen": "tuete",
+  "anbau.schaedlinge": "schaetzung",
+  "anbau.krankheiten": "schaetzung",
+  "anbau.vorbeugung": "schaetzung",
+  "anbau.massnahmen": "schaetzung",
+  "thresholds.max_light_mmol": "schaetzung",
+  "thresholds.min_light_mmol": "schaetzung",
+  "thresholds.max_soil_ec": "schaetzung",
+  "thresholds.min_soil_ec": "schaetzung"
+ },
+ "quellen": {
+  "origin": "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf ; https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "care.watering": "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf ; https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "care.pruning": "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
+  "anbau.giessen": "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf ; https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "anbau.bodenfeuchte": "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "anbau.boden_struktur": "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "anbau.saat_nordelsass": "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+  "anbau.temp_pflanze": "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+ }
+}

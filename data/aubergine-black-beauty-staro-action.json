@@ -1,0 +1,216 @@
+{
+ "id": "aubergine-black-beauty-staro-action",
+ "fotos": [
+  "PXL_20261115_002013035",
+  "PXL_20261115_002016736"
+ ],
+ "pid": "aubergine-black-beauty-staro-action",
+ "display_pid": "Aubergine Black Beauty",
+ "alias": "black-beauty",
+ "scientific_name": "Solanum melongena",
+ "category": "Solanaceae, Solanum",
+ "origin": "Tropisches Ostindien (Art); Tüte: Niederlande (Abfüller)",
+ "common_names": [
+  {
+   "name": "Aubergine",
+   "lang": "de"
+  },
+  {
+   "name": "Aubergine",
+   "lang": "fr"
+  },
+  {
+   "name": "Berenjena",
+   "lang": "es"
+  },
+  {
+   "name": "Melanzana",
+   "lang": "it"
+  },
+  {
+   "name": "Beringela",
+   "lang": "pt"
+  },
+  {
+   "name": "Vinete",
+   "lang": "ro"
+  },
+  {
+   "name": "Patlidžan",
+   "lang": "hr"
+  },
+  {
+   "name": "Jajčevec",
+   "lang": "sl"
+  },
+  {
+   "name": "Lilek",
+   "lang": "cs"
+  },
+  {
+   "name": "Bakłażan",
+   "lang": "pl"
+  },
+  {
+   "name": "Baklažán",
+   "lang": "sk"
+  },
+  {
+   "name": "Melitzána",
+   "lang": "el"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 30000,
+  "max_env_humid": 75,
+  "min_env_humid": 45,
+  "max_soil_moist": 70,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null,
+  "max_temp": 32,
+  "min_temp": 10
+ },
+ "care": {
+  "light": "Vollsonnig, warm",
+  "watering": "Gleichmäßig am Wurzelbereich, morgens; nie Staunässe; bei Hitze 2-3x/Woche durchdringend",
+  "soil": "Tiefgründiger, nährstoffreicher Boden",
+  "soil_ph": "6.0-7.0",
+  "fertilization": "Mittlerer Nährstoffbedarf: vor der Pflanzung ca. 3 l/m² Kompost und 100 g/m² Hornmehl, nach 3 Wochen Stickstoff nachgeben",
+  "pruning": "Triebspitze nach 5-6 Blättern kappen, 3-4 Haupttriebe, Früchte auf 4-6 je Pflanze begrenzen, mulchen"
+ },
+ "seed": {
+  "brand": "Staro Nature's Finest B.V. (Vertrieb Action)",
+  "variety": "Black Beauty",
+  "ean": "8720165235773",
+  "lot": "Q21798",
+  "packed": "10/2025",
+  "expiry": "2027-08",
+  "sow_indoor_months": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "sow_outdoor_months": [
+   5,
+   6
+  ],
+  "harvest_months": [
+   8,
+   9
+  ],
+  "row_spacing_cm": 60,
+  "plant_spacing_cm": 50,
+  "depth_cm": 0.7,
+  "days_to_harvest": 75,
+  "quantity": "600 mg",
+  "hardiness": "Frostempfindlich, Auspflanzen nach den Eisheiligen/Juni"
+ },
+ "anbau": {
+  "temp_keimung": "Anzucht in Saatschalen bei ca. 22-25 °C",
+  "temp_pflanze": "Nach dem Pikieren bei ca. 18 °C weiterkultivieren; nach der Pflanzung bei kühlem Wetter Vlies",
+  "bodentemp": "Auspflanzen ab Boden 15-18 °C (Anfang Juni)",
+  "giessen": "Gleichmäßig am Wurzelbereich, morgens; nie Staunässe; bei Hitze 2-3x/Woche durchdringend",
+  "bodenfeuchte": "Gleichmäßig frisch, Mulch gegen Austrocknen",
+  "boden_art": "Tiefgründiger, nährstoffreicher Boden",
+  "boden_struktur": "Locker, krümelig, warm",
+  "naehrstoffe": "Mittlerer Nährstoffbedarf: vor der Pflanzung ca. 3 l/m² Kompost und 100 g/m² Hornmehl, nach 3 Wochen Stickstoff nachgeben",
+  "saat_feuchte": "Substrat gleichmäßig feucht, 0,5-1 cm abdecken",
+  "saat_umgebung": "Voranzucht im Haus Januar-April (Tüte), hell und warm, pikieren in Töpfe; Freilandsaat laut Tüte Mai-Juni (im Nordelsass nicht empfehlenswert, zu kühl)",
+  "saat_nordelsass": "Aussaat Februar-März im Haus (Tüte erlaubt Jan-Apr), Auspflanzen ab Juni; Ernte August-September (Tüte)",
+  "pflege": "Triebspitze nach 5-6 Blättern kappen, 3-4 Haupttriebe, Früchte auf 4-6 je Pflanze begrenzen, mulchen",
+  "stuetzen": "Ab Fruchtansatz bei Bedarf stäben, damit Triebe nicht ausbrechen",
+  "ernte_zeit": "Ca. 60-90 Tage nach Pflanzung (Tüte: 60-90 Tage), Ernte August-September (Tüte)",
+  "ernte_reife": "Fortlaufend ernten, sobald die Frucht sortentypische Größe und Ausfärbung erreicht hat; nur gekocht verzehren",
+  "standort_gewaechshaus": "Außerhalb von Weinbaugegenden im Gewächshaus kultivieren; Freiland nur geschützt, Pflanzung Mitte Mai, bei Kühle Vlies",
+  "standort_freiland": "Vollsonnig, windgeschützt, Abstand 50 cm (Tüte); im Nordelsass nur Südlage, ab Mitte Juni",
+  "abraeumen": "Nach der Ernte bei den ersten Frösten (Oktober)",
+  "schaedlinge": "Spinnmilben, Weiße Fliege, Kartoffelkäfer",
+  "krankheiten": "Verticillium-Welke, Grauschimmel, Echter Mehltau, Virosen",
+  "vorbeugung": "Mulchen (schwarze Mulchfolie oder -vlies), regelmäßig wässern, bei kühler Witterung nach der Pflanzung mit Vlies abdecken",
+  "massnahmen": "Läuse abbrausen/Schmierseife, Raubmilben bei Spinnmilben, Käfer absammeln, befallene Pflanzen entfernen"
+ },
+ "urls": [
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+ ],
+ "notes": "Tüte Staro Nature's Finest B.V. (Action), 'Aubergine Black Beauty'; Namenliste in 14 Sprachen. Kalender: Voranzucht Jan-Apr, Freiland Mai-Jun, Ernte Aug-Sep. Abstand 50 cm, 60-90 Tage; Höhensymbol zeigt '5m' (wohl Druckfehler, nicht übernommen). Lot Q21798 (erste Ziffer durch Spiegelung schwer lesbar), abgepackt 10/2025, Haltbar bis 08/2027, 600 mg. Reihenabstand 60 cm nach LWG Merkblatt (Pflanzabstand 60 x 50 cm).\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "schaetzung",
+  "care.soil": "recherche",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "recherche",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "schaetzung",
+  "seed.days_to_harvest": "tuete",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "schaetzung",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "schaetzung",
+  "anbau.bodenfeuchte": "schaetzung",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "schaetzung",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "tuete",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "schaetzung",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "quellen": {
+  "origin": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "care.soil": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "care.fertilization": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.temp_keimung": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.temp_pflanze": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.boden_art": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.naehrstoffe": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "seed.row_spacing_cm": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.stuetzen": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.standort_gewaechshaus": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.schaedlinge": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.ernte_reife": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf",
+  "anbau.vorbeugung": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+ }
+}

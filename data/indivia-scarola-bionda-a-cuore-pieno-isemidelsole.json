@@ -1,0 +1,298 @@
+{
+ "id": "indivia-scarola-bionda-a-cuore-pieno-isemidelsole",
+ "fotos": [
+  "PXL_20261028_130313040",
+  "PXL_20261028_130317324"
+ ],
+ "pid": "indivia-scarola-bionda-a-cuore-pieno-isemidelsole",
+ "display_pid": "Indivia Scarola Bionda a cuore pieno (Glatte Endivie)",
+ "alias": "scarola bionda",
+ "scientific_name": "Cichorium endivia L. var. latifolium",
+ "category": "Asteraceae, Cichorium",
+ "origin": "Mittelmeerraum oder Ostindien (genaue Herkunft der Art unsicher)",
+ "common_names": [
+  {
+   "name": "Indivia scarola",
+   "lang": "it"
+  },
+  {
+   "name": "Endive",
+   "lang": "en"
+  },
+  {
+   "name": "Ganzblättrige Endivie",
+   "lang": "de"
+  },
+  {
+   "name": "Endivija",
+   "lang": "hr"
+  },
+  {
+   "name": "Endivija eskariol",
+   "lang": "sl"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 10000,
+  "max_temp": 24,
+  "min_temp": -5,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig bis volle Sonne; hohe Lichtintensität und lange Tage fördern Schossen",
+  "watering": "Gleichmäßig feucht, bei Sommerhitze häufig; ca. 2,5 cm Wasser pro Woche; Wassermangel bremst und macht bitter",
+  "soil": "Gut drainierter, feuchtigkeitshaltender Lehm, mittel bis nährstoffreich; vorher Kompost einarbeiten",
+  "soil_ph": "5.5-7.0",
+  "fertilization": "Mittlere Düngung: gealterter Kompost vor der Saat und zur Saisonmitte, bei ca. 10 cm Höhe leichte Kopfdüngung; kein frischer Mist",
+  "pruning": "Keine; äußere Blätter 2-3 Wochen vor der Ernte zusammenbinden zum Bleichen (Blätter dabei trocken, sonst Herzfäule)"
+ },
+ "seed": {
+  "brand": "I semi del Sole / SDD S.p.A. (Mortegliano, Udine, Italien)",
+  "variety": "Indivia scarola Bionda a cuore pieno",
+  "ean": "8001553801702",
+  "lot": "C 996-1",
+  "packed": "2025/2026",
+  "expiry": "2028-12",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "harvest_months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "row_spacing_cm": 40,
+  "plant_spacing_cm": 30,
+  "depth_cm": 0.5,
+  "days_to_harvest": 90,
+  "quantity": "",
+  "hardiness": "Sehr frosthart, Ernte bis in den frühen Winter; Frost stoppt das Wachstum, Vlies/Folientunnel schützen"
+ },
+ "anbau": {
+  "bodentemp": "Direktsaat ab Boden ca. 10 °C",
+  "saat_feuchte": "Lichtkeimer: nur 0,5 cm oder nur andrücken, feucht halten",
+  "stuetzen": "Keine",
+  "temp_keimung": "Keimung ca. 13-29 °C (Gewächshausrichtwert)",
+  "temp_pflanze": "Wachstum ca. 15-21 °C, nachts ideal ca. 10 °C, tags bis 20 °C; mehrere Tage über 24 °C lösen Schossen aus; sehr frosthart",
+  "giessen": "Gleichmäßig, bei Hitze häufig; ca. 2,5 cm pro Woche (sandige Böden öfter); Beet vor dem Bleichen trocken halten",
+  "bodenfeuchte": "Gleichmäßig feucht halten, gut drainiert; Wassermangel verlangsamt und macht bitter",
+  "boden_art": "Gut drainierter Lehm, mittel bis nährstoffreich; pH 5,5-7,0",
+  "boden_struktur": "Tief gelockert, feinkrümeliges festes Saatbett, Oberfläche geglättet, feuchtigkeitshaltend",
+  "naehrstoffe": "Mittlerer Bedarf: Kompost vor der Saat und zur Saisonmitte, Kopfdüngung bei ca. 10 cm Höhe; Bodentest",
+  "saat_umgebung": "Anzucht in Zellpaletten und verpflanzen oder Direktsaat in feines, festes Saatbett; Saattiefe 0,6-1,3 cm; auf 5-10 cm vereinzeln, dann auf 23-30 cm",
+  "saat_nordelsass": "Herbstkultur: Anzucht Juli, Pflanzen August (bzw. Direktsaat ca. 3 Monate vor dem ersten Frost), Folgesaaten alle 2 Wochen ab Hochsommer; Frühjahr: Anzucht Ende Februar, Pflanzen ab Anfang April",
+  "ernte_zeit": "Ca. 85-100 Tage nach Saat; Herbstkultur bis in den frühen Winter erntbar (frosthart)",
+  "ernte_reife": "Blätter 12-15 cm hoch bzw. Kopf nach dem Bleichen ausgebildet; knapp über dem Boden abschneiden, die Pflanze treibt nach",
+  "standort_gewaechshaus": "Anzucht drinnen; Vlies oder Folientunnel schützen vor Frost und verlängern die Ernte",
+  "standort_freiland": "Volle Sonne, gut drainiert; als Frühjahrs- oder Herbstkultur, Hitze und lange Tage lösen Schossen aus",
+  "abraeumen": "Erntereste unterarbeiten, um Aufbau von Insekten und Krankheiten zu vermeiden",
+  "schaedlinge": "Blattläuse, Erdraupen, Schnecken, Erdflöhe, Zikaden, Weiße Fliege",
+  "krankheiten": "Astergelbsucht (durch Zikaden übertragen), Herzfäule bei feuchtem Herz beim Bleichen; sonst kaum ernste Krankheiten",
+  "vorbeugung": "Blätter vor dem Binden trocken halten, Kragen um Jungpflanzen gegen Erdraupen, Mulch (7-10 cm) gegen Unkraut",
+  "massnahmen": "Schnecken: Bierfalle bündig im Boden; Blattläuse abspritzen oder befallene Blätter abzwicken",
+  "pflege": "Früh vereinzeln, flach hacken, Mulch 7-10 cm; dichter Stand bleicht teils selbst, sonst äußere Blätter binden und 2-3 Wochen bleichen (Blätter trocken)"
+ },
+ "urls": [
+  "www.semidelsole.it",
+  "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+  "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+  "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+  "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+  "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=693"
+ ],
+ "notes": "Tüte (Art.-Nr. 170, Made in Italy): niedriger, breiter, locker gepackter Kopf, lange, breite, krause, knackige gelbe Blätter. Mindestsaattemperatur +18 °C, Aussaat bei abnehmendem Mond (Luna calante). Kreisdiagramm: Freiland V-VIII, Ernte IX-XII (für Süditalien). Symbole: 15-20 cm (vermutlich Wuchshöhe, nicht als Abstand übernommen), 30 x 40 cm (Pflanz-/Reihenabstand, hier 30 in der Reihe, 40 Reihe), Tiefe 0,5 cm. Zweiter Strichcode (links) 8001553800002 ist der Hersteller-UNIX-Code. Hersteller SDD S.p.A., Via Lavariano 41, Mortegliano (UD); Kategorie CE standard. Haltbarkeit 12/2028, nicht abgelaufen.\nNordelsass 7b: Aussaat Juni-Juli für Herbsternte; jetzt (Oktober) keine Aussaat im Freiland. Samen bei Keimtemperatur über 18 °C, bei Hitze über 25 °C schlechte Keimung.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": null,
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.quantity": null,
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "recherche",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.light": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "care.watering": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "care.soil": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "care.soil_ph": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "care.fertilization": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "care.pruning": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "thresholds.max_temp": [
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/"
+  ],
+  "seed.hardiness": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "seed.days_to_harvest": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "anbau.temp_keimung": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+  "anbau.temp_pflanze": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.giessen": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "anbau.bodenfeuchte": [
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.boden_art": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "anbau.boden_struktur": [
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "anbau.naehrstoffe": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.saat_umgebung": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.saat_nordelsass": [
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf"
+  ],
+  "anbau.ernte_zeit": [
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf"
+  ],
+  "anbau.ernte_reife": [
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.standort_gewaechshaus": [
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/"
+  ],
+  "anbau.standort_freiland": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.abraeumen": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+  "anbau.schaedlinge": [
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/"
+  ],
+  "anbau.krankheiten": [
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf"
+  ],
+  "anbau.vorbeugung": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "anbau.massnahmen": "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+  "anbau.pflege": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ],
+  "origin": [
+   "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=693",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ]
+ }
+}

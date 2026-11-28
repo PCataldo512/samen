@@ -1,0 +1,211 @@
+{
+ "id": "bietola-egitto-migliorata-larosa",
+ "fotos": [
+  "PXL_20261028_130417949",
+  "PXL_20261028_130421309"
+ ],
+ "pid": "bietola-egitto-migliorata-larosa",
+ "display_pid": "Bietola da orto Egitto migliorata (Rote Bete)",
+ "alias": "rote bete egitto",
+ "scientific_name": "Beta vulgaris L.",
+ "category": "Amaranthaceae, Beta",
+ "origin": "Wildform an den Küsten Westeuropas und des Mittelmeerraums",
+ "common_names": [
+  {
+   "name": "Bietola da orto",
+   "lang": "it"
+  },
+  {
+   "name": "Paonazza d'Egitto",
+   "lang": "it"
+  },
+  {
+   "name": "Beetroot",
+   "lang": "en"
+  },
+  {
+   "name": "Betterave rouge",
+   "lang": "fr"
+  },
+  {
+   "name": "Rote Rübe",
+   "lang": "de"
+  },
+  {
+   "name": "Remolacha de mesa",
+   "lang": "es"
+  },
+  {
+   "name": "Πατζάρι",
+   "lang": "el"
+  },
+  {
+   "name": "Sfeclă roșie",
+   "lang": "ro"
+  },
+  {
+   "name": "Rote Bete",
+   "lang": "de"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 25,
+  "min_temp": -3,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig bis halbschattig",
+  "watering": "Gleichmäßig feucht halten, Trockenheit lässt Knollen holzig werden",
+  "soil": "Tiefgründiger Boden, nicht verdichtet oder verkrustet",
+  "soil_ph": "Nicht zu sauer (niedriger pH fördert Gürtelschorf); pH auf standortgerechten Wert kalken",
+  "fertilization": "Sehr borbedürftig (Bormangel: Herz- und Trockenfäule); saure Stickstoffdünger meiden",
+  "pruning": "Keine; Knollen ernten, solange sie tennisballgroß sind"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Trani, Italien)",
+  "variety": "Bietola da orto Egitto migliorata (Paonazza d'Egitto)",
+  "ean": "8023193908580",
+  "lot": "1070BB03",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "harvest_months": [
+   1,
+   2,
+   5,
+   8,
+   9,
+   11,
+   12
+  ],
+  "row_spacing_cm": 30,
+  "plant_spacing_cm": 10,
+  "depth_cm": 2.5,
+  "days_to_harvest": 60,
+  "quantity": "",
+  "hardiness": "Wurzelgemüse, verträgt leichte Fröste; Lagerung gut"
+ },
+ "urls": [
+  "www.larosaemanuele.com",
+  "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf"
+ ],
+ "notes": "Tüte: halbfrühe Sorte, Vegetation 60 Tage, plattrunde Wurzel, dunkelrotes Fruchtfleisch ohne weiße Zonen, Laub dunkelgrün mit rot-violetten Schattierungen, rote Stiele und Blattrippen, hoher Ertrag, gute Lagerfähigkeit (it/en/fr/el/ro). Griechischer Text: Aussaat von Ende Februar bis Ende Oktober, Abstand 30 cm zwischen den Reihen und ca. 10 cm in der Reihe, Saatmenge 1,5 kg/Stremma, 200-250 Samen pro Gramm. Kreisdiagramm (Süditalien): Freiland-Markierungen und Erntemarkierungen klein und schwer lesbar, Ernte grob gelesen (I, II, V, VIII, IX, XI, XII), daher unsicher; Aussaatmonate aus dem griechischen Text. Haltbarkeit: Stempel 'SCAD. 12 2025' (danach G10), damit abgelaufen, Keimrate prüfen. Lot '107?BB03' (4. Zeichen verwischt, wohl 0). Zweiter Strichcode (UNIX) 8023193160001. REA Bari N. 571542, Lizenz N.20 vom 21/02/2017. Saattiefe und Menge nicht angegeben.\nNordelsass 7b: Aussaat Freiland April-Juli (ab Bodentemp. ca. 8 °C), Ernte ab Juli; Aussaat im November nicht sinnvoll.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "anbau": {
+  "temp_keimung": "Keimung bei 15-20 °C, Keimdauer 14-21 Tage",
+  "temp_pflanze": "Wachstum 6-25 °C, frosthart bis ca. -5 °C",
+  "bodentemp": "Aussaat nur in abgetrockneten, erwärmten Boden",
+  "giessen": "Reichlich und gleichmäßig, morgens am Boden",
+  "bodenfeuchte": "Gleichmäßig feucht, nicht staunass",
+  "boden_art": "Humoser tiefgründiger Lehm, pH 6-7,5",
+  "boden_struktur": "Tiefgründig, gesetztes Saatbett; Verdichtung und Verkrustung vermeiden",
+  "naehrstoffe": "Sehr borbedürftig; Kalk- und Humusversorgung sichern",
+  "saat_feuchte": "Saattiefe 2-3 cm",
+  "saat_umgebung": "Direktsaat ins Freiland",
+  "saat_nordelsass": "Direktsaat April bis Juni; Ernte Juli bis November",
+  "pflege": "Vereinzeln auf 20-30 cm (Samenknäuel), mulchen, äußere Blätter laufend pflücken",
+  "stuetzen": "Keine",
+  "ernte_zeit": "Juli bis November",
+  "ernte_reife": "Blätter handlang, glänzend, Rippen fest; Außenblätter abdrehen, Herz stehen lassen",
+  "standort_gewaechshaus": "Im Folientunnel Winterernte möglich",
+  "standort_freiland": "Sonnig bis halbschattig",
+  "abraeumen": "Zweijährig; Aussaat im Frühjahr, Entfernen nach Schossen im 2. Jahr oder im Herbst/Winter (ca. 6-9 Monate nach Saat)",
+  "schaedlinge": "Blattläuse (Grüne Pfirsichblattlaus, Schwarze Rübenlaus) als Virusüberträger",
+  "krankheiten": "Wurzelbrand, Cercospora-, Ramularia- und Phoma-Blattflecken, Echter Mehltau, Rübenrost, Gürtelschorf, bakterielle Blattflecken",
+  "vorbeugung": "Pflanzenreste des Vorjahres beseitigen, weite Fruchtfolge, Kalk- und Humusversorgung",
+  "massnahmen": "Befallene Blätter entfernen, Kulturschutznetz, Läuse abbrausen"
+ },
+ "sources": {
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "care.light": "recherche",
+  "care.watering": "schaetzung",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "recherche",
+  "seed.days_to_harvest": "tuete",
+  "seed.hardiness": "schaetzung",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "schaetzung",
+  "anbau.bodenfeuchte": "schaetzung",
+  "anbau.boden_art": "schaetzung",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "recherche",
+  "anbau.saat_umgebung": "schaetzung",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "schaetzung",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "schaetzung",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "quellen": {
+  "origin": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "care.light": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "care.soil": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "care.soil_ph": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "care.fertilization": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "seed.depth_cm": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.temp_keimung": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.bodentemp": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "anbau.boden_struktur": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "anbau.naehrstoffe": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "anbau.saat_feuchte": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.saat_nordelsass": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.ernte_zeit": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.standort_freiland": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
+  "anbau.schaedlinge": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "anbau.krankheiten": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf",
+  "anbau.vorbeugung": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf"
+ }
+}

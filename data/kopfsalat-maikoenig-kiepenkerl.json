@@ -1,0 +1,221 @@
+{
+ "id": "kopfsalat-maikoenig-kiepenkerl",
+ "fotos": [
+  "PXL_20261115_001239446",
+  "PXL_20261115_001244315"
+ ],
+ "pid": "kopfsalat-maikoenig-kiepenkerl",
+ "display_pid": "Kopfsalat (Sorte abgerissen, vermutlich 'Maikönig')",
+ "alias": "maikoenig",
+ "scientific_name": "Lactuca sativa",
+ "category": "Asteraceae, Lactuca",
+ "origin": "Südeuropa/Westasien (Stammform vermutlich Kompass-Lattich, Lactuca serriola); Kultursalat seit ca. 2500 v. Chr. in Ägypten belegt",
+ "common_names": [
+  {
+   "name": "Kopfsalat",
+   "lang": "de"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 80000,
+  "min_light_lux": 15000,
+  "max_temp": 23,
+  "min_temp": -3,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne (Tüte)",
+  "watering": "Wasserbedarf hoch (Tüte)",
+  "soil": "Humoser, lockerer, normaler Gartenboden, nicht mit Stallmist gedüngt (Tüte)",
+  "soil_ph": "6.0-7.0",
+  "fertilization": "Kein frischer Stallmist (Tüte), reifer Kompost",
+  "pruning": "Keiner; bei dichter Saat vereinzeln (Tüte)"
+ },
+ "seed": {
+  "brand": "Kiepenkerl (Bruns Pflanzen-Export GmbH & Co. KG, Bommerholz)",
+  "variety": "Frühe Freilandsorte (Name abgerissen, vermutl. Maikönig)",
+  "ean": "",
+  "lot": "P1B",
+  "packed": "Wirtschaftsjahr 2022/2023",
+  "expiry": "2026-01",
+  "sow_indoor_months": [
+   2,
+   3,
+   4
+  ],
+  "sow_outdoor_months": [
+   3,
+   4
+  ],
+  "harvest_months": [
+   5,
+   6
+  ],
+  "row_spacing_cm": 25,
+  "plant_spacing_cm": 25,
+  "depth_cm": 0.6,
+  "days_to_harvest": 60,
+  "quantity": "",
+  "hardiness": "Verträgt leichten Frost, bei starkem Frost Schutz nötig (Vlies/Folie); Jungpflanzen nahe 0 °C unbeschädigt, wachsen dann aber langsam"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 10-16 °C (Tüte), 7-14 Tage (Tüte)",
+  "giessen": "Wasserbedarf hoch (Tüte); gleichmäßig, morgens am Wurzelbereich",
+  "boden_art": "Liebt humosen, lockeren, normalen Gartenboden, nicht mit Stallmist gedüngt (Tüte); pH 6-7",
+  "naehrstoffe": "Mittelzehrer; kein frischer Stallmist (Tüte), reifer Kompost",
+  "saat_feuchte": "Lichtkeimer: nur dünn/andrücken; Herz der Pflanze nicht mit Erde bedecken (Tüte)",
+  "saat_umgebung": "Haus/Schale/Freiland Februar bis April (Tüte); auch für kalte Kästen und unter Folie (Tüte)",
+  "saat_nordelsass": "Anzucht im Haus ab Februar, Freiland ab Mitte März-April (Tüte Febr.-April); Ernte Mai-Juni (Tüte)",
+  "pflege": "Vereinzeln/pikieren bei zu dichter Saat (Tüte), 25 x 25 cm (Tüte); Pflanzen nicht zu tief setzen, sonst faulen sie oder bilden keine guten Köpfe (Tüte); Wasserbedarf hoch (Tüte)",
+  "ernte_zeit": "Mai bis Juni (Tüte)",
+  "ernte_reife": "Zarter Kopf gelblich-grün mit rötlich gefärbten Blatträndern (Tüte), fest geschlossen",
+  "standort_gewaechshaus": "Frühbeet/kalter Kasten und unter Folie geeignet (Tüte)",
+  "standort_freiland": "Liebt volle Sonne (Tüte), im Hochsommer Halbschatten",
+  "bodenfeuchte": "Gleichmäßig feucht ohne Staunässe; Übergießen führt zu Krankheiten und Randbrand; Mulch hält die Feuchte",
+  "boden_struktur": "Flach wurzelnd: Boden 2,5-5 cm tief lockern und Klumpen zerkleinern (Samen keimen in klumpigem Boden schlecht); gut drainiert",
+  "abraeumen": "Schossende oder überständige Pflanzen sofort ernten bzw. abräumen und unterarbeiten",
+  "schaedlinge": "Blatt- und Wurzelläuse, Schnecken, Asseln, Thripse",
+  "krankheiten": "Stängel-, Blatt- und Wurzelfäulen, bakterielle Weichfäule bei Dauerregen; physiologisch Tipburn (Calciummangel) und Schossen/Bitterkeit durch Hitze",
+  "vorbeugung": "Morgens gießen, Übergießen vermeiden, Blätter trocken halten; Standorte mit früheren Krankheitsproblemen meiden; resistente und langsam schossende Sorten wählen",
+  "massnahmen": "Braune Blattränder (Tipburn) abschneiden; Abdeckung gegen Schnecken; bei Hitze Schattiergewebe oder Vlies; bei niedrigem pH kalken",
+  "temp_pflanze": "Ideal ca. 15-21 °C (nachts ca. 7 °C, tags bis ca. 23 °C); Hitze und lange Tage fördern Schossen und Bitterkeit; verträgt leichten Frost"
+ },
+ "urls": [
+  "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+  "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+  "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+  "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+  "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf"
+ ],
+ "notes": "Tüte Kiepenkerl, oberer Teil abgerissen: Sortenname nur Endung lesbar, Beschreibung 'Frühe Freilandsorte mit gelblich-grünen, zarten Köpfen, deren Blattränder etwas rötlich gefärbt sind, auch für kalte Kästen und unter Folie geeignet' passt zu Maikönig (Websuche: Händlerseiten Hornbach/OBI listen Kopfsalat Maikönig), daher Sorte nur VERMUTET. Nummer 325 auf Vorderseite (Handnotiz-Schnörkel). Symbole: Aussaat Haus/Schale/Freiland Febr bis April, Keimung 7-14 Tage bei 10-16 °C, vereinzeln/pikieren bei zu dichter Saat, 25 x 25 cm, Ernte Mai bis Juni. Tipps: Temperaturen über 20 °C wirken sich negativ auf die Keimung aus, Salatpflanzen nie zu tief setzen, Herz nicht mit Erde bedecken. Standort: liebt humosen lockeren normalen Gartenboden ohne Stallmist, volle Sonne, Wasserbedarf hoch. Abgefüllt Wirtschaftsjahr 2022/2023, haltbar bis Jan. 2026, Code P1B, Preisgruppe C. ABGELAUFEN (Jan. 2026): Keimprobe empfohlen. Standard-Saatgut EU-Norm DE05-560. EAN nicht sichtbar. Aussaat Freiland März-April abgeleitet (Tüte: Febr.-April gemeinsam).\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "schaetzung",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": null,
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.quantity": null,
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "tuete",
+  "care.soil": "tuete",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "tuete",
+  "care.pruning": "tuete",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "recherche",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "recherche",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "tuete",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "tuete",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "tuete",
+  "anbau.abraeumen": "recherche",
+  "anbau.standort_gewaechshaus": "tuete",
+  "anbau.standort_freiland": "tuete",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.soil_ph": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips"
+  ],
+  "thresholds.max_temp": [
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf"
+  ],
+  "seed.depth_cm": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips"
+  ],
+  "anbau.bodenfeuchte": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "anbau.boden_struktur": [
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf"
+  ],
+  "anbau.abraeumen": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "anbau.schaedlinge": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "anbau.krankheiten": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "anbau.vorbeugung": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+  ],
+  "anbau.massnahmen": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips"
+  ],
+  "origin": [
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf"
+  ],
+  "seed.days_to_harvest": [
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf"
+  ],
+  "seed.hardiness": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "anbau.temp_pflanze": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips"
+  ]
+ }
+}

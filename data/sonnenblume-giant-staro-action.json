@@ -1,0 +1,229 @@
+{
+ "id": "sonnenblume-giant-staro-action",
+ "fotos": [
+  "PXL_20261114_235011811",
+  "PXL_20261114_235015854"
+ ],
+ "pid": "helianthus annuus giganteus",
+ "display_pid": "Sunflower Giant (Riesensonnenblume)",
+ "alias": "Riesensonnenblume",
+ "scientific_name": "Helianthus annuus L. 'Giganteus'",
+ "category": "Asteraceae, Helianthus",
+ "origin": "Nordamerika; um 1510 nach Europa gelangt, zunächst Zierpflanze",
+ "common_names": [
+  {
+   "name": "Riesensonnenblume",
+   "lang": "de"
+  },
+  {
+   "name": "Sunflower Giant",
+   "lang": "en"
+  },
+  {
+   "name": "Tournesol géant",
+   "lang": "fr"
+  },
+  {
+   "name": "Girasole gigante",
+   "lang": "it"
+  },
+  {
+   "name": "Girasol gigante",
+   "lang": "es"
+  },
+  {
+   "name": "Gigantski suncokret",
+   "lang": "hr"
+  },
+  {
+   "name": "Obří slunečnice",
+   "lang": "cs"
+  },
+  {
+   "name": "Obrovský slnečnik",
+   "lang": "sk"
+  },
+  {
+   "name": "Reuzenzonnebloem",
+   "lang": "nl"
+  },
+  {
+   "name": "Ogromny słonecznik",
+   "lang": "pl"
+  },
+  {
+   "name": "Floarea-soarelui gigantică",
+   "lang": "ro"
+  },
+  {
+   "name": "Velikanska sončnica",
+   "lang": "sl"
+  },
+  {
+   "name": "Γιγαντιαίος ηλίανθος",
+   "lang": "el"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 35,
+  "min_temp": 8,
+  "max_env_humid": 80,
+  "min_env_humid": 35,
+  "max_soil_moist": 65,
+  "min_soil_moist": 25,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Vollsonnig; mehr Sonne ergibt kräftigere Stängel und Blüten",
+  "watering": "Boden gleichmäßig feucht, nicht nass; von Knospenbildung bis Blütenende ausreichend Wasser",
+  "soil": "Locker, nährstoffreich, durchlässig, tiefgründig (sandiger Lehm bis lehmiger Ton)",
+  "soil_ph": "6,5-7,0",
+  "fertilization": "Kompost; im Beet alle 2-4 Wochen schwach nachdüngen, zu viel Stickstoff bremst Blüte und verzögert Abreife",
+  "pruning": "Nicht nötig"
+ },
+ "seed": {
+  "brand": "Staro Nature's Finest B.V. (Vertrieb Action)",
+  "variety": "Sunflower Giant",
+  "ean": "8720165235148",
+  "lot": "Q21772",
+  "packed": "2025-10",
+  "expiry": "2027-08",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   4,
+   5,
+   6
+  ],
+  "harvest_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": null,
+  "plant_spacing_cm": 50,
+  "depth_cm": 3,
+  "days_to_harvest": null,
+  "quantity": "1200 mg",
+  "hardiness": "einjährig, nicht winterhart; junge Pflanzen bis 4-Blatt-Stadium vertragen Frost bis ca. -5 °C (Ölsonnenblume), später empfindlicher"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung ab ca. 7-8 °C Bodentemperatur",
+  "temp_pflanze": "Wachstum 18-30 °C, frostempfindlich als Keimling, Pflanze verträgt Hitze",
+  "bodentemp": "Saat ab ca. 7-8 °C Bodentemperatur, Direktsaat nach den Eisheiligen",
+  "giessen": "Regelmäßig, Boden gleichmäßig feucht; Wasserbedarf von Knospenbildung bis Blütenende am höchsten, nicht über die Blätter gießen",
+  "bodenfeuchte": "Gleichmäßig feucht, nicht nass; Staunässe vermeiden",
+  "boden_art": "Tiefgründiger sandiger Lehm bis lehmiger Ton, leicht erwärmbar, pH 6,5-7,0; schwere, kalte, staunasse Böden meiden",
+  "boden_struktur": "Locker und durchlässig, Verdichtung vermeiden; schwere Böden lockern, Kompost einarbeiten",
+  "naehrstoffe": "Geringer Düngebedarf; Kompost; zu viel Stickstoff verzögert Abreife; Kalium und Bor wichtig",
+  "saat_feuchte": "Boden feucht, Saat 2-3 cm tief",
+  "saat_umgebung": "Direktsaat ins Beet nach den Eisheiligen; Vorziehen im Haus März/April möglich",
+  "saat_nordelsass": "Saat ab April (Boden 7-8 °C), Direktsaat nach den Eisheiligen Mitte Mai; Vorziehen März/April möglich; Blüte Juni/Juli-Oktober",
+  "pflege": "Gegen Schnecken schützen, Unkraut hacken, anhäufeln, bei Wuchs über 1,5 m jeder Pflanze einen Stab geben",
+  "stuetzen": "Hohe Sorten früh locker an Pflanzstab oder Stütze binden; windgeschützter Standort",
+  "ernte_zeit": "Blüte ca. Juni/Juli bis Oktober; Samenernte nach dem Ausreifen der Blütenstände",
+  "ernte_reife": "Blütenstände ausreifen und trocknen lassen, Blätter abgestorben; Samen nachtrocknen; Vogelfraß vor der Ernte beachten",
+  "standort_gewaechshaus": "Nur Anzucht im Haus/Gewächshaus im März/April, danach ins Freie",
+  "standort_freiland": "Vollsonnig, warme, windgeschützte Lage; leicht erwärmbarer, nährstoffreicher Boden",
+  "abraeumen": "Einjährig, stirbt nach der Blüte ab; im Herbst entfernen und Beet lockern",
+  "schaedlinge": "Schnecken (nach Saat/Auflaufen), Blattläuse, Vogelfraß vor der Ernte",
+  "krankheiten": "Falscher Mehltau (saatgutübertragen), Sklerotinia, Phoma (Wurzelhals-/Stängelfäule), Botrytis, Rost",
+  "vorbeugung": "Anbaupause 4-5 Jahre (bei Sklerotinia bis 6-7 Jahre); Abstand halten, nicht über die Blätter gießen, Ernterückstände einarbeiten",
+  "massnahmen": "Befallene Blätter entfernen; gegen Vogelfraß Raubvogeldrachen, häufig umstellen"
+ },
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "recherche",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "recherche",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "schaetzung",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "urls": [
+  "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+ ],
+ "notes": "Tüte aus Action-Vertrieb (Staro Nature's Finest B.V., Noordwijkerhout NL; Packdatum 10/2025, Haltbar bis 08/2027; Pflanzenpass EU System ST NL-322413192). Höhe 250 cm und Pflanzabstand 50 cm laut Symbolen. Kalender (Grafik gedreht gelesen, unsicher): Spalte Freiland-Aussaat April-Juni (grau), Spalte rot Juni-Oktober als Blüte/Ernte gedeutet; Voranzucht-Spalte leer. Symbol '60 days' unklar (vermutlich Tage bis Blüte oder Keimung), deshalb Tage bis Ernte leer. Reihenabstand fehlt (Saattiefe geschätzt). Ohne Websuche (Standardwissen), keine Quellen-URL. Anbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "care.light": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "care.watering": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "care.soil": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "care.soil_ph": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf",
+  "care.fertilization": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "seed.depth_cm": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "seed.hardiness": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.temp_keimung": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.bodentemp": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.giessen": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.bodenfeuchte": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.boden_art": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.boden_struktur": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.naehrstoffe": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.saat_umgebung": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.saat_nordelsass": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.stuetzen": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.ernte_zeit": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf",
+  "anbau.ernte_reife": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.standort_gewaechshaus": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.standort_freiland": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.abraeumen": "https://toom.de/selbermachen/garten-freizeit/pflanzen/ein-mehrjaehrige/sonnenblumen/",
+  "anbau.schaedlinge": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.krankheiten": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+  "anbau.vorbeugung": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf",
+  "anbau.massnahmen": "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450"
+ }
+}

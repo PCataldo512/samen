@@ -1,0 +1,222 @@
+{
+ "id": "melon-charentais-graines-hubert",
+ "fotos": [
+  "PXL_20261115_000617339",
+  "PXL_20261115_000622526"
+ ],
+ "pid": "melon-charentais-graines-hubert",
+ "display_pid": "Melon Charentais (Zuckermelone)",
+ "alias": "charentais",
+ "scientific_name": "Cucumis melo",
+ "category": "Cucurbitaceae, Cucumis",
+ "origin": "Frankreich (Charente), Sorte; Art Südwestasien/Afrika",
+ "common_names": [
+  {
+   "name": "Melon Charentais",
+   "lang": "fr"
+  },
+  {
+   "name": "Zuckermelone",
+   "lang": "de"
+  },
+  {
+   "name": "Cantaloupe",
+   "lang": "en"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 30000,
+  "max_temp": 32,
+  "min_temp": 12,
+  "max_env_humid": 75,
+  "min_env_humid": 45,
+  "max_soil_moist": 70,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Vollsonnig, wärmster Platz; Nachttemperatur mind. 14-16 °C (Tüte)",
+  "watering": "Tief und selten, ca. 2,5-5 cm Wasser pro Woche am Boden (Tropf-/Perlschlauch), Blätter trocken halten; zur Reife reduzieren, zu viel Wasser in den letzten 2 Wochen lässt Früchte platzen",
+  "soil": "Gut drainierter, organisch reicher sandiger Lehm; Hochbeet (15-20 cm) für Drainage und schnellere Erwärmung",
+  "soil_ph": "6.0-6.5",
+  "fertilization": "Starkzehrer: Kompost vor Pflanzung, ab Blüte kaliumbetont; Dünger \"Mairol Coup de Fouet\" empfohlen (Tüte, Herstellerwerbung)",
+  "pruning": "Triebspitze nach 4-5 Blättern kappen, 3-4 Früchte je Pflanze"
+ },
+ "seed": {
+  "brand": "Graines Hubert (Hubert SAS, Lichtenberg, Frankreich)",
+  "variety": "Charentais",
+  "ean": "3280231002012",
+  "lot": "CLA 273",
+  "packed": "",
+  "expiry": "2029-01",
+  "sow_indoor_months": [
+   3,
+   4
+  ],
+  "sow_outdoor_months": [
+   5,
+   6
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 120,
+  "plant_spacing_cm": 60,
+  "depth_cm": 1.5,
+  "days_to_harvest": 100,
+  "quantity": "ca. 25 Samen",
+  "hardiness": "Frostempfindlich; Nachttemperatur mind. 14-16 °C (Tüte)"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung bei 20 °C (Tüte), ca. 10 Tage bis zum Aufgang (Tüte), ideal 22-28 °C",
+  "temp_pflanze": "Wachstum 20-30 °C, Nacht mind. 14-16 °C (Tüte), unter 12 °C Wuchsstopp",
+  "naehrstoffe": "Starkzehrer: Kompost vor Pflanzung, ab Fruchtansatz kaliumbetont (Tüte nennt Flüssigdünger Coup de Fouet)",
+  "saat_feuchte": "Substrat gleichmäßig feucht",
+  "saat_umgebung": "März-April in Töpfe (godets) 4-5 Samen, Boden 20 °C (Tüte), Töpfe unter geheiztem Frühbeet (châssis chauffé, Tüte); nach Aufgang (10 Tage) nur 1 Pflanze je Topf (Tüte)",
+  "saat_nordelsass": "Voranzucht März-April im Haus/geheizten Frühbeet (Tüte), Auspflanzen im Mai 60 x 120 cm (Tüte); Direktsaat Mai-Juni (Tüte); Tüte: in unseren Regionen sind Glasabri bis Juni nötig",
+  "pflege": "Auf 1 Pflanze je Topf vereinzeln (Tüte), Triebspitze nach 4-5 Blättern kappen, Mulch, 3-4 Früchte je Pflanze",
+  "ernte_zeit": "Juli bis September je nach Aussaatzeit (Tüte)",
+  "abraeumen": "Nach der Ernte, September-Oktober (ca. 120-150 Tage nach Saat)",
+  "standort_gewaechshaus": "Sehr gut im Gewächshaus/Folientunnel; Tüte: Glasabri bis Juni nötig, hell, Lüften ab 30 °C",
+  "bodentemp": "Direktsaat/Auspflanzen erst bei mind. 18 °C Boden (obere 5 cm), tags und nachts warm",
+  "giessen": "Tief und selten, 2,5-5 cm pro Woche, Tropf- oder Perlschlauch statt Beregnung; vor der Reife Menge senken",
+  "bodenfeuchte": "Nicht dauernass; Wasserstress und Nässe in den letzten 2 Wochen mindern Zucker bzw. lassen Früchte platzen",
+  "boden_art": "Gut drainierter, sandiger Lehm; die meisten gut drainierten, humosen Böden gehen",
+  "boden_struktur": "Gut drainiert, organisch reich; Hochbeet 15-20 cm, schwarze Folie erwärmt den Boden",
+  "stuetzen": "Zaun oder Spalier für kleinfruchtige Sorten; sobald die Früchte wachsen stützen (Schlingen/Netze am Spalier, bei Bodenkultur Auflage)",
+  "ernte_reife": "Netz grob und rau, Grundfarbe von grün nach gelb und glanzlos, Ranke am Stiel braun und trocken, Frucht löst sich bei leichtem Drehen; nicht abfallen lassen (überreif)",
+  "standort_freiland": "Heiße, sonnige Lage mit fruchtbarem, gut drainiertem Boden; Reihenabdeckung/Hot Caps erlauben 2-3 Wochen früher zu pflanzen, bei Blüte für Bestäuber öffnen",
+  "schaedlinge": "Gestreifter und gefleckter Gurkenkäfer (überträgt Bakterienwelke), Kürbiswanze, Kürbisranken-Bohrer, Spinnmilben bei Hitze und Trockenheit, Blattläuse",
+  "krankheiten": "Bakterienwelke, Echter Mehltau, Gurkenviren, Anthraknose, Eckige Blattflecken, Gummistängelfäule und Schwarzfäule",
+  "vorbeugung": "Mehltauresistente Sorten wählen, Tropf-/Perlschlauch statt Beregnung (Blätter trocken), Hochbeet für Drainage; Stress (Kälte, Unkraut, Wasser) mindert den Zucker",
+  "massnahmen": "Blattläuse mit Insektizidseife oder starkem Wasserstrahl; Gurkenkäfer früh bekämpfen; stark virusbefallene Pflanzen vernichten"
+ },
+ "urls": [
+  "https://extension.umn.edu/fruit/growing-melons-home-garden",
+  "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+ ],
+ "notes": "Tüte (FR): Aussaatkalender Semis grün März-Juni, Récolte rot Juli-September. Text: Melonenkultur braucht Nachttemperatur mind. 14-16 °C, in unseren Regionen sind Glasabri bis Juni nötig; im März-April in Töpfen (4-5 Samen) bei 20 °C säen, unter geheiztem Frühbeet, nach Aufgang (10 Tage) nur 1 Pflanze je Topf, im Mai 60 x 120 cm auspflanzen, im Mai-Juni ebenso in Freiland säen; Ernte Juli-September. Nombre de graines ca. 25, Lot CLA 273, Keimfähigkeit kontrolliert bis 01/2029. Graines Hubert SAS, 67340 Lichtenberg, EAN 3280231002012. Sorte/Gattung nicht auf Tüte; Cucumis melo geschätzt.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": null,
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.quantity": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "tuete",
+  "care.pruning": "schaetzung",
+  "seed.hardiness": "tuete",
+  "seed.depth_cm": "recherche",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "tuete",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "tuete",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.standort_gewaechshaus": "tuete",
+  "anbau.standort_freiland": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.watering": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "care.soil": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "care.soil_ph": "https://extension.umn.edu/fruit/growing-melons-home-garden",
+  "seed.depth_cm": "https://extension.umn.edu/fruit/growing-melons-home-garden",
+  "anbau.bodentemp": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.giessen": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.bodenfeuchte": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.boden_art": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.boden_struktur": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.stuetzen": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.ernte_reife": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.standort_freiland": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.schaedlinge": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.krankheiten": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.vorbeugung": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "anbau.massnahmen": "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+ }
+}

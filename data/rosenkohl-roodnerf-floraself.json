@@ -1,0 +1,201 @@
+{
+ "id": "rosenkohl-roodnerf-floraself",
+ "fotos": [
+  "PXL_20261115_000630972",
+  "PXL_20261115_000638081"
+ ],
+ "pid": "rosenkohl-roodnerf-floraself",
+ "display_pid": "Rosenkohl Roodnerf",
+ "alias": "roodnerf",
+ "scientific_name": "Brassica oleracea var. gemmifera",
+ "category": "Brassicaceae, Brassica",
+ "origin": "Belgien/Niederlande (Züchtung)",
+ "common_names": [
+  {
+   "name": "Rosenkohl",
+   "lang": "de"
+  },
+  {
+   "name": "Chou de Bruxelles",
+   "lang": "fr"
+  },
+  {
+   "name": "Cavolini di Bruxelles",
+   "lang": "it"
+  },
+  {
+   "name": "Spruitjes",
+   "lang": "nl"
+  },
+  {
+   "name": "Brysselkål",
+   "lang": "sv"
+  },
+  {
+   "name": "Růžičková kapusta",
+   "lang": "cs"
+  },
+  {
+   "name": "Růžičkový kel",
+   "lang": "sk"
+  },
+  {
+   "name": "Varză de Bruxelles",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 80000,
+  "min_light_lux": 20000,
+  "max_temp": 24,
+  "min_temp": -10,
+  "max_env_humid": 85,
+  "min_env_humid": 45,
+  "max_soil_moist": 75,
+  "min_soil_moist": 45,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne (mindestens 6 h direktes Licht, besser 8-10 h)",
+  "watering": "Einmal pro Woche durchdringend (ca. 2,5 cm Wasser/Woche inkl. Regen), Sandboden häufiger; empfindlich gegen Wassermangel Anfang August bis Mitte September",
+  "soil": "Tiefgründiger, nährstoffreicher Lehm-/Lößboden mit gutem Wasserhaltevermögen, gut dräniert; leichte Böden nur mit hohen Humusgaben",
+  "soil_ph": "6.8-7.5 (Gartenakademie Sachsen; UMN: 6-7)",
+  "fertilization": "Starkzehrer; Nachdüngung in der Hauptwachstumszeit empfohlen (Tüte)",
+  "pruning": "Triebspitze ab September ca. 6 Wochen vor geplanter Ernte kappen (bei laufender Ernte nicht); untere Blätter können entfernt werden"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach Baumarkt AG, Bornheim, Deutschland)",
+  "variety": "Roodnerf",
+  "ean": "",
+  "lot": "P1W",
+  "packed": "2023/2? (Jahr verdeckt)",
+  "expiry": null,
+  "sow_indoor_months": [
+   3,
+   4,
+   5
+  ],
+  "sow_outdoor_months": [],
+  "harvest_months": [
+   10,
+   11,
+   12
+  ],
+  "row_spacing_cm": 70,
+  "plant_spacing_cm": 60,
+  "depth_cm": 0.75,
+  "days_to_harvest": null,
+  "quantity": "ca. 100 Pflanzen",
+  "hardiness": "Frosthart: verträgt kräftige Fröste, sortenabhängig mittlere Fröste; Kahlfröste können Röschen schädigen; kühles Herbstwetter verbessert den Geschmack"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C, 7-14 Tage (Tüte)",
+  "temp_pflanze": "Kühle Witterung während der Reife wichtig; bei heißer, trockener Witterung bitter oder lockere Röschen; frosthart",
+  "bodentemp": "Auspflanzen ab Boden ca. 8 °C",
+  "giessen": "Einmal pro Woche gründlich wässern, Sandboden häufiger; Wassermangel besonders Anfang August bis Mitte September vermeiden",
+  "bodenfeuchte": "Im Sommer gleichmäßig feucht, Boden mit gutem Wasserhaltevermögen",
+  "boden_art": "Tiefgründige, nährstoffreiche Lehm- und Lößböden, pH ca. 6,8-7,5 (UMN: 6-7); leichtere Böden nur mit hohen Humusgaben",
+  "boden_struktur": "Fest, tiefgründig, Pflanzen fest andrücken (Röschen werden dichter)",
+  "naehrstoffe": "Starkzehrer: Kompost im Vorjahr/Frühjahr, Nachdüngung in Hauptwachstumszeit (Tüte), Ende August keinen Stickstoff mehr",
+  "saat_feuchte": "Saatbeet feucht, nicht nass",
+  "saat_umgebung": "Indoor III-V (Tüte): Aussaat März-Mai in Töpfen/Frühbeet, 0,5-1 cm tief (Tüte), nach 4-6 Wochen auspflanzen",
+  "saat_nordelsass": "Anzucht März-April im Haus/Frühbeet, Auspflanzen Mai-Juni 60 x 70 cm (Tüte); frühe Aussaat empfohlen (Tüte), Ernte Oktober-Dezember",
+  "pflege": "Anhäufeln, Unkraut hacken, Kulturschutznetz, Nachdüngung in der Hauptwachstumszeit (Tüte)",
+  "stuetzen": "Bei Wind Stab oder Anhäufeln, hohe Pflanzen anbinden",
+  "ernte_zeit": "X-XII (Tüte): Oktober-Dezember, lange Erntezeit (Tüte), spät, ca. 200-240 Tage ab Saat",
+  "ernte_reife": "Röschen fest, kompakt, dunkelgrün, ca. 2,5-4 cm Ø (bis 5 cm möglich); von unten nach oben pflücken",
+  "standort_gewaechshaus": "Nur Anzucht im Haus (ca. 5 Wochen, ohne Bodenwärme); Anbau im Freiland",
+  "standort_freiland": "Sonnig, tiefgründiger nährstoffreicher Lehmboden; Pflanzabstand 50x50 bis 50x60 cm, flach pflanzen",
+  "abraeumen": "Ernte laufend, bei Schlechtwetter ganzen Strunk abschneiden und drinnen pflücken; bei ca. -4 °C Blätter entfernen, Pflanzen bodennah abschneiden und Strünke kühl lagern",
+  "schaedlinge": "Kohlerdfloh, Kohleule, Kohlfliege, Kohlmottenschildlaus, Kohlweißling, Mehlige Kohlblattlaus, Rapsglanzkäfer, Rüsselkäfer, Vogelfraß",
+  "krankheiten": "Kohlhernie, Alternaria, Schwarzfäule, Schwarzbeinigkeit",
+  "vorbeugung": "3-4 Jahre kein Kohl auf der Fläche, resistente Sorten, pH über 7,0 durch Kalken, Insektenschutznetz bis zur Ernte",
+  "massnahmen": "Raupen absammeln/Bt, Kohlfliegenkragen, Läuse abbrausen, befallene Pflanzen entsorgen"
+ },
+ "sources": {
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.quantity": "tuete",
+  "care.fertilization": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.naehrstoffe": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.ernte_zeit": "tuete",
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "alias": "schaetzung",
+  "origin": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.pruning": "recherche",
+  "seed.hardiness": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "urls": [
+  "https://www.hornbach.de/p/rosenkohl-roodnerf-floraself-samenfestes-saatgut-gemuesesamen-wintergemuese/12011102/",
+  "https://toom.de/p/rosenkohl-roodnerf/10490845",
+  "https://extension.umd.edu/resource/brussels-sprouts",
+  "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf"
+ ],
+ "notes": "Tüte: Rosenkohl Roodnerf, Brassica oleracea gemmifera, ca. 100 Pflanzen. Rückseite: mittelhohe, späte Sorte für die Winterernte mit langer Erntezeit bis Dezember; ertragssichere Sorte, die früh gesät wird; Nachdüngung in der Hauptwachstumszeit empfohlen. Symbole: Indoor III-V, 7-14 d bei 15-20 °C, Saattiefe 0,5-1 cm, 60 x 70 cm, Ernte X-XII. Art. 12011102 (Hornbach), Charge P1W, Abgefüllt 2023/2? (Rest durch Finger verdeckt), Haltbar bis ...2027 (Monat verdeckt, expiry leer), EAN nur teilweise lesbar (430651798…), daher leer. Namen: DE Rosenkohl, FR Chou de Bruxelles, IT Cavolini di Bruxelles, NL Spruitjes, SE Brysselkål, CZ Růžičková kapusta, SK Růžičkový kel, RO Varză de Bruxelles. Saattiefe 0,75 = Mittel aus 0,5-1.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "care.light": "https://extension.umd.edu/resource/brussels-sprouts",
+  "care.watering": "https://extension.umn.edu/vegetables/growing-brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "care.soil": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "care.soil_ph": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "care.pruning": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umd.edu/resource/brussels-sprouts",
+  "seed.hardiness": "https://extension.umd.edu/resource/brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "anbau.temp_pflanze": "https://extension.umd.edu/resource/brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "anbau.giessen": "https://extension.umn.edu/vegetables/growing-brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "anbau.bodenfeuchte": "https://extension.umd.edu/resource/brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "anbau.boden_art": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "anbau.ernte_reife": "https://extension.umd.edu/resource/brussels-sprouts https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "anbau.standort_gewaechshaus": "https://extension.umn.edu/vegetables/growing-brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "anbau.standort_freiland": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umd.edu/resource/brussels-sprouts",
+  "anbau.abraeumen": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "anbau.schaedlinge": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+  "anbau.krankheiten": "https://extension.umn.edu/vegetables/growing-brussels-sprouts https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+  "anbau.vorbeugung": "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf https://extension.umn.edu/vegetables/growing-brussels-sprouts"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "brokkoli-ramoso-kiepenkerl",
+ "fotos": [
+  "PXL_20261114_234742899",
+  "PXL_20261114_234747971"
+ ],
+ "pid": "brassica oleracea ramoso",
+ "display_pid": "Brokkoli Ramoso",
+ "alias": "Ramoso",
+ "scientific_name": "Brassica oleracea var. botrytis",
+ "category": "Brassicaceae, Brassica",
+ "origin": "Süditalien (im 18. Jh. u. a. nach Deutschland eingeführt)",
+ "common_names": [
+  {
+   "name": "Brokkoli",
+   "lang": "de"
+  },
+  {
+   "name": "Broccoli",
+   "lang": "it"
+  },
+  {
+   "name": "Brocoli",
+   "lang": "fr"
+  },
+  {
+   "name": "Broccoli",
+   "lang": "nl"
+  },
+  {
+   "name": "Broccoli",
+   "lang": "sv"
+  },
+  {
+   "name": "Brokolice",
+   "lang": "cs"
+  },
+  {
+   "name": "Brokolica",
+   "lang": "sk"
+  },
+  {
+   "name": "Broccoli",
+   "lang": "ro"
+  },
+  {
+   "name": "Ramoso Calabrese",
+   "lang": "it"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 25,
+  "min_temp": -5,
+  "max_env_humid": 85,
+  "min_env_humid": 50,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Offener, freier Standort",
+  "watering": "Zur Pflanzung durchdringend gießen, die folgenden 3 Wochen nur bei Trockenheit; ab starkem Wachstum gleichmäßig feucht, auch während der Ernte",
+  "soil": "Tiefgründig, nährstoffreich, gutes Wasserhaltevermögen, stabile Struktur, hoher Humusgehalt; Frühanbau leichte Böden, spätere Sätze Lehm/Löss",
+  "soil_ph": "6,8-7,5",
+  "fertilization": "Hoher Bedarf an N, P und K: Kompost/organischer Dünger im Herbst, Stickstoff zur Pflanzung und Kopfdüngung nach ca. 4 Wochen",
+  "pruning": "Hauptblume abschneiden, sobald ausgewachsen (Tüte: danach viele Seitentriebe nachernten); dicke Stängel und zarte Blätter ebenfalls verwertbar"
+ },
+ "seed": {
+  "brand": "Kiepenkerl (Profi-Line, Art. 54140)",
+  "variety": "Ramoso",
+  "ean": "4000159691407",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": "2027-01",
+  "sow_indoor_months": [
+   2,
+   3,
+   4
+  ],
+  "sow_outdoor_months": [
+   4,
+   5,
+   6
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": 50,
+  "plant_spacing_cm": 50,
+  "depth_cm": 0.75,
+  "days_to_harvest": null,
+  "quantity": "",
+  "hardiness": "Leichte Früh-/Spätfröste meist toleriert; gefährdete Pflanzen mit Vlies abdecken"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-20 °C, 5-10 Tage (Tüte)",
+  "temp_pflanze": "Leichte Fröste meist toleriert; im Sommer geringer Temperatureinfluss auf Kopfbildung, bei Hitze zügig ernten (Knospen blühen schnell auf)",
+  "bodentemp": "Auspflanzen/Direktsaat ab Boden ca. 8 °C",
+  "giessen": "Zur Pflanzung durchdringend, 3 Wochen nur bei Trockenheit, ab starkem Wachstum gleichmäßig feucht (auch in der Ernte)",
+  "bodenfeuchte": "Gutes Wasserhaltevermögen; ab starkem Wachstum gleichmäßig feucht",
+  "boden_art": "Tiefgründig, nährstoffreich, humos, pH 6,8-7,5; Frühanbau lehmige Sande/sandige Lehme, spätere Sätze Lehm- und Lössböden",
+  "boden_struktur": "Stabile Struktur, gutes Wasserhaltevermögen, hoher Humusgehalt",
+  "naehrstoffe": "Hoher N-, P-, K-Bedarf; Kompost/organischer Dünger im Herbst; bis zu 2 N-Gaben: zur Pflanzung und Kopfdüngung nach ca. 4 Wochen",
+  "saat_feuchte": "Substrat gleichmäßig feucht, 0,5-1 cm abdecken (Tüte)",
+  "saat_umgebung": "Anzucht ab Februar im Gewächshaus; Pflanzung 40x50 cm (Tüte: 50x50 cm), etwas tiefer pflanzen mit 1-2 cm Erdbedeckung; Voranzucht Feb-Apr, Direktsaat Apr-Jun (Tüte)",
+  "saat_nordelsass": "Frühe Pflanzungen bis Ende April unter Vlies (bis ca. Mitte Mai), spätere Sätze unter Insektenschutznetz bis zur Ernte; Voranzucht ab Mitte März, Direktsaat Mai-Juni, Ernte Juli-Oktober (Tüte)",
+  "pflege": "Regelmäßig hacken; bei größeren Pflanzen leicht anhäufeln; Vlies bzw. Insektenschutznetz",
+  "stuetzen": "Keine Stütze; bei größeren Pflanzen leichtes Anhäufeln",
+  "ernte_zeit": "Juli-Oktober (Tüte), ca. 70-100 Tage nach Pflanzung",
+  "ernte_reife": "Ernten, wenn die Blütenknospen deutlich ausgeprägt, aber noch geschlossen sind (Tüte); Stiel 10-15 cm mitschneiden, vor gelber Blüte",
+  "standort_gewaechshaus": "Anzucht ab Februar im Gewächshaus",
+  "standort_freiland": "Offenes Umfeld, tiefgründiger nährstoffreicher Boden; Frühanbau auf leicht erwärmbaren Böden",
+  "abraeumen": "Nach der Ernte der Seitentriebe, spätestens Oktober-November; Strünke entfernen",
+  "schaedlinge": "Kohlfliege, Kohlerdflöhe, Rüsselkäfer, Kohlweißling, Kohleule, Mehlige Kohlblattlaus, Rapsglanzkäfer, Tauben",
+  "krankheiten": "Kohlhernie",
+  "vorbeugung": "4 Jahre Anbaupause zwischen Kohlgewächsen; pH über 7,0 durch regelmäßiges Kalken",
+  "massnahmen": "Frühe Pflanzungen (bis Ende April) unter Vlies bis ca. Mitte Mai, spätere Sätze mit Insektenschutznetz bis zur Ernte; kohlhernieresistente Sorten in Erprobung"
+ },
+ "urls": [
+  "https://www.reinsaat.at/shop/EN/col/ramoso_calabrese/",
+  "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf"
+ ],
+ "notes": "Robuster, ertragreicher Sommer- und Herbstbrokkoli, mittelgroße dunkelgrüne Hauptkrone, viele Seitentriebe (Tüte, 8 Sprachen). Aussaat IV-VI, Voranzucht II-IV, Saattiefe 0,5-1 cm, Keimung 5-10 Tage bei 15-20 °C, Abstand 50x50 cm, Ernte VII-X. Profi-Line, Art. 54140. Abgefüllt 2023/2024, haltbar bis Jan. 2027, Code P1W. Handnotiz auf Vorderseite ('F3' o. ä.) unklar. Keine Menge angegeben. Saattiefe als Mittel 0,75 cm. Anbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.hardiness": "recherche",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "tuete",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "origin": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.light": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.watering": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.soil": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.soil_ph": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.fertilization": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "care.pruning": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "seed.hardiness": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.temp_pflanze": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.giessen": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.bodenfeuchte": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.boden_art": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.boden_struktur": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.naehrstoffe": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.saat_umgebung": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.saat_nordelsass": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.pflege": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.stuetzen": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.standort_gewaechshaus": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.standort_freiland": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.schaedlinge": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.krankheiten": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.vorbeugung": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf",
+  "anbau.massnahmen": "https://www.gartenakademie.sachsen.de/download/7_Brokkoli_im_Haus-_u_Kleinarten.pdf"
+ }
+}

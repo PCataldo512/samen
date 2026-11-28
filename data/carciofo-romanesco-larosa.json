@@ -1,0 +1,296 @@
+{
+ "id": "carciofo-romanesco-larosa",
+ "fotos": [
+  "PXL_20261028_125919764",
+  "PXL_20261028_125924959"
+ ],
+ "pid": "carciofo-romanesco-larosa",
+ "display_pid": "Carciofo Romanesco (Artischocke)",
+ "alias": "artischocke romanesco",
+ "scientific_name": "Cynara cardunculus",
+ "category": "Asteraceae, Cynara",
+ "origin": "Mittelmeerraum (Nordafrika/Westeuropa); heutige Kulturform im 15. Jh. im Raum Neapel entstanden",
+ "common_names": [
+  {
+   "name": "Carciofo Romanesco",
+   "lang": "it"
+  },
+  {
+   "name": "Artichoke",
+   "lang": "en"
+  },
+  {
+   "name": "Artichaut",
+   "lang": "fr"
+  },
+  {
+   "name": "Artischocke",
+   "lang": "de"
+  },
+  {
+   "name": "Alcachofa",
+   "lang": "es"
+  },
+  {
+   "name": "Alcachofra",
+   "lang": "pt"
+  },
+  {
+   "name": "Αγκινάρα",
+   "lang": "el"
+  },
+  {
+   "name": "Anghinare",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 25000,
+  "max_temp": 32,
+  "min_temp": -5,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 65,
+  "min_soil_moist": 30,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne, mindestens 6 Std. direktes Licht; warm, sonnig, frostgeschützt",
+  "watering": "Gleichmäßig feucht (ca. 2,5-5 cm Wasser pro Woche), Trockenheit schlecht; im 1. Jahr regelmäßig, danach relativ trockenheitstolerant; bei Hitze in der Knospenbildung gießen",
+  "soil": "Tiefgründiger, gut drainierter, humusreicher Boden; Staunässe und sehr kalte Lagen meiden",
+  "soil_ph": "6.5-7.5",
+  "fertilization": "Starkzehrer: vor der Pflanzung ca. 2 Eimer Kompost/m², Versuch Sachsen ca. 20 g N/m² in mehreren Gaben; bei schwachem Wuchs im Frühjahr organisch kaliumbetont düngen",
+  "pruning": "Im 1. Sommer Blütenstiele entfernen (Wurzelbildung); nach der Ernte alte Stängel abschneiden; im Spätherbst Laub abschneiden und über die Krone legen; Horste alle 4-5 Jahre teilen"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Andria/Trani, Italien)",
+  "variety": "Carciofo Romanesco",
+  "ean": "8023193100298",
+  "lot": "2185CF04",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "harvest_months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "row_spacing_cm": 120,
+  "plant_spacing_cm": 80,
+  "depth_cm": 2,
+  "days_to_harvest": null,
+  "quantity": "",
+  "hardiness": "mehrjährig, oberirdisch im Winter absterbend; winterhart ab USDA-Zone 7; Jungpflanzen im 1. Winter mind. 5 cm Mulch und bei starkem Frost Vlies, Sorten unterschiedlich winterhart"
+ },
+ "anbau": {
+  "bodentemp": "Auspflanzen ab Boden 10 °C",
+  "saat_feuchte": "Substrat feucht, 1-2 cm tief",
+  "stuetzen": "Bei Wind stützen, Blütenstängel anbinden",
+  "temp_keimung": "Aussaat bei über 20 °C; bei 24-26 °C keimen die meisten Sorten innerhalb von 7 Tagen (Heizmatte 21-27 °C); schwer keimende Samen vorquellen/stratifizieren",
+  "temp_pflanze": "Anzucht 24 °C tags/18 °C nachts, über 27 °C vermeiden (Entvernalisierung); Kältereiz ca. 500 Std. bei 2-10 °C nötig, damit Aussaat im 1. Jahr blüht",
+  "giessen": "Ca. 2,5-5 cm Wasser pro Woche; erste Saison regelmäßig, danach relativ trockenheitstolerant; bei Hitze während der Knospenbildung gießen",
+  "bodenfeuchte": "Gleichmäßig feucht; Staunässe meiden, gut drainierter Standort",
+  "boden_art": "Tiefgründig, gut drainiert, humusreich",
+  "boden_struktur": "Tiefgründig und gut drainiert, mit Kompost angereichert",
+  "naehrstoffe": "Starkzehrer: Kompost vor der Pflanzung, mehrere Stickstoffgaben (Sachsen ca. 20 g N/m²), im Frühjahr organisch kaliumbetont",
+  "saat_umgebung": "Anzucht im Haus/Gewächshaus von Spätwinter bis Mitte Frühjahr, 6-12 Wochen vor dem letzten Frost, ca. 2 cm tief; vor dem Auspflanzen 2-3 Tage abhärten",
+  "saat_nordelsass": "Aussaat ca. Februar-März im Haus (6-12 Wochen vor letztem Frost) mit Kältereiz, kräftige abgehärtete Jungpflanzen ab Mitte Mai auspflanzen; Ernte meist erst ab dem 2. Sommer",
+  "pflege": "Im 1. Sommer Blütenstiele entfernen; Spätherbst: Laub abschneiden und über die Krone legen, in kälteren Lagen zusätzlich Stroh, Farn oder Kompost; Mulch; Horste alle 4-5 Jahre teilen",
+  "ernte_zeit": "Ab dem 2. Sommer; bei Aussaat KW 10/Pflanzung KW 20 Ernte ab Mitte August (Sachsen) bis zum ersten harten Frost; bis zu 12 Knospen pro Pflanze; Ertrag lässt nach einigen Jahren nach",
+  "ernte_reife": "Knospen schneiden, wenn sie voll ausgebildet, aber noch fest geschlossen sind; werden sie weich und lösen sich die Hüllblätter, sinkt die Qualität",
+  "standort_gewaechshaus": "Anzucht im Gewächshaus/Haus (Vorkultur bei 20-12 °C, 8-10 Wochen); Kübelkultur mind. 45 cm tief/breit möglich, Überwinterung dunkel bei 0-2 °C",
+  "standort_freiland": "Warm, sonnig, frostgeschützt und gut drainiert; Pflanzabstand 75-90 cm",
+  "abraeumen": "Mehrjährig: nach der Ernte alte Blütenstängel entfernen, im Spätherbst Laub abschneiden und als Schutz über die Krone legen; Horst alle 4-5 Jahre teilen",
+  "schaedlinge": "Schwarze Bohnenlaus und andere Blattläuse, Thripse, Wanzen, Schnecken (Jungpflanzen)",
+  "krankheiten": "Grauschimmel (Botrytis, am häufigsten), Verticillium-Welke",
+  "vorbeugung": "Hygiene, weite Abstände/Luftzirkulation, gut drainierter Standort, Mulch; Verticillium: nicht nach Salat/Erdbeere oder auf früher befallenen Flächen (Kohlgewächse sind geeignet)",
+  "massnahmen": "Blattläuse: Insektizidseife oder zugelassene Mittel, Nützlinge fördern; befallene Blätter entfernen und vernichten; wöchentlich kontrollieren; Jungpflanzen vor Schnecken schützen"
+ },
+ "sources": {
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.ean": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "origin": "recherche",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "recherche",
+  "seed.row_spacing_cm": "recherche",
+  "seed.plant_spacing_cm": "recherche",
+  "seed.days_to_harvest": null,
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche",
+  "category": "recherche",
+  "seed.quantity": null,
+  "seed.packed": null
+ },
+ "urls": [
+  "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+  "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+  "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
+  "https://extension.umaine.edu/publications/2075e/",
+  "https://www.plantura.garden/gemuese/artischocken/artischocken-pflanzen",
+  "https://www.gartenjournal.net/artischocke-anbau",
+  "www.larosaemanuele.com"
+ ],
+ "notes": "Tüte: Kreisdiagramm aus Foto gelesen (Werte gelten für Süditalien). Haltbarkeit: Stempel 'SCADE 12 2025' (danach Code, z.B. G-Nummer), damit abgelaufen, Keimrate prüfen. Tüte: graulaubige Sorte, große violett-grüne Köpfe mit fleischigen Blättern. Freilandsaat II-VI, Ernte III-VIII (Diagramm, Balken schlecht lesbar). Stempel endet 'G3'. Abstände, Menge nicht angegeben. Zweiter Strichcode 8023193160001.\nNordelsass 7b: ab Februar/März im Haus bei 18-20 °C vorziehen, nach den Eisheiligen auspflanzen (ca. 80x100 cm), erste Ernte oft erst im zweiten Jahr; im Winter dick mit Laub/Stroh abdecken.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": [
+   "https://extension.umaine.edu/publications/2075e/",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "care.light": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "care.watering": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "care.soil": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "care.fertilization": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+  ],
+  "care.pruning": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+  "seed.hardiness": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "seed.depth_cm": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+  "seed.row_spacing_cm": "https://extension.umaine.edu/publications/2075e/",
+  "seed.plant_spacing_cm": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+  "anbau.temp_keimung": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.temp_pflanze": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.giessen": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.bodenfeuchte": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.boden_art": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "anbau.boden_struktur": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+  ],
+  "anbau.naehrstoffe": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+  ],
+  "anbau.saat_umgebung": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.saat_nordelsass": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.pflege": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.ernte_zeit": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.ernte_reife": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.standort_gewaechshaus": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.standort_freiland": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+  ],
+  "anbau.abraeumen": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+  "anbau.schaedlinge": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.krankheiten": "https://extension.umaine.edu/publications/2075e/",
+  "anbau.vorbeugung": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "anbau.massnahmen": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://extension.umaine.edu/publications/2075e/"
+  ]
+ }
+}

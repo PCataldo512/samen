@@ -1,0 +1,264 @@
+{
+ "id": "pomodoro-roma-vf-larosa",
+ "fotos": [
+  "PXL_20261028_125930916",
+  "PXL_20261028_125935223"
+ ],
+ "pid": "pomodoro-roma-vf-larosa",
+ "display_pid": "Pomodoro Roma VF (Flaschentomate)",
+ "alias": "tomate roma",
+ "scientific_name": "Solanum lycopersicum L.",
+ "category": "Solanaceae, Solanum",
+ "origin": "Westliches Südamerika (Ecuador bis Nordchile, wilde Vorfahren); Domestikation in Mesoamerika, im 16./17. Jh. nach Europa",
+ "common_names": [
+  {
+   "name": "Pomodoro",
+   "lang": "it"
+  },
+  {
+   "name": "Tomato",
+   "lang": "en"
+  },
+  {
+   "name": "Tomate",
+   "lang": "fr"
+  },
+  {
+   "name": "Tomate",
+   "lang": "de"
+  },
+  {
+   "name": "Ντομάτα",
+   "lang": "el"
+  },
+  {
+   "name": "Roșii",
+   "lang": "ro"
+  },
+  {
+   "name": "Flaschentomate",
+   "lang": "de"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 25000,
+  "max_temp": 32,
+  "min_temp": 10,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne: meist 6-8 Std. direktes Sonnenlicht täglich; zu wenig Licht ergibt lange dünne Pflanzen und weniger Fruchtansatz",
+  "watering": "Bei Trockenheit gründlich und regelmäßig, Wasser nur an den Pflanzenfuß; Wasserstress zur Blüte senkt den Fruchtansatz und fördert Blütenendfäule und Platzen",
+  "soil": "Humoser, nährstoffreicher, durchlässiger Boden",
+  "soil_ph": "6.0-6.8",
+  "fertilization": "Startdünger beim Pflanzen; Kopfdüngung sobald die ersten Früchte golfballgroß sind (ca. 1 EL Ammoniumnitrat je Pflanze), danach nach 3 und 6 Wochen; Dünger nicht aufs Laub",
+  "pruning": "Determiniert (Wuchs endet nach der Blütentraube am Haupttrieb); starkes Ausgeizen erhöht das Platzen der Früchte, daher nur Laub für Durchlüftung auslichten"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Andria/Trani, Italien)",
+  "variety": "Pomodoro Roma VF",
+  "ean": "",
+  "lot": "957SL04",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [
+   3,
+   4,
+   5
+  ],
+  "sow_outdoor_months": [
+   3,
+   4,
+   5
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": 70,
+  "plant_spacing_cm": 50,
+  "depth_cm": 0.8,
+  "days_to_harvest": 80,
+  "quantity": "",
+  "hardiness": "frostempfindlich; bei Nachtfrost schützen, unter 10 °C Schäden"
+ },
+ "anbau": {
+  "bodentemp": "Auspflanzen ab Boden 12-15 °C (nach Eisheiligen)",
+  "boden_art": "Humoser, tiefgründiger Lehm bis Sandlehm, pH 6-6,8",
+  "boden_struktur": "Locker, krümelig, gut durchwurzelbar",
+  "saat_feuchte": "Substrat gleichmäßig feucht, 0,5-1 cm abdecken",
+  "ernte_zeit": "Etwa 75-90 Tage nach Pflanzung (ca. 110-130 Tage ab Saat), Ernte Juli/August-Oktober",
+  "temp_keimung": "Keimung optimal 20-30 °C (LWG: 22 °C); Keimlinge wachsen am besten bei 18-24 °C",
+  "temp_pflanze": "Tagsüber 21-27 °C optimal, Blüte/Fruchtansatz 21-24 °C; unter 15 °C oder über 32 °C schlechter Fruchtansatz; anhaltend unter 10 °C schädlich; Blütenfall bei Nächten unter ca. 13 °C oder Tag über 35 °C mit heißem Wind",
+  "giessen": "Gründlich und regelmäßig, Wasser nur an den Pflanzenfuß, nicht aufs Laub",
+  "bodenfeuchte": "Gleichmäßig feucht; schwankende Feuchte oder Wassermangel in der Fruchtphase fördert Blütenendfäule und Platzen",
+  "naehrstoffe": "Startdünger beim Pflanzen, Kopfdüngung ab ersten golfballgroßen Früchten, dann nach 3 und 6 Wochen; Calcium über den Boden hilft selten gegen Blütenendfäule",
+  "saat_umgebung": "Anzucht bei 16-18 °C, pikieren bzw. topfen in 8-10 cm Töpfe; zu warm oder zu dunkel ergibt bleiche, weiche Jungpflanzen; Eigenanzucht ohne beheiztes Gewächshaus/Frühbeet problematisch",
+  "saat_nordelsass": "Aussaat Mitte März bei 16-18 °C, Pikieren in 8-10 cm Töpfe, Auspflanzen Mitte Mai kurz nach den letzten Frösten (zu frühes Auspflanzen stoppt das Wachstum bis zu 2 Wochen)",
+  "pflege": "Determinierte Sorte: nur Laub auslichten statt Starkschnitt; Mulch nach Erwärmung des Bodens im Frühsommer; gleichmäßig gießen",
+  "stuetzen": "Determinierte Sorten lassen sich leichter stützen und werden meist 90-120 cm hoch; Stab, Käfig oder Spalier, Käfig im Boden verankern",
+  "ernte_reife": "Fest und voll ausgefärbt ernten; bei Hitze ab ca. 32 °C täglich ernten, sobald die Färbung beginnt, und drinnen bei 21-24 °C nachreifen lassen",
+  "standort_gewaechshaus": "Gewächshaussorten werden gesondert gezüchtet; Krautfäule tritt im Gewächshaus seltener auf; bei sehr frühen Pflanzungen Schutz über Nacht",
+  "standort_freiland": "Vollsonnig; Überdachung (Gestell mit Foliendach, Seiten offen) mindert Blattinfektion durch Krautfäule; Reihen in Hauptwindrichtung, nicht eng neben Kartoffeln",
+  "abraeumen": "Am Tag vor erwartetem Frost alle noch nutzbaren Früchte ernten; ganze Pflanzen können aufgehängt weiterreifen; krankes Pflanzenmaterial entfernen",
+  "schaedlinge": "Wanzen (weißliche Flecken unter der Haut), Tomatenhornwurm (v. a. Nordamerika)",
+  "krankheiten": "Kraut- und Braunfäule (braune Flecken, weißer Pilzrasen unterseits), Verticillium-/Fusarium-Welke, Alternaria-Dürrfleckenkrankheit, Septoria-Blattflecken, Blütenendfäule (Calciummangel bei schwankender Feuchte), Sonnenbrand",
+  "vorbeugung": "Flächenwechsel; nicht neben Kartoffeln; Überdachung; Reihen in Hauptwindrichtung; resistente Sorten (Krautfäule: z. B. Myrto, Vanessa, Vitella, Selfesta; VF gegen Welken); Mulch und gleichmäßiges Gießen gegen Blütenendfäule",
+  "massnahmen": "Befallene Triebe und Pflanzenteile früh entfernen, Laub auslichten, regelmäßig kontrollieren; Hornwürmer absammeln; chemischer Schutz gegen Krautfäule nur bei Befallsbeginn sinnvoll"
+ },
+ "sources": {
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "origin": "recherche",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "schaetzung",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "recherche",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "schaetzung",
+  "seed.row_spacing_cm": "schaetzung",
+  "seed.plant_spacing_cm": "recherche",
+  "seed.days_to_harvest": "schaetzung",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "schaetzung",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "schaetzung",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche",
+  "category": "recherche",
+  "seed.ean": null,
+  "seed.quantity": null,
+  "seed.packed": null
+ },
+ "urls": [
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2110-2020.pdf",
+  "https://extension.illinois.edu/gardening/tomato",
+  "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+  "https://extension.illinois.edu/blogs/garden-scoop/2020-07-25-tomato-origins",
+  "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html",
+  "https://www.parkseed.com/products/roma-vf-tomato-seeds",
+  "https://www.pepiniere.ca/en/products/roma-vf-tomato-seeds",
+  "www.larosaemanuele.com"
+ ],
+ "notes": "Tüte: Kreisdiagramm aus Foto gelesen (Werte gelten für Süditalien). Haltbarkeit: Stempel 'SCADE 12 2025' (danach Code, z.B. G-Nummer), damit abgelaufen, Keimrate prüfen. Tüte: determinierte, niedrige, kräftige Pflanze, mittelkleine birnenförmige Früchte (60-80 g, rumänischer Text), resistent gegen Verticillium und Fusarium (VF), gleichzeitige Reife. Saatbeet III-V, Freiland III-V, Pflanzung IV-VI, Ernte VII-X. EAN: Anfang vom Glanz verdeckt (...0378), leer. Stempel endet 'G2'. Abstände, Menge nicht angegeben.\nNordelsass 7b: Aussaat im Haus Mitte März-April, Auspflanzen nach den Eisheiligen (ca. 50x70 cm), Ernte Ende Juli-Oktober.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": [
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html",
+   "https://extension.illinois.edu/blogs/garden-scoop/2020-07-25-tomato-origins"
+  ],
+  "care.light": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html",
+  "care.watering": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "care.fertilization": "https://extension.illinois.edu/gardening/tomato",
+  "care.pruning": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "thresholds.max_temp": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html",
+  "thresholds.min_temp": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html",
+  "seed.hardiness": [
+   "https://extension.illinois.edu/gardening/tomato",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "seed.plant_spacing_cm": "https://extension.illinois.edu/gardening/tomato",
+  "anbau.temp_keimung": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2110-2020.pdf",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "anbau.temp_pflanze": [
+   "https://extension.illinois.edu/gardening/tomato",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "anbau.giessen": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.bodenfeuchte": [
+   "https://extension.illinois.edu/gardening/tomato",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "anbau.naehrstoffe": "https://extension.illinois.edu/gardening/tomato",
+  "anbau.saat_umgebung": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2110-2020.pdf",
+  "anbau.saat_nordelsass": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2110-2020.pdf",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.pflege": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.stuetzen": "https://extension.illinois.edu/gardening/tomato",
+  "anbau.ernte_reife": "https://extension.illinois.edu/gardening/tomato",
+  "anbau.standort_gewaechshaus": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.standort_freiland": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "anbau.abraeumen": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.schaedlinge": "https://extension.illinois.edu/gardening/tomato",
+  "anbau.krankheiten": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.vorbeugung": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "anbau.massnahmen": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041",
+   "https://extension.illinois.edu/gardening/tomato"
+  ]
+ }
+}

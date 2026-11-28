@@ -1,0 +1,307 @@
+{
+ "id": "anguria-crimson-sweet-larosa",
+ "fotos": [
+  "PXL_20261028_125941152",
+  "PXL_20261028_125945664"
+ ],
+ "pid": "anguria-crimson-sweet-larosa",
+ "display_pid": "Anguria Crimson Sweet (Wassermelone)",
+ "alias": "wassermelone crimson sweet",
+ "scientific_name": "Citrullus lanatus (Thunb.) Matsum. et Nakai",
+ "category": "Cucurbitaceae, Citrullus",
+ "origin": "Tropisches Afrika; seit ca. 4000 Jahren in Ägypten kultiviert",
+ "common_names": [
+  {
+   "name": "Anguria",
+   "lang": "it"
+  },
+  {
+   "name": "Watermelon",
+   "lang": "en"
+  },
+  {
+   "name": "Pastèque",
+   "lang": "fr"
+  },
+  {
+   "name": "Wassermelone",
+   "lang": "de"
+  },
+  {
+   "name": "Sandía",
+   "lang": "es"
+  },
+  {
+   "name": "Melância",
+   "lang": "pt"
+  },
+  {
+   "name": "Καρπούζι",
+   "lang": "el"
+  },
+  {
+   "name": "Pepene verde",
+   "lang": "ro"
+  },
+  {
+   "name": "Shalqin",
+   "lang": "sq"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 30000,
+  "max_temp": 32,
+  "min_temp": 12,
+  "max_env_humid": 75,
+  "min_env_humid": 40,
+  "max_soil_moist": 65,
+  "min_soil_moist": 30,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne, mind. 6 Std. direktes Licht täglich; warm, frost- und windgeschützt, keine Kaltluftsenken",
+  "watering": "Gleichmäßig feucht von Keimung bis Ernte; bei Trockenheit ca. 2,5-5 cm alle 7-10 Tage, morgens; kurz vor der Reife nur halbe Menge, Nässe vor der Ernte mindert Zucker und lässt Früchte platzen",
+  "soil": "Tiefgründiger, humusreicher, gut drainierter sandiger Lehm; auf schweren Böden langsame Entwicklung und schlechtere Früchte",
+  "soil_ph": "6.0-7.0",
+  "fertilization": "Starkzehrer: vor der Pflanzung ca. 0,45-0,9 kg Volldünger (10-10-10) je 9 m², Startlösung beim Setzen; zu viel Stickstoff hemmt die Calciumaufnahme",
+  "pruning": "Auf 2-3 Pflanzen je Hügel ausdünnen; missgeformte kleine Früchte früh entfernen; Ertrag ca. 2-3 Melonen je Pflanze"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Andria/Trani, Italien)",
+  "variety": "Anguria Crimson Sweet",
+  "ean": "",
+  "lot": "127?AH04",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [
+   2
+  ],
+  "sow_outdoor_months": [
+   1,
+   4,
+   5,
+   6
+  ],
+  "harvest_months": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "row_spacing_cm": 150,
+  "plant_spacing_cm": 100,
+  "depth_cm": 2.5,
+  "days_to_harvest": 80,
+  "quantity": "",
+  "hardiness": "frostempfindlich; kalte, nasse, windige Witterung stört Bestäubung und Pollenentwicklung"
+ },
+ "anbau": {
+  "stuetzen": "Ranken am Boden oder am Gitter (Früchte in Netz/Hängematte stützen)",
+  "standort_gewaechshaus": "Sehr gut im Gewächshaus/Folientunnel; hell, warm, Lüften ab 30 °C",
+  "temp_keimung": "Anzucht warm bei ca. 27-29 °C; frühe Aussaat in kaltem Boden führt zu Samenfäule",
+  "temp_pflanze": "Optimum tags 21-29 °C, bis 32 °C tolerierbar; kalte, nasse oder windige Witterung mindert Bienenflug und Bestäubung",
+  "bodentemp": "Auspflanzen erst bei Boden mindestens 16,7 °C, besser über 18 °C (Bodenthermometer)",
+  "giessen": "Gleichmäßig, ca. 2,5-5 cm alle 7-10 Tage bei Trockenheit, morgens, am besten Tropfbewässerung; kurz vor der Reife halbe Menge",
+  "bodenfeuchte": "Gleichmäßig feucht ohne Staunässe; Trockenheit bei der Keimung ergibt ungleichen Aufgang, zur Blüte schlechten Fruchtansatz",
+  "boden_art": "Sandiger Lehm, gut drainiert (fast jeder gut drainierte Boden möglich); pH 5,5-7,0",
+  "boden_struktur": "Tiefgründig, humusreich, gut drainiert",
+  "naehrstoffe": "Starkzehrer: Grunddüngung vor der Pflanzung, Startlösung (2 EL 10-10-10 auf 3,8 l Wasser, 0,47 l je Pflanze); Mangel an Kalium, Magnesium oder Bor gibt schwachen Geschmack",
+  "saat_feuchte": "Gleichmäßig feucht von der Keimung an; Trockenheit bei der Keimung ergibt ungleichen Aufgang",
+  "saat_umgebung": "Anzucht 3-4 Wochen vor dem Auspflanzen in Torf-/Pflanztöpfen (Wurzeln empfindlich), 2-4 Samen, auf 2 Pflanzen vereinzeln; bei 1-2 echten Blättern auspflanzen, vorher abhärten; nicht zu früh säen",
+  "saat_nordelsass": "Aussaat im Haus ca. 3-4 Wochen vor dem Auspflanzen (Ende April-Anfang Mai), Auspflanzen erst bei Boden über 18 °C (ab Ende Mai); in nördlichen Lagen frühe Sorten und Vorkultur",
+  "pflege": "Schwarze Mulchfolie fördert Frühreife und erwärmt den Boden, darunter Tropfbewässerung; Reihenabdeckung bis zur Blüte, danach für Bestäuber entfernen; Unkraut kontrollieren",
+  "ernte_zeit": "Ca. 80-100 Tage (UF; Tüte: 80), je nach Sorte 70-130 Tage",
+  "ernte_reife": "Ranke nahe der Frucht braun und trocken, Schale matt und mit dem Fingernagel nicht einzudrücken, Unterseite von hellgrün zu cremegelb; Klopfen und Rankenfarbe allein unzuverlässig; reift nicht nach",
+  "standort_freiland": "Vollsonnig, warm und windgeschützt; in nördlichen Lagen frühe Sorten, Vorkultur, Hotcaps oder Reihenabdeckung",
+  "abraeumen": "Am Saisonende tote Blätter entfernen und vernichten, Pflanzenreste anderer Kürbisgewächse fernhalten",
+  "schaedlinge": "Gurkenkäfer (Überträger der Bakterienwelke), Kürbiswanzen, Blattläuse (Virusüberträger), Milben, Kürbiswurzelbohrer",
+  "krankheiten": "Echter und Falscher Mehltau, Fusarium-Welke (bodenbürtig), Anthraknose, Stängelfäule (Gummy Stem Blight), Blütenendfäule, Viren (Mosaik)",
+  "vorbeugung": "Kürbisgewächse nur alle 3-4 Jahre auf derselben Fläche; gesundes, virusfreies Saatgut; morgens gießen, nicht über Kopf; Mulch gegen Bodenspritzer; Werkzeug desinfizieren",
+  "massnahmen": "Befallene Pflanzen früh entfernen, Käfer absammeln, Reihenabdeckung bis zur Blüte; gegen Fusarium gibt es keine chemische Bekämpfung (resistente Sorten wählen)"
+ },
+ "sources": {
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "tuete",
+  "origin": "recherche",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "recherche",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "recherche",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "recherche",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche",
+  "category": "recherche",
+  "seed.ean": null,
+  "seed.quantity": null,
+  "seed.packed": null
+ },
+ "urls": [
+  "https://plants.ces.ncsu.edu/plants/citrullus-lanatus",
+  "https://extension.illinois.edu/gardening-site/watermelon",
+  "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+  "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+  "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+  "https://wikifarmer.com/library/de/article/8-dinge-die-beim-anbau-von-wassermelonen-in-ihrem-garten-zu-beachten-sind",
+  "https://caipi.de/en/frankonia-wassermelonen-samen-crimson-sweet",
+  "www.larosaemanuele.com"
+ ],
+ "notes": "Tüte: Kreisdiagramm aus Foto gelesen (Werte gelten für Süditalien). Haltbarkeit: Stempel 'SCADE 12 2025' (danach Code, z.B. G-Nummer), damit abgelaufen, Keimrate prüfen. Tüte: runde, mittelgroße Früchte, hellgrüne Schale mit dunklen Streifen, hellrotes Fruchtfleisch, kleine braune Samen, früh, resistent gegen Fusarium und Anthracnose, gut transportfähig. Rumänischer/albanischer Text: Vegetation 80 Tage, 10-13 kg, Abstand 1,5 m x 1 m. Diagramm: Saatbeet II, Freiland I und IV-VI, Pflanzung IV, Ernte IV-VII (letzteres unplausibel für Süditalien, vermutlich Druckversatz). EAN verdeckt (...310178), leer. Lot: Zeichen 4 unlesbar ('127?AH04'). Stempel endet 'G5'. RUOP IT-16-0624. Menge nicht angegeben.\nNordelsass 7b: Voranzucht ab Mitte April bei 25 °C, Auspflanzen erst Ende Mai/Juni unter Folie/im Gewächshaus, Ernte August-September, Sommer 80 Tage brauchen Wärme.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+  "care.light": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "care.watering": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+  "care.soil": "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+  "care.soil_ph": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  ],
+  "care.fertilization": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  ],
+  "care.pruning": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  ],
+  "thresholds.max_temp": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+  "seed.hardiness": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "seed.depth_cm": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.temp_keimung": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.temp_pflanze": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.bodentemp": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.giessen": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+  "anbau.bodenfeuchte": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+  "anbau.boden_art": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.boden_struktur": "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+  "anbau.naehrstoffe": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  ],
+  "anbau.saat_feuchte": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+  "anbau.saat_umgebung": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.saat_nordelsass": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.pflege": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.ernte_zeit": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.ernte_reife": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.standort_freiland": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://extension.illinois.edu/gardening-site/watermelon"
+  ],
+  "anbau.abraeumen": [
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.schaedlinge": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://plants.ces.ncsu.edu/plants/citrullus-lanatus"
+  ],
+  "anbau.krankheiten": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.vorbeugung": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  ],
+  "anbau.massnahmen": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf",
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  ]
+ }
+}

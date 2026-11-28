@@ -1,0 +1,7 @@
+_site/
+__pycache__/
+data/*.html
+web/node_modules/
+web/.next/
+.claude/
+web/out/

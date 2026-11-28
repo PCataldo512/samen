@@ -1,0 +1,206 @@
+{
+ "id": "schalerbse-kleine-rheinlaenderin-floraself",
+ "fotos": [
+  "PXL_20261114_235644250",
+  "PXL_20261114_235649885"
+ ],
+ "pid": "schalerbse-kleine-rheinlaenderin-floraself",
+ "display_pid": "Schalerbse Kleine Rheinländerin",
+ "alias": "kleine rheinländerin",
+ "scientific_name": "Pisum sativum L.",
+ "category": "Fabaceae, Pisum",
+ "origin": "Mittelmeergebiet und Vorderasien (Heimat wahrscheinlich)",
+ "common_names": [
+  {
+   "name": "Schalerbsen",
+   "lang": "de"
+  },
+  {
+   "name": "Petits pois fins",
+   "lang": "fr"
+  },
+  {
+   "name": "Piselli",
+   "lang": "it"
+  },
+  {
+   "name": "Kreukerwten",
+   "lang": "nl"
+  },
+  {
+   "name": "Märgärt",
+   "lang": "sv"
+  },
+  {
+   "name": "Hrách setý",
+   "lang": "cs"
+  },
+  {
+   "name": "Hrach siaty",
+   "lang": "sk"
+  },
+  {
+   "name": "Mazăre",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 24,
+  "min_temp": -5,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Langtagpflanze (kritische Tageslänge 12-14 Stunden), lange Tage fördern die Blütenanlage",
+  "watering": "Hoher Wasserbedarf, gleichmäßig; Trockenheit und Hitze zur Blüte mindern den Hülsenansatz",
+  "soil": "Tiefgründiger, humoser Boden mit guter Struktur; schwere, nasse oder verdichtete Böden ungeeignet; nicht frisch gedüngt (Tüte)",
+  "soil_ph": "6-7 (über 7 Mangan-/Eisenchlorose, sauer Molybdänmangel)",
+  "fertilization": "Bei Kompostgabe keine Mineraldüngung nötig, Stickstoff liefern weitgehend die Knöllchenbakterien; nicht in frisch gedüngten Boden säen (Tüte)",
+  "pruning": "Kein Schnitt; Rankhilfe ab ca. 10 cm Höhe stecken, Hülsen mehrmals durchpflücken"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach Baumarkt AG)",
+  "variety": "Kleine Rheinländerin",
+  "ean": "4306517119188",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": "2026-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   3,
+   4
+  ],
+  "harvest_months": [
+   5,
+   6
+  ],
+  "row_spacing_cm": 60,
+  "plant_spacing_cm": 5,
+  "depth_cm": 5,
+  "days_to_harvest": 70,
+  "quantity": "reicht für 10 lfd. Meter",
+  "hardiness": "Pal-/Schalerbsen sind leicht frostverträglich (keine °C-Angabe) und können früh gesät werden"
+ },
+ "urls": [
+  "https://www.hornbach.at/p/gemuesesamen-floraself-erbsen-kleine-rheinlaenderin/12007012/",
+  "https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/peas/field-peas/kleine-rheinlaenderin-g150",
+  "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf"
+ ],
+ "notes": "Tüte: robuste, mittelfrühe, dunkelgrüne Schalerbse; wenn Pflanzen handbreit hoch sind, Reiser (oder Maschendraht) beistecken und die Reihen beidseitig leicht anhäufeln; nicht in frisch gedüngten Boden säen. Symbole: Saat III-IV, 8-16 °C, 3-5 x 60 cm, Ernte V-VI. Inhalt reicht für 10 lfd. Meter. Art.-Nr. 7120892 (Vorderseite Nr. 6036, Preisgruppe D), Pflanzenpass A Pisum sativum L., B DE-NW-2100086, D HU; Abgefüllt 2023/2024, Code P1W, Haltbarkeit Jan. 2026: ABGELAUFEN, Keimprobe vor Aussaat machen.\nNordelsass 7b: Aussaat März-April; jetzt (November) keine Aussaat.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "anbau": {
+  "temp_keimung": "Keimung 8-16 °C (Tüte), ca. 7-14 Tage",
+  "temp_pflanze": "Wachstum 5-20 °C, frosthart bis ca. -3 °C, über 25 °C Blüten-/Hülsenfall",
+  "bodentemp": "Aussaat ab Boden ca. 8 °C; kühlere Böden begünstigen Auflaufkrankheiten",
+  "giessen": "Wasserbedarf hoch; bei Blüte und Hülsenansatz gleichmäßig versorgen, über 30 °C auf ausgeglichene Wasserversorgung achten",
+  "bodenfeuchte": "Gleichmäßig frisch; stauende Nässe fördert Fusarium",
+  "boden_art": "Tiefgründig, schnell erwärmbar, z.B. humoser Lehm oder sandiger Lehm; pH 6-7; nicht in frisch gedüngten Boden (Tüte)",
+  "boden_struktur": "Gute Struktur, gut durchlüftet und nicht verdichtet; Knöllchenbakterien brauchen durchlüfteten, gut gekalkten Boden",
+  "naehrstoffe": "Stickstoff weitgehend über Knöllchenbakterien; bei Kompost keine Mineraldüngung, Boden nicht frisch düngen (Tüte)",
+  "saat_feuchte": "Boden leicht angefeuchtet, danach nur sparsam gießen bis zum Auflaufen",
+  "saat_umgebung": "Direktsaat ins Freiland in Reihen 3-5 cm in der Reihe, 60 cm Reihenabstand (Tüte); bei Vogelfraß Netz/Vlies",
+  "saat_nordelsass": "Aussaat März-April (Tüte: III-IV, 8-16 °C), Ernte Mai-Juni (Tüte: V-VI); Boden muss bearbeitbar sein, Vlies bei Spätfrost",
+  "pflege": "Bei handbreiter Höhe Reiser (oder Maschendraht) beistecken, Reihen von beiden Seiten leicht anhäufeln (Tüte); Netz gegen Vögel",
+  "stuetzen": "Reiser oder Maschendraht, sobald Pflanzen etwa handbreit hoch sind (Tüte); mittelfrühe Sorte, Höhe ca. 60-80 cm",
+  "ernte_zeit": "Mittelfrühe Sorte (Tüte), ca. 70-80 Tage nach Saat; Ernte Mai-Juni (Tüte: V-VI)",
+  "ernte_reife": "Korn noch klein und weich ernten, mehrmals durchpflücken; junge Erbsen verlieren schnell an Qualität",
+  "standort_gewaechshaus": "Nicht nötig",
+  "standort_freiland": "Sonnig bis Halbschatten, windgeschützt",
+  "abraeumen": "Nach 75-100 Tagen (sortenabhängig); Wurzeln im Boden lassen (Stickstoff für Nachfrucht); Nachfrüchte z.B. Salate, Spinat, Grünkohl, Radieschen",
+  "schaedlinge": "Grüne Erbsenblattlaus, Erbsenwickler, Gestreifter Blattrandkäfer, Stängelälchen; Vögel fressen keimende Samen",
+  "krankheiten": "Echter und Falscher Mehltau, Fußkrankheiten (Fusarium, Phoma, Botrytis, Pythium), blattlausübertragene Viren (Nanovirus, Enationen-Mosaik)",
+  "vorbeugung": "Anbaupause 4-5 Jahre, nicht neben Luzerne/Klee/Wicke; frühe Saat gegen Wickler und Mehltau; Herbstbodenbearbeitung gegen Wicklerpuppen",
+  "massnahmen": "Blattläuse ab Auflaufen kontrollieren; Erbsenwickler: Netze, Pheromonfallen (Pflanzenschutzmittel im Hausgarten laut LK SH nicht zugelassen); Mehltau nur zugelassene Mittel"
+ },
+ "sources": {
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.quantity": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "tuete",
+  "anbau.ernte_zeit": "tuete",
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "origin": "recherche",
+  "alias": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.depth_cm": "recherche",
+  "seed.days_to_harvest": "recherche",
+  "seed.hardiness": "recherche",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "schaetzung",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "origin": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "care.light": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "care.watering": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "care.soil": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "care.soil_ph": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "care.fertilization": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "care.pruning": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "seed.depth_cm": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "seed.days_to_harvest": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "seed.hardiness": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.bodentemp": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "anbau.giessen": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "anbau.bodenfeuchte": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.boden_art": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "anbau.boden_struktur": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.naehrstoffe": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.ernte_reife": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.abraeumen": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.schaedlinge": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.krankheiten": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+  "anbau.vorbeugung": "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+  "anbau.massnahmen": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+ }
+}

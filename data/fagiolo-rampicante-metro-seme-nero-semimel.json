@@ -1,0 +1,193 @@
+{
+ "id": "fagiolo-rampicante-metro-seme-nero-semimel",
+ "fotos": [
+  "PXL_20261028_125825288",
+  "PXL_20261028_125832463"
+ ],
+ "pid": "fagiolo-rampicante-metro-seme-nero-semimel",
+ "display_pid": "Fagiolo rampicante Metro o Stringa a seme nero (Spargelbohne)",
+ "alias": "spargelbohne metro",
+ "scientific_name": "Dolichos sesquipedalis L.",
+ "category": "Fabaceae, Vigna (syn. Dolichos)",
+ "origin": "Art Vigna unguiculata aus Mittelafrika; als Spargel- oder Schlangenbohne vor allem in Asien angebaut",
+ "common_names": [
+  {
+   "name": "Fagiolo rampicante metro o stringa a seme nero",
+   "lang": "it"
+  },
+  {
+   "name": "Mangiatutto senza filo",
+   "lang": "it"
+  },
+  {
+   "name": "Climbing bean",
+   "lang": "en"
+  },
+  {
+   "name": "Haricot à rames",
+   "lang": "fr"
+  },
+  {
+   "name": "Fasole cataratoare",
+   "lang": "ro"
+  },
+  {
+   "name": "Spargelbohne",
+   "lang": "de"
+  },
+  {
+   "name": "Meterbohne",
+   "lang": "de"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 20000,
+  "max_temp": 35,
+  "min_temp": 10,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne, warm und geschützt",
+  "watering": "Regelmäßig gießen, Staunässe vermeiden",
+  "soil": "Lockerer, humoser, durchlässiger Boden",
+  "soil_ph": "6.0-7.0",
+  "fertilization": "Bindet über Knöllchenbakterien Luftstickstoff und reichert den Boden mit Stickstoff an",
+  "pruning": "Rankgerüst von mind. ca. 1,8 m nötig; Pflanze wird 2,7-3,7 m hoch; Hülsen vor der Samenreife pflücken"
+ },
+ "seed": {
+  "brand": "Semimel by Melillo Sementi (Trani, Italien)",
+  "variety": "Fagiolo rampicante Metro o Stringa a seme nero",
+  "ean": "8054754111170",
+  "lot": "FAG430000945",
+  "packed": "",
+  "expiry": "2029",
+  "sow_outdoor_months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "harvest_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 50,
+  "plant_spacing_cm": 10,
+  "depth_cm": 3,
+  "days_to_harvest": 75,
+  "quantity": "25 g",
+  "hardiness": "frostempfindlich, Keimung ab 15 °C"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 15-25 °C (mind. 12), 6-12 Tage",
+  "temp_pflanze": "Großer Wärmebedarf (in Deutschland deshalb kaum angebaut)",
+  "bodentemp": "Direktsaat ab Boden 12-14 °C",
+  "giessen": "Gleichmäßig, bei Blüte und Hülsenansatz reichlich, morgens an der Wurzel",
+  "bodenfeuchte": "Mäßig feucht, nie nass (Faulen von Samen)",
+  "boden_art": "Humoser lockerer Sand- bis Lehmboden, pH 6-7",
+  "boden_struktur": "Locker, tiefgründig",
+  "saat_feuchte": "Boden vor der Saat leicht anfeuchten, danach nur sparsam gießen bis zum Auflaufen",
+  "saat_umgebung": "Direktsaat ins Freiland; Anzucht in Töpfen möglich",
+  "saat_nordelsass": "Direktsaat Mitte Mai-Mitte Juni (nach Eisheiligen); Ernte Juli-Oktober",
+  "pflege": "Mulchen, anhäufeln, regelmäßig pflücken für Nachertrag",
+  "ernte_zeit": "60-90 Tage nach Saat, laufend ernten Juli-Oktober",
+  "standort_gewaechshaus": "Nicht nötig",
+  "standort_freiland": "Vollsonnig, windgeschützt",
+  "abraeumen": "Nach der letzten Ernte (Oktober/erster Frost), Wurzeln im Boden lassen; Bohnen nie roh essen",
+  "krankheiten": "Brennfleckenkrankheit, Fettfleckenkrankheit, Bohnenrost, Mosaikvirus, Grauschimmel",
+  "vorbeugung": "Gesundes Saatgut, Fruchtfolge 3-4 Jahre, nicht bei nassem Laub arbeiten, luftig",
+  "massnahmen": "Befallene Pflanzen früh entfernen, Läuse abspritzen, Schneckenkorn",
+  "naehrstoffe": "Stickstoffsammler: Knöllchenbakterien binden Luftstickstoff",
+  "stuetzen": "Rankgerüst von mind. ca. 1,8 m; Pflanze erreicht 2,7-3,7 m",
+  "ernte_reife": "Hülsen vor der Samenreife pflücken; Hülsen oft bis ca. 90 cm lang",
+  "schaedlinge": "Blattläuse (besonders an den Hülsen)"
+ },
+ "sources": {
+  "origin": "recherche",
+  "care.light": "schaetzung",
+  "care.watering": "schaetzung",
+  "care.soil": "schaetzung",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": null,
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.quantity": "tuete",
+  "category": "recherche",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "anbau.temp_keimung": "schaetzung",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "schaetzung",
+  "anbau.bodenfeuchte": "schaetzung",
+  "anbau.boden_art": "schaetzung",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "schaetzung",
+  "anbau.saat_nordelsass": "schaetzung",
+  "anbau.pflege": "schaetzung",
+  "anbau.stuetzen": "recherche",
+  "anbau.ernte_zeit": "schaetzung",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "schaetzung",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "schaetzung",
+  "anbau.vorbeugung": "schaetzung",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "urls": [
+  "https://wikifarmer.com/library/de/article/dolichos-sesquipedalis-spargelbohne-samen",
+  "https://www.yumda.com/de/lexikon/Spargelbohne.html",
+  "www.melillosementi.it",
+  "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf"
+ ],
+ "notes": "Tüte: sehr widerstandsfähig gegen Sommerhitze, sehr lange, dünne Hülsen ohne Fäden, schwarzer Same. Mindest-Keimtemperatur 15 °C, Abstand 10x50 cm, Tiefe 3 cm, Keimfähigkeit 85 %, Reinheit 98 %, 25 g. Pflanzenpass: B IT-16-1808, RUOP IT-16-2151. Vorderseite nennt Aussaat 3-7, Rückseite Direktsaat 3-8; hier Rückseite. Erntemonate 4-9 laut Tüte (für Süditalien, unplausibel früh). Haltbarkeit nur 'SCAD. 2029' ohne Monat. Preisetikett 2,00 EUR. Hinweis: Der Name Dolichos sesquipedalis ist ein Synonym von Vigna unguiculata subsp. sesquipedalis.\nNordelsass 7b: Direktsaat erst ab Mitte Mai (Bodentemperatur über 15 °C), Ernte Juli-Oktober.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert. Hinweis: Für die Spargelbohne (Vigna unguiculata subsp. sesquipedalis) gibt es kaum belegte Anbauangaben; Quellen betreffen teils die Art Vigna unguiculata allgemein, Bohnen-Texte (Phaseolus) wurden nicht übernommen.",
+ "quellen": {
+  "origin": "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "care.fertilization": "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "care.pruning": "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf",
+  "anbau.temp_pflanze": "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "anbau.naehrstoffe": "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "anbau.stuetzen": "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf",
+  "anbau.ernte_reife": "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf ; https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+  "anbau.schaedlinge": "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf"
+ }
+}

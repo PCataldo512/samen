@@ -1,0 +1,179 @@
+{
+ "id": "feldsalat-verte-de-cambrai-floraself",
+ "fotos": [
+  "PXL_20261114_234432070",
+  "PXL_20261114_234439942"
+ ],
+ "pid": "feldsalat-verte-de-cambrai-floraself",
+ "display_pid": "Feldsalat Verte de Cambrai (Rapunzel)",
+ "alias": "Rapunzel",
+ "scientific_name": "Valerianella locusta",
+ "category": "Caprifoliaceae (Valerianaceae), Valerianella",
+ "origin": "Europa",
+ "common_names": [
+  {
+   "name": "Feldsalat",
+   "lang": "de"
+  },
+  {
+   "name": "Verte de Cambrai",
+   "lang": "fr"
+  },
+  {
+   "name": "Åkersallat",
+   "lang": "sv"
+  },
+  {
+   "name": "Nüsslisalat",
+   "lang": "de"
+  },
+  {
+   "name": "Rapunzel",
+   "lang": "de"
+  },
+  {
+   "name": "Valeriaanella",
+   "lang": "nl"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 22,
+  "min_temp": -15,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig bis halbschattig, kühl",
+  "watering": "Gleichmäßig leicht feucht",
+  "soil": "Humoser, feinkrümeliger, nicht zu nährstoffreicher Boden",
+  "soil_ph": "6,0-7,0",
+  "fertilization": "Wenig: reifer Kompost vor der Saat",
+  "pruning": "Keine; ganze Rosette schneiden"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach)",
+  "variety": "Verte de Cambrai",
+  "ean": "4306517984458",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": "2027-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   8
+  ],
+  "harvest_months": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "row_spacing_cm": 15,
+  "plant_spacing_cm": 10,
+  "depth_cm": 1.5,
+  "days_to_harvest": 70,
+  "quantity": "",
+  "hardiness": "sehr gute Frosthärte"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 10-20 °C, 14-21 Tage (Tüte); über 20 °C Keimhemmung",
+  "temp_pflanze": "Wachstum 5-18 °C, sehr gute Frosthärte (Tüte), frosthart bis ca. -15 °C",
+  "bodentemp": "Direktsaat ab Boden ca. 5-18 °C, bei Hitze über 20 °C schlecht keimend",
+  "giessen": "Gleichmäßig leicht feucht, morgens am Boden; nicht austrocknen lassen",
+  "bodenfeuchte": "Gleichmäßig frisch, nie austrocknen, keine Staunässe",
+  "boden_art": "Humoser, feinkrümeliger Lehm bis Sandlehm, pH 6-7",
+  "boden_struktur": "Fein abgesetzt, nach der Saat andrücken (Dunkel-/Lichtkeimer, Samen dünn bedecken)",
+  "naehrstoffe": "Geringer Bedarf: reifer Kompost vor der Saat, kein Stickstoff nachlegen (Nitrat)",
+  "saat_feuchte": "Saatbeet vor und nach der Saat gut anfeuchten, 1-2 cm tief (Tüte), feucht halten bis zum Auflaufen",
+  "saat_umgebung": "Direktsaat ins Freiland, in Folientunnel oder Gewächshaus (Tüte); Saatband möglich",
+  "saat_nordelsass": "Aussaat August bis September; Ernte Spätherbst bis Frühjahr",
+  "pflege": "Reihen sauber halten, nach Auflaufen auf ca. 10 cm vereinzeln (Tüte 15 x 10 cm), bei starkem Frost Vlies",
+  "stuetzen": "Keine",
+  "ernte_zeit": "Spätherbst bis Frühjahr",
+  "ernte_reife": "Rosetten handtellergroß, Blätter löffelförmig, vor der Blüte ernten; ganze Rosette knapp über dem Boden abschneiden",
+  "standort_gewaechshaus": "Folientunnel/Gewächshaus für Winterernte möglich (Tüte), kühl und luftig",
+  "standort_freiland": "Sonnig bis halbschattig, kühle Lage",
+  "abraeumen": "Nach der Ernte, spätestens im März/April (vor dem Schossen), ca. 6-8 Monate nach Saat",
+  "schaedlinge": "Schnecken, Vögel, Blattläuse, Minierfliegen",
+  "krankheiten": "Falscher Mehltau kann auftreten (Anfälligkeit je nach Sorte)",
+  "vorbeugung": "Resistente/tolerante Sorten gegen Falschen Mehltau wählen (z. B. Vit, Baron, Medaillon, Trophy)",
+  "massnahmen": "Schneckenschutz, befallene Pflanzen entfernen, Vlies gegen Vögel"
+ },
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "category": "recherche",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "schaetzung",
+  "care.watering": "schaetzung",
+  "care.soil": "schaetzung",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "schaetzung",
+  "care.pruning": "schaetzung",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "schaetzung",
+  "anbau.bodenfeuchte": "schaetzung",
+  "anbau.boden_art": "schaetzung",
+  "anbau.boden_struktur": "schaetzung",
+  "anbau.naehrstoffe": "schaetzung",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "schaetzung",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "schaetzung",
+  "anbau.standort_gewaechshaus": "tuete",
+  "anbau.standort_freiland": "schaetzung",
+  "anbau.abraeumen": "schaetzung",
+  "anbau.schaedlinge": "schaetzung",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.hardiness": "tuete",
+  "seed.harvest_months": "schaetzung",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.quantity": null
+ },
+ "urls": [
+  "https://www.hornbach.at/p/feldsalat-verte-de-cambrai-floraself-salatsamen-vorteilspackung-samenfestes-saatgut/10475160/",
+  "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+ ],
+ "notes": "Tüte (FloraSelf/Hornbach, Standard-Saatgut EU-Norm, Art.-Nr. 12011192, Preisgruppe C, DE05-560): schnellwachsende Sorte mit löffelförmigen Blättern und rosettenförmigem Wuchs, robust mit sehr guter Frosthärte, für Freiland, Folientunnel oder Gewächshaus. Symbole: Keimung 14-21 Tage, 10-20 °C, Tiefe 1-2 cm, Abstand 15 x 10 cm; Menge auf der Tüte nicht erkannt (Vorderseite nennt '~5 m' Saatreihenlänge). Abgefüllt 2023/2024, haltbar bis Jan. 2027 (nicht abgelaufen, läuft in ca. 2 Monaten ab), Code P1W. Handschriftlich auf der Vorderseite 'August' (Aussaatmonat) und weitere Notiz links (unleserlich). Aussaatkalender/Kreisdiagramm nicht vorhanden; Aussaatmonat nur aus Handnotiz. Tage bis Ernte und Erntemonate geschätzt.\nNordelsass 7b: Aussaat August-Mitte September; jetzt (November) keine Freilandsaat mehr, Folientunnel/Kasten für Winterernte möglich.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "anbau.saat_nordelsass": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+  "anbau.ernte_zeit": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+  "anbau.krankheiten": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+  "anbau.vorbeugung": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "id": "stangenbohne-markant-floraself",
+ "fotos": [
+  "PXL_20261114_233451502",
+  "PXL_20261114_233457938"
+ ],
+ "pid": "phaseolus vulgaris markant",
+ "display_pid": "Stangenbohne Markant",
+ "alias": "Markant",
+ "scientific_name": "Phaseolus vulgaris",
+ "category": "Fabaceae, Phaseolus",
+ "origin": "Mittel- und Südamerika; Wildform in Gebirgsregionen Argentiniens und Perus",
+ "common_names": [
+  {
+   "name": "Stangenbohne",
+   "lang": "de"
+  },
+  {
+   "name": "Haricot à rames",
+   "lang": "fr"
+  },
+  {
+   "name": "Fagiolino rampicante",
+   "lang": "it"
+  },
+  {
+   "name": "Stokboon",
+   "lang": "nl"
+  },
+  {
+   "name": "Störböna",
+   "lang": "sv"
+  },
+  {
+   "name": "Tyčková fazole",
+   "lang": "cs"
+  },
+  {
+   "name": "Fazuľa popínavá",
+   "lang": "sk"
+  },
+  {
+   "name": "Fasole verde",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 35,
+  "min_temp": 8,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 30,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig, warm und windgeschützt (Bohnen sind windempfindlich)",
+  "watering": "Gleichmäßig, Austrocknung vermeiden; Stangenbohnen haben durch die große Blattmasse höheren Wasserbedarf, besonders in Blüte und Hülsenbildung",
+  "soil": "Tiefgründiger, lockerer, humusreicher, leicht erwärmbarer Boden; schwere Böden weniger geeignet",
+  "soil_ph": "6,0-7,0",
+  "fertilization": "Schwachzehrer: keine reine Stickstoffdüngung (mastiger Wuchs, Grauschimmel), kalibedürftig, kein frischer Mist; Knöllchenbakterien binden Luftstickstoff",
+  "pruning": "Rankhilfe von mindestens 2-3 m nötig (einjähriger Kletterer)"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach)",
+  "variety": "Markant",
+  "ean": "4306517986377",
+  "lot": "P1S",
+  "packed": "2025/2026",
+  "expiry": "2029-01",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   5,
+   6
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 100,
+  "plant_spacing_cm": 40,
+  "depth_cm": 3.5,
+  "days_to_harvest": 75,
+  "quantity": "",
+  "hardiness": "frostempfindlich"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 14-22 °C, 7-14 Tage (Tüte)",
+  "saat_feuchte": "Boden vor der Saat leicht anfeuchten, danach nur sparsam gießen bis zum Auflaufen",
+  "saat_nordelsass": "Direktsaat Mitte Mai-Mitte Juni (Tüte: Mai-Juni, nicht zu früh, braucht warmen Boden); Ernte Juli-September",
+  "stuetzen": "8-10 Stangen je Gruppe (Tüte), Stangen 2-2,5 m; Triebe winden selbst",
+  "ernte_zeit": "Ernte Juli-September (Tüte); ca. 60-90 Tage nach Saat",
+  "standort_gewaechshaus": "Nicht nötig",
+  "temp_pflanze": "Optimum 18-30 °C, frostempfindlich; kühle Jugendphase gibt kleine, gedrungene Pflanzen mit geringerem Ertrag",
+  "bodentemp": "Gleichmäßige Keimung erst ab 10-15 °C Bodentemperatur, meist ab Mitte Mai",
+  "giessen": "Gleichmäßig, erhöhter Bedarf in Blüte und Hülsenbildung; Stangenbohnen brauchen wegen der Blattmasse mehr Wasser; 2-4 Zusatzgaben zu je ca. 20 l/m² je nach Niederschlag (Buschbohne)",
+  "bodenfeuchte": "Gleichmäßig feucht, nicht austrocknen; zu tief gesäte Samen faulen leicht",
+  "boden_art": "Mittelschwerer, sandig-lehmiger, humusreicher Boden, tiefgründig",
+  "boden_struktur": "Locker, tiefgründig, leicht erwärmbar",
+  "naehrstoffe": "Schwachzehrer; keine reine Stickstoffdüngung, kalibedürftig; Knöllchenbakterien (Rhizobien) binden Luftstickstoff",
+  "saat_umgebung": "Direktsaat ins Freiland ab Mitte Mai; bei nasskalter Witterung nicht säen (Bohnenfliege); Vlies sichert das Auflaufen in empfindlichen Lagen",
+  "pflege": "Unkraut früh entfernen, bevor es Samen bildet; Vlies bis kurz vor der Blüte gegen Läuse; Mischkultur mit Bohnenkraut",
+  "ernte_reife": "Erntereif, wenn die Kerne etwa linsengroß sind und die Hülse beim Biegen glatt bricht und an der Bruchstelle saftig ist",
+  "standort_freiland": "Warm, sonnig, windgeschützt; Aussaat ab Mitte Mai",
+  "abraeumen": "Nach der Ernte nur das Kraut entfernen, Wurzeln (Stickstoffknöllchen) im Boden lassen; Fläche räumen und Unkräuter sofort umbrechen",
+  "schaedlinge": "Wurzel-/Bohnenfliege (Larven in Keimlingen), Schwarze Bohnenblattlaus, Gemeine Spinnmilbe",
+  "krankheiten": "Fettfleckenkrankheit (Pseudomonas, über Saatgut), Brennfleckenkrankheit, Grauschimmel und Sclerotinia bei dichtem Bestand; Viren durch Läuse übertragen",
+  "vorbeugung": "Bohne/Erbse erst nach 3-4 Jahren wieder an gleicher Stelle; gesundes Saatgut, tolerante Sorten, kein Saatgut von kranken Beständen",
+  "massnahmen": "Befallene Pflanzen nicht auf den Kompost; Vlies gegen Blattläuse bis kurz vor der Blüte; Unkraut (z.B. Brennnessel) gegen Spinnmilben entfernen"
+ },
+ "sources": {
+  "origin": "recherche",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "schaetzung",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "pid": "schaetzung",
+  "category": "schaetzung",
+  "alias": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "tuete",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "urls": [
+  "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+ ],
+ "notes": "Robuste, ertragreiche fadenlose Stangenbohne, weißkörnig, Hülsen ca. 25 cm, rundoval, mittelgrün. Tüte: nicht zu früh säen, braucht warme Böden; Aussaat V-VI, Ernte VII-IX, 100x40 cm, 3-4 cm tief. Art.-Nr. 12007005, Pflanzenpass DE-NW-2100086, Abgefüllt 2025/2026 (Ziffern leicht unscharf), Mindesthaltbarkeit Jan. 2029, Code P1S. Menge nicht angegeben. Anbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "care.light": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole ; https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "care.watering": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "care.soil": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "care.fertilization": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "care.pruning": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.temp_pflanze": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole ; https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.bodentemp": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.giessen": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "anbau.bodenfeuchte": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "anbau.boden_art": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "anbau.boden_struktur": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.naehrstoffe": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723 ; https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+  "anbau.saat_umgebung": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.pflege": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.ernte_reife": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole ; https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.standort_freiland": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole ; https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.abraeumen": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.schaedlinge": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.krankheiten": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.vorbeugung": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+  "anbau.massnahmen": "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723"
+ }
+}

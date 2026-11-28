@@ -1,0 +1,181 @@
+{
+ "id": "gruenkohl-westlandse-herfst-sluis-garden",
+ "fotos": [
+  "PXL_20261114_235140501",
+  "PXL_20261114_235145667"
+ ],
+ "pid": "brassica oleracea var. sabellica westlandse herfst",
+ "display_pid": "Grünkohl Westlandse Herfst (late)",
+ "alias": "Boerenkool Westlandse Herfst",
+ "scientific_name": "Brassica oleracea var. sabellica",
+ "category": "Brassicaceae, Brassica",
+ "origin": "Küsten Westeuropas / Mittelmeerraum",
+ "common_names": [
+  {
+   "name": "Boerenkool",
+   "lang": "nl"
+  },
+  {
+   "name": "Chou frisé, l'Automne tardive",
+   "lang": "fr"
+  },
+  {
+   "name": "Kale curly, late autumn",
+   "lang": "en"
+  },
+  {
+   "name": "Grünkohl",
+   "lang": "de"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": null,
+  "min_light_lux": null,
+  "max_temp": 25,
+  "min_temp": -6,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig",
+  "watering": "Ausreichend gießen, besonders von Anfang August bis Mitte September; bei Wasserdefizit vergilben vermehrt Blätter",
+  "soil": "Wächst auf jedem Boden, gut bearbeitet und gedüngt",
+  "soil_ph": "6,5-7,5",
+  "fertilization": "Hoher Nährstoffbedarf; organische Düngung im Herbst oder zur Vorfrucht im Frühjahr, auf Sandböden reichlich Humus einarbeiten",
+  "pruning": "Blätter mit Stiel abbrechen; bei der ersten Ernte mindestens die 5-6 jüngsten Blätter am Strunk lassen, Spreiten später abrupfen"
+ },
+ "seed": {
+  "brand": "Sluis Garden (Garden Seeds B.V., NL)",
+  "variety": "Westlandse Herfst (late)",
+  "ean": "8711441102704",
+  "lot": "20190-2",
+  "packed": "",
+  "expiry": "2024-01",
+  "sow_indoor_months": [
+   6,
+   7
+  ],
+  "sow_outdoor_months": [
+   7,
+   8
+  ],
+  "harvest_months": [
+   10,
+   11,
+   12,
+   1
+  ],
+  "row_spacing_cm": 60,
+  "plant_spacing_cm": 60,
+  "depth_cm": 0.5,
+  "days_to_harvest": 150,
+  "quantity": "1,5 g (ca. 500 Samen)",
+  "hardiness": "verträgt leichten Frost, nicht winterhart (Tüte)"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung ca. 14 Tage bei ca. 15 °C (Tüte)",
+  "temp_pflanze": "Wachstum 8-20 °C, frosthart bis ca. -10 °C (Geschmack besser nach Frost), über 25 °C gehemmt",
+  "bodentemp": "Auspflanzen ab Boden ca. 8 °C",
+  "giessen": "Ausreichend gießen, besonders von Anfang August bis Mitte September; bei Wasserdefizit vergilben vermehrt Blätter",
+  "bodenfeuchte": "Gleichmäßig frisch, keine Staunässe",
+  "boden_art": "Wächst auf jedem Boden, gut bearbeitet und gedüngt (Tüte)",
+  "boden_struktur": "Tiefgründig, stabile Struktur, gutes Wasserhaltevermögen, hoher Humusgehalt von Vorteil; auf Sandböden sinken die Erträge deutlich (Lehm-/Lößböden ideal, pH 6,8-7,5)",
+  "naehrstoffe": "Hoher Nährstoffbedarf; organische Düngung im Herbst oder zur Vorfrucht im Frühjahr, auf Sandböden reichlich Humus einarbeiten",
+  "saat_feuchte": "Saatbeet gleichmäßig feucht halten",
+  "saat_umgebung": "Aussaat auf Saatbeet oder direkt in (Press-)Töpfe, Erde feucht halten (Tüte); ab August in gut bearbeiteten, gedüngten Boden auspflanzen",
+  "saat_nordelsass": "Kalender der Tüte: Saat Juni-August; handschriftlich 'Ende März' (Vorzucht?)",
+  "pflege": "Junge Pflanzen mit Netz gegen Kohlfliege/Kohlmotte schützen (Tüte), Boden feucht halten",
+  "stuetzen": "Keine; bei Wind anhäufeln oder an Stab binden",
+  "ernte_zeit": "Oktober-Dezember (Tüte, Kalender), 'Oogst herfst -> winter'",
+  "ernte_reife": "Beginn frühestens Ende Oktober nach längerer kühler Witterung (nicht allein der Frost macht ihn milder); Haupternte Dezember, je nach Witterung bis März",
+  "standort_gewaechshaus": "Anbau im Freiland; Anzucht 3-4 Wochen im warmen Frühbeet möglich",
+  "standort_freiland": "Sonnig, windgeschützt, auch Halbschatten",
+  "abraeumen": "Ernte je nach Witterung bis März; als Folgekultur keine Kohlgewächse, Anbaupause 3-4 Jahre (Kohlhernie)",
+  "schaedlinge": "Kohlmottenschildlaus (Weiße Fliege), Mehlige Kohlblattlaus, Vogelfraß (im Winter verstärkt); insgesamt weniger anfällig als andere Kohlarten; weitere im Kohl: Kohlfliege, Erdflöhe, Raupenfraß, Schnecken, Wildverbiss",
+  "krankheiten": "Kohlhernie; im Kohl außerdem Falscher und Echter Mehltau, Alternaria, Adernschwärze (Xanthomonas), Erwinia-Nassfäule",
+  "vorbeugung": "Anti-Insektennetz (Tüte); Fruchtfolge 4 Jahre ohne Kohl, Kalk bei pH <6,5",
+  "massnahmen": "Bestand regelmäßig kontrollieren, befallene Pflanzenteile einsammeln und entfernen, bis Bestandesschluss unkrautfrei halten, ausreichend bewässern"
+ },
+ "urls": [
+  "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "https://www.hortipendium.de/Gr%C3%BCnkohl_Pflanzenschutz"
+ ],
+ "notes": "Tüte Sluis Garden Nr. 0270 (Preisgruppe 2), 1,5 g ca. 500 Samen, Keimschutzverpackung, geeignet zum Tiefgefrieren (Symbol). Kalender (schlecht lesbar): Aussaat unter Glas Jun-Jul (blau), Freiland Jul-Aug (grün), Ernte Okt-Dez und Jan (rot); als Aussaat-/Erntemonate übernommen, unsicher. Abstand 60 cm, Tiefe 0,5 cm. Lot 20190-2, EXP. JAN. 2024: ABGELAUFEN, Keimfähigkeit prüfen. Handschriftlich 'Ende März'. Text: Boerenkool deutlich weniger anspruchsvoll als Blumenkohl, reich an Mineralien und Vitamin B und C, verträgt leichten Frost, nicht winterhart. Ohne Websuche.\nNordelsass 7b: Für Ernte im Winter Aussaat Mai-Juni, Pflanzung Juli-August; Vorzucht ab Ende März (Notiz) möglich. Bei Dauerfrost unter -10 °C Vlies.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "origin": "schaetzung",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "tuete",
+  "care.watering": "recherche",
+  "care.soil": "tuete",
+  "care.soil_ph": "tuete",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "schaetzung",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "tuete",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "tuete",
+  "anbau.boden_art": "tuete",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "tuete",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "tuete",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "tuete",
+  "anbau.massnahmen": "recherche"
+ },
+ "quellen": {
+  "care.watering": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "care.fertilization": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "care.pruning": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.giessen": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.boden_struktur": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.naehrstoffe": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.ernte_reife": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.standort_gewaechshaus": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.abraeumen": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf",
+  "anbau.schaedlinge": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf ; https://www.hortipendium.de/Gr%C3%BCnkohl_Pflanzenschutz",
+  "anbau.krankheiten": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf ; https://www.hortipendium.de/Gr%C3%BCnkohl_Pflanzenschutz",
+  "anbau.massnahmen": "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+ }
+}

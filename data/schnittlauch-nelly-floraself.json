@@ -1,0 +1,213 @@
+{
+ "id": "schnittlauch-nelly-floraself",
+ "fotos": [
+  "PXL_20261114_235609599",
+  "PXL_20261114_235617091"
+ ],
+ "pid": "schnittlauch-nelly-floraself",
+ "display_pid": "Schnittlauch Nelly",
+ "alias": "nelly schnittlauch",
+ "scientific_name": "Allium schoenoprasum",
+ "category": "Amaryllidaceae, Allium",
+ "origin": "Europa, Asien, Nordamerika",
+ "common_names": [
+  {
+   "name": "Schnittlauch",
+   "lang": "de"
+  },
+  {
+   "name": "Ciboulette",
+   "lang": "fr"
+  },
+  {
+   "name": "Erba cipollina",
+   "lang": "it"
+  },
+  {
+   "name": "Bieslook",
+   "lang": "nl"
+  },
+  {
+   "name": "Gräslök",
+   "lang": "sv"
+  },
+  {
+   "name": "Pažitka",
+   "lang": "cs"
+  },
+  {
+   "name": "Pažitka",
+   "lang": "sk"
+  },
+  {
+   "name": "Arpagic",
+   "lang": "ro"
+  },
+  {
+   "name": "Chives",
+   "lang": "en"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 30,
+  "min_temp": -15,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 35,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne, leichter Schatten wird vertragen; optimal 6-8 Stunden direktes Licht",
+  "watering": "Bei seltenem Regen tief gießen, damit der Wurzelbereich nicht austrocknet; leichte Mulchschicht hält Feuchte",
+  "soil": "Gut drainierter, humusreicher, fruchtbarer Boden; auf Lehm Splitt zur Drainage zugeben",
+  "soil_ph": "6,0-7,0",
+  "fertilization": "Nach jedem Schnitt nachdüngen (Erwerbsanbau: N 210 kg/ha bis 1. Schnitt, 180 danach); im Garten nur leicht, Überdüngung schadet, im Winter nicht düngen",
+  "pruning": "Blätter an der Basis abschneiden; nach der Blüte Stiele am Boden abschneiden oder Horst auf ca. 5 cm zurückschneiden"
+ },
+ "seed": {
+  "brand": "FloraSelf (Hornbach Baumarkt AG)",
+  "variety": "Nelly",
+  "ean": "4306517985493",
+  "lot": "P1W",
+  "packed": "2023/2024",
+  "expiry": null,
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "harvest_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "row_spacing_cm": 25,
+  "plant_spacing_cm": 10,
+  "depth_cm": 0.75,
+  "days_to_harvest": 60,
+  "quantity": "ca. 200 Pflanzen",
+  "hardiness": "mehrjährig, winterhart (RHS H6: ca. -20 bis -15 °C)"
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 10-20 °C, 14-21 Tage (Tüte)",
+  "temp_pflanze": "Wachstum 10-25 °C, mehrjährig und winterhart bis ca. -25 °C",
+  "bodentemp": "Direktsaat ab Boden ca. 8-10 °C",
+  "giessen": "Bei seltenem Regen tief gießen, Wurzelbereich nicht austrocknen lassen; Mulch hält Feuchte",
+  "bodenfeuchte": "Feucht, aber gut drainiert",
+  "boden_art": "Gut drainierter, humusreicher Boden, pH 6,0-7,0; schwerer Lehm mit Splitt verbessern",
+  "boden_struktur": "Gut drainiert; auf schweren Böden Drainage mit Splitt verbessern",
+  "naehrstoffe": "Nach jedem Schnitt nachdüngen, im Garten nur leicht (z.B. einmal im Frühjahr ein leichter Volldünger); im Topf Flüssigdünger mit halber Stärke alle 4-6 Wochen; im Winter nicht düngen",
+  "saat_feuchte": "Saatbeet feucht halten, 0,5-1 cm bedecken (Tüte), nach Saat andrücken",
+  "saat_umgebung": "Aussaat im Freiland März-Juli (Tüte), auch im Topf/Kübel und als ganzjährige Zimmerkultur (Tüte)",
+  "saat_nordelsass": "Direktsaat Mitte März bis Mitte April (Saatreihen 25-50 cm, Saattiefe 2 cm); Ballenanzucht: Aussaat März, Pflanzung April",
+  "pflege": "Büschelweise in 25 x 10 cm (Tüte), nach 2-3 Jahren teilen; Blütenstände vor der Blüte entfernen für zarte Halme",
+  "stuetzen": "Keine nötig",
+  "ernte_zeit": "Laufend ab ca. 8-10 Wochen nach Saat, Mai-Oktober; Wuchshöhe 20-30 cm (Tüte)",
+  "ernte_reife": "Ernte ab 20-25 cm Blattlänge; im Aussaatjahr 1-2 Schnitte, in Folgejahren 3-5; Folgeschnitte alle 4-6 Wochen, letzter Schnitt Anfang Oktober; Austrieb Februar/März",
+  "standort_gewaechshaus": "Nicht nötig; im Erwerbsanbau Kleintunnel/Treiberei, im Haus an hellem, sonnigem Fenster",
+  "standort_freiland": "Sonnig bis halbschattig, auch Topf/Kübel (Tüte)",
+  "abraeumen": "Mehrjährig: alle 3-4 Jahre im Frühjahr teilen; Laub zieht im Oktober ein, letzter Schnitt davor",
+  "schaedlinge": "Thrips, Lauchminierfliege, örtlich Lauchmotte; laut RHS sonst meist schädlingsarm",
+  "krankheiten": "Rost (Hauptproblem); gelegentlich Falscher Mehltau und Zwiebel-Weißfäule",
+  "vorbeugung": "Junge Bestände in windoffenen Lagen zeigen im Spätsommer weniger Rostbefall; schwere Böden durch Drainage verbessern",
+  "massnahmen": "Befallene Halme abschneiden und entsorgen, Läuse abbrausen"
+ },
+ "urls": [
+  "https://www.hornbach.ch/de/p/schnittlauch-nelly-floraself-samenfestes-saatgut-kraeutersamen/12011131/",
+  "https://extension.umn.edu/yard-and-garden/growing-chives",
+  "https://www.rhs.org.uk/plants/859/wd/details",
+  "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf"
+ ],
+ "notes": "Tüte (Handnotiz 'April' oben auf der Vorderseite, Bedeutung unsicher, wohl Aussaatnotiz). Rückseite: feinröhrige, nach der Ernte schnell nachwachsende Halme, auch für Töpfe und als ganzjährige Zimmerkultur, Wuchshöhe 20-30 cm (NL-Text). Symbole: Aussaat III-VII Freiland, 14-21 d bei 10-20 °C, 0,5-1 cm tief, 25 x 10 cm. Art.-Nr. 12011131, Pflanzenpass-Code DE05-560, Abgefüllt 2023/2024, Code P1W. Haltbarkeit: Stempel 'Jan. 20..' Jahr durch Finger verdeckt, daher leer (andere 2023/2024-Tüten: Jan. 2026 bzw. 2027). Tüte oben eingerissen. Menge ~200 Pflanzen. Tage bis Ernte, Erntemonate geschätzt.\nNordelsass 7b: Freilandsaat ab März/April; Aussaat jetzt (November) nur als Fensterbankkultur sinnvoll.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "sources": {
+  "pid": "schaetzung",
+  "display_pid": "tuete",
+  "scientific_name": "tuete",
+  "category": "schaetzung",
+  "alias": "schaetzung",
+  "common_names": "tuete",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "recherche",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "care.light": "recherche",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.packed": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "schaetzung",
+  "seed.row_spacing_cm": "tuete",
+  "seed.plant_spacing_cm": "tuete",
+  "seed.depth_cm": "tuete",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.quantity": "tuete",
+  "seed.hardiness": "recherche",
+  "anbau.temp_keimung": "tuete",
+  "anbau.temp_pflanze": "schaetzung",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "tuete",
+  "anbau.saat_umgebung": "tuete",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "tuete",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "tuete",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "recherche",
+  "anbau.standort_freiland": "tuete",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "quellen": {
+  "care.light": "https://extension.umn.edu/yard-and-garden/growing-chives",
+  "care.watering": "https://extension.umn.edu/yard-and-garden/growing-chives",
+  "care.soil": "https://extension.umn.edu/yard-and-garden/growing-chives ; https://www.rhs.org.uk/plants/859/wd/details",
+  "care.soil_ph": "https://extension.umn.edu/yard-and-garden/growing-chives",
+  "care.fertilization": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://extension.umn.edu/yard-and-garden/growing-chives",
+  "care.pruning": "https://extension.umn.edu/yard-and-garden/growing-chives ; https://www.rhs.org.uk/plants/859/wd/details",
+  "thresholds.min_temp": "https://www.rhs.org.uk/plants/859/wd/details",
+  "seed.hardiness": "https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.giessen": "https://extension.umn.edu/yard-and-garden/growing-chives",
+  "anbau.bodenfeuchte": "https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.boden_art": "https://extension.umn.edu/yard-and-garden/growing-chives ; https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.boden_struktur": "https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.naehrstoffe": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://extension.umn.edu/yard-and-garden/growing-chives",
+  "anbau.saat_nordelsass": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf",
+  "anbau.ernte_reife": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf",
+  "anbau.standort_gewaechshaus": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://extension.umn.edu/yard-and-garden/growing-chives",
+  "anbau.abraeumen": "https://extension.umn.edu/yard-and-garden/growing-chives ; https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf",
+  "anbau.schaedlinge": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.krankheiten": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://www.rhs.org.uk/plants/859/wd/details",
+  "anbau.vorbeugung": "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf ; https://www.rhs.org.uk/plants/859/wd/details"
+ }
+}

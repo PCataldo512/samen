@@ -1,0 +1,210 @@
+{
+ "id": "cavolo-cappuccio-brunswick-larosa",
+ "fotos": [
+  "PXL_20261028_125842166",
+  "PXL_20261028_125847362"
+ ],
+ "pid": "cavolo-cappuccio-brunswick-larosa",
+ "display_pid": "Cavolo cappuccio di Brunswick (Weißkohl)",
+ "alias": "weißkohl brunswick",
+ "scientific_name": "Brassica oleracea var. capitata",
+ "category": "Brassicaceae, Brassica",
+ "origin": "Vermutlich vom Meerkohl abstammend; in Mitteleuropa seit etwa dem 8. Jh. kultiviert",
+ "common_names": [
+  {
+   "name": "Cavolo cappuccio",
+   "lang": "it"
+  },
+  {
+   "name": "Cabbage",
+   "lang": "en"
+  },
+  {
+   "name": "Chou cabus",
+   "lang": "fr"
+  },
+  {
+   "name": "Weißkohl",
+   "lang": "de"
+  },
+  {
+   "name": "Repollo",
+   "lang": "es"
+  },
+  {
+   "name": "Couve repolho",
+   "lang": "pt"
+  },
+  {
+   "name": "Λάχανο",
+   "lang": "el"
+  },
+  {
+   "name": "Varză albă",
+   "lang": "ro"
+  },
+  {
+   "name": "Laker koke",
+   "lang": "sq"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 15000,
+  "max_temp": 28,
+  "min_temp": -10,
+  "max_env_humid": 85,
+  "min_env_humid": 40,
+  "max_soil_moist": 75,
+  "min_soil_moist": 40,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Sonnig",
+  "watering": "Gleichmäßig und ausreichend; braucht hohe Niederschläge (in warmem, trockenem Klima wird der Kopf nicht so kompakt); Staunässe vermeiden (fördert Kohlhernie)",
+  "soil": "Nicht zu Staunässe neigender Boden mit nicht zu niedrigem pH (Kohlhernie-Risiko)",
+  "soil_ph": "Eher neutral bis alkalisch: ab pH ca. 7,2 kaum Kohlhernie-Neuinfektion; bei niedrigem pH kalken",
+  "fertilization": "Starkzehrer: Kompost vor Pflanzung, Nachdüngung nach 3-4 Wochen",
+  "pruning": "Keine, Kopf bei Festigkeit schneiden"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Andria/Trani, Italien)",
+  "variety": "Cavolo cappuccio di Brunswick",
+  "ean": "",
+  "lot": "2192B004",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "harvest_months": [
+   10,
+   11,
+   12
+  ],
+  "depth_cm": 1,
+  "days_to_harvest": 135,
+  "quantity": "",
+  "hardiness": "spätreif (Tüte), verträgt geringe Fröste",
+  "row_spacing_cm": 50,
+  "plant_spacing_cm": 50
+ },
+ "anbau": {
+  "temp_keimung": "Keimung 10-25 °C (ideal 18-20), 4-7 Tage",
+  "bodentemp": "Auspflanzen ab Boden ca. 8 °C",
+  "naehrstoffe": "Starkzehrer: Kompost/Mist im Herbst davor, Stickstoff-Gaben im Juni-Juli",
+  "saat_feuchte": "Saatbeet feucht, nicht nass",
+  "saat_umgebung": "Anzucht im Haus oder Frühbeet, auspflanzen nach 4-6 Wochen",
+  "saat_nordelsass": "Anzucht März-Mai, Auspflanzen Mai-Juni; Ernte September-November (Lagerkohl)",
+  "stuetzen": "Keine nötig, bei Wind seitlich anhäufeln",
+  "ernte_zeit": "Ca. 120-150 Tage ab Saat, Ernte September-November",
+  "ernte_reife": "Kopf fest, bei Druck kaum nachgebend, Außenblätter hellgrün bis weiß-grau, Kopf voll ausgebildet",
+  "standort_gewaechshaus": "Nur Anzucht; Folientunnel für Jungpflanzen",
+  "standort_freiland": "Sonnig, auch Halbschatten möglich, windgeschützt",
+  "temp_pflanze": "Verträgt geringe Fröste; in warmem, trockenem Klima werden die Köpfe nicht so kompakt",
+  "giessen": "Gleichmäßig, in Trockenperioden kontinuierlich (auch gegen Kohlfliege und Erdflöhe); Staunässe und feucht-warme Witterung begünstigen Kohlhernie",
+  "bodenfeuchte": "Gleichmäßig feucht, Staunässe vermeiden",
+  "boden_art": "Nicht zu Staunässe neigend, pH nicht zu niedrig; bei niedrigem pH kalken (Kohlhernie)",
+  "boden_struktur": "Gut durchlässig; bei Verdichtung oder Staunässe tief lockern",
+  "pflege": "Kulturschutznetz gegen Kohlfliege, Kohlweißling und Erdflöhe; regelmäßig gießen und hacken; Kreuzblütler-Unkräuter bekämpfen",
+  "abraeumen": "Befallene Strünke und Wurzeln nicht kompostieren; Lagerkohl bei knapp über 0 °C und hoher Luftfeuchte (Wintersorten bis ca. ein halbes Jahr)",
+  "schaedlinge": "Kohlfliege (Larven an der Wurzel), Raupen von Kohlweißling, Kohleule und Kohlmotte, Erdflöhe, Mehlige Kohlblattlaus",
+  "krankheiten": "Kohlhernie (Dauersporen im Boden über 10 Jahre), Falscher Mehltau bei fehlendem Beetwechsel",
+  "vorbeugung": "Kulturschutznetz; Kreuzblütler auf gefährdeten Böden nur alle 5 Jahre oder seltener (LWG: mind. alle 4 Jahre); kalken; keine Gründüngung mit Senf, Raps, Rübsen; möglichst große Jungpflanzen setzen",
+  "massnahmen": "Raupen entfernen oder Bt-Präparat; Mehlige Kohlblattlaus: Kolonien früh entfernen, zugelassene Rapsölpräparate; Kohlhernie: befallene Wurzeln entfernen, Boden nach Bodenprobe kalken"
+ },
+ "sources": {
+  "origin": "recherche",
+  "care.light": "schaetzung",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.soil_ph": "recherche",
+  "care.fertilization": "schaetzung",
+  "care.pruning": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.min_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "seed.hardiness": "recherche",
+  "seed.depth_cm": "schaetzung",
+  "seed.row_spacing_cm": "recherche",
+  "seed.plant_spacing_cm": "recherche",
+  "seed.days_to_harvest": "schaetzung",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": null,
+  "seed.lot": "tuete",
+  "seed.packed": null,
+  "seed.expiry": "tuete",
+  "seed.sow_indoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.quantity": null,
+  "category": "recherche",
+  "scientific_name": "tuete",
+  "common_names": "tuete",
+  "anbau.temp_keimung": "schaetzung",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "schaetzung",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "schaetzung",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "schaetzung",
+  "anbau.saat_nordelsass": "schaetzung",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "schaetzung",
+  "anbau.ernte_reife": "schaetzung",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "schaetzung",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "recherche"
+ },
+ "urls": [
+  "https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzenportrait",
+  "https://www.gartenjournal.net/weisskohl-anbauen",
+  "www.larosaemanuele.com",
+  "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf",
+  "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/sae_und_pflanztermine.pdf"
+ ],
+ "notes": "Tüte: Kreisdiagramm aus Foto gelesen (Werte gelten für Süditalien). Haltbarkeit: Stempel 'SCADE 12 2025' (danach Code, z.B. G-Nummer), damit abgelaufen, Keimrate prüfen. Tüte: äußere Blätter graugrün, mittelgroßer Kopf, kurzer Strunk, späte Sorte. Aussaat Saatbeet VI-X laut Diagramm. Kein Pflanztermin eingetragen. EAN teils von Glanz verdeckt (8023193 1?0971), daher leer. Lot unsicher gelesen (2192B004 / 2192BJ04), Stempel danach 'G4'. Menge und Abstände nicht angegeben.\nNordelsass 7b: Aussaat Saatbeet besser März-Mai, Pflanzung Mai-Juli mit ca. 50x50 cm, Ernte Oktober-Dezember. Aussaat im Oktober zu spät.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "origin": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "care.watering": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf ; https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "care.soil": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "care.soil_ph": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf",
+  "anbau.temp_pflanze": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "anbau.giessen": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf ; https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.bodenfeuchte": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "anbau.boden_art": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf",
+  "anbau.boden_struktur": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "anbau.pflege": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf ; https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf ; https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "anbau.abraeumen": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf ; https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "anbau.schaedlinge": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf ; https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.krankheiten": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
+  "anbau.vorbeugung": "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf ; https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf",
+  "anbau.massnahmen": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2301_schadsymptome_feiland.pdf ; https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
+  "seed.hardiness": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
+  "seed.row_spacing_cm": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/sae_und_pflanztermine.pdf",
+  "seed.plant_spacing_cm": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/sae_und_pflanztermine.pdf"
+ }
+}

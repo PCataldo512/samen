@@ -1,0 +1,206 @@
+{
+ "id": "zucca-mammouth-gold-larosa",
+ "fotos": [
+  "PXL_20261028_125747307",
+  "PXL_20261028_125755155"
+ ],
+ "pid": "zucca-mammouth-gold-larosa",
+ "display_pid": "Zucca Mammouth Gold (Riesenkürbis)",
+ "alias": "mammouth gold kürbis",
+ "scientific_name": "Cucurbita maxima",
+ "category": "Cucurbitaceae, Cucurbita",
+ "origin": "Südamerika",
+ "common_names": [
+  {
+   "name": "Zucca",
+   "lang": "it"
+  },
+  {
+   "name": "Pumpkin",
+   "lang": "en"
+  },
+  {
+   "name": "Potiron",
+   "lang": "fr"
+  },
+  {
+   "name": "Kürbis",
+   "lang": "de"
+  },
+  {
+   "name": "Calabaza",
+   "lang": "es"
+  },
+  {
+   "name": "Abóbora",
+   "lang": "pt"
+  },
+  {
+   "name": "Κολοκύθα",
+   "lang": "el"
+  },
+  {
+   "name": "Dovleac de copt",
+   "lang": "ro"
+  }
+ ],
+ "thresholds": {
+  "max_light_mmol": null,
+  "min_light_mmol": null,
+  "max_light_lux": 100000,
+  "min_light_lux": 20000,
+  "max_temp": 35,
+  "min_temp": 10,
+  "max_env_humid": 80,
+  "min_env_humid": 40,
+  "max_soil_moist": 70,
+  "min_soil_moist": 30,
+  "max_soil_ec": null,
+  "min_soil_ec": null
+ },
+ "care": {
+  "light": "Volle Sonne",
+  "watering": "Flach wurzelnd: in allen Wachstumsphasen ausreichend Bodenfeuchte",
+  "soil": "Gut durchlässiger, lockerer, humoser Lehm mit guter Nährstoffversorgung",
+  "soil_ph": "5.8-6.8",
+  "fertilization": "Kompost oder verrotteten Mist vor der Pflanzung einarbeiten; organische Düngung vorteilhaft",
+  "pruning": "Für Riesenfrüchte nur eine Frucht je Pflanze lassen, Blüte von Hand bestäuben, Frucht auf eine Platte (z. B. Styropor) legen"
+ },
+ "seed": {
+  "brand": "Emanuele Larosa Seeds / Larosa Emanuele Sementi S.r.l. (Trani, Italien)",
+  "variety": "Mammouth gold",
+  "ean": "8023193221030",
+  "lot": "1510CF04",
+  "packed": "",
+  "expiry": "2025-12",
+  "sow_indoor_months": [],
+  "sow_outdoor_months": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "harvest_months": [
+   7,
+   8,
+   9
+  ],
+  "row_spacing_cm": 180,
+  "plant_spacing_cm": 120,
+  "depth_cm": 2.5,
+  "days_to_harvest": 110,
+  "quantity": "",
+  "hardiness": "frostempfindlich, Wachstum stockt unter 10 °C"
+ },
+ "anbau": {
+  "temp_keimung": "Optimal 22-26 °C (RLP); Keimung in ca. 3-10 Tagen (MSU)",
+  "temp_pflanze": "Warmkultur, frostempfindlich; wächst erst, wenn Boden- und Lufttemperatur über ca. 17 °C liegen",
+  "bodentemp": "Direktsaat/Pflanzung erst nach Frostgefahr bei Boden über ca. 17 °C",
+  "giessen": "Flache Wurzeln: gleichmäßig und ausreichend wässern, in allen Phasen",
+  "bodenfeuchte": "Ausreichend feucht in allen Wachstumsphasen",
+  "boden_art": "Gut durchlässiger, lockerer Lehm, pH 6,0-7,2; humos und nährstoffreich",
+  "boden_struktur": "Locker, gut durchlässig",
+  "naehrstoffe": "Kompost oder verrotteter Mist vor der Pflanzung; organische Düngung vorteilhaft",
+  "saat_feuchte": "Substrat mäßig feucht, warm halten",
+  "saat_umgebung": "Anzucht 3-4 Wochen in Töpfen (4-6 cm, werden schnell überständig), vorsichtig pflanzen (empfindliche Wurzeln); Direktsaat nur mit Vlies, nach der Blüte entfernen",
+  "saat_nordelsass": "Anzucht ca. 3-4 Wochen vor dem Auspflanzen (ab Mitte/Ende April), Auspflanzen nach den Eisheiligen und Frostgefahr; Ernte ab September",
+  "pflege": "Nur eine Frucht je Pflanze, Handbestäubung der Blüte, Frucht auf Platte legen; Beet bis kurz vor dem Ranken unkrautfrei halten, mulchen",
+  "stuetzen": "Ranken am Boden führen; Riesenkürbis braucht keine Rankhilfe (Früchte zu schwer), nur Auflage gegen Fäule",
+  "ernte_zeit": "Je nach Sorte 50-125 Tage ab Saat (MSU); Tüte/Händler ca. 110 Tage; Haupternte in der Pfalz im September",
+  "ernte_reife": "Schale hart (Daumennagel dringt kaum ein), Stiel verfärbt, Ranken abgestorben; Stiel 2,5-5 cm lassen; vor dem ersten harten Frost ernten",
+  "standort_gewaechshaus": "Nur Anzucht; für Fruchtbildung zu groß (Folientunnel höchstens für Jungpflanzen)",
+  "standort_freiland": "Warm, frostfrei, Bestäuber (Bienen/Hummeln) nötig; Riesenkürbis ca. 5 m² Platz je Pflanze",
+  "abraeumen": "Nach der Ernte 2-3 Wochen bei 20-25 °C nachreifen; danach luftig, kühl (10-15 °C), frostfrei lagern",
+  "schaedlinge": "Blattläuse (Virusüberträger), Thripse, Mäuse (Fraß an Keimlingen und Früchten)",
+  "krankheiten": "Mehltau, Mosaikviren, Blattflecken (Anthraknose), Fruchtfäule bei Bodenkontakt, Umfallkrankheit; Pilzkrankheiten bei nassem Wetter",
+  "vorbeugung": "Mulch gegen Bodenkontakt der Früchte, Abstand für Luftzirkulation, nicht in nassen Blättern arbeiten, Virus-Überträger bekämpfen, trocken ernten",
+  "massnahmen": "Befallene Blätter entfernen, Netzschwefel/Milchlösung bei Mehltau, Schneckenkorn, Wühlmaus-Gitterkorb beim Auspflanzen"
+ },
+ "sources": {
+  "scientific_name": "tuete",
+  "category": "recherche",
+  "origin": "schaetzung",
+  "common_names": "tuete",
+  "care.soil_ph": "recherche",
+  "thresholds.min_temp": "recherche",
+  "seed.brand": "tuete",
+  "seed.variety": "tuete",
+  "seed.ean": "tuete",
+  "seed.lot": "tuete",
+  "seed.expiry": "tuete",
+  "seed.sow_outdoor_months": "tuete",
+  "seed.harvest_months": "tuete",
+  "seed.row_spacing_cm": "recherche",
+  "seed.plant_spacing_cm": "recherche",
+  "seed.depth_cm": "recherche",
+  "seed.days_to_harvest": "recherche",
+  "seed.hardiness": "recherche",
+  "care.light": "schaetzung",
+  "care.watering": "recherche",
+  "care.soil": "recherche",
+  "care.fertilization": "recherche",
+  "care.pruning": "recherche",
+  "thresholds.max_temp": "schaetzung",
+  "thresholds.max_env_humid": "schaetzung",
+  "thresholds.min_env_humid": "schaetzung",
+  "thresholds.max_soil_moist": "schaetzung",
+  "thresholds.min_soil_moist": "schaetzung",
+  "thresholds.max_light_lux": "schaetzung",
+  "thresholds.min_light_lux": "schaetzung",
+  "anbau.temp_keimung": "recherche",
+  "anbau.temp_pflanze": "recherche",
+  "anbau.bodentemp": "recherche",
+  "anbau.giessen": "recherche",
+  "anbau.bodenfeuchte": "recherche",
+  "anbau.boden_art": "recherche",
+  "anbau.boden_struktur": "recherche",
+  "anbau.naehrstoffe": "recherche",
+  "anbau.saat_feuchte": "schaetzung",
+  "anbau.saat_umgebung": "recherche",
+  "anbau.saat_nordelsass": "recherche",
+  "anbau.pflege": "recherche",
+  "anbau.stuetzen": "schaetzung",
+  "anbau.ernte_zeit": "recherche",
+  "anbau.ernte_reife": "recherche",
+  "anbau.standort_gewaechshaus": "schaetzung",
+  "anbau.standort_freiland": "recherche",
+  "anbau.abraeumen": "recherche",
+  "anbau.schaedlinge": "recherche",
+  "anbau.krankheiten": "recherche",
+  "anbau.vorbeugung": "recherche",
+  "anbau.massnahmen": "schaetzung"
+ },
+ "urls": [
+  "https://www.holmesseed.com/mammoth-gold",
+  "www.larosaemanuele.com",
+  "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+ ],
+ "notes": "Tüte: sehr große runde, kaum gerippte Frucht, gelb-orange Schale, späte Sorte; Griechischer Text nennt 8-22 kg Fruchtgewicht und 3-4 Samen pro Gramm. Zweiter Strichcode 8023193160001 (UNIX). 'Mammouth' ist die Schreibweise auf der Tüte, sonst meist 'Mammoth Gold'. Haltbarkeit: Stempel schlecht lesbar, vermutlich 12/2025, damit abgelaufen. Kreisdiagramm: Aussaat Freiland III-VII, Ernte VII-IX (aus Foto gelesen). Abstände und Tage aus US-Händlerangabe (48-72 in / 72-96 in; 110 Tage), auf cm umgerechnet. Menge nicht angegeben.\nNordelsass 7b: Freiland nicht vor Mitte Mai (Eisheilige) und Bodentemperatur über 15 °C; besser ab April im Haus vorziehen. 110 Tage bis Ernte passen nur mit Vorkultur, Ernte Sept/Okt.\nAnbau-/Pflegefelder (nicht von der Tüte) recherchiert, Quellen siehe 'quellen'/'urls', Standort Nordelsass 7b; nicht belegte Felder bleiben als Schätzung markiert.",
+ "quellen": {
+  "care.watering": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "care.soil": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.temp_keimung": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "anbau.temp_pflanze": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.bodentemp": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.giessen": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.bodenfeuchte": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.boden_art": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.boden_struktur": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.saat_umgebung": "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+  "anbau.ernte_reife": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.abraeumen": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "anbau.schaedlinge": "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+  "anbau.krankheiten": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.vorbeugung": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "care.fertilization": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "care.pruning": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "anbau.naehrstoffe": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+  "anbau.pflege": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "anbau.ernte_zeit": "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+  "anbau.standort_freiland": "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze)/CA7957710B43308AC12576100043C8AD/$FILE/Kuerbis%202009.pdf",
+  "anbau.saat_nordelsass": "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+ }
+}
