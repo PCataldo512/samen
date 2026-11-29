@@ -14,6 +14,24 @@ Statische Next.js-Seite (`output: 'export'`) für GitHub Pages. Die Daten liegen
 `scripts/gen-public.mjs` schreibt `public/pflanzen.json`, `public/daten/<id>.json`, `sitemap.xml`, `robots.txt`,
 `.nojekyll` und kopiert `../static/*` (z. B. Google-Verifizierungsdateien) nach `public/`. Diese Dateien sind gitignoriert.
 
+## Arten-Ebene
+
+Jede Tüte (`data/<id>.json`) verweist per Feld `art` auf eine Art (Taxon-Slug). Artenwissen liegt in
+`../data/arten/<art>.json` (Schema: `../data/arten/SCHEMA.md`); sortenspezifische Angaben bleiben in der Tüte.
+Das Formular (`/neu`, `/bearbeiten`) hat dafür das Pflichtfeld „Art“: Auswahl aus `arten.json`, Vorschlag anhand
+des wissenschaftlichen Namens (Taxon + Synonyme), Hinweis auf Tüten gleicher Art und Warnung bei gleicher Sorte.
+Neue Arten per „Neue Art …“ (Slug aus dem Namen); die Artendatei selbst wird separat angelegt (dev-API: `POST /api/arten`).
+
+## JSON-Endpunkte (für externe Apps)
+
+- `/pflanzen.json` – alle Tüten (Array, inkl. `art`)
+- `/daten/<id>.json` – eine Tüte
+- `/arten.json` – alle Arten (Array)
+- `/arten/<art>.json` – eine Art; `/arten/SCHEMA.md` – Schema
+- `/api/index.json` – Manifest: `{ version, generated, endpoints, counts, schema }`; Pfade in `endpoints` relativ zur Basis-URL, `{id}`/`{art}` ersetzen.
+
+Alle werden von `scripts/gen-public.mjs` erzeugt und sind gitignoriert.
+
 ## Neue Samen hinzufügen
 
 - Formular unter `/neu` ausfüllen und die erzeugte JSON-Datei per Pull Request als `data/<id>.json` einreichen.

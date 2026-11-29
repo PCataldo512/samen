@@ -49,30 +49,50 @@
 
 :root {
   color-scheme: light;
-  --background: #eef2ea;
-  --foreground: #2b3326;
-  --card: #fbfcf8;
-  --card-foreground: #2b3326;
-  --popover: #fbfcf8;
-  --popover-foreground: #2b3326;
-  --primary: #4a6b3e;
+  --background: #f6f0e1;
+  --foreground: #3a2f26;
+  --card: #fffbf0;
+  --card-foreground: #3a2f26;
+  --popover: #fffbf0;
+  --popover-foreground: #3a2f26;
+  --primary: #3f6b3a;
   --primary-foreground: #fbfcf8;
-  --secondary: #dfe7d8;
-  --secondary-foreground: #2b3326;
-  --muted: #e4eadf;
-  --muted-foreground: #5c6656;
-  --accent: #e2a93b;
+  --secondary: #e6ebd2;
+  --secondary-foreground: #3a2f26;
+  --muted: #efe6d0;
+  --muted-foreground: #6b5d4d;
+  --accent: #f0b73d;
   --accent-foreground: #2b3326;
-  --destructive: #b4442f;
-  --border: #d3dccb;
-  --input: #c9d3c0;
-  --ring: #4a6b3e;
+  --destructive: #c0452b;
+  --border: #e0d4b8;
+  --input: #d6c8a6;
+  --ring: #c0452b;
   --chart-1: #4a6b3e;
   --chart-2: #e2a93b;
   --chart-3: #8fa883;
   --chart-4: #5c6656;
   --chart-5: #2b3326;
   --radius: 0.875rem;
+  --paper: #f6f0e1;
+  --soil: #5b4332;
+  --leaf: #3f6b3a;
+  --sage: #8fae7e;
+  --tomato: #c0452b;
+  --sunflower: #f0b73d;
+  --fam-brassicaceae: #6f9a4a;
+  --fam-cucurbitaceae: #d9a21f;
+  --fam-solanaceae: #c0452b;
+  --fam-fabaceae: #4f8f7a;
+  --fam-asteraceae: #e07b2a;
+  --fam-apiaceae: #9b7bb0;
+  --fam-lamiaceae: #4f7fa8;
+  --fam-amaranthaceae: #b04a6b;
+  --fam-amaryllidaceae: #8a8f3a;
+  --fam-other: #8a7a66;
+  --cal-indoor: #b8955a;
+  --cal-transplant: #6aa0a8;
+  --cal-outdoor: #5f9a45;
+  --cal-harvest: #e0892b;
   --sidebar: #fbfcf8;
   --sidebar-foreground: #2b3326;
   --sidebar-primary: #4a6b3e;
@@ -89,5 +109,34 @@
   }
   body {
     @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(ellipse 60% 40% at 90% -5%, rgb(240 183 61 / 0.16), transparent 70%),
+      radial-gradient(ellipse 50% 35% at -5% 20%, rgb(143 174 126 / 0.18), transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .26 0 0 0 0 .18 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-attachment: fixed;
   }
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+  }
+  :focus-visible {
+    outline: 2px solid var(--tomato);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: rgb(240 183 61 / 0.45);
+  }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.sway { transform-origin: 50% 100%; animation: sway 6s ease-in-out infinite; }
+.rise { animation: rise 0.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .sway, .rise { animation: none; }
 }

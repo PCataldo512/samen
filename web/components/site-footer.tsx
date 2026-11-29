@@ -1,14 +1,16 @@
-import { Sprout } from 'lucide-react'
+import { LeafLogo } from '@/components/decor/leaf-logo'
+import { Sprig } from '@/components/decor/sprigs'
 import { withBase } from '@/lib/url'
 
 export function SiteFooter() {
   const repo = process.env.NEXT_PUBLIC_GITHUB_REPO
   return (
-    <footer className="mt-24 border-t border-border bg-secondary/60">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 md:flex-row md:items-start md:justify-between md:px-6">
+    <footer className="relative mt-24 overflow-hidden border-t-2 border-dashed border-border bg-secondary/70">
+      <Sprig className="pointer-events-none absolute -bottom-4 right-6 hidden h-40 opacity-25 md:block" />
+      <div className="relative mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 md:flex-row md:items-start md:justify-between md:px-6">
         <div className="flex max-w-md flex-col gap-2">
           <div className="flex items-center gap-2">
-            <Sprout className="size-5 text-primary" aria-hidden="true" />
+            <LeafLogo className="size-6" />
             <span className="font-serif text-lg font-semibold">Samen-Datenbank</span>
           </div>
           <p className="text-sm leading-relaxed text-muted-foreground text-pretty">

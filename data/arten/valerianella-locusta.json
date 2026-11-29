@@ -1,0 +1,113 @@
+{
+ "art": "valerianella-locusta",
+ "taxon": "Valerianella locusta",
+ "synonyms": [
+  "Valerianella olitoria"
+ ],
+ "name_de": "Feldsalat",
+ "family": "Caprifoliaceae (Valerianaceae)",
+ "lifecycle": "annual",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, feinkrümeliger, mäßig nährstoffreicher Lehm bis Sandlehm; setzt sich auf lockerem, gut abgesetztem Boden. Frisch gedüngte Beete meiden (nitratreich).",
+ "ph": [
+  6.0,
+  7.5
+ ],
+ "height_cm": [
+  10,
+  20
+ ],
+ "spread_cm": [
+  10,
+  15
+ ],
+ "area_m2": 0.03,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": [
+   -10,
+   -5
+  ],
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": null
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht nötig; Direktsaat.",
+  "how": "Saatbeet fein krümelig und fest andrücken, dünn säen und nur ca. 1 cm abdecken; bei Hitze im August leicht beschatten und feucht halten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Nachfolgekultur auf abgeerntetem Beet, nutzt den Platz im Spätsommer."
+   },
+   {
+    "art": "brassica-oleracea-gruenkohl",
+    "name": "Grünkohl",
+    "why": "Als Unterkultur im Herbst zwischen höheren Kohlpflanzen (Erfahrungswert)."
+   }
+  ],
+  "bad": []
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Rosetten bodennah abschneiden oder samt Wurzel entfernen; die Wurzeln können im Boden bleiben. Im Spätwinter vor dem Schossen abernten.",
+  "compost": "yes",
+  "compost_diseased": "hot_only",
+  "compost_note": "Gesunde Reste kompostierbar; bei Mehltau-/Pilzbefall nur heiß kompostieren oder entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+  ],
+  "ph": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+  ],
+  "timing": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+  ],
+  "frost": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
+   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

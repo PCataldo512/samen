@@ -1,0 +1,113 @@
+{
+ "art": "diplotaxis-tenuifolia",
+ "taxon": "Diplotaxis tenuifolia",
+ "synonyms": [
+  "Sisymbrium tenuifolium"
+ ],
+ "name_de": "Wilde Rauke (Rucola)",
+ "family": "Brassicaceae",
+ "lifecycle": "perennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "ok"
+ },
+ "soil_note": "Anspruchslos; bevorzugt durchlässigen, mäßig nährstoffreichen Boden in sonniger bis halbschattiger Lage. Staunässe auf schwerem Ton vermeiden.",
+ "ph": [
+  6.0,
+  7.5
+ ],
+ "height_cm": [
+  30,
+  60
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.05,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -10,
+   16
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Direktsaat, Vereinzeln nicht erforderlich.",
+  "how": "Breitwürfig oder in Reihen säen; zu dichte Bestände ausdünnen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+   }
+  ],
+  "bad": []
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Pflanze nach der Ernte bodennah zurückschneiden; sie treibt wieder aus. Bei Blüte rechtzeitig schneiden oder samen lassen.",
+  "compost": "yes",
+  "compost_diseased": "hot_only",
+  "compost_note": "Gesundes Laub kompostierbar; bei Befall (Kohlhernie, Mehltau) nicht auf den Kompost."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "timing": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche",
+  "location": "recherche",
+  "clearing": "schaetzung",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "pricking": "schaetzung",
+  "companions": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf"
+  ],
+  "ph": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf"
+  ],
+  "timing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+  ],
+  "frost": [
+   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details"
+  ],
+  "lifecycle": [
+   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1028648-2"
+  ],
+  "location": [
+   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

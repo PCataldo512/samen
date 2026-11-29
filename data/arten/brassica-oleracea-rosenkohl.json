@@ -1,0 +1,140 @@
+{
+ "art": "brassica-oleracea-rosenkohl",
+ "taxon": "Brassica oleracea var. gemmifera",
+ "synonyms": [
+  "Brassica oleracea convar. oleracea var. gemmifera"
+ ],
+ "name_de": "Rosenkohl",
+ "family": "Brassicaceae",
+ "lifecycle": "biennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": false,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "good",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, nährstoffreicher, gut wasserhaltender Lehmboden; fester Boden fördert feste Röschen. Auf leichtem Sand fallen Röschen locker aus.",
+ "ph": [
+  6.5,
+  7.5
+ ],
+ "height_cm": [
+  60,
+  100
+ ],
+ "spread_cm": [
+  60,
+  70
+ ],
+ "area_m2": 0.45,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -10,
+   2
+  ],
+  "transplant_weeks": [
+   -4,
+   6
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   4,
+   6
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint, etwa 10-14 Tage nach der Aussaat.",
+  "how": "Einzeln in 6-8-cm-Töpfe setzen (bis zu den Keimblättern einsetzen), danach hell und kühl bei 12-16 °C weiterkultivieren, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+   },
+   {
+    "art": "apium-graveolens",
+    "name": "Sellerie",
+    "why": "Wird traditionell als Mischkultur gegen Kohlweißling genannt (Wirkung nicht belegt)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "brassica-oleracea",
+    "name": "andere Kohlarten (Folgekultur)",
+    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte (Dezember bis Februar) Pflanzen samt Wurzeln ausgraben.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "timing": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche",
+  "location": "recherche",
+  "clearing": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "pricking": "schaetzung",
+  "companions": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts"
+  ],
+  "ph": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts"
+  ],
+  "timing": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+   "https://extension.umd.edu/resource/brussels-sprouts"
+  ],
+  "frost": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+   "https://extension.umd.edu/resource/brussels-sprouts"
+  ],
+  "lifecycle": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+   "https://extension.umd.edu/resource/brussels-sprouts"
+  ],
+  "location": [
+   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
+   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
+   "https://extension.umd.edu/resource/brussels-sprouts"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

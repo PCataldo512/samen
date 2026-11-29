@@ -1,0 +1,134 @@
+{
+ "art": "glycine-max",
+ "taxon": "Glycine max",
+ "synonyms": [
+  "Glycine soja subsp. max"
+ ],
+ "name_de": "Sojabohne",
+ "family": "Fabaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, lockerer Sand- bis Lehmboden, der sich leicht erwärmt. Auf schwerem Ton Verschlämmungsgefahr und kalter Boden; steinige Böden ungeeignet. Kaum Stickstoff düngen (Knöllchenbakterien), Saatgut ggf. impfen.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  50,
+  100
+ ],
+ "spread_cm": [
+  15,
+  30
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -3,
+   -2
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   0,
+   3
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 10
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Direktsaat bevorzugt. Bei Vorkultur in Einzeltöpfen ohne Pikieren, hülsenfrüchte vertragen verpflanzen schlecht."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Unterschiedliche Wurzeltiefen, Erfahrungswert."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Als Zwischen- und Randkultur im selben Beet, Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Gleiche Familie, teilt Krankheiten und Schädlinge; Anbaupause einhalten."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "leave_roots",
+  "note": "Pflanzen nach der Ernte bodennah abschneiden und die Wurzeln mit den Stickstoffknöllchen im Boden lassen; die Nachkultur profitiert vom Stickstoff.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Pilzbefall (z. B. Weißstängeligkeit) über den Restmüll entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+   "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf"
+  ],
+  "ph": [
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf"
+  ],
+  "timing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf"
+  ],
+  "location": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf"
+  ],
+  "frost": [
+   "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

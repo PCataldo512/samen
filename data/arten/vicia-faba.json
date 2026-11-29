@@ -1,0 +1,124 @@
+{
+ "art": "vicia-faba",
+ "taxon": "Vicia faba",
+ "synonyms": [],
+ "name_de": "Ackerbohne / Puffbohne",
+ "family": "Fabaceae",
+ "lifecycle": "annual",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, humoser Lehm mit gutem Wasserspeichervermögen. Auf kaltem, schwerem Ton staunass und spät befahrbar, auf Sand Trockenstress in der Blüte. Kalk-, Bor- und Molybdänversorgung sichern, keine Stickstoffdüngung.",
+ "ph": [
+  6.5,
+  7.0
+ ],
+ "height_cm": [
+  75,
+  150
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -11,
+   -4
+  ],
+  "autumn_sow_weeks": [
+   -3,
+   2
+  ],
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 3
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Direktsaat 5–8 cm tief; frühe Saat verringert den Befall durch Bohnenblattläuse."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Erfahrungswert, kein belegter Effekt."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Als Randkultur, Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Gleiche Familie, teilt Krankheiten (Fußkrankheiten); Anbaupause einhalten."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "leave_roots",
+  "note": "Nach der Ernte (Ende Juli) Pflanzen bodennah abschneiden bzw. häckseln und die Wurzeln mit den Stickstoffknöllchen im Boden lassen; Nachfrucht profitiert vom Stickstoff.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Brennflecken oder Rost entsorgen. Anbaupause von mehreren Jahren einhalten."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Ackerbohne_IGW.pdf",
+   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf"
+  ],
+  "ph": [
+   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf"
+  ],
+  "timing": [
+   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf",
+   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Ackerbohne_IGW.pdf",
+   "https://www.oekolandbau.nrw.de/sites/default/files/2023-11/Anbautelegramm_oeko-AckerbohneNEU.pdf"
+  ],
+  "frost": [
+   "https://www.oekolandbau.nrw.de/sites/default/files/2023-11/Anbautelegramm_oeko-AckerbohneNEU.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

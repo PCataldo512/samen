@@ -5,6 +5,8 @@ export type SeedRecord = {
   id: string
   fotos: string[]
   pid: string
+  /** taxon slug -> data/arten/<art>.json */
+  art: string
   display_pid: string
   alias: string
   scientific_name: string
@@ -61,6 +63,7 @@ export type SeedRecord = {
 /** Row used by list/catalog views (small, serializable to the client). */
 export type SeedSummary = {
   id: string
+  art: string
   name: string // display_pid
   variety: string
   brand: string // short brand (text before " (")
@@ -77,6 +80,10 @@ export type SeedSummary = {
   maxTemp: number | null
   expiry: string | null
   expired: boolean
+  rowSpacingCm: number | null
+  plantSpacingCm: number | null
+  /** normalised variety key; same key within an art = same variety (duplicate packets) */
+  varietyKey: string
   photo: string | null // first photo basename, served at /fotos/<name>.jpg if present
   /** share of fields by source, for quality filtering */
   quality: { tuete: number; recherche: number; schaetzung: number }
@@ -108,3 +115,92 @@ export const ANBAU_LABELS: Record<string, string> = {
 }
 
 export const MONTHS_DE = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'] as const
+
+// ---------- Species layer (data/arten/<art>.json, see data/arten/SCHEMA.md) ----------
+export type Rating = 'good' | 'ok' | 'poor'
+export type SoilType = 'sand' | 'loam' | 'clay' | 'humus'
+export type WeekRange = [number, number] | null
+export type Companion = { art: string | null; name: string; why: string }
+
+export type ArtRecord = {
+  art: string
+  taxon: string
+  synonyms: string[]
+  name_de: string
+  family: string
+  lifecycle: 'annual' | 'biennial' | 'perennial'
+  frost: 'tender' | 'half_hardy' | 'hardy'
+  location: { outdoor: boolean; greenhouse: boolean; container: boolean; indoor_only: boolean }
+  soil: Record<SoilType, Rating>
+  soil_note: string
+  ph: [number, number] | null
+  height_cm: [number, number]
+  spread_cm: [number, number]
+  area_m2: number
+  timing: {
+    pre_cultivate: 'required' | 'optional' | 'no'
+    indoor_sow_weeks: WeekRange
+    transplant_weeks: WeekRange
+    direct_sow_weeks: WeekRange
+    autumn_sow_weeks: WeekRange
+    weeks_to_transplant: WeekRange
+    min_soil_temp_c: number | null
+  }
+  pricking: { needed: boolean; when: string; how: string }
+  companions: { good: Companion[]; bad: Companion[] }
+  clearing: {
+    method: 'pull' | 'cut_at_ground' | 'leave_roots' | 'perennial_cutback' | 'harvest_whole'
+    note: string
+    compost: 'yes' | 'chopped' | 'no'
+    compost_diseased: 'yes' | 'hot_only' | 'no'
+    compost_note: string
+  }
+  sources: Record<string, SourceKind>
+  quellen: Record<string, string | string[]>
+  updated: string
+  review?: { status: 'entwurf' | 'geprueft'; note: string }
+}
+
+/** Small client-safe subset of ArtRecord for catalog filtering. null fields = art record not written yet. */
+export type ArtSummary = {
+  art: string
+  taxon: string
+  nameDe: string
+  family: string
+  hasProfile: boolean
+  soil: Record<SoilType, Rating> | null
+  indoorOnly: boolean
+  location: ArtRecord['location'] | null
+  frost: ArtRecord['frost'] | null
+  lifecycle: ArtRecord['lifecycle'] | null
+  heightCm: [number, number] | null
+  spreadCm: [number, number] | null
+  areaM2: number | null
+  timing: ArtRecord['timing'] | null
+  preCultivate: ArtRecord['timing']['pre_cultivate'] | null
+  compost: ArtRecord['clearing']['compost'] | null
+  compostDiseased: ArtRecord['clearing']['compost_diseased'] | null
+  companionsGood: string[] // art slugs
+  companionsBad: string[]
+}
+
+/** One catalog entry = one art with its varieties; each variety = 1..n packets. */
+export type ArtGroup = {
+  art: ArtSummary
+  varieties: { key: string; variety: string; packets: SeedSummary[] }[]
+  packetCount: number
+}
+
+export const SOIL_LABELS: Record<SoilType, string> = { sand: 'Sand', loam: 'Lehm', clay: 'Ton', humus: 'Humus' }
+export const RATING_LABELS: Record<Rating, string> = { good: 'gut', ok: 'mäßig', poor: 'ungeeignet' }
+export const FROST_LABELS = { tender: 'frostempfindlich', half_hardy: 'bedingt frosthart', hardy: 'frosthart' } as const
+export const LIFECYCLE_LABELS = { annual: 'einjährig', biennial: 'zweijährig', perennial: 'mehrjährig' } as const
+export const CLEARING_LABELS = {
+  pull: 'Ausreißen (mit Wurzel)',
+  cut_at_ground: 'Bodennah abschneiden, Wurzeln im Boden lassen',
+  leave_roots: 'Wurzeln im Boden lassen (Gründüngung)',
+  perennial_cutback: 'Mehrjährig: zurückschneiden statt abräumen',
+  harvest_whole: 'Wird bei der Ernte ganz entnommen',
+} as const
+export const COMPOST_LABELS = { yes: 'ja', chopped: 'ja, zerkleinert', no: 'nein' } as const
+export const COMPOST_DISEASED_LABELS = { yes: 'ja', hot_only: 'nur Heißkompost (>60 °C)', no: 'nein, Restmüll' } as const

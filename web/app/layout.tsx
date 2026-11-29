@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Fraunces, Figtree } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
+import { ClimateProvider } from '@/components/climate/climate-context'
 import { SiteFooter } from '@/components/site-footer'
 import './globals.css'
 
@@ -30,16 +31,18 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#eef2ea',
+  themeColor: '#f6f0e1',
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="de" className={`${fraunces.variable} ${figtree.variable} bg-background`}>
       <body className="flex min-h-screen flex-col font-sans antialiased">
+        <ClimateProvider>
         <SiteHeader />
         <div className="flex-1">{children}</div>
         <SiteFooter />
+        </ClimateProvider>
       </body>
     </html>
   )

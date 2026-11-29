@@ -1,0 +1,135 @@
+{
+ "art": "brassica-rapa-cima-di-rapa",
+ "taxon": "Brassica rapa var. cymosa",
+ "synonyms": [
+  "Brassica rapa Ruvo Group",
+  "Brassica rapa subsp. sylvestris var. esculenta"
+ ],
+ "name_de": "Cima di Rapa (Stängelkohl)",
+ "family": "Brassicaceae",
+ "lifecycle": "annual",
+ "frost": "half_hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": false,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Durchlässiger, humoser, mäßig nährstoffreicher Boden; Verpflanzschock und Hitze fördern das Schossen. Staunässe und schwerer Ton vermeiden.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  30,
+  100
+ ],
+ "spread_cm": [
+  25,
+  40
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": [
+   -4,
+   0
+  ],
+  "direct_sow_weeks": [
+   -6,
+   0
+  ],
+  "autumn_sow_weeks": [
+   -11,
+   -3
+  ],
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Wird bevorzugt direkt gesät und nicht pikiert.",
+  "how": "Bei Anzucht in Multitopfplatten ohne Pikieren auspflanzen (bei 5-6 Blättern); Verpflanzschock fördert vorzeitiges Schossen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+   }
+  ],
+  "bad": [
+   {
+    "art": "brassica-oleracea",
+    "name": "andere Kohlarten (Folgekultur)",
+    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte der Blütentriebe Pflanzen samt Wurzeln entfernen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "timing": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche",
+  "location": "recherche",
+  "clearing": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "pricking": "schaetzung",
+  "companions": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "ph": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "timing": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "frost": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "lifecycle": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "location": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

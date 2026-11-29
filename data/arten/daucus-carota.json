@@ -1,0 +1,132 @@
+{
+ "art": "daucus-carota",
+ "taxon": "Daucus carota subsp. sativus",
+ "synonyms": [
+  "Daucus sativus"
+ ],
+ "name_de": "Möhre",
+ "family": "Apiaceae",
+ "lifecycle": "biennial",
+ "frost": "half_hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, steinfreier, tief gelockerter sandiger Lehm bis humoser Sandboden. Schwerer Ton führt zu kurzen, verformten, gegabelten Wurzeln und Krustenbildung. Kein frischer Mist oder Kompost im Saatjahr (Möhrenfliege, Beinigkeit).",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  30,
+  50
+ ],
+ "spread_cm": [
+  10,
+  20
+ ],
+ "area_m2": 0.03,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -8,
+   2
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Möhren bilden eine Pfahlwurzel und werden direkt gesät (1–2 cm tief); später auf 3–5 cm vereinzeln, Samen keimen langsam (2–3 Wochen), feucht halten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Der Zwiebelgeruch soll die Möhrenfliege irritieren; in Reihenkultur verbreitet empfohlen, Wirkung nur teilweise belegt."
+   },
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Markiert die Reihe und lockert beim Ernten; Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "levisticum-officinale",
+    "name": "Liebstöckel",
+    "why": "Gleiche Familie (Doldenblütler), teilt Möhrenfliege und Krankheiten."
+   },
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Gleiche Familie, teilt Möhrenfliege; Anbaupause einhalten."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Möhren vor starkem Frost mit der Grabegabel lockern und herausziehen; Laub entfernen. Nur gesunde, unverletzte Möhren in feuchtem Sand einlagern (2–6 Monate).",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Laub und Reste gesunder Pflanzen kompostieren; bei Fäule oder Schwärze (Alternaria) entsorgen. Anbaupause 3–4 Jahre."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
+   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
+  ],
+  "ph": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
+   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
+  ],
+  "timing": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20105.pdf",
+   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20105.pdf"
+  ],
+  "frost": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
+   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
+  ],
+  "lifecycle": [
+   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "art": "cucumis-sativus",
+ "taxon": "Cucumis sativus",
+ "synonyms": [],
+ "name_de": "Gurke",
+ "family": "Cucurbitaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, lockerer, leicht erwärmbarer Lehm; Flachwurzler, tiefe Bodenbearbeitung vermeiden. Tonige Böden bringen Mindererträge (kalt, schlecht durchlüftet), reiner Sand trocknet zu schnell aus – mit reichlich Kompost verbessern.",
+ "ph": [
+  6.0,
+  7.3
+ ],
+ "height_cm": [
+  150,
+  250
+ ],
+ "spread_cm": [
+  40,
+  60
+ ],
+ "area_m2": 1.0,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -1
+  ],
+  "transplant_weeks": [
+   0,
+   3
+  ],
+  "direct_sow_weeks": [
+   1,
+   4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 12
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht pikieren; Gurken vertragen Wurzelstörungen schlecht.",
+  "how": "Direkt in Einzeltöpfe säen (2–3 cm tief, 1–2 Samen, 20–25 °C), nur den kräftigsten Keimling lassen. Mit 3–4 Wochen und 1–2 echten Blättern samt Ballen auspflanzen, nicht vor Mitte Mai."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "anethum-graveolens",
+    "name": "Dill",
+    "why": "Klassische Gurkenbegleiter in der Praxis; Wirkung nicht belegt."
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Buschbohne",
+    "why": "Bodendeckung, Stickstoffsammler; Wirkung nicht belegt."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Beschattet den Boden, hält ihn feucht; Praxis, nicht belegt."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Gurken wollen feuchtes Klima, Tomaten ein trockenes Blatt; Pilzdruck steigt."
+   },
+   {
+    "art": "cucurbita-pepo-zucchini",
+    "name": "Zucchini",
+    "why": "Gleiche Krankheiten (Mehltau, Gurkenmosaikvirus) und Schädlinge."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der letzten Ernte bzw. bei den ersten Nachtfrösten (Oktober) Pflanzen samt Wurzeln ausreißen, Schnüre und Netze entfernen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Pflanzen zerkleinert kompostieren. Bei Echtem/Falschem Mehltau, Gurkenkrätze oder Viren entsorgen, da Erreger an Pflanzenresten überdauern."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf",
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
+  ],
+  "ph": [
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf"
+  ],
+  "timing": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf",
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf"
+  ],
+  "pricking": [
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
+  ],
+  "clearing": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
+  ],
+  "location": [
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
+  ],
+  "frost": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
+  ],
+  "lifecycle": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
+  ],
+  "height_cm": [
+   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -8,11 +8,16 @@ import {
   emptyForm, fromRecord, toJson, toRecord, type FormState,
 } from '@/lib/seed-defaults'
 import { validateRecord } from '@/lib/seed-validate'
-import { suggestId } from '@/lib/slug'
+import { normTaxon, normVariety, slugify, suggestId } from '@/lib/slug'
+import { withBase } from '@/lib/url'
 import { Field, Section, areaCls, inputCls, type SourceCtx } from './fields'
 
 const GH_REPO = process.env.NEXT_PUBLIC_GITHUB_REPO
 const DEV_API = process.env.NEXT_PUBLIC_DEV_API ?? (process.env.NODE_ENV === 'development' ? 'http://localhost:3001' : '')
+
+type ArtRow = { art: string; taxon: string; name_de?: string; synonyms?: string[] }
+type PackRow = { id: string; art?: string; display_pid?: string; seed?: { variety?: string } }
+const NEW_ART = '__new__'
 
 const MONTH_LABELS: Record<string, string> = {
   sow_indoor_months: 'Aussaat drinnen', sow_outdoor_months: 'Aussaat draußen', harvest_months: 'Ernte',
@@ -25,6 +30,18 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
   const [apiUp, setApiUp] = useState(false)
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
   const [importText, setImportText] = useState('')
+
+  const [arten, setArten] = useState<ArtRow[]>([])
+  const [packs, setPacks] = useState<PackRow[]>([])
+  const [artFilter, setArtFilter] = useState('')
+  const [newArt, setNewArt] = useState(false)
+  const [artTouched, setArtTouched] = useState(mode === 'edit')
+  const [dupOk, setDupOk] = useState(false)
+
+  useEffect(() => {
+    fetch(withBase('/arten.json')).then((r) => (r.ok ? r.json() : [])).then((j) => Array.isArray(j) && setArten(j)).catch(() => {})
+    fetch(withBase('/pflanzen.json')).then((r) => (r.ok ? r.json() : [])).then((j) => Array.isArray(j) && setPacks(j)).catch(() => {})
+  }, [])
 
   useEffect(() => {
     if (!DEV_API) return
@@ -43,6 +60,27 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
     setF((p) => ({ ...p, id: suggestId(p.display_pid, p.seed.brand ?? '') }))
   }, [f.display_pid, f.seed.brand, idTouched])
 
+  // suggest art from scientific name (taxon + synonyms, author suffixes ignored)
+  useEffect(() => {
+    if (artTouched) return
+    const n = normTaxon(f.scientific_name)
+    if (!n) return
+    const hit = arten.find((a) => normTaxon(a.taxon) === n) ?? arten.find((a) => (a.synonyms ?? []).some((s) => normTaxon(s) === n))
+    if (hit) { setNewArt(false); setF((p) => (p.art === hit.art ? p : { ...p, art: hit.art })) }
+    else if (newArt || !f.art || !arten.some((a) => a.art === f.art)) { setNewArt(true); setF((p) => ({ ...p, art: slugify(normTaxon(p.scientific_name)) })) }
+  }, [f.scientific_name, arten, artTouched, newArt, f.art])
+
+  const knownArt = arten.some((a) => a.art === f.art)
+  const sameArt = useMemo(() => (f.art ? packs.filter((p) => p.art === f.art && p.id !== f.id) : []), [packs, f.art, f.id])
+  const dupVariety = useMemo(() => {
+    const v = normVariety(f.seed.variety ?? '')
+    return v ? sameArt.find((p) => normVariety(p.seed?.variety ?? '') === v) : undefined
+  }, [sameArt, f.seed.variety])
+  const filteredArten = useMemo(() => {
+    const q = artFilter.trim().toLowerCase()
+    return arten.filter((a) => !q || a.art === f.art || `${a.art} ${a.taxon} ${a.name_de ?? ''}`.toLowerCase().includes(q))
+  }, [arten, artFilter, f.art])
+
   const record = useMemo(() => toRecord(f), [f])
   const errors = useMemo(() => validateRecord(record), [record])
   const errCount = Object.keys(errors).length
@@ -54,6 +92,10 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
 
   const guard = () => {
     setSubmitted(true)
+    if (dupVariety && !dupOk) {
+      setMsg({ ok: false, text: `Diese Sorte gibt es schon (Tüte ${dupVariety.display_pid ?? dupVariety.id}) — trotzdem als weitere Tüte speichern? Zum Bestätigen die Checkbox bei „Art“ anhaken.` })
+      return false
+    }
     if (errCount) { setMsg({ ok: false, text: `Bitte ${errCount} Fehler beheben.` }); return false }
     return true
   }
@@ -89,7 +131,7 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
     try {
       const r = JSON.parse(text)
       if (!r || typeof r !== 'object' || Array.isArray(r)) throw new Error('kein Objekt')
-      setF(fromRecord(r)); setIdTouched(true); setImportText('')
+      setF(fromRecord(r)); setIdTouched(true); setArtTouched(true); setNewArt(false); setImportText('')
       flash(true, 'JSON importiert.')
     } catch (e) { flash(false, `Import fehlgeschlagen: ${(e as Error).message}`) }
   }
@@ -121,7 +163,7 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
         </div>
       </Section>
 
-      <Section title="Grunddaten" defaultOpen hasError={secErr((k) => ['id', 'display_pid', 'scientific_name'].includes(k))}>
+      <Section title="Grunddaten" defaultOpen hasError={secErr((k) => ['id', 'art', 'display_pid', 'scientific_name'].includes(k))}>
         <Field label="ID (Dateiname) *" error={show('id')}>
           <input className={inputCls} value={f.id} readOnly={mode === 'edit'} aria-invalid={!!show('id')}
             onChange={(e) => { setIdTouched(true); upd({ id: e.target.value }) }} />
@@ -129,6 +171,35 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
         {txt('Anzeigename *', 'display_pid', f.display_pid, (v) => upd({ display_pid: v }), { src: false, err: show('display_pid'), ph: 'z. B. Pomodoro Cuor di Bue (Ochsenherztomate)' })}
         {txt('Alias / Suchbegriffe', 'alias', f.alias, (v) => upd({ alias: v }), { src: false })}
         {txt('Wissenschaftlicher Name *', 'scientific_name', f.scientific_name, (v) => upd({ scientific_name: v }), { err: show('scientific_name') })}
+        <Field label="Art (botanisch) *" error={show('art')}>
+          <div className="grid gap-2">
+            <input className={inputCls} value={artFilter} placeholder="Arten durchsuchen …" onChange={(e) => setArtFilter(e.target.value)} aria-label="Arten filtern" />
+            <select className={inputCls} value={newArt ? NEW_ART : knownArt ? f.art : ''} aria-invalid={!!show('art')}
+              onChange={(e) => {
+                setArtTouched(true); setDupOk(false)
+                if (e.target.value === NEW_ART) { setNewArt(true); upd({ art: slugify(normTaxon(f.scientific_name)) }) }
+                else { setNewArt(false); upd({ art: e.target.value }) }
+              }}>
+              <option value="">– Art wählen –</option>
+              <option value={NEW_ART}>Neue Art …</option>
+              {filteredArten.map((a) => <option key={a.art} value={a.art}>{a.taxon}{a.name_de ? ` (${a.name_de})` : ''} [{a.art}]</option>)}
+            </select>
+            {(newArt || (!knownArt && f.art)) && (
+              <input className={inputCls} value={f.art} placeholder="art-slug, z. B. solanum-lycopersicum" aria-label="Art-Slug" aria-invalid={!!show('art')}
+                onChange={(e) => { setArtTouched(true); upd({ art: e.target.value }) }} />
+            )}
+            {newArt && <p className="text-xs text-muted-foreground">Neue Art: zusätzlich data/arten/{f.art || '<art>'}.json anlegen (Schema: arten/SCHEMA.md).</p>}
+            {sameArt.length > 0 && (
+              <p className="text-xs text-muted-foreground">Gleiche Art wie: {sameArt.map((p) => `${p.display_pid ?? p.id}${p.seed?.variety ? ` – ${p.seed.variety}` : ''}`).join('; ')}</p>
+            )}
+            {dupVariety && (
+              <label className="flex items-start gap-2 text-sm text-destructive">
+                <input type="checkbox" className="mt-1" checked={dupOk} onChange={(e) => setDupOk(e.target.checked)} />
+                <span>Diese Sorte gibt es schon (Tüte {dupVariety.display_pid ?? dupVariety.id}) — trotzdem als weitere Tüte speichern?</span>
+              </label>
+            )}
+          </div>
+        </Field>
         <div className="grid gap-4 sm:grid-cols-2">
           {txt('Familie', 'category', f.family, (v) => upd({ family: v }))}
           {txt('Gattung', 'category', f.genus, (v) => upd({ genus: v }), { src: false })}

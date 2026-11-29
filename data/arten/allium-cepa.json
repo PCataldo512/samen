@@ -1,0 +1,122 @@
+{
+ "art": "allium-cepa",
+ "taxon": "Allium cepa",
+ "synonyms": [],
+ "name_de": "Zwiebel",
+ "family": "Amaryllidaceae",
+ "lifecycle": "biennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Lockerer, humoser, unkrautarmer Boden, nicht frisch gedüngt. Schwerer, nasser Ton fördert Fäulnis und Mehltau und erschwert das Abtrocknen der Zwiebeln; leichte Böden vorteilhaft, aber gleichmäßige Feuchte nötig.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  30,
+  60
+ ],
+ "spread_cm": [
+  10,
+  20
+ ],
+ "area_m2": 0.02,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -9,
+   -4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Zwiebeln werden direkt gesät (1–2 cm tief) oder als Steckzwiebeln gesetzt; später auf ca. 5–10 cm vereinzeln."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Der Zwiebelgeruch soll die Möhrenfliege irritieren; Wirkung nur teilweise belegt."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Flache Randkultur, Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Gartenbohne",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Bohnen."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Ernte, wenn das Laub zu mehr als der Hälfte eingeknickt und vergilbt ist; Zwiebeln ausheben und an luftigem, trockenem Ort abtrocknen. Putzabfälle nicht auf dem Beet oder Kompost verteilen; mind. 4 Jahre Anbaupause für Zwiebelgewächse.",
+  "compost": "no",
+  "compost_diseased": "no",
+  "compost_note": "Putzabfälle und befallene Zwiebeln (Zwiebelfliege, Falscher Mehltau, Halsfäule) nicht kompostieren, sondern entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+  ],
+  "ph": [
+   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+  ],
+  "timing": [
+   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+   "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551"
+  ],
+  "clearing": [
+   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+  ],
+  "frost": [
+   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

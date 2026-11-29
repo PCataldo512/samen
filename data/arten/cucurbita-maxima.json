@@ -1,0 +1,146 @@
+{
+ "art": "cucurbita-maxima",
+ "taxon": "Cucurbita maxima",
+ "synonyms": [],
+ "name_de": "Riesenkürbis / Hokkaido",
+ "family": "Cucurbitaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Lockerer, humoser, gut durchlässiger Lehm mit guter Nährstoffversorgung (Starkzehrer, Kompost/Mist einarbeiten). Schwere Tonböden erwärmen sich langsam und stauen Nässe; leichte Sandböden brauchen viel Kompost und Wasser. Riesensorten (Mammoth Gold) brauchen bis ca. 3 m², Hokkaido ca. 1,5–2 m² (Pflanzung 1,5 × 1,0 m).",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  40,
+  100
+ ],
+ "spread_cm": [
+  300,
+  400
+ ],
+ "area_m2": 3.0,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -2
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   1,
+   3
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 17
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht pikieren: Kürbisgewächse vertragen Wurzelstörungen schlecht.",
+  "how": "Direkt in Einzeltöpfe (6–8 cm, Torffrei- oder Pflanztöpfe) säen, je Topf 1–2 Samen hochkant mit der Spitze nach unten, 2 cm tief; schwächeren Keimling abkneifen statt auszuziehen. Beim Auspflanzen den Wurzelballen nicht stören."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "zea-mays",
+    "name": "Mais",
+    "why": "Traditionelle Mischkultur (Drei Schwestern): Kürbis beschattet den Boden; Wirkung nicht belegt."
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Buschbohne",
+    "why": "Bodendeckung und Stickstoffversorgung durch Knöllchenbakterien; gute Nachbarschaft in der Praxis."
+   },
+   {
+    "art": "tropaeolum-majus",
+    "name": "Kapuzinerkresse",
+    "why": "Blüten ziehen Bestäuber an; Blattläuse werden angeblich abgelenkt."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Konkurrenz um Nährstoffe und Wasser; beide Starkzehrer."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte (vor dem ersten harten Frost) Ranken und Reste entfernen; Früchte 2–3 Wochen bei 20–25 °C nachreifen, dann kühl und frostfrei lagern.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub und Ranken zerkleinert kompostieren. Bei Befall mit Mehltau oder Mosaikviren über den Restmüll entsorgen; Mehltausporen und Viren können auf Pflanzenresten überdauern, Mosaikviren sind sehr stabil."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf"
+  ],
+  "ph": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "timing": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf"
+  ],
+  "pricking": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "location": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "frost": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "lifecycle": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

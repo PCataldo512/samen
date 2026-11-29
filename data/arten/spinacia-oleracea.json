@@ -1,0 +1,125 @@
+{
+ "art": "spinacia-oleracea",
+ "taxon": "Spinacia oleracea",
+ "synonyms": [],
+ "name_de": "Spinat",
+ "family": "Amaranthaceae",
+ "lifecycle": "annual",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Fruchtbarer, feuchter, gut drainierter und kalkhaltiger Boden, reich an organischer Substanz; saure Böden (pH unter 6) meiden. Sand trocknet zu schnell aus, Schossen bei Trockenheit.",
+ "ph": [
+  6.5,
+  7.5
+ ],
+ "height_cm": [
+  15,
+  30
+ ],
+ "spread_cm": [
+  15,
+  25
+ ],
+ "area_m2": 0.03,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -11,
+   -3
+  ],
+  "autumn_sow_weeks": [
+   -9,
+   -1
+  ],
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht nötig; Direktsaat (Spinat verträgt Verpflanzen schlecht).",
+  "how": "Auf ca. 8–10 cm in der Reihe vereinzeln, Saattiefe ca. 2 cm."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Schnelle Zwischenkultur, ähnliche Ansprüche."
+   },
+   {
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Spinat bedeckt als Unterkultur den Boden (Erfahrungswert)."
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Spinat als Unterkultur im kühlen Frühjahr (Erfahrungswert)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "beta-vulgaris-rote-bete",
+    "name": "Rote Bete",
+    "why": "Gleiche Familie (Amaranthaceae), teilen Krankheiten wie Falschen Mehltau und Rübenfliege."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte bzw. wenn die Pflanzen schossen Rosetten samt Wurzel entfernen; überwinternde Herbstsaaten im Frühjahr nach der Ernte abräumen.",
+  "compost": "yes",
+  "compost_diseased": "hot_only",
+  "compost_note": "Gesunde Reste kompostierbar; bei Falschem Mehltau nur heiß kompostieren oder entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://extension.umd.edu/resource/growing-spinach-home-garden",
+   "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/"
+  ],
+  "ph": [
+   "https://extension.umd.edu/resource/growing-spinach-home-garden",
+   "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/"
+  ],
+  "timing": [
+   "https://extension.umd.edu/resource/growing-spinach-home-garden",
+   "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/"
+  ],
+  "frost": [
+   "https://extension.umd.edu/resource/growing-spinach-home-garden",
+   "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

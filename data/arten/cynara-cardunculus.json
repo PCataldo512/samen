@@ -1,0 +1,134 @@
+{
+ "art": "cynara-cardunculus",
+ "taxon": "Cynara cardunculus var. scolymus",
+ "synonyms": [
+  "Cynara scolymus"
+ ],
+ "name_de": "Artischocke",
+ "family": "Asteraceae",
+ "lifecycle": "perennial",
+ "frost": "half_hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, gut drainierter, humusreicher Boden in voller Sonne; Staunässe im Winter ist der Hauptgrund für Ausfälle. Reichlich Kompost, Wurzeln gehen tief.",
+ "ph": [
+  6.0,
+  7.5
+ ],
+ "height_cm": [
+  100,
+  150
+ ],
+ "spread_cm": [
+  90,
+  120
+ ],
+ "area_m2": 1.0,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -14,
+   -8
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   8,
+   12
+  ],
+  "min_soil_temp_c": 10
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
+  "how": "Einzeln in tiefe Töpfe (Pfahlwurzel) setzen und hell bei ca. 15–18 °C weiterziehen; vor dem Auspflanzen gründlich abhärten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Platzsparende Nachbarschaft in den ersten Jahren (Erfahrungswert)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Starkzehrer-Konkurrenz um Platz und Nährstoffe (Erfahrungswert)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "perennial_cutback",
+  "note": "Mehrjährig: im Spätherbst Blätter auf ca. 20–30 cm zurückschneiden und die Pflanzen im 1. Winter mit mind. 5 cm Mulch (Laub, Stroh) abdecken, bei starkem Frost zusätzlich Vlies; abgeerntete Blütenstängel nach der Ernte abschneiden.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub kompostierbar; bei Pilz- oder Fäulnisbefall entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "height_cm": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "timing": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "clearing": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ],
+  "frost": [
+   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
+   "https://extension.umaine.edu/publications/2075e/"
+  ],
+  "lifecycle": [
+   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "art": "cucumis-melo",
+ "taxon": "Cucumis melo",
+ "synonyms": [
+  "Cucumis melo var. cantalupensis"
+ ],
+ "name_de": "Zuckermelone",
+ "family": "Cucurbitaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Gut drainierter, organisch reicher sandiger Lehm. Schwerer Ton staut Nässe und bleibt kalt; Hochbeet (15–20 cm) und schwarze Folie erwärmen den Boden. In unseren Regionen Glasschutz bis Juni nötig.",
+ "ph": [
+  6.0,
+  6.5
+ ],
+ "height_cm": [
+  30,
+  60
+ ],
+ "spread_cm": [
+  150,
+  300
+ ],
+ "area_m2": 1.5,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -8,
+   -4
+  ],
+  "transplant_weeks": [
+   2,
+   4
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   4,
+   5
+  ],
+  "min_soil_temp_c": 18
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht pikieren; Wurzeln sind empfindlich.",
+  "how": "Im März/April 4–5 Samen in einen Topf (Boden ca. 20 °C), nach dem Aufgang nur 1 Pflanze je Topf behalten (überzählige abschneiden). Samt Topf mit Ballen auspflanzen, nicht vor Mitte/Ende Mai und nur bei Boden über 18 °C."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "tropaeolum-majus",
+    "name": "Kapuzinerkresse",
+    "why": "Zieht Bestäuber an; Wirkung nicht belegt."
+   }
+  ],
+  "bad": [
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Kreuzung nicht möglich, aber gleiche Krankheiten (Mehltau, Viren, Bakterienwelke) und Schädlinge."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte im September/Oktober Pflanzen samt Wurzeln entfernen; Ernterückstände nicht auf dem Beet liegenlassen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Pflanzenteile zerkleinert kompostieren. Bei Mehltau, Bakterienwelke oder Viren entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "ph": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ],
+  "timing": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden",
+   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  ],
+  "pricking": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ],
+  "clearing": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ],
+  "location": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ],
+  "frost": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ],
+  "lifecycle": [
+   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

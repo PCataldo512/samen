@@ -1,0 +1,123 @@
+{
+ "art": "pisum-sativum",
+ "taxon": "Pisum sativum",
+ "synonyms": [],
+ "name_de": "Erbse",
+ "family": "Fabaceae",
+ "lifecycle": "annual",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, schnell erwärmbarer, humoser Lehm bis sandiger Lehm. Staunässe und stark verdichteter Ton vermeiden; Sand trocknet in der Blüte zu schnell aus. Kein Stickstoffdünger.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  50,
+  200
+ ],
+ "spread_cm": [
+  15,
+  30
+ ],
+ "area_m2": 0.08,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -9,
+   -3
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Direktsaat 3–5 cm tief in Reihen; Vorkultur nur in Einzeltöpfen ohne Pikieren."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Möhren nutzen den vom Vorgänger gelockerten Boden; Erfahrungswert."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Als Unterkultur im schattigen Fuß der Erbsen, Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Erbsen."
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Gartenbohne",
+    "why": "Gleiche Familie; wirkt sich nicht förderlich aus, Anbaupause von mind. 4–5 Jahren für Erbsen auf gleichem Beet."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Nach der Ernte (75–100 Tage nach Saat) Pflanzen bodennah abschneiden, Wurzeln mit Stickstoffknöllchen im Boden lassen; als Nachfrucht eignen sich Salate, Spinat, Grünkohl oder Radieschen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Fußkrankheiten oder Mehltau entsorgen. Erbsen frühestens nach 4–5 Jahren wieder auf dasselbe Beet."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf",
+   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+  ],
+  "ph": [
+   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+  ],
+  "timing": [
+   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+   "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf"
+  ],
+  "frost": [
+   "https://www.gartenakademie.sachsen.de/download/4_GAK_Fachtext_Erbse.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

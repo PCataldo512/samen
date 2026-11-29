@@ -15,3 +15,20 @@ export function suggestId(displayPid: string, brand: string): string {
   const b = brand.split('(')[0].split('/').pop() ?? ''
   return slugify(`${name} ${b}`)
 }
+
+export const ART_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/
+
+const strip = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+
+/** Normalise a scientific name: drop authors ("L.", "(Mill.) Gaertn."), lowercase. */
+export function normTaxon(name: string): string {
+  const out: string[] = []
+  for (const w of name.replace(/\([^)]*\)/g, ' ').trim().split(/\s+/).filter(Boolean)) {
+    if (out.length > 0 && (/^[A-Z]/.test(w) || w.endsWith('.') || w === '&')) break
+    out.push(w)
+  }
+  return strip(out.join(' '))
+}
+
+/** Normalise a variety name for duplicate comparison. */
+export const normVariety = (v: string): string => strip(v).replace(/[^a-z0-9]+/g, '')

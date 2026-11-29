@@ -1,13 +1,17 @@
 import { Hero } from '@/components/hero'
 import { SeedCatalog } from '@/components/seed-catalog'
-import { getAllSummaries } from '@/lib/data'
+import { ThisMonth } from '@/components/climate/this-month'
+import { getArtGroups } from '@/lib/data'
 
 export default function HomePage() {
-  const seeds = getAllSummaries()
+  const groups = getArtGroups()
+  const seedCount = groups.reduce((n, g) => n + g.packetCount, 0)
   return (
     <main>
-      <Hero seedCount={seeds.length} />
-      <SeedCatalog seeds={seeds} />
+      <Hero seedCount={seedCount} artCount={groups.length}>
+        <ThisMonth groups={groups} />
+      </Hero>
+      <SeedCatalog groups={groups} />
     </main>
   )
 }

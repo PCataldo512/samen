@@ -1,0 +1,118 @@
+{
+ "art": "mischung-kuechenkraeuter",
+ "taxon": "Kräutermischung (Petersilie, Basilikum, Schnittlauch, Rucola, Dill)",
+ "synonyms": [],
+ "name_de": "Küchenkräuter-Mischung",
+ "family": "Gemischt (Apiaceae, Lamiaceae, Amaryllidaceae, Brassicaceae)",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Konservatives Mischprofil: Der anspruchsvollste Bestandteil (Basilikum, warm und frostempfindlich) bestimmt Saatzeit und Frostgrenze, Petersilie und Dill brauchen lockeren, humosen, gleichmäßig feuchten Boden. Lockerer, humoser, durchlässiger Lehm bis Sandlehm; Sand regelmäßig gießen, Ton mit Kompost lockern. Schnittlauch ist mehrjährig, Petersilie zweijährig, Basilikum, Dill und Rucola einjährig.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  20,
+  60
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -2
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   0,
+   6
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   4,
+   6
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Bei Mischsaaten meist nicht sinnvoll, weil die Arten unterschiedlich schnell keimen.",
+  "how": "Bei Anzucht im Topf dünn säen und später auf 5–10 cm vereinzeln; Arten ggf. getrennt pikieren (Basilikum warm und hell, Petersilie und Schnittlauch kühler)."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Basilikum und Petersilie passen traditionell in die Tomatenreihe."
+   }
+  ],
+  "bad": [
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "Gilt als wachstumshemmend für viele Kräuter und Gemüse."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Basilikum, Dill und Rucola vor dem Frost abernten und ausreißen; Petersilie nach dem Ernteende entfernen oder überwintern lassen, Schnittlauch stehen lassen und im Herbst zurückschneiden.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren. Befallene Pflanzen (Mehltau, Blattflecken, Rost) über den Restmüll."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "schaetzung",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ],
+  "frost": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil"
+  ],
+  "clearing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

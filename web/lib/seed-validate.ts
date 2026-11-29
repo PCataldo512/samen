@@ -1,5 +1,5 @@
 import type { SeedRecord } from './types'
-import { ID_RE } from './slug'
+import { ART_RE, ID_RE } from './slug'
 
 export type Errors = Record<string, string>
 
@@ -26,6 +26,8 @@ export function validateRecord(r: SeedRecord): Errors {
   const e: Errors = {}
   if (!r.id) e.id = 'ID ist erforderlich'
   else if (!ID_RE.test(r.id)) e.id = 'Nur a-z, 0-9 und Bindestrich erlaubt'
+  if (!r.art) e.art = 'Art ist erforderlich'
+  else if (!ART_RE.test(r.art)) e.art = 'Nur a-z, 0-9 und Bindestrich erlaubt'
   if (!r.display_pid) e.display_pid = 'Anzeigename ist erforderlich'
   if (!r.scientific_name) e.scientific_name = 'Wissenschaftlicher Name ist erforderlich'
   if (!r.seed.brand) e['seed.brand'] = 'Marke ist erforderlich'

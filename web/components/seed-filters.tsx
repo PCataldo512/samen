@@ -1,20 +1,37 @@
 'use client'
 
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { cn } from 'cn'
-import { MONTHS_DE, type SeedSummary } from '@/lib/types'
+import { areaPerPlant, computeCalendar, type CalendarMonths, type Climate } from '@/lib/climate'
+import { MONTHS_DE, SOIL_LABELS, type ArtGroup, type SeedSummary, type SoilType } from '@/lib/types'
 
 export type ExpiredMode = 'alle' | 'nein' | 'ja'
-export type SortKey = 'name' | 'ernte' | 'hersteller'
+export type SortKey = 'name' | 'ernte' | 'platz'
 export type HardyKey = 'empfindlich' | 'hart' | 'sonstige'
+export type SoilMode = 'gut' | 'nichtpoor'
+export type HeightKey = 'low' | 'mid' | 'high'
+export type AreaKey = 'small' | 'mid' | 'large'
+export type LocKey = 'outdoor' | 'greenhouse' | 'container'
+export type PreKey = 'required' | 'optional' | 'no'
 
 export type Filters = {
   q: string
   family: string[]
   brand: string[]
+  soil: SoilType | null
+  soilMode: SoilMode
+  height: HeightKey[]
+  area: AreaKey[]
+  loc: LocKey[]
+  showIndoor: boolean
+  pre: PreKey[]
   sowIn: number[]
+  transplant: number[]
   sowOut: number[]
   harvest: number[]
+  neighbor: string
+  compost: boolean
+  compostDiseased: boolean
   hardy: HardyKey[]
   expired: ExpiredMode
   good: boolean
@@ -22,20 +39,18 @@ export type Filters = {
 }
 
 export const EMPTY_FILTERS: Filters = {
-  q: '', family: [], brand: [], sowIn: [], sowOut: [], harvest: [], hardy: [], expired: 'alle', good: false, sort: 'name',
+  q: '', family: [], brand: [], soil: null, soilMode: 'gut', height: [], area: [], loc: [], showIndoor: false, pre: [],
+  sowIn: [], transplant: [], sowOut: [], harvest: [], neighbor: '', compost: false, compostDiseased: false,
+  hardy: [], expired: 'alle', good: false, sort: 'name',
 }
 
-export const HARDY_LABELS: Record<HardyKey, string> = {
-  empfindlich: 'Frostempfindlich',
-  hart: 'Winterhart / frosthart',
-  sonstige: 'Sonstige',
-}
-
-export const SORT_LABELS: Record<SortKey, string> = {
-  name: 'Name A–Z',
-  ernte: 'Ernte am schnellsten',
-  hersteller: 'Hersteller',
-}
+export const HARDY_LABELS: Record<HardyKey, string> = { empfindlich: 'Frostempfindlich', hart: 'Winterhart / frosthart', sonstige: 'Sonstige' }
+export const SORT_LABELS: Record<SortKey, string> = { name: 'Name A–Z', ernte: 'Ernte am schnellsten', platz: 'Platzbedarf' }
+export const HEIGHT_LABELS: Record<HeightKey, string> = { low: '< 30 cm', mid: '30–100 cm', high: '> 100 cm' }
+export const AREA_LABELS: Record<AreaKey, string> = { small: '< 0,1 m²', mid: '0,1–0,5 m²', large: '> 0,5 m²' }
+export const LOC_LABELS: Record<LocKey, string> = { outdoor: 'Freiland', greenhouse: 'Gewächshaus', container: 'Kübel' }
+export const PRE_LABELS: Record<PreKey, string> = { required: 'muss vorgezogen werden', optional: 'Vorziehen optional', no: 'Direktsaat' }
+export const SOIL_MODE_LABELS: Record<SoilMode, string> = { gut: 'nur gut geeignet', nichtpoor: 'ungeeignete ausblenden' }
 
 export function hardyGroup(h: string): HardyKey {
   const s = h.toLowerCase()
@@ -48,29 +63,75 @@ export function norm(s: string): string {
   return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss')
 }
 
-export function searchText(s: SeedSummary): string {
-  return norm([s.name, s.variety, s.brand, s.scientificName, s.family, ...s.commonNames.map((c) => c.name)].join(' '))
+export function searchText(g: ArtGroup): string {
+  const parts = [g.art.nameDe, g.art.taxon, g.art.family]
+  for (const v of g.varieties) {
+    parts.push(v.variety)
+    for (const p of v.packets) parts.push(p.name, p.brand, p.scientificName, ...p.commonNames.map((c) => c.name))
+  }
+  return norm(parts.join(' '))
 }
 
-type Group = 'family' | 'brand' | 'sowIn' | 'sowOut' | 'harvest' | 'hardy' | 'expired' | 'good'
+export const heightKey = (h: number): HeightKey => (h < 30 ? 'low' : h <= 100 ? 'mid' : 'high')
+export const areaKey = (a: number): AreaKey => (a < 0.1 ? 'small' : a <= 0.5 ? 'mid' : 'large')
 
-/** Does seed s pass all filters except those in `skip`? `text` is the precomputed search text. */
-export function matches(s: SeedSummary, text: string, f: Filters, skip?: Group): boolean {
+export const firstPacket = (g: ArtGroup): SeedSummary => g.varieties[0].packets[0]
+export const allPackets = (g: ArtGroup): SeedSummary[] => g.varieties.flatMap((v) => v.packets)
+
+export type GroupData = { g: ArtGroup; text: string; cals: CalendarMonths[]; area: number | null }
+
+export function buildData(groups: ArtGroup[], climate: Climate): GroupData[] {
+  return groups.map((g) => ({
+    g,
+    text: searchText(g),
+    cals: allPackets(g).map((p) => computeCalendar(p, g.art, climate)),
+    area: areaPerPlant(firstPacket(g), g.art),
+  }))
+}
+
+type Slot = 'family' | 'brand'
+export function matches(d: GroupData, f: Filters, bySlug: Map<string, ArtGroup>, skip?: Slot): boolean {
+  const { g, text, cals } = d
+  const a = g.art
+  const packets = allPackets(g)
   if (f.q.trim()) {
     const terms = norm(f.q).split(/\s+/).filter(Boolean)
     if (!terms.every((t) => text.includes(t))) return false
   }
-  if (skip !== 'family' && f.family.length && !f.family.includes(s.family)) return false
-  if (skip !== 'brand' && f.brand.length && !f.brand.includes(s.brand)) return false
-  if (skip !== 'sowIn' && f.sowIn.length && !f.sowIn.some((m) => s.sowIndoor.includes(m))) return false
-  if (skip !== 'sowOut' && f.sowOut.length && !f.sowOut.some((m) => s.sowOutdoor.includes(m))) return false
-  if (skip !== 'harvest' && f.harvest.length && !f.harvest.some((m) => s.harvest.includes(m))) return false
-  if (skip !== 'hardy' && f.hardy.length && !f.hardy.includes(hardyGroup(s.hardiness))) return false
-  if (skip !== 'expired') {
-    if (f.expired === 'ja' && !s.expired) return false
-    if (f.expired === 'nein' && s.expired) return false
+  if (skip !== 'family' && f.family.length && !f.family.includes(a.family)) return false
+  if (skip !== 'brand' && f.brand.length && !packets.some((p) => f.brand.includes(p.brand))) return false
+  if (a.indoorOnly && !f.showIndoor) return false
+  if (f.soil && a.soil) {
+    const r = a.soil[f.soil]
+    if (f.soilMode === 'gut' ? r !== 'good' : r === 'poor') return false
   }
-  if (skip !== 'good' && f.good && !(s.quality.schaetzung < 0.3)) return false
+  if (f.height.length) {
+    if (!a.heightCm || !f.height.includes(heightKey(a.heightCm[1]))) return false
+  }
+  if (f.area.length) {
+    if (d.area == null || !f.area.includes(areaKey(d.area))) return false
+  }
+  if (f.loc.length) {
+    if (!a.location || !f.loc.some((k) => a.location![k])) return false
+  }
+  if (f.pre.length) {
+    if (!a.preCultivate || !f.pre.includes(a.preCultivate)) return false
+  }
+  if (f.sowIn.length && !cals.some((c) => f.sowIn.some((m) => c.sowIndoor.includes(m)))) return false
+  if (f.transplant.length && !cals.some((c) => f.transplant.some((m) => c.transplant.includes(m)))) return false
+  if (f.sowOut.length && !cals.some((c) => f.sowOut.some((m) => c.sowOutdoor.includes(m)))) return false
+  if (f.harvest.length && !cals.some((c) => f.harvest.some((m) => c.harvest.includes(m)))) return false
+  if (f.neighbor) {
+    const n = bySlug.get(f.neighbor)?.art
+    const ok = a.art !== f.neighbor && (a.companionsGood.includes(f.neighbor) || !!n?.companionsGood.includes(a.art))
+    if (!ok) return false
+  }
+  if (f.compost && !(a.compost === 'yes' || a.compost === 'chopped')) return false
+  if (f.compostDiseased && !(a.compostDiseased === 'yes' || a.compostDiseased === 'hot_only')) return false
+  if (f.hardy.length && !packets.some((p) => f.hardy.includes(hardyGroup(p.hardiness)))) return false
+  if (f.expired === 'ja' && !packets.some((p) => p.expired)) return false
+  if (f.expired === 'nein' && !packets.some((p) => !p.expired)) return false
+  if (f.good && !packets.some((p) => p.quality.schaetzung < 0.3)) return false
   return true
 }
 
@@ -78,7 +139,7 @@ function toggle<T>(arr: T[], v: T): T[] {
   return arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]
 }
 
-function Chip({ active, onClick, children, count }: { active: boolean; onClick: () => void; children: ReactNode; count?: number }) {
+function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) {
   return (
     <button
       type="button"
@@ -86,104 +147,174 @@ function Chip({ active, onClick, children, count }: { active: boolean; onClick: 
       onClick={onClick}
       className={cn(
         'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50',
-        active
-          ? 'border-primary bg-primary text-primary-foreground'
-          : 'border-border bg-background hover:bg-muted',
-        !active && count === 0 && 'opacity-45',
+        active ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-background hover:bg-muted',
       )}
     >
       {children}
-      {count !== undefined && <span className={cn('tabular-nums', active ? 'opacity-80' : 'text-muted-foreground')}>{count}</span>}
     </button>
   )
 }
 
-function Group({ title, children }: { title: string; children: ReactNode }) {
+function Group({ title, children, hint }: { title: string; children: ReactNode; hint?: string }) {
   return (
     <fieldset className="min-w-0 border-0 p-0">
       <legend className="mb-2 text-sm font-semibold">{title}</legend>
       <div className="flex flex-wrap gap-1.5">{children}</div>
+      {hint && <p className="mt-1.5 text-xs text-muted-foreground">{hint}</p>}
     </fieldset>
   )
 }
 
-export function SeedFilters({
-  seeds, texts, filters, onChange,
-}: {
-  seeds: SeedSummary[]
-  texts: string[]
+function Check({ checked, onChange, children }: { checked: boolean; onChange: (v: boolean) => void; children: ReactNode }) {
+  return (
+    <label className="flex cursor-pointer items-center gap-2 text-sm">
+      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} className="size-4 accent-[var(--primary)]" />
+      {children}
+    </label>
+  )
+}
+
+/** Compact multi-select: top 5 + selected as chips, "alle anzeigen" opens a searchable scroll list. */
+function Picker({ title, options, selected, onChange }: {
+  title: string
+  options: { value: string; count: number }[]
+  selected: string[]
+  onChange: (v: string[]) => void
+}) {
+  const [open, setOpen] = useState(false)
+  const [q, setQ] = useState('')
+  const sorted = [...options].sort((a, b) => b.count - a.count || a.value.localeCompare(b.value, 'de'))
+  const top = sorted.slice(0, 5).map((o) => o.value)
+  const shown = open
+    ? sorted.filter((o) => norm(o.value).includes(norm(q))).sort((a, b) => a.value.localeCompare(b.value, 'de'))
+    : sorted.filter((o) => top.includes(o.value) || selected.includes(o.value))
+  return (
+    <fieldset className="min-w-0 border-0 p-0">
+      <legend className="mb-2 text-sm font-semibold">
+        {title} {selected.length > 0 && <span className="font-normal text-muted-foreground">({selected.length})</span>}
+      </legend>
+      {open && (
+        <input
+          type="search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={`${title} suchen …`}
+          aria-label={`${title} suchen`}
+          className="mb-2 h-8 w-full rounded-lg border border-input bg-background px-2 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+        />
+      )}
+      <div className={cn('flex flex-wrap gap-1.5', open && 'max-h-48 overflow-y-auto')}>
+        {shown.map((o) => (
+          <Chip key={o.value} active={selected.includes(o.value)} onClick={() => onChange(toggle(selected, o.value))}>
+            {o.value} <span className="tabular-nums opacity-70">{o.count}</span>
+          </Chip>
+        ))}
+        {open && shown.length === 0 && <span className="text-xs text-muted-foreground">Keine Treffer</span>}
+      </div>
+      {options.length > 5 && (
+        <button type="button" onClick={() => { setOpen(!open); setQ('') }} className="mt-1.5 text-xs font-medium text-primary underline-offset-2 hover:underline">
+          {open ? 'weniger anzeigen' : `alle anzeigen (${options.length})`}
+        </button>
+      )}
+    </fieldset>
+  )
+}
+
+export function SeedFilters({ groups, filters, onChange }: {
+  groups: ArtGroup[]
   filters: Filters
   onChange: (f: Filters) => void
 }) {
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch })
 
-  // counts: seeds matching all other filters, grouped by option
-  const count = (skip: Group, pick: (s: SeedSummary) => boolean) => {
-    let n = 0
-    seeds.forEach((s, i) => { if (pick(s) && matches(s, texts[i], filters, skip)) n++ })
-    return n
+  const famCount = new Map<string, number>()
+  const brandCount = new Map<string, number>()
+  for (const g of groups) {
+    if (g.art.family) famCount.set(g.art.family, (famCount.get(g.art.family) ?? 0) + 1)
+    for (const b of new Set(allPackets(g).map((p) => p.brand).filter(Boolean))) brandCount.set(b, (brandCount.get(b) ?? 0) + 1)
   }
+  const toOpts = (m: Map<string, number>) => [...m].map(([value, count]) => ({ value, count }))
+  const arts = groups.map((g) => g.art).sort((a, b) => a.nameDe.localeCompare(b.nameDe, 'de'))
+  const nb = filters.neighbor ? arts.find((a) => a.art === filters.neighbor) : null
+  const nbName = (slug: string) => groups.find((g) => g.art.art === slug)?.art.nameDe
+  const badNames = nb
+    ? [...new Set([...nb.companionsBad, ...arts.filter((a) => a.companionsBad.includes(nb.art)).map((a) => a.art)])]
+        .map(nbName).filter((x): x is string => !!x)
+    : []
 
-  const families = [...new Set(seeds.map((s) => s.family).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'de'))
-  const brands = [...new Set(seeds.map((s) => s.brand).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'de'))
-
-  const monthGroup = (title: string, key: 'sowIn' | 'sowOut' | 'harvest', field: 'sowIndoor' | 'sowOutdoor' | 'harvest') => (
+  const months = (title: string, key: 'sowIn' | 'transplant' | 'sowOut' | 'harvest') => (
     <Group title={title}>
       {MONTHS_DE.map((m, i) => (
-        <Chip
-          key={m}
-          active={filters[key].includes(i + 1)}
-          onClick={() => set({ [key]: toggle(filters[key], i + 1) } as Partial<Filters>)}
-          count={count(key, (s) => s[field].includes(i + 1))}
-        >
-          {m}
-        </Chip>
+        <Chip key={m} active={filters[key].includes(i + 1)} onClick={() => set({ [key]: toggle(filters[key], i + 1) } as Partial<Filters>)}>{m}</Chip>
       ))}
+    </Group>
+  )
+
+  const multi = <K extends string>(title: string, labels: Record<K, string>, key: 'height' | 'area' | 'loc' | 'pre' | 'hardy', hint?: string) => (
+    <Group title={title} hint={hint}>
+      {(Object.keys(labels) as K[]).map((k) => {
+        const cur = filters[key] as string[]
+        return <Chip key={k} active={cur.includes(k)} onClick={() => set({ [key]: toggle(cur, k) } as Partial<Filters>)}>{labels[k]}</Chip>
+      })}
     </Group>
   )
 
   return (
     <div className="flex flex-col gap-5">
-      <Group title="Familie">
-        {families.map((f) => (
-          <Chip key={f} active={filters.family.includes(f)} onClick={() => set({ family: toggle(filters.family, f) })} count={count('family', (s) => s.family === f)}>
-            {f}
-          </Chip>
+      <Group title="Mein Boden" hint={filters.soil ? 'Arten ohne Profil bleiben sichtbar (Profil folgt).' : undefined}>
+        {(Object.keys(SOIL_LABELS) as SoilType[]).map((s) => (
+          <Chip key={s} active={filters.soil === s} onClick={() => set({ soil: filters.soil === s ? null : s })}>{SOIL_LABELS[s]}</Chip>
         ))}
+        {filters.soil && (
+          <div className="mt-1 flex w-full flex-wrap gap-1.5">
+            {(Object.keys(SOIL_MODE_LABELS) as SoilMode[]).map((m) => (
+              <Chip key={m} active={filters.soilMode === m} onClick={() => set({ soilMode: m })}>{SOIL_MODE_LABELS[m]}</Chip>
+            ))}
+          </div>
+        )}
       </Group>
-      <Group title="Hersteller">
-        {brands.map((b) => (
-          <Chip key={b} active={filters.brand.includes(b)} onClick={() => set({ brand: toggle(filters.brand, b) })} count={count('brand', (s) => s.brand === b)}>
-            {b}
-          </Chip>
-        ))}
+      {multi('Wuchshöhe (max.)', HEIGHT_LABELS, 'height')}
+      {multi('Platzbedarf pro Pflanze', AREA_LABELS, 'area')}
+      <div className="flex flex-col gap-2">
+        {multi('Standort', LOC_LABELS, 'loc')}
+        <Check checked={filters.showIndoor} onChange={(v) => set({ showIndoor: v })}>Auch reine Zimmerpflanzen zeigen</Check>
+      </div>
+      {multi('Vorziehen', PRE_LABELS, 'pre')}
+      {months('Aussaat drinnen im Monat', 'sowIn')}
+      {months('Auspflanzen im Monat', 'transplant')}
+      {months('Direktsaat im Monat', 'sowOut')}
+      {months('Ernte im Monat', 'harvest')}
+      <div>
+        <label htmlFor="nb-select" className="mb-2 block text-sm font-semibold">Gute Nachbarn von …</label>
+        <select
+          id="nb-select"
+          value={filters.neighbor}
+          onChange={(e) => set({ neighbor: e.target.value })}
+          className="h-9 w-full rounded-lg border border-input bg-background px-2 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+        >
+          <option value="">egal</option>
+          {arts.map((a) => <option key={a.art} value={a.art}>{a.nameDe}</option>)}
+        </select>
+        {nb && badNames.length > 0 && (
+          <p className="mt-1.5 rounded-lg bg-destructive/10 p-2 text-xs text-destructive">
+            Schlechte Nachbarn von {nb.nameDe}: {badNames.join(', ')}
+          </p>
+        )}
+      </div>
+      <Group title="Kompost">
+        <Chip active={filters.compost} onClick={() => set({ compost: !filters.compost })}>kompostierbar</Chip>
+        <Chip active={filters.compostDiseased} onClick={() => set({ compostDiseased: !filters.compostDiseased })}>auch krank kompostierbar</Chip>
       </Group>
-      {monthGroup('Aussaat drinnen im Monat', 'sowIn', 'sowIndoor')}
-      {monthGroup('Aussaat draußen im Monat', 'sowOut', 'sowOutdoor')}
-      {monthGroup('Ernte im Monat', 'harvest', 'harvest')}
-      <Group title="Frosthärte">
-        {(Object.keys(HARDY_LABELS) as HardyKey[]).map((k) => (
-          <Chip key={k} active={filters.hardy.includes(k)} onClick={() => set({ hardy: toggle(filters.hardy, k) })} count={count('hardy', (s) => hardyGroup(s.hardiness) === k)}>
-            {HARDY_LABELS[k]}
-          </Chip>
-        ))}
-      </Group>
+      <Picker title="Familie" options={toOpts(famCount)} selected={filters.family} onChange={(family) => set({ family })} />
+      <Picker title="Hersteller" options={toOpts(brandCount)} selected={filters.brand} onChange={(brand) => set({ brand })} />
+      {multi('Frosthärte (Tüte)', HARDY_LABELS, 'hardy')}
       <Group title="Haltbarkeit">
         {([['alle', 'Alle'], ['nein', 'Nicht abgelaufen'], ['ja', 'Abgelaufen']] as const).map(([k, label]) => (
-          <Chip
-            key={k}
-            active={filters.expired === k}
-            onClick={() => set({ expired: k })}
-            count={count('expired', (s) => (k === 'alle' ? true : k === 'ja' ? s.expired : !s.expired))}
-          >
-            {label}
-          </Chip>
+          <Chip key={k} active={filters.expired === k} onClick={() => set({ expired: k })}>{label}</Chip>
         ))}
       </Group>
       <Group title="Datenqualität">
-        <Chip active={filters.good} onClick={() => set({ good: !filters.good })} count={count('good', (s) => s.quality.schaetzung < 0.3)}>
-          Nur gut belegt
-        </Chip>
+        <Chip active={filters.good} onClick={() => set({ good: !filters.good })}>Nur gut belegt</Chip>
       </Group>
     </div>
   )

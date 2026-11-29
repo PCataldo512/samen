@@ -1,0 +1,146 @@
+{
+ "art": "ocimum-basilicum",
+ "taxon": "Ocimum basilicum",
+ "synonyms": [],
+ "name_de": "Basilikum",
+ "family": "Lamiaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, durchlässiger, warmer Boden. Sand erwärmt sich schnell, braucht aber Kompost und regelmäßiges Gießen; kalter, schwerer Ton staunässt und fördert Wurzel- und Stängelfäule. Im Kübel mit guter Kräutererde.",
+ "ph": [
+  6.0,
+  7.5
+ ],
+ "height_cm": [
+  25,
+  60
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -2
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   0,
+   6
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   4,
+   6
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die Keimblätter voll entfaltet sind und das erste echte Blattpaar erscheint, etwa 10–14 Tage nach der Aussaat.",
+  "how": "Vorsichtig in 8-cm-Töpfe setzen (Stängel nicht quetschen), hell und warm (ca. 18–22 °C) halten; vor dem Auspflanzen ab Mitte Mai langsam abhärten, nicht unter 10 °C stellen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Gleiche Ansprüche an Wärme und Wasser; traditionell gemeinsam gepflanzt."
+   },
+   {
+    "art": "capsicum-annuum",
+    "name": "Paprika",
+    "why": "Gleiche Ansprüche an Wärme und Wasser; nutzt den Platz zwischen den Pflanzen."
+   }
+  ],
+  "bad": [
+   {
+    "art": "salvia-officinalis",
+    "name": "Salbei",
+    "why": "Gegensätzliche Ansprüche: Basilikum feucht und nährstoffreich, Salbei trocken und mager."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Vor den ersten Frösten (Basilikum ist frostempfindlich) alles abernten und Pflanzen samt Wurzel entfernen. Mehrere Jahre kein Basilikum oder anderer Lippenblütler am gleichen Platz.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren. Von Fusarium oder Falschem Mehltau befallene Pflanzen über den Restmüll entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://extension.umn.edu/yard-and-garden/growing-basil",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil"
+  ],
+  "ph": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ],
+  "height_cm": [
+   "https://extension.umn.edu/yard-and-garden/growing-basil",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil"
+  ],
+  "timing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil",
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ],
+  "pricking": [
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ],
+  "clearing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ],
+  "location": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil"
+  ],
+  "frost": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+   "https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil"
+  ],
+  "lifecycle": [
+   "https://extension.umn.edu/yard-and-garden/growing-basil"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

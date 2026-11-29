@@ -1,0 +1,118 @@
+#!/usr/bin/env node
+// Validates data/arten/*.json against data/arten/SCHEMA.md and checks packet -> art links.
+// Usage: node scripts/validate-arten.mjs [slug ...]   (exit 1 on errors; warnings don't fail)
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const DATA = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'data')
+const ARTEN = path.join(DATA, 'arten')
+const SLUG = /^[a-z0-9-]+$/
+const E = {
+  lifecycle: ['annual', 'biennial', 'perennial'],
+  frost: ['tender', 'half_hardy', 'hardy'],
+  rating: ['good', 'ok', 'poor'],
+  pre: ['required', 'optional', 'no'],
+  method: ['pull', 'cut_at_ground', 'leave_roots', 'perennial_cutback', 'harvest_whole'],
+  compost: ['yes', 'chopped', 'no'],
+  compostD: ['yes', 'hot_only', 'no'],
+  src: ['recherche', 'schaetzung', 'tuete'],
+}
+const errors = []
+const warns = []
+const err = (f, m) => errors.push(`${f}: ${m}`)
+const warn = (f, m) => warns.push(`${f}: ${m}`)
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0
+const range = (f, k, v, { nullable = true, lo = -Infinity, hi = Infinity } = {}) => {
+  if (v === null || v === undefined) return nullable || err(f, `${k} required`)
+  if (!Array.isArray(v) || v.length !== 2 || !v.every((x) => typeof x === 'number'))
+    return err(f, `${k} must be [min,max] numbers or null`)
+  if (v[0] > v[1]) err(f, `${k} min > max`)
+  if (v[0] < lo || v[1] > hi) err(f, `${k} out of plausible range ${lo}..${hi}`)
+}
+
+const all = fs.readdirSync(ARTEN).filter((f) => f.endsWith('.json'))
+const known = new Set(all.map((f) => f.slice(0, -5)))
+const only = process.argv.slice(2)
+const files = only.length ? only.map((s) => `${s}.json`) : all
+
+for (const file of files) {
+  const f = file
+  let a
+  try {
+    a = JSON.parse(fs.readFileSync(path.join(ARTEN, file), 'utf8'))
+  } catch (e) {
+    err(f, `unreadable JSON: ${e.message}`)
+    continue
+  }
+  if (a.art !== file.slice(0, -5)) err(f, `art "${a.art}" != file name`)
+  if (!SLUG.test(a.art ?? '')) err(f, 'art slug invalid')
+  for (const k of ['taxon', 'name_de', 'family', 'soil_note', 'updated']) if (!isStr(a[k])) err(f, `${k} missing`)
+  if (!Array.isArray(a.synonyms)) err(f, 'synonyms must be array')
+  if (!E.lifecycle.includes(a.lifecycle)) err(f, `lifecycle ${a.lifecycle}`)
+  if (!E.frost.includes(a.frost)) err(f, `frost ${a.frost}`)
+  const L = a.location ?? {}
+  for (const k of ['outdoor', 'greenhouse', 'container', 'indoor_only'])
+    if (typeof L[k] !== 'boolean') err(f, `location.${k} must be boolean`)
+  if (L.indoor_only && (L.outdoor || L.greenhouse)) err(f, 'indoor_only conflicts with outdoor/greenhouse')
+  for (const k of ['sand', 'loam', 'clay', 'humus']) if (!E.rating.includes(a.soil?.[k])) err(f, `soil.${k}`)
+  range(f, 'ph', a.ph, { lo: 4, hi: 9 })
+  range(f, 'height_cm', a.height_cm, { nullable: false, lo: 1, hi: 500 })
+  range(f, 'spread_cm', a.spread_cm, { nullable: false, lo: 1, hi: 400 })
+  if (typeof a.area_m2 !== 'number' || a.area_m2 <= 0 || a.area_m2 > 10) err(f, 'area_m2 must be number 0..10')
+  const T = a.timing
+  if (!T) err(f, 'timing missing')
+  else {
+    if (!E.pre.includes(T.pre_cultivate)) err(f, `timing.pre_cultivate ${T.pre_cultivate}`)
+    for (const k of ['indoor_sow_weeks', 'transplant_weeks', 'direct_sow_weeks', 'autumn_sow_weeks'])
+      range(f, `timing.${k}`, T[k], { lo: -40, hi: 40 })
+    range(f, 'timing.weeks_to_transplant', T.weeks_to_transplant, { lo: 1, hi: 30 })
+    if (T.min_soil_temp_c !== null && typeof T.min_soil_temp_c !== 'number') err(f, 'timing.min_soil_temp_c')
+    if (T.pre_cultivate === 'required' && (!T.indoor_sow_weeks || !T.transplant_weeks))
+      err(f, 'pre_cultivate=required needs indoor_sow_weeks and transplant_weeks')
+    if (T.pre_cultivate === 'no' && T.indoor_sow_weeks) warn(f, 'pre_cultivate=no but indoor_sow_weeks set')
+    if (!T.indoor_sow_weeks && !T.direct_sow_weeks && !T.autumn_sow_weeks) err(f, 'no sowing window at all')
+  }
+  const P = a.pricking
+  if (!P || typeof P.needed !== 'boolean') err(f, 'pricking.needed')
+  else if (P.needed && (!isStr(P.when) || !isStr(P.how))) err(f, 'pricking.when/how required when needed')
+  for (const side of ['good', 'bad']) {
+    const list = a.companions?.[side]
+    if (!Array.isArray(list)) {
+      err(f, `companions.${side} must be array`)
+      continue
+    }
+    for (const c of list) {
+      if (!isStr(c.name) || !isStr(c.why)) err(f, `companions.${side}: name/why missing`)
+      if (c.art != null && !SLUG.test(c.art)) err(f, `companions.${side}: bad slug ${c.art}`)
+      if (c.art && !known.has(c.art)) warn(f, `companion ${c.art} (${c.name}) not in data/arten (ok if not grown)`)
+      if (c.art === a.art) err(f, 'companion is itself')
+    }
+  }
+  const C = a.clearing ?? {}
+  if (!E.method.includes(C.method)) err(f, `clearing.method ${C.method}`)
+  if (!E.compost.includes(C.compost)) err(f, `clearing.compost ${C.compost}`)
+  if (!E.compostD.includes(C.compost_diseased)) err(f, `clearing.compost_diseased ${C.compost_diseased}`)
+  if (!isStr(C.note) || !isStr(C.compost_note)) err(f, 'clearing.note/compost_note')
+  for (const [k, v] of Object.entries(a.sources ?? {})) {
+    if (!(k in a)) err(f, `sources.${k}: no such field`)
+    if (!E.src.includes(v)) err(f, `sources.${k} = ${v}`)
+    if (v === 'recherche' && !(a.quellen?.[k]?.length)) err(f, `sources.${k}=recherche but no quellen.${k}`)
+  }
+  for (const k of ['soil', 'timing', 'companions', 'clearing', 'pricking', 'location', 'height_cm'])
+    if (!a.sources?.[k]) err(f, `sources.${k} missing`)
+  for (const [k, v] of Object.entries(a.quellen ?? {}))
+    for (const u of [v].flat()) if (!/^https?:\/\//.test(u)) err(f, `quellen.${k}: not a URL ${u}`)
+}
+
+if (!only.length) {
+  for (const p of fs.readdirSync(DATA).filter((f) => f.endsWith('.json') && f !== 'status_recherche.json')) {
+    const d = JSON.parse(fs.readFileSync(path.join(DATA, p), 'utf8'))
+    if (!d.art) err(p, 'packet has no art')
+    else if (!known.has(d.art)) warn(p, `art ${d.art} has no data/arten record yet`)
+  }
+}
+for (const w of warns) console.log('WARN ', w)
+for (const e of errors) console.log('ERROR', e)
+console.log(`${files.length} art file(s) checked: ${errors.length} error(s), ${warns.length} warning(s)`)
+process.exit(errors.length ? 1 : 0)

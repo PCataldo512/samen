@@ -1,0 +1,134 @@
+{
+ "art": "capsicum-annuum",
+ "taxon": "Capsicum annuum",
+ "synonyms": [],
+ "name_de": "Paprika / Peperoni",
+ "family": "Solanaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Am besten humoser, tiefgründiger, gut durchlässiger Lehm bis Sandlehm, mind. 50 cm tief ohne Verdichtung. Sand trocknet schnell aus, schwerer Ton erwärmt sich langsam – mit Kompost verbessern.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  40,
+  80
+ ],
+ "spread_cm": [
+  30,
+  50
+ ],
+ "area_m2": 0.3,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -12,
+   -8
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   8,
+   10
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
+  "how": "Einzeln in 8–10-cm-Töpfe setzen, hell und bei 18–20 °C weiterziehen; mit Heizmatte (ca. 25–30 °C) bis zum Auflaufen keimen lassen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "ocimum-basilicum",
+    "name": "Basilikum",
+    "why": "Gleiche Wärme- und Wasseransprüche; traditionelle Mischkultur."
+   },
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Flachwurzelnd, nutzt den Raum zwischen den Pflanzen."
+   },
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Platzsparende Nachbarschaft; gilt als Gesundheitsförderer im Beet."
+   }
+  ],
+  "bad": [
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Gartenbohne",
+    "why": "Gilt als schlechter Nachbar (Konkurrenz um Nährstoffe, Erfahrungswert)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost Pflanzen samt Wurzeln entfernen; Stützstäbe und Schnüre abräumen. Grüne Früchte können im Haus nachreifen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub zerkleinert kompostieren; kranke Pflanzen (Viren, Fäulnis) über den Restmüll entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
+   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
+   "https://hgic.clemson.edu/factsheet/pepper/"
+  ],
+  "ph": [
+   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
+   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
+   "https://hgic.clemson.edu/factsheet/pepper/"
+  ],
+  "timing": [
+   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
+   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
+   "https://hgic.clemson.edu/factsheet/pepper/"
+  ],
+  "frost": [
+   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
+   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens"
+  ],
+  "lifecycle": [
+   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

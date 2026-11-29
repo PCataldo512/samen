@@ -1,0 +1,145 @@
+{
+ "art": "solanum-lycopersicum",
+ "taxon": "Solanum lycopersicum",
+ "synonyms": [
+  "Lycopersicon lycopersicum",
+  "Lycopersicon esculentum"
+ ],
+ "name_de": "Tomate",
+ "family": "Solanaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Am besten humoser, tiefgründiger, gut durchlässiger Lehm bis Sandlehm. Reiner Sand trocknet zu schnell aus (Blütenendfäule), schwerer Ton staunässt und erwärmt sich langsam – mit Kompost lockern.",
+ "ph": [
+  6.0,
+  6.8
+ ],
+ "height_cm": [
+  100,
+  200
+ ],
+ "spread_cm": [
+  50,
+  70
+ ],
+ "area_m2": 0.5,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -9,
+   -6
+  ],
+  "transplant_weeks": [
+   0,
+   3
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   6,
+   8
+  ],
+  "min_soil_temp_c": 12
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald das erste echte Laubblatt erscheint, etwa 2–3 Wochen nach der Aussaat.",
+  "how": "Einzeln in 8–10-cm-Töpfe setzen und dabei tiefer als zuvor pflanzen (bis knapp unter die Keimblätter); der Stängel bildet zusätzliche Wurzeln. Danach hell und bei 16–18 °C weiterkultivieren."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "ocimum-basilicum",
+    "name": "Basilikum",
+    "why": "Gleiche Ansprüche an Wärme und Wasser; traditionell gemeinsam gepflanzt."
+   },
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Flachwurzelnd, nutzt den Raum unter den Tomaten."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Schnelle Zwischenkultur, bevor die Tomaten den Platz brauchen."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Gleiche Krankheit (Kraut- und Braunfäule, Phytophthora infestans) springt über."
+   },
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "Gilt als wachstumshemmend für viele Gemüse."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost Pflanzen samt Wurzel ausreißen, Stützen und Schnüre entfernen; grüne Früchte drinnen nachreifen lassen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub zerkleinert kompostieren. Mit Kraut- und Braunfäule befallene Pflanzen über den Restmüll entsorgen, da die Erreger im Kompost überdauern können."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "height_cm": [
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "timing": [
+   "https://extension.illinois.edu/gardening/tomato",
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "pricking": [
+   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041"
+  ],
+  "clearing": [
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "frost": [
+   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  ],
+  "location": [
+   "https://extension.illinois.edu/gardening/tomato"
+  ],
+  "lifecycle": [
+   "https://extension.illinois.edu/gardening/tomato"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "art": "raphanus-sativus",
+ "taxon": "Raphanus sativus var. sativus",
+ "synonyms": [
+  "Raphanus sativus var. radicula"
+ ],
+ "name_de": "Radieschen",
+ "family": "Brassicaceae",
+ "lifecycle": "annual",
+ "frost": "half_hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Lockerer, humoser, gleichmäßig feuchter Boden; auf schwerem Ton werden die Knollen deformiert, auf Sand brauchen sie Wasser, sonst werden sie scharf und pelzig.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  15,
+  25
+ ],
+ "spread_cm": [
+  8,
+  12
+ ],
+ "area_m2": 0.02,
+ "timing": {
+  "pre_cultivate": "no",
+  "indoor_sow_weeks": null,
+  "transplant_weeks": null,
+  "direct_sow_weeks": [
+   -10,
+   16
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Direktsaat; Pikieren nicht üblich.",
+  "how": "Dünn säen oder auf 3-4 cm vereinzeln, sonst bilden sich keine Knollen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+   },
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Gemeinsame Aussaat als Markiersaat (Radieschen laufen schneller auf), Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "brassica-oleracea",
+    "name": "andere Kohlarten (Folgekultur)",
+    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Knollen rechtzeitig ernten (18-30 Tage); Reste ausziehen. Radieschen sind Kohlgewächse und zählen zur Kohl-Fruchtfolge.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub kompostierbar; kohlhernie-befallene Wurzeln nicht kompostieren."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "timing": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche",
+  "location": "recherche",
+  "clearing": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "pricking": "schaetzung",
+  "companions": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf"
+  ],
+  "ph": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf"
+  ],
+  "timing": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf",
+   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Sorteninformationen_Radieschen.pdf"
+  ],
+  "frost": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf",
+   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Sorteninformationen_Radieschen.pdf"
+  ],
+  "lifecycle": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf",
+   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Sorteninformationen_Radieschen.pdf"
+  ],
+  "location": [
+   "https://www.gartenakademie.sachsen.de/download/3_GAK_Fachtext_Rettich_und_Radies.pdf",
+   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Sorteninformationen_Radieschen.pdf"
+  ],
+  "clearing": [
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

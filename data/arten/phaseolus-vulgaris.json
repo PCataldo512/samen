@@ -1,0 +1,127 @@
+{
+ "art": "phaseolus-vulgaris",
+ "taxon": "Phaseolus vulgaris",
+ "synonyms": [],
+ "name_de": "Gartenbohne",
+ "family": "Fabaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Mittelschwerer, sandig-lehmiger, humusreicher, tiefgründiger Boden. Auf schwerem Ton erwärmt er sich spät und verschlämmt, Samen faulen leicht. Schwachzehrer, kalibedürftig; kein reiner Stickstoffdünger.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  200,
+  300
+ ],
+ "spread_cm": [
+  30,
+  50
+ ],
+ "area_m2": 0.25,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -3,
+   -1
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   0,
+   4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 12
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Direktsaat ab Mitte Mai bei warmem Boden, 3–4 cm tief; Vorkultur nur in Einzeltöpfen ohne Pikieren."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Nutzt unterschiedliche Bodenschichten, Erfahrungswert."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Schnelle Randkultur; Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Bohnen."
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Gleiche Familie; Anbaupause und keine Nachfolge direkt aufeinander."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Nach der Ernte nur das Kraut bodennah abschneiden und die Wurzeln mit den Stickstoffknöllchen im Boden lassen; Rankhilfe abbauen und Beet mulchen oder Gründüngung säen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Brennflecken- oder Fettfleckenkrankheit entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+  ],
+  "timing": [
+   "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723",
+   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+  ],
+  "frost": [
+   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+   "https://publikationen.sachsen.de/bdb/artikel/12700/documents/42723"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -19,6 +19,7 @@ export const LANGS = ['de', 'en', 'fr', 'it', 'es', 'nl', 'pt', 'pl', 'cs', 'sk'
 
 export type FormState = {
   id: string
+  art: string
   display_pid: string
   alias: string
   scientific_name: string
@@ -54,7 +55,7 @@ export function emptyForm(): FormState {
   const anbau: Record<string, string> = {}
   for (const k of Object.keys(ANBAU_LABELS)) anbau[k] = ''
   return {
-    id: '', display_pid: '', alias: '', scientific_name: '', family: '', genus: '', origin: '',
+    id: '', art: '', display_pid: '', alias: '', scientific_name: '', family: '', genus: '', origin: '',
     common_names: [], thresholds, care, seed,
     months: { sow_indoor_months: [], sow_outdoor_months: [], harvest_months: [] },
     anbau, urls: [], notes: '', sources: {}, fotos: [], quellen: {},
@@ -67,6 +68,7 @@ const nums = (v: unknown): number[] => (Array.isArray(v) ? v.filter((x) => typeo
 export function fromRecord(r: Partial<SeedRecord>): FormState {
   const f = emptyForm()
   f.id = s(r.id)
+  f.art = s(r.art)
   f.display_pid = s(r.display_pid)
   f.alias = s(r.alias)
   f.scientific_name = s(r.scientific_name)
@@ -109,6 +111,7 @@ export function toRecord(f: FormState): SeedRecord {
     id: f.id,
     fotos: f.fotos,
     pid: f.id,
+    art: f.art.trim(),
     display_pid: f.display_pid.trim(),
     alias: f.alias.trim(),
     scientific_name: f.scientific_name.trim(),

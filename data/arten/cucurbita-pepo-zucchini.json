@@ -1,0 +1,153 @@
+{
+ "art": "cucurbita-pepo-zucchini",
+ "taxon": "Cucurbita pepo",
+ "synonyms": [
+  "Cucurbita pepo subsp. pepo convar. giromontiina"
+ ],
+ "name_de": "Zucchini",
+ "family": "Cucurbitaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Lockerer, humoser, tiefgründiger Boden; Starkzehrer (ca. 3 l Kompost je Pflanze). Auf leichten, sauren Sandböden Magnesiummangel möglich (Bodenprobe, ggf. dolomitischer Kalk). Auf schwerem Ton Staunässe und Fäulnis vermeiden. Gilt auch für die rankende Sorte 'Rondini' (rankend, Platz ca. 2 m × 1 m).",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  40,
+  80
+ ],
+ "spread_cm": [
+  80,
+  120
+ ],
+ "area_m2": 1.0,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -1
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   0,
+   4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht pikieren; Zucchini vertragen Wurzelstörungen schlecht.",
+  "how": "Ab April in Einzeltöpfe säen (1–2 Samen, 2–3 cm tief, 15–25 °C), nur eine Pflanze je Topf behalten (überzählige abschneiden). Alternativ ab Mai in Pöckchen mit Erde direkt aussäen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "tropaeolum-majus",
+    "name": "Kapuzinerkresse",
+    "why": "Zieht Bestäuber an; Blattlauswirkung nicht belegt."
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Buschbohne",
+    "why": "Bodendeckung und Stickstoffsammler; Praxis, nicht belegt."
+   },
+   {
+    "art": "zea-mays",
+    "name": "Mais",
+    "why": "Traditionelle Mischkultur mit Kürbis; nicht belegt."
+   }
+  ],
+  "bad": [
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Gleiche Krankheiten (Mehltau, Gurkenmosaikvirus) und Schädlinge."
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Konkurrenz um Nährstoffe und Wasser; beide Starkzehrer."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost (Oktober) Pflanzen samt Wurzeln entfernen; alte Blätter bei Mehltau früh abschneiden.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Pflanzen zerkleinert kompostieren. Bei Echtem Mehltau, Sclerotinia-Welke, Weichfäule oder Gurkenmosaikvirus entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "ph": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "timing": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "pricking": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "clearing": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
+   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  ],
+  "location": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "frost": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ],
+  "lifecycle": [
+   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

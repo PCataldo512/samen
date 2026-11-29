@@ -1,0 +1,132 @@
+{
+ "art": "cichorium-endivia",
+ "taxon": "Cichorium endivia var. latifolium",
+ "synonyms": [
+  "Cichorium endivia subsp. endivia"
+ ],
+ "name_de": "Endivie (Escariol)",
+ "family": "Asteraceae",
+ "lifecycle": "annual",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Gut drainierter, humoser Lehm, mittel bis nährstoffreich; gleichmäßige Feuchte nötig. Auf Sand mit Kompost anreichern, Staunässe meiden.",
+ "ph": [
+  5.5,
+  7.0
+ ],
+ "height_cm": [
+  25,
+  40
+ ],
+ "spread_cm": [
+  30,
+  40
+ ],
+ "area_m2": 0.12,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -11,
+   -8
+  ],
+  "transplant_weeks": [
+   -6,
+   -3
+  ],
+  "direct_sow_weeks": [
+   0,
+   6
+  ],
+  "autumn_sow_weeks": [
+   -14,
+   -8
+  ],
+  "weeks_to_transplant": [
+   4,
+   5
+  ],
+  "min_soil_temp_c": 10
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat (nur bei Anzucht in Schalen).",
+  "how": "Einzeln in kleine Töpfe oder Presstöpfe setzen; kühl (ca. 15 °C) und hell halten. Direktsaat in Reihe wird auf 30 cm vereinzelt."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Gleiche Ansprüche, Reihen lassen sich gut kombinieren."
+   },
+   {
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Platzsparende Mischkultur (Erfahrungswert)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "brassica-oleracea-weisskohl",
+    "name": "Weißkohl",
+    "why": "Konkurriert um Nährstoffe, ähnlicher Zeitraum (Erfahrungswert)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Pflanzen nach der Ernte samt Wurzel entfernen; bei Frost im Beet Reste vor dem Winter abräumen.",
+  "compost": "yes",
+  "compost_diseased": "hot_only",
+  "compost_note": "Gesunde Reste kompostierbar; bei Fäule nur heiß kompostieren oder entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
+  ],
+  "ph": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=693"
+  ],
+  "timing": [
+   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/"
+  ],
+  "frost": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
+   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "art": "petroselinum-crispum",
+ "taxon": "Petroselinum crispum",
+ "synonyms": [
+  "Petroselinum sativum",
+  "Apium petroselinum"
+ ],
+ "name_de": "Petersilie",
+ "family": "Apiaceae",
+ "lifecycle": "biennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Lockerer, tiefgründiger, humoser und gleichmäßig feuchter Boden (Pfahlwurzel). Sand trocknet aus – mulchen und gießen; schwerer, verdichteter Ton führt zu schlechtem Auflaufen und Wurzelfäule. Nicht nach anderen Doldenblütlern anbauen.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  20,
+  60
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.04,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -8,
+   -5
+  ],
+  "transplant_weeks": [
+   -4,
+   0
+  ],
+  "direct_sow_weeks": [
+   -6,
+   12
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   6,
+   8
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Meist Direktsaat; bei Anzucht in Töpfen/Erdpresstöpfen vereinzeln, sobald das erste echte Blatt erscheint.",
+  "how": "Pfahlwurzel nicht beschädigen: lieber in Töpfen mit 2–3 Samen anziehen oder im Beet auf 5–10 cm vereinzeln. Keimung dauert 3–5 Wochen, daher Saatbeet gleichmäßig feucht halten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Flachwurzelnd, nutzt den Raum unter den Tomaten."
+   },
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Traditionelle Mischkultur; schnelle Vorkultur zwischen langsam keimender Petersilie."
+   }
+  ],
+  "bad": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Gleiche Familie und gleiche Schädlinge (z. B. Möhrenfliege), deshalb nicht direkt nebeneinander anbauen."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Einjährig geführt: im Herbst nach dem Ernteende Pflanzen samt Wurzel entfernen. Überwinternde Pflanzen treiben im 2. Jahr nur grobe Blätter und blühen; dann ausreißen. Anbaupause von 3 Jahren für Doldenblütler.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren. Bei Befall mit Petersilienblattflecken (Septoria) oder Wurzelfäule über den Restmüll."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "recherche",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.rhs.org.uk/plants/41248/parsley/details",
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf"
+  ],
+  "ph": [
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "height_cm": [
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "timing": [
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf",
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "pricking": [
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf"
+  ],
+  "clearing": [
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf",
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "location": [
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf",
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "frost": [
+   "https://www.rhs.org.uk/plants/41248/parsley/details"
+  ],
+  "lifecycle": [
+   "https://www.rhs.org.uk/plants/41248/parsley/details",
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/40ad5b908f55ed25c1257acb00570bd9/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

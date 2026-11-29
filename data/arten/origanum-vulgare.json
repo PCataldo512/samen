@@ -1,0 +1,137 @@
+{
+ "art": "origanum-vulgare",
+ "taxon": "Origanum vulgare",
+ "synonyms": [],
+ "name_de": "Oregano",
+ "family": "Lamiaceae",
+ "lifecycle": "perennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "ok"
+ },
+ "soil_note": "Durchlässiger, eher magerer, kalkhaltiger Boden in voller Sonne. Sand und sandiger Lehm sind ideal; auf schwerem Ton drohen Staunässe und Wurzelfäule, daher Kies/Sand einarbeiten. Zu viel Humus und Dünger macht aromaärmer.",
+ "ph": [
+  6.0,
+  8.0
+ ],
+ "height_cm": [
+  30,
+  60
+ ],
+ "spread_cm": [
+  30,
+  50
+ ],
+ "area_m2": 0.1,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -8,
+   -5
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": [
+   -5,
+   -3
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   8,
+   10
+  ],
+  "min_soil_temp_c": 12
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die Sämlinge handhabbar sind und das erste echte Blattpaar zeigen, etwa 3 Wochen nach der Aussaat (Samen sind sehr fein).",
+  "how": "Büschelweise (3–5 Sämlinge) in 8-cm-Töpfe setzen. Lichtkeimer: bei der Aussaat nur andrücken, nicht mit Erde bedecken."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Gleicher Standort in der Sonne; blühender Oregano lockt Nützlinge an (Volkswissen)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "ocimum-basilicum",
+    "name": "Basilikum",
+    "why": "Gegensätzliche Wasser- und Nährstoffansprüche (Oregano trocken und mager)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "perennial_cutback",
+  "note": "Mehrjährig, nicht abräumen. Im Frühjahr bodennah zurückschneiden, nach der Blüte nochmals kürzen. Nach 4–6 Jahren erneuern; im Kübel leichter Winterschutz.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesunder Schnitt kann kompostiert werden. Von Rost oder Mehltau befallenes Laub besser über den Restmüll."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  ],
+  "ph": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  ],
+  "height_cm": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+  ],
+  "timing": [
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+  ],
+  "pricking": [
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  ],
+  "clearing": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+  ],
+  "location": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  ],
+  "frost": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
+   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  ],
+  "lifecycle": [
+   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

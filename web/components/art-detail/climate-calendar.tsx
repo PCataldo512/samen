@@ -1,0 +1,57 @@
+'use client'
+import { SowingCalendar } from '@/components/sowing-calendar'
+import { useClimate } from '@/components/climate/climate-context'
+import { REFERENCE_CLIMATE, computeCalendar, fmtDay, weekWindow } from '@/lib/climate'
+import type { ArtSummary, SeedSummary, WeekRange } from '@/lib/types'
+
+function win(anchor: string, w: WeekRange) {
+  const r = weekWindow(anchor, w)
+  return r ? `${fmtDay(r[0])} – ${fmtDay(r[1])}` : null
+}
+
+export function ClimateCalendar({ packet, art }: { packet: SeedSummary | null; art: ArtSummary }) {
+  const { climate } = useClimate()
+  const t = art.timing
+  const isRef = climate.id === REFERENCE_CLIMATE.id
+  const cal = packet ? computeCalendar(packet, art, climate) : null
+  const lines: string[] = []
+  if (t) {
+    const ind = t.pre_cultivate !== 'no' ? win(climate.lastFrost, t.indoor_sow_weeks) : null
+    const tr = win(climate.lastFrost, t.transplant_weeks)
+    const dir = win(climate.lastFrost, t.direct_sow_weeks)
+    const aut = win(climate.firstFrost, t.autumn_sow_weeks)
+    if (ind) lines.push(`Vorziehen ab ca. ${ind}${tr ? `, auspflanzen ${tr}` : ''}`)
+    else if (tr) lines.push(`Auspflanzen ${tr}`)
+    if (dir) lines.push(`Direktsaat ${dir}`)
+    if (aut) lines.push(`Herbstaussaat ${aut}`)
+    if (t.pre_cultivate === 'optional') lines.push('Vorziehen ist optional')
+  }
+  return (
+    <div className="space-y-3">
+      <p className="text-xs text-muted-foreground">
+        Klima: <strong>{climate.name}</strong> (letzter Frost {fmtDay(new Date(Date.UTC(2025, +climate.lastFrost.slice(0, 2) - 1, +climate.lastFrost.slice(3))))})
+        {isRef ? ' – Referenzklima, Tütenangaben gelten unverändert.' : ' – Termine sind auf dein Klima umgerechnet.'}
+      </p>
+      {cal ? (
+        <SowingCalendar sowIndoor={cal.sowIndoor} transplant={t ? cal.transplant : undefined} sowOutdoor={cal.sowOutdoor} harvest={cal.harvest} />
+      ) : (
+        <p className="text-sm text-muted-foreground">Keine Tüte für diese Art erfasst.</p>
+      )}
+      {lines.length > 0 && (
+        <ul className="list-disc space-y-0.5 pl-5 text-sm">
+          {lines.map((l) => <li key={l}>{l}</li>)}
+        </ul>
+      )}
+      {t && (t.weeks_to_transplant || t.min_soil_temp_c != null) && (
+        <dl className="flex flex-wrap gap-x-8 gap-y-1 text-sm">
+          {t.weeks_to_transplant && (
+            <div><dt className="inline text-muted-foreground">Jungpflanzenalter: </dt><dd className="inline">{t.weeks_to_transplant[0]}–{t.weeks_to_transplant[1]} Wochen</dd></div>
+          )}
+          {t.min_soil_temp_c != null && (
+            <div><dt className="inline text-muted-foreground">Mindest-Bodentemperatur: </dt><dd className="inline">{t.min_soil_temp_c} °C</dd></div>
+          )}
+        </dl>
+      )}
+    </div>
+  )
+}

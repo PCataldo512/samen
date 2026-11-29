@@ -1,0 +1,135 @@
+{
+ "art": "allium-schoenoprasum",
+ "taxon": "Allium schoenoprasum",
+ "synonyms": [],
+ "name_de": "Schnittlauch",
+ "family": "Amaryllidaceae",
+ "lifecycle": "perennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, gut drainierter, feuchter Boden ist ideal. Sand trocknet zu schnell aus (Kompost einarbeiten), schwerer Lehm staunässt – mit Splitt und Kompost verbessern.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  20,
+  40
+ ],
+ "spread_cm": [
+  15,
+  25
+ ],
+ "area_m2": 0.03,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -10,
+   -6
+  ],
+  "transplant_weeks": [
+   -4,
+   2
+  ],
+  "direct_sow_weeks": [
+   -8,
+   -4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   6,
+   8
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Nicht nötig; bei Anzucht in Töpfen wird büschelweise (mehrere Sämlinge zusammen) gepflanzt.",
+  "how": "Mehrere Keimlinge als Büschel in Töpfe oder direkt ins Beet setzen, Abstand ca. 25 x 10 cm."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Traditionelle Mischkultur; Zwiebelgewächse und Möhren sollen sich gegenseitig schützen (Volkswissen)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "Lauchgewächse gelten als schlechte Nachbarn für Hülsenfrüchte (Volkswissen)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "perennial_cutback",
+  "note": "Nicht abräumen: Laub zieht im Oktober ein, abgestorbene Halme im Spätherbst oder zeitigen Frühjahr bodennah abschneiden. Alle 3–4 Jahre im Frühjahr teilen.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub kann kompostiert werden. Von Rost befallenes Laub besser über den Restmüll entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives",
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ],
+  "ph": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives"
+  ],
+  "height_cm": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives",
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ],
+  "timing": [
+   "https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf",
+   "https://extension.umn.edu/yard-and-garden/growing-chives"
+  ],
+  "clearing": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives",
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ],
+  "location": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives",
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ],
+  "frost": [
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ],
+  "lifecycle": [
+   "https://extension.umn.edu/yard-and-garden/growing-chives",
+   "https://www.rhs.org.uk/plants/859/wd/details"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

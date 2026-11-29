@@ -1,0 +1,168 @@
+import Link from 'next/link'
+import { Fact, Section } from '@/components/seed-detail/section'
+import { SourceBadge } from '@/components/seed-detail/source-badge'
+import {
+  CLEARING_LABELS, COMPOST_DISEASED_LABELS, COMPOST_LABELS, RATING_LABELS, SOIL_LABELS,
+  type ArtRecord, type Companion, type Rating, type SoilType,
+} from '@/lib/types'
+
+export const Pending = () => <p className="text-sm italic text-muted-foreground">Profil folgt</p>
+
+function host(u: string) {
+  try { return new URL(u).hostname.replace(/^www\./, '') } catch { return u }
+}
+
+export function Quellen({ art, keys }: { art: ArtRecord; keys: string[] }) {
+  const urls = [...new Set(keys.flatMap((k) => { const v = art.quellen?.[k]; return v ? (Array.isArray(v) ? v : [v]) : [] }))]
+  if (!urls.length) return null
+  return (
+    <p className="mt-3 text-xs text-muted-foreground">
+      Quellen:{' '}
+      {urls.map((u) => /^https?:\/\//.test(u)
+        ? <a key={u} href={u} target="_blank" rel="noopener noreferrer" className="mr-2 text-primary underline underline-offset-2">{host(u)}</a>
+        : <span key={u} className="mr-2">{u}</span>)}
+    </p>
+  )
+}
+
+/** Section title with source badge(s). */
+function Title({ children, art, keys }: { children: string; art: ArtRecord | null; keys: string[] }) {
+  const kinds = art ? [...new Set(keys.map((k) => art.sources?.[k]).filter(Boolean))] : []
+  return <>{children}{kinds.map((k) => <SourceBadge key={k} kind={k} />)}</>
+}
+
+const RATING_CLS: Record<Rating, string> = {
+  good: 'bg-green-600 text-white',
+  ok: 'bg-amber-400 text-black',
+  poor: 'bg-red-600 text-white',
+}
+const RATING_W: Record<Rating, string> = { good: 'w-full', ok: 'w-2/3', poor: 'w-1/3' }
+
+export function SoilScale({ soil }: { soil: Record<SoilType, Rating> }) {
+  return (
+    <ul className="grid gap-2 sm:grid-cols-2">
+      {(Object.keys(SOIL_LABELS) as SoilType[]).map((k) => (
+        <li key={k} className="text-sm">
+          <div className="mb-1 flex justify-between"><span>{SOIL_LABELS[k]}</span><span className="text-muted-foreground">{RATING_LABELS[soil[k]]}</span></div>
+          <div className="h-2.5 rounded-full bg-muted"><div className={`h-full rounded-full ${RATING_W[soil[k]]} ${RATING_CLS[soil[k]]}`} /></div>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+const rng = (r: [number, number], unit: string) => (r[0] === r[1] ? `${r[0]} ${unit}` : `${r[0]}–${r[1]} ${unit}`)
+const fmt = (n: number) => n.toLocaleString('de-DE', { maximumFractionDigits: 1 })
+
+function Names({ list, known }: { list: Companion[]; known: Set<string> }) {
+  if (!list.length) return <p className="text-sm text-muted-foreground">–</p>
+  return (
+    <ul className="space-y-1.5 text-sm">
+      {list.map((c) => (
+        <li key={c.name}>
+          {c.art && known.has(c.art)
+            ? <Link href={`/art/${c.art}`} className="font-medium text-primary underline underline-offset-2">{c.name}</Link>
+            : <span className="font-medium">{c.name}</span>}
+          {c.why && <span className="text-muted-foreground"> – {c.why}</span>}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+const LOC: [keyof ArtRecord['location'], string][] = [
+  ['outdoor', 'Freiland'], ['greenhouse', 'Gewächshaus'], ['container', 'Kübel / Balkon'], ['indoor_only', 'Nur drinnen'],
+]
+
+export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<string> }) {
+  const c = art.clearing
+  const perPlant = art.area_m2 > 0 ? 1 / art.area_m2 : null
+  return (
+    <>
+      <Section title="Boden">
+        <SoilScale soil={art.soil} />
+        {art.soil_note && <p className="mt-3 text-sm">{art.soil_note}</p>}
+        {art.ph && <p className="mt-2 text-sm"><span className="text-muted-foreground">pH-Wert: </span>{fmt(art.ph[0])}–{fmt(art.ph[1])}<SourceBadge kind={art.sources?.ph} /></p>}
+        <Quellen art={art} keys={['soil', 'ph']} />
+      </Section>
+      <Section title="Größe & Platz">
+        <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <Fact label="Höhe">{rng(art.height_cm, 'cm')}<SourceBadge kind={art.sources?.height_cm} /></Fact>
+          <Fact label="Breite">{rng(art.spread_cm, 'cm')}<SourceBadge kind={art.sources?.spread_cm} /></Fact>
+          <Fact label="Platz je Pflanze">{fmt(art.area_m2)} m²<SourceBadge kind={art.sources?.area_m2} /></Fact>
+          <Fact label="Pflanzen pro m²">{perPlant ? `≈ ${fmt(perPlant)}` : '–'}</Fact>
+        </dl>
+        <Quellen art={art} keys={['height_cm', 'spread_cm', 'area_m2']} />
+      </Section>
+      <Section title="Standort">
+        <ul className="flex flex-wrap gap-2 text-sm">
+          {LOC.map(([k, l]) => (
+            <li key={k} className={`rounded-full border px-3 py-1 ${art.location[k] ? 'border-green-600/40 bg-green-100 text-green-900 dark:bg-green-900/30 dark:text-green-100' : 'text-muted-foreground line-through'}`}>
+              {art.location[k] ? '✓' : '✗'} {l}
+            </li>
+          ))}
+        </ul>
+        <SourceBadge kind={art.sources?.location} className="!ml-0 mt-2" />
+        <Quellen art={art} keys={['location']} />
+      </Section>
+      <Section title="Pikieren">
+        {art.pricking.needed ? (
+          <div className="space-y-2 text-sm">
+            <p><strong>Pikieren nötig.</strong><SourceBadge kind={art.sources?.pricking} /></p>
+            {art.pricking.when && <p><span className="text-muted-foreground">Wann: </span>{art.pricking.when}</p>}
+            {art.pricking.how && <p><span className="text-muted-foreground">Wie: </span>{art.pricking.how}</p>}
+          </div>
+        ) : (
+          <p className="text-sm">Pikieren nicht nötig.<SourceBadge kind={art.sources?.pricking} /></p>
+        )}
+        <Quellen art={art} keys={['pricking']} />
+      </Section>
+      <Section title="Nachbarn">
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div><h3 className="mb-2 text-sm font-semibold text-green-700 dark:text-green-400">✓ Gute Nachbarn</h3><Names list={art.companions.good} known={known} /></div>
+          <div><h3 className="mb-2 text-sm font-semibold text-red-700 dark:text-red-400">✗ Schlechte Nachbarn</h3><Names list={art.companions.bad} known={known} /></div>
+        </div>
+        <SourceBadge kind={art.sources?.companions} className="!ml-0 mt-2" />
+        <Quellen art={art} keys={['companions']} />
+      </Section>
+      <Section title="Abräumen & Kompost">
+        <p className="text-sm font-medium">{CLEARING_LABELS[c.method]}<SourceBadge kind={art.sources?.clearing} /></p>
+        {c.note && <p className="mt-1 text-sm">{c.note}</p>}
+        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <CompostBox title="Gesunde Pflanzenreste" icon={c.compost === 'no' ? '✗' : '✓'} bad={c.compost === 'no'} text={COMPOST_LABELS[c.compost]} />
+          <CompostBox
+            title="Kranke Pflanzenreste"
+            icon={c.compost_diseased === 'yes' ? '✓' : c.compost_diseased === 'hot_only' ? '♨' : '✗'}
+            bad={c.compost_diseased === 'no'}
+            text={c.compost_diseased === 'hot_only' ? 'Heißkompost' : c.compost_diseased === 'no' ? 'Restmüll' : COMPOST_DISEASED_LABELS[c.compost_diseased]}
+          />
+        </div>
+        {c.compost_note && <p className="mt-3 text-sm">{c.compost_note}</p>}
+        <Quellen art={art} keys={['clearing']} />
+      </Section>
+    </>
+  )
+}
+
+function CompostBox({ title, icon, text, bad }: { title: string; icon: string; text: string; bad: boolean }) {
+  return (
+    <div className={`flex items-center gap-3 rounded-xl border p-3 ${bad ? 'border-red-500/40 bg-red-50 dark:bg-red-950/30' : 'border-green-600/30 bg-green-50 dark:bg-green-950/30'}`}>
+      <span className="text-2xl" aria-hidden>{icon}</span>
+      <div><div className="text-xs uppercase tracking-wide text-muted-foreground">{title}</div><div className="text-sm font-medium">{text}</div></div>
+    </div>
+  )
+}
+
+export { Title }
+
+export function ReviewNotice({ art, compact = false }: { art: ArtRecord; compact?: boolean }) {
+  if (art.review?.status !== 'entwurf') return null
+  if (compact)
+    return <span title={art.review.note} className="mb-2 inline-block rounded-full border border-amber-400/60 bg-amber-50 px-2 py-0.5 text-[11px] text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">Entwurf – noch nicht von Hand geprüft</span>
+  return (
+    <div className="rounded-xl border border-amber-400/50 bg-amber-50 px-4 py-2.5 text-sm text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">
+      <strong>Entwurf – noch nicht von Hand geprüft.</strong>
+      {art.review.note && <span className="ml-1">{art.review.note}</span>}
+    </div>
+  )
+}

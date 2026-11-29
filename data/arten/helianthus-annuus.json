@@ -1,0 +1,126 @@
+{
+ "art": "helianthus-annuus",
+ "taxon": "Helianthus annuus",
+ "synonyms": [],
+ "name_de": "Sonnenblume",
+ "family": "Asteraceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "ok"
+ },
+ "soil_note": "Tiefgründiger, leicht erwärmbarer sandiger Lehm bis lehmiger Ton; schwere, kalte, staunasse Böden meiden. Tiefe Pfahlwurzel nutzt Wasser aus der Tiefe.",
+ "ph": [
+  6.5,
+  7.0
+ ],
+ "height_cm": [
+  150,
+  300
+ ],
+ "spread_cm": [
+  40,
+  60
+ ],
+ "area_m2": 0.25,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -2
+  ],
+  "transplant_weeks": [
+   0,
+   1
+  ],
+  "direct_sow_weeks": [
+   -3,
+   5
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Normalerweise nicht nötig, da Direktsaat; bei Vorkultur in Töpfen ohne Pikieren direkt in 8-cm-Töpfe säen.",
+  "how": "Pfahlwurzel nicht beschädigen: einzeln in Töpfe säen und mit Ballen auspflanzen."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "cucurbita-pepo-kuerbis",
+    "name": "Gartenkürbis",
+    "why": "Sonnenblume dient als Stützpflanze/Hecke; Erfahrungswert."
+   },
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Kann als Rankhilfe und Windschutz dienen (Erfahrungswert)."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Gilt als wachstumshemmender Nachbar (Erfahrungswert)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Stängel nach dem Abtrocknen bodennah abschneiden oder samt Wurzel ziehen; Blütenköpfe zuvor für Vögel stehen lassen. Dicke Stängel häckseln.",
+  "compost": "chopped",
+  "compost_diseased": "hot_only",
+  "compost_note": "Dicke Stängel zerkleinert kompostieren; bei Pilzbefall (Sklerotinia, Mehltau) nur heiß kompostieren oder entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+  ],
+  "ph": [
+   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+  ],
+  "timing": [
+   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+  ],
+  "frost": [
+   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
+   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

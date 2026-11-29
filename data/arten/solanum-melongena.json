@@ -1,0 +1,124 @@
+{
+ "art": "solanum-melongena",
+ "taxon": "Solanum melongena",
+ "synonyms": [],
+ "name_de": "Aubergine",
+ "family": "Solanaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Tiefgründiger, nährstoffreicher, humoser und warmer Boden; leichte bis mittlere Böden ideal. Schwerer, kalter Ton ist ungeeignet – Kompost einarbeiten, Standort vollsonnig und windgeschützt.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  60,
+  100
+ ],
+ "spread_cm": [
+  40,
+  60
+ ],
+ "area_m2": 0.4,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -12,
+   -8
+  ],
+  "transplant_weeks": [
+   1,
+   4
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   9,
+   11
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
+  "how": "Einzeln in 8–10-cm-Töpfe pikieren und bei ca. 18 °C hell weiterkultivieren; später in 12–14-cm-Töpfe umtopfen. Vor dem Auspflanzen abhärten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Gartenbohne",
+    "why": "Traditionell als Mischkultur genannt (Erfahrungswert)."
+   },
+   {
+    "art": "ocimum-basilicum",
+    "name": "Basilikum",
+    "why": "Gleiche Wärmeansprüche."
+   }
+  ],
+  "bad": [
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "Gleiche Familie, teilen Krankheiten und Schädlinge (Kartoffelkäfer, Spinnmilben)."
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Gleiche Familie, Krankheits- und Käferdruck."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der letzten Ernte oder vor dem ersten Frost Pflanzen samt Wurzeln entfernen, Stützen abräumen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Laub zerkleinert kompostieren; kranke Pflanzen (Welke, Fäulnis) über den Restmüll."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "recherche",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+  ],
+  "timing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+  ],
+  "pricking": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+  ],
+  "frost": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

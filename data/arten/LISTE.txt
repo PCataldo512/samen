@@ -1,0 +1,43 @@
+allium-cepa | Allium cepa | Zwiebel | Amaryllidaceae | packets: zwiebel-stuttgarter-riesen-floraself
+allium-schoenoprasum | Allium schoenoprasum | Schnittlauch | Amaryllidaceae | packets: schnittlauch-nelly-floraself
+beta-vulgaris-rote-bete | Beta vulgaris subsp. vulgaris (Conditiva-Gruppe) | Rote Bete | Amaranthaceae | packets: bietola-egitto-migliorata-larosa
+brassica-oleracea-brokkoli | Brassica oleracea var. italica | Brokkoli | Brassicaceae | packets: brokkoli-ramoso-kiepenkerl
+brassica-oleracea-gruenkohl | Brassica oleracea var. sabellica | Grünkohl | Brassicaceae | packets: chou-frise-vert-demi-nain-caillard, gruenkohl-halbhoher-gruener-krauser-penny, gruenkohl-westlandse-herfst-sluis-garden
+brassica-oleracea-kohlrabi | Brassica oleracea var. gongylodes | Kohlrabi | Brassicaceae | packets: kohlrabi-delikatess-witte-floraself, kohlrabi-superschmelz-floraself
+brassica-oleracea-rosenkohl | Brassica oleracea var. gemmifera | Rosenkohl | Brassicaceae | packets: rosenkohl-roodnerf-floraself
+brassica-oleracea-rotkohl | Brassica oleracea convar. capitata var. rubra | Rotkohl | Brassicaceae | packets: rotkohl-roodkop-floraself
+brassica-oleracea-weisskohl | Brassica oleracea convar. capitata var. alba | Weißkohl | Brassicaceae | packets: cavolo-cappuccio-brunswick-larosa
+brassica-rapa-cima-di-rapa | Brassica rapa var. cymosa | Cima di Rapa (Stängelkohl) | Brassicaceae | packets: cima-di-rapa-40-fasanese-fuscello, cima-di-rapa-60-fasanese-fuscello, cima-di-rapa-90-fasanese-fuscello
+brassica-rapa-stielmus | Brassica rapa subsp. rapa (Stielmus) | Stielmus | Brassicaceae | packets: stielmus-namenia-kiepenkerl
+capsicum-annuum | Capsicum annuum | Paprika / Peperoni | Solanaceae | packets: paprika-california-wonder-staro-action, peperone-ciliegia-piccante-larosa, spitzpaprika-sakura-sperli
+cichorium-endivia | Cichorium endivia var. latifolium | Endivie (Escariol) | Asteraceae | packets: indivia-scarola-bionda-a-cuore-pieno-isemidelsole, indivia-scarola-cardoncello-barese-larosa
+citrullus-lanatus | Citrullus lanatus | Wassermelone | Cucurbitaceae | packets: anguria-crimson-sweet-larosa
+cucumis-melo | Cucumis melo | Zuckermelone | Cucurbitaceae | packets: melon-charentais-graines-hubert
+cucumis-sativus | Cucumis sativus | Gurke | Cucurbitaceae | packets: salatgurke-delikatess-floraself, salatgurke-delikatess-kiepenkerl, salatgurke-freiland-sperli
+cucurbita-maxima | Cucurbita maxima | Riesenkürbis / Hokkaido | Cucurbitaceae | packets: zucca-mammouth-gold-larosa, zucca-mammouth-gold-larosa-2, zucca-weisser-hokkaido-handnotiz
+cucurbita-moschata | Cucurbita moschata | Moschuskürbis | Cucurbitaceae | packets: zucca-mini-muscat-handnotiz
+cucurbita-pepo-kuerbis | Cucurbita pepo | Gartenkürbis | Cucurbitaceae | packets: zucca-carnival-handnotiz
+cucurbita-pepo-zucchini | Cucurbita pepo | Zucchini | Cucurbitaceae | packets: courgette-verte-non-coureuse-d-italie-teragile, zucca-rondini-handnotiz
+cucurbita-spec | Cucurbita spec. | Kürbis (Art unbekannt) | Cucurbitaceae | packets: zucca-baked-potato-handnotiz, zucca-mikrowellenkuerbis-handnotiz
+cynara-cardunculus | Cynara cardunculus var. scolymus | Artischocke | Asteraceae | packets: carciofo-romanesco-larosa
+daucus-carota | Daucus carota subsp. sativus | Möhre | Apiaceae | packets: moehre-berkos-f1-sperli
+diplotaxis-tenuifolia | Diplotaxis tenuifolia | Wilde Rauke (Rucola) | Brassicaceae | packets: rukola-wilde-rauke-chrestensen
+glycine-max | Glycine max | Sojabohne | Fabaceae | packets: sojabohne-chiba-green-samenliebe
+helianthus-annuus | Helianthus annuus | Sonnenblume | Asteraceae | packets: sonnenblume-giant-staro-action
+lactuca-sativa | Lactuca sativa | Salat | Asteraceae | packets: kopfsalat-maikoenig-kiepenkerl, laitue-merveille-d-hiver-graines-hubert, lattuga-signorella-larosa, pfluecksalat-australische-gele-floraself, pfluecksalat-lollo-rossa-floraself
+levisticum-officinale | Levisticum officinale | Liebstöckel | Apiaceae | packets: maggikraut-liebstoeckel-floraself
+matricaria-chamomilla | Matricaria chamomilla | Echte Kamille | Asteraceae | packets: kamille-ceres-penny
+mischung-kuechenkraeuter | Kräutermischung (Petersilie, Basilikum, Schnittlauch, Rucola, Dill) | Küchenkräuter-Mischung | Kräutermischung (Apiaceae | packets: kuechenkraeuter-mischung-sperli
+ocimum-basilicum | Ocimum basilicum | Basilikum | Lamiaceae | packets: basilico-foglia-di-lattuga-fuscello, basilico-italiano-classico-fuscello, basilikum-grosser-gruener-genoveser-sperli
+origanum-vulgare | Origanum vulgare | Oregano | Lamiaceae | packets: oregano-kleiner-italiener-sperli
+petroselinum-crispum | Petroselinum crispum | Petersilie | Apiaceae | packets: petersilie-einfache-schnitt-3-penny, petersilie-moskrul-2-chrestensen
+phaseolus-vulgaris | Phaseolus vulgaris | Gartenbohne | Fabaceae | packets: stangenbohne-markant-floraself
+pisum-sativum | Pisum sativum | Erbse | Fabaceae | packets: pisello-progress-n9-coop-vivi-verde, pisello-utrillo-zagaria, pois-primavil-graines-hubert, schalerbse-kleine-rheinlaenderin-floraself
+raphanus-sativus | Raphanus sativus var. sativus | Radieschen | Brassicaceae | packets: radis-de-18-jours-willemse
+salvia-officinalis | Salvia officinalis | Salbei | Lamiaceae | packets: salbei-mehrjaehrig-kiepenkerl
+solanum-lycopersicum | Solanum lycopersicum | Tomate | Solanaceae | packets: pomodoro-cuor-di-bue-orto-grande, pomodoro-petomech-golden-seeds, pomodoro-roma-vf-larosa
+solanum-melongena | Solanum melongena | Aubergine | Solanaceae | packets: aubergine-black-beauty-staro-action, aubergine-violette-de-barbentane-graines-hubert
+spinacia-oleracea | Spinacia oleracea | Spinat | Amaranthaceae | packets: epinard-geant-d-hiver-graines-hubert, spinacio-america-isemidelsole, spinacio-matador-isemidelsole, spinat-monnopa-sperli, spinat-monnopa-sperli-2
+valerianella-locusta | Valerianella locusta | Feldsalat | Caprifoliaceae (Valerianaceae) | packets: feldsalat-verte-de-cambrai-floraself, mache-a-grosse-graine-graines-hubert
+vicia-faba | Vicia faba | Ackerbohne / Puffbohne | Fabaceae | packets: fava-aguadulce-supersimonia-fuscello, puffbohne-perla-kiepenkerl
+vigna-unguiculata-sesquipedalis | Vigna unguiculata subsp. sesquipedalis | Spargelbohne | Fabaceae | packets: fagiolo-rampicante-metro-seme-nero-semimel

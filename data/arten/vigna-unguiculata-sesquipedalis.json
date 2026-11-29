@@ -1,0 +1,120 @@
+{
+ "art": "vigna-unguiculata-sesquipedalis",
+ "taxon": "Vigna unguiculata subsp. sesquipedalis",
+ "synonyms": [
+  "Dolichos sesquipedalis",
+  "Vigna sesquipedalis"
+ ],
+ "name_de": "Spargelbohne",
+ "family": "Fabaceae",
+ "lifecycle": "annual",
+ "frost": "tender",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "good",
+  "loam": "good",
+  "clay": "poor",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, lockerer, warmer Sand- bis Lehmboden, durchlässig. Schwerer, kalter Ton ist ungeeignet (Fäulnis, späte Erwärmung). Stickstoffsammler: nur Kompost.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  200,
+  400
+ ],
+ "spread_cm": [
+  30,
+  50
+ ],
+ "area_m2": 0.2,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -4,
+   -2
+  ],
+  "transplant_weeks": [
+   1,
+   3
+  ],
+  "direct_sow_weeks": [
+   0,
+   4
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
+   4
+  ],
+  "min_soil_temp_c": 15
+ },
+ "pricking": {
+  "needed": false,
+  "when": "Entfällt.",
+  "how": "Direktsaat ab Mitte Mai bei mind. 15 °C Boden; Vorkultur nur in Einzeltöpfen ohne Pikieren, Wurzeln nicht stören."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Erfahrungswert, kein belegter Effekt."
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Unterkultur im Schatten der Ranken, Erfahrungswert."
+   }
+  ],
+  "bad": [
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Zwiebelgewächse gelten traditionell als hemmend für Bohnen."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "cut_at_ground",
+  "note": "Nach der letzten Ernte (Oktober/erster Frost) Ranken abschneiden, Wurzeln mit Stickstoffknöllchen im Boden lassen; Rankhilfe abbauen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Krankheitsbefall entsorgen."
+ },
+ "sources": {
+  "soil": "schaetzung",
+  "ph": "schaetzung",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "timing": [
+   "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata",
+   "https://edis.ifas.ufl.edu/pdf/MV/MV02900.pdf"
+  ],
+  "frost": [
+   "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/vigna-unguiculata"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

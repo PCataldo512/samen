@@ -1,0 +1,141 @@
+{
+ "art": "lactuca-sativa",
+ "taxon": "Lactuca sativa",
+ "synonyms": [],
+ "name_de": "Salat",
+ "family": "Asteraceae",
+ "lifecycle": "annual",
+ "frost": "half_hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": true,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Humoser, lockerer, gut drainierter und gleichmäßig feuchter Lehm; kein frischer Stallmist. Sand mit Kompost anreichern, schwerer Ton verschlämmt und fördert Fäulnis.",
+ "ph": [
+  6.0,
+  7.0
+ ],
+ "height_cm": [
+  15,
+  30
+ ],
+ "spread_cm": [
+  20,
+  30
+ ],
+ "area_m2": 0.08,
+ "timing": {
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -10,
+   -6
+  ],
+  "transplant_weeks": [
+   -6,
+   0
+  ],
+  "direct_sow_weeks": [
+   -8,
+   2
+  ],
+  "autumn_sow_weeks": [
+   -9,
+   -3
+  ],
+  "weeks_to_transplant": [
+   4,
+   5
+  ],
+  "min_soil_temp_c": 5
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2 Wochen nach der Aussaat (bei Anzucht in Schalen).",
+  "how": "Einzeln in Töpfe oder Presstöpfe setzen und nicht tiefer als zuvor pflanzen: Das Herz muss frei bleiben, sonst fault der Kopfsalat. Kühl (ca. 12–16 °C) halten."
+ },
+ "companions": {
+  "good": [
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Klassische Mischkultur, nutzt Platz zeitlich versetzt."
+   },
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Schnelle Zwischenkultur in derselben Reihe."
+   },
+   {
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Platzsparende Mischkultur, ähnliche Ansprüche."
+   }
+  ],
+  "bad": [
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Gilt als schlechter Nachbar (Erfahrungswert)."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Kopf bzw. Pflanze bodennah mit der Wurzel entfernen; geschossene Pflanzen sofort abräumen, Reste nicht liegen lassen (Schnecken, Grauschimmel).",
+  "compost": "yes",
+  "compost_diseased": "hot_only",
+  "compost_note": "Gesunde Reste kompostierbar; bei Fäule oder Grauschimmel nur heiß kompostieren oder entsorgen."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "schaetzung",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "schaetzung",
+  "frost": "recherche",
+  "lifecycle": "schaetzung"
+ },
+ "quellen": {
+  "soil": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+  ],
+  "ph": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+  ],
+  "timing": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf",
+   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+  ],
+  "frost": [
+   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}

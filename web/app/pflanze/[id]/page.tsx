@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { getAllSeeds, getSeed } from '@/lib/data'
+import { getAllSeeds, getArt, getSeed, summarize, summarizeArt } from '@/lib/data'
 import { ANBAU_LABELS, type SeedRecord } from '@/lib/types'
 import { withBase } from '@/lib/url'
-import { SowingCalendar } from '@/components/sowing-calendar'
+import { PacketCalendar } from '@/components/art-detail/packet-calendar'
+import { ArtProfileSummary } from '@/components/art-detail/art-card'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
 import { Section, Fact } from '@/components/seed-detail/section'
 import { Thresholds } from '@/components/seed-detail/thresholds'
@@ -76,9 +77,13 @@ export default async function PflanzePage({ params }: Props) {
   const prev = idx > 0 ? all[idx - 1] : null
   const next = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null
 
+  const rec = getArt(s.art)
+  const artSum = summarizeArt(s.art, rec, s)
+  const packetSum = summarize(s)
+  const siblings = all.filter((x) => x.art === s.art && x.id !== s.id)
   const src = (k: string) => s.sources?.[k] ?? null
   const [family, genus] = s.category.split(',').map((x) => x.trim())
-  const photo = s.fotos?.[0]
+  const photo = summarize(s).photo
   const expired = isExpired(s.seed.expiry)
   const sd = s.seed
 
@@ -191,13 +196,41 @@ export default async function PflanzePage({ params }: Props) {
         </div>
       </header>
 
+      <Link
+        href={`/art/${s.art}`}
+        className="flex items-center justify-between gap-3 rounded-2xl border bg-card p-4 hover:bg-muted sm:p-5"
+      >
+        <span>
+          <span className="block text-xs uppercase tracking-wide text-muted-foreground">Art</span>
+          <span className="font-serif text-lg font-semibold">{artSum.nameDe}</span>
+          <span className="ml-2 text-sm italic text-muted-foreground">{artSum.taxon}</span>
+        </span>
+        <span className="text-sm text-primary">Artprofil →</span>
+      </Link>
+
+      {siblings.length > 0 && (
+        <Section title="Weitere Sorten dieser Art">
+          <ul className="flex flex-wrap gap-2 text-sm">
+            {siblings.map((x) => (
+              <li key={x.id}>
+                <Link href={`/pflanze/${x.id}`} className="inline-block rounded-full border px-3 py-1 hover:bg-muted">
+                  {x.seed.variety || x.display_pid}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
       <Section title="Aussaat- & Erntekalender">
-        <SowingCalendar
-          sowIndoor={sd.sow_indoor_months ?? []}
-          sowOutdoor={sd.sow_outdoor_months ?? []}
-          harvest={sd.harvest_months ?? []}
-        />
+        <PacketCalendar packet={packetSum} art={artSum} />
       </Section>
+
+      {rec && (
+        <Section title="Artprofil im Überblick">
+          <ArtProfileSummary art={rec} />
+        </Section>
+      )}
 
       <Section title="Eckdaten">
         <dl className="grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-3">

@@ -1,0 +1,126 @@
+{
+ "art": "levisticum-officinale",
+ "taxon": "Levisticum officinale",
+ "synonyms": [
+  "Ligusticum levisticum"
+ ],
+ "name_de": "Liebstöckel",
+ "family": "Apiaceae",
+ "lifecycle": "perennial",
+ "frost": "hardy",
+ "location": {
+  "outdoor": true,
+  "greenhouse": false,
+  "container": true,
+  "indoor_only": false
+ },
+ "soil": {
+  "sand": "ok",
+  "loam": "good",
+  "clay": "ok",
+  "humus": "good"
+ },
+ "soil_note": "Nährstoffreicher, tiefgründiger, frischer bis feuchter Boden (Sandlehm bis Lehm). Auf Sand häufig gießen und Kompost zugeben; auf schwerem Ton Staunässe vermeiden. Starkzehrer, jährlich Kompost.",
+ "ph": [
+  6.0,
+  7.5
+ ],
+ "height_cm": [
+  100,
+  200
+ ],
+ "spread_cm": [
+  60,
+  90
+ ],
+ "area_m2": 0.5,
+ "timing": {
+  "pre_cultivate": "required",
+  "indoor_sow_weeks": [
+   -10,
+   -6
+  ],
+  "transplant_weeks": [
+   0,
+   2
+  ],
+  "direct_sow_weeks": null,
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   8,
+   10
+  ],
+  "min_soil_temp_c": 8
+ },
+ "pricking": {
+  "needed": true,
+  "when": "Sobald die ersten echten Blätter erscheinen, etwa 2–3 Wochen nach der Aussaat.",
+  "how": "Einzeln in tiefere Töpfe (ca. 9–10 cm) setzen, da sich früh eine Pfahlwurzel bildet; hell und bei ca. 15–18 °C weiterziehen, vor dem Auspflanzen abhärten."
+ },
+ "companions": {
+  "good": [],
+  "bad": [
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "Doldenblütler mit starker Konkurrenz um Nährstoffe und Platz; getrennt halten."
+   }
+  ]
+ },
+ "clearing": {
+  "method": "perennial_cutback",
+  "note": "Staude: stirbt im Herbst oberirdisch ab und treibt im Frühjahr neu aus. Abgestorbene Stängel nach starkem Frost oder im Frühjahr entfernen; alle paar Jahre teilen.",
+  "compost": "chopped",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Stängel zerkleinert kompostieren (grobe, hohle Stängel verrotten langsam). Befallenes Laub (z. B. Blattfleckenpilze, Lauchmotte-Larven) über den Restmüll."
+ },
+ "sources": {
+  "soil": "recherche",
+  "ph": "recherche",
+  "height_cm": "recherche",
+  "spread_cm": "schaetzung",
+  "area_m2": "schaetzung",
+  "timing": "recherche",
+  "pricking": "schaetzung",
+  "companions": "schaetzung",
+  "clearing": "schaetzung",
+  "location": "recherche",
+  "frost": "recherche",
+  "lifecycle": "recherche"
+ },
+ "quellen": {
+  "soil": [
+   "https://www.rhs.org.uk/herbs/lovage",
+   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html"
+  ],
+  "ph": [
+   "https://www.rhs.org.uk/herbs/lovage"
+  ],
+  "height_cm": [
+   "https://www.rhs.org.uk/herbs/lovage"
+  ],
+  "timing": [
+   "https://www.rhs.org.uk/herbs/lovage",
+   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+  ],
+  "clearing": [
+   "https://www.rhs.org.uk/herbs/lovage"
+  ],
+  "location": [
+   "https://www.rhs.org.uk/herbs/lovage",
+   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html"
+  ],
+  "frost": [
+   "https://www.rhs.org.uk/herbs/lovage"
+  ],
+  "lifecycle": [
+   "https://www.rhs.org.uk/herbs/lovage"
+  ]
+ },
+ "updated": "2026-11-29",
+ "review": {
+  "status": "entwurf",
+  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+ }
+}
