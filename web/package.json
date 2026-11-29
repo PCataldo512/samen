@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/gen-public.mjs && next dev",
-    "gen": "node scripts/gen-public.mjs",
-    "prebuild": "node scripts/gen-public.mjs && node scripts/prepare-photos.mjs",
+    "dev": "node scripts/gen-public.mjs && node scripts/gen-api.mjs && next dev",
+    "gen": "node scripts/gen-public.mjs && node scripts/gen-api.mjs",
+    "prebuild": "node scripts/gen-public.mjs && node scripts/gen-api.mjs && node scripts/test-api.mjs && node scripts/validate-arten.mjs && node scripts/prepare-photos.mjs",
     "build": "next build",
     "api": "node scripts/dev-api.mjs",
-    "dev:edit": "node scripts/dev-api.mjs & node scripts/gen-public.mjs && next dev",
+    "dev:edit": "node scripts/dev-api.mjs & node scripts/gen-public.mjs && node scripts/gen-api.mjs && next dev",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
