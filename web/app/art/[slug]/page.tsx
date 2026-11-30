@@ -1,19 +1,20 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { getAllArtSlugs, getArt, getArtGroups, getAllSeeds } from '@/lib/data'
-import { FROST_LABELS, LIFECYCLE_LABELS } from '@/lib/types'
+import { getAllPageSlugs, getArt, getReviews, getArtGroups, getAllSeeds, summarizeArt } from '@/lib/data'
+import { FROST_LABELS, LIFECYCLE_LABELS, isPlaceholder } from '@/lib/types'
 import { familyColor } from '@/lib/family-colors'
 import { Section } from '@/components/seed-detail/section'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
 import { ClimateCalendar } from '@/components/art-detail/climate-calendar'
+import { ReviewPanel } from '@/components/art-detail/review-panel'
 import { AdviceList } from '@/components/advice/advice-list'
-import { ClimateNeedsBlock, Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
+import { ClimateNeedsBlock, CompanionsSection, Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
 
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return getAllArtSlugs().map((slug) => ({ slug }))
+  return getAllPageSlugs().map((slug) => ({ slug }))
 }
 
 type Props = { params: Promise<{ slug: string }> }
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!art && !seed) return {}
   return {
     title: art?.name_de ?? seed!.display_pid,
-    description: art ? `${art.name_de} (${art.taxon}) – Boden, Platz, Aussaat, Nachbarn, Kompost` : seed!.scientific_name,
+    description: isPlaceholder(art) ? `${art!.name_de} (${art!.taxon}) – Platzhalter, noch nicht recherchiert` : art ? `${art.name_de} (${art.taxon}) – Boden, Platz, Aussaat, Nachbarn, Kompost` : seed!.scientific_name,
   }
 }
 
@@ -33,12 +34,14 @@ const SECTION_TITLES = ['Boden', 'Größe & Platz', 'Standort', 'Pikieren', 'Nac
 
 export default async function ArtPage({ params }: Props) {
   const { slug } = await params
-  const group = getArtGroups().find((g) => g.art.art === slug)
-  if (!group) notFound()
+  const group = getArtGroups().find((g) => g.art.art === slug) ?? null
   const rec = getArt(slug)
-  const known = new Set(getAllArtSlugs())
-  const art = group.art
-  const first = group.varieties[0]?.packets[0] ?? null
+  if (!group && !rec) notFound()
+  // Placeholder species (status "platzhalter") only carry names and companions; a packet may or may not exist yet.
+  const placeholder = isPlaceholder(rec)
+  const known = new Set(getAllPageSlugs())
+  const art = group ? group.art : summarizeArt(slug, rec, null)
+  const first = group?.varieties[0]?.packets[0] ?? null
   const color = familyColor(art.family)
 
   return (
@@ -60,13 +63,17 @@ export default async function ArtPage({ params }: Props) {
         </div>
       </header>
 
-      <AdviceList art={art} />
+      {!placeholder && <AdviceList art={art} />}
 
       {rec && <ReviewNotice art={rec} />}
+      {rec && !placeholder && (
+        <ReviewPanel art={slug} status={rec.review?.status} checkedBy={rec.review?.checked_by} checkedOn={rec.review?.checked_on} fields={rec.review?.fields} note={rec.review?.note} hasFile={getReviews().has(slug)} />
+      )}
 
       <Section title="Sorten & Tüten">
+        {!group && <p className="text-sm text-muted-foreground">Noch keine Tüte dieser Art erfasst.</p>}
         <ul className="space-y-3">
-          {group.varieties.map((v) => (
+          {group?.varieties.map((v) => (
             <li key={v.key}>
               <div className="font-medium">
                 {v.variety}
@@ -76,8 +83,6 @@ export default async function ArtPage({ params }: Props) {
                 {v.packets.map((p) => (
                   <li key={p.id}>
                     <Link href={`/pflanze/${p.id}`} className="text-primary underline underline-offset-2">{p.brand || p.name}</Link>
-                    <span className="text-muted-foreground"> · haltbar bis {p.expiry ?? 'unbekannt'}</span>
-                    {p.expired && <span className="ml-1.5 rounded-full bg-destructive px-2 py-px text-[10px] font-medium text-white">abgelaufen</span>}
                   </li>
                 ))}
               </ul>
@@ -86,14 +91,16 @@ export default async function ArtPage({ params }: Props) {
         </ul>
       </Section>
 
-      <Section title="Klima-Kalender">
+      {(group || !placeholder) && <Section title="Klima-Kalender">
         <ClimateCalendar packet={first} art={art} />
-        {rec ? <><SourceBadge kind={rec.sources?.timing} className="!ml-0 mt-2" /><Quellen art={rec} keys={['timing']} /></> : <Pending />}
-      </Section>
+        {rec && !placeholder ? <><SourceBadge kind={rec.sources?.timing} className="!ml-0 mt-2" /><Quellen art={rec} keys={['timing']} /></> : <Pending />}
+      </Section>}
 
-      {rec && <ClimateNeedsBlock art={rec} />}
+      {rec && !placeholder && <ClimateNeedsBlock art={rec} />}
 
-      {rec ? (
+      {rec && placeholder ? (
+        <CompanionsSection art={rec} known={known} />
+      ) : rec ? (
         <ProfileSections art={rec} known={known} />
       ) : (
         SECTION_TITLES.map((t) => (

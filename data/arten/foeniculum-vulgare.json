@@ -1,0 +1,126 @@
+{
+  "art": "foeniculum-vulgare",
+  "taxon": "Foeniculum vulgare",
+  "synonyms": [],
+  "name_de": "Fenchel",
+  "family": "Apiaceae",
+  "lifecycle": "perennial",
+  "frost": "half_hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "cichorium-endivia",
+        "name": "Endivie (Winterendivie, Eskariol)",
+        "why": "Aus dem Eintrag bei Endivie (Winterendivie, Eskariol) übernommen (umgekehrte Richtung): In der BUND-Tabelle als guter Nachbar der Endivie gelistet (Fenchel führt Endivien ebenfalls als gute Nachbarn).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Aus dem Eintrag bei Kohlrabi übernommen (umgekehrte Richtung): Fenchel gilt laut gartengemuesekiosk.de als schlechter Nachbar von Kohlrabi.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+      },
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Aus dem Eintrag bei Paprika übernommen (umgekehrte Richtung): Beeinträchtigt laut Gartenjournal die Entwicklung; auch in der BUND-Tabelle als schlecht geführt.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "glycine-max",
+        "name": "Sojabohne (Edamame)",
+        "why": "Aus dem Eintrag bei Sojabohne (Edamame) übernommen (umgekehrte Richtung): Knollenfenchel als ungünstiger Nachbar genannt.",
+        "source": "recherche",
+        "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+      },
+      {
+        "art": "levisticum-officinale",
+        "name": "Liebstöckel",
+        "why": "Aus dem Eintrag bei Liebstöckel übernommen (umgekehrte Richtung): Doldenblütler mit starker Konkurrenz um Nährstoffe und Platz; getrennt halten.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "mischung-kuechenkraeuter",
+        "name": "Küchenkräuter-Mischung",
+        "why": "Aus dem Eintrag bei Küchenkräuter-Mischung übernommen (umgekehrte Richtung): Dill ist laut BUND mit Fenchel unverträglich; Fenchel sollte vom Kräuterbeet getrennt stehen.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Aus dem Eintrag bei Basilikum übernommen (umgekehrte Richtung): Gibt Stoffe an den Boden ab, die viele Pflanzen, auch Basilikum, nicht vertragen.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      },
+      {
+        "art": "petroselinum-crispum",
+        "name": "Petersilie",
+        "why": "Aus dem Eintrag bei Petersilie übernommen (umgekehrte Richtung): Gleiche Familie (Doldenblütler), teilt Krankheiten und Schädlinge; nicht nebeneinander anbauen.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne (Busch- und Stangenbohne)",
+        "why": "Aus dem Eintrag bei Gartenbohne (Busch- und Stangenbohne) übernommen (umgekehrte Richtung): Als ungünstiger Nachbar von Bohnen gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Aus dem Eintrag bei Tomate übernommen (umgekehrte Richtung): In der BUND-Tabelle als schlechter Nachbar gelistet (hemmt viele Gemüse im Wuchs).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
+        "why": "Aus dem Eintrag bei Dicke Bohne (Puff-, Sau-, Ackerbohne) übernommen (umgekehrte Richtung): Als ungünstiger Nachbar der Dicken Bohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+      },
+      {
+        "art": "vigna-unguiculata-sesquipedalis",
+        "name": "Spargelbohne (Meterbohne)",
+        "why": "Aus dem Eintrag bei Spargelbohne (Meterbohne) übernommen (umgekehrte Richtung): In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

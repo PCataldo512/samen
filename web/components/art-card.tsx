@@ -93,7 +93,6 @@ export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }
         </p>
         <ul className="relative z-10 flex flex-wrap gap-1.5">
           {varieties.map((v) => {
-            const exp = v.packets.filter((p) => p.expired).length
             return (
               <li key={v.key}>
                 <Link
@@ -102,11 +101,6 @@ export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }
                 >
                   {v.variety}
                   {v.packets.length > 1 && <span className="rounded bg-secondary px-1 text-[10px] font-semibold">×{v.packets.length}</span>}
-                  {exp > 0 && (
-                    <span className="rounded bg-destructive px-1 text-[10px] font-semibold text-white">
-                      abgelaufen{v.packets.length > 1 ? ` ${exp}/${v.packets.length}` : ''}
-                    </span>
-                  )}
                 </Link>
               </li>
             )

@@ -19,7 +19,7 @@ const E = {
   src: ['recherche', 'schaetzung', 'tuete'],
   heat: ['low', 'medium', 'high'],
   csrc: ['recherche', 'volkswissen', 'schaetzung'],
-  review: ['entwurf', 'recherchiert', 'geprueft'],
+  review: ['entwurf', 'platzhalter', 'recherchiert', 'geprueft'],
 }
 const errors = []
 const warns = []
@@ -37,6 +37,9 @@ const range = (f, k, v, { nullable = true, lo = -Infinity, hi = Infinity } = {})
 const all = fs.readdirSync(ARTEN).filter((f) => f.endsWith('.json'))
 const known = new Set(all.map((f) => f.slice(0, -5)))
 const STRICT = process.argv.includes('--strict')
+const placeholders = new Set(
+  all.filter((f) => JSON.parse(fs.readFileSync(path.join(ARTEN, f), 'utf8')).review?.status === 'platzhalter').map((f) => f.slice(0, -5)),
+)
 const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
 const files = only.length ? only.map((s) => `${s}.json`) : all
 
@@ -51,35 +54,41 @@ for (const file of files) {
   }
   if (a.art !== file.slice(0, -5)) err(f, `art "${a.art}" != file name`)
   if (!SLUG.test(a.art ?? '')) err(f, 'art slug invalid')
-  for (const k of ['taxon', 'name_de', 'family', 'soil_note', 'updated']) if (!isStr(a[k])) err(f, `${k} missing`)
+  // Placeholder (review.status "platzhalter"): taxon, names, family, lifecycle, frost and companions only;
+  // everything else may be null. Replaced in place once a packet of that taxon is added and researched.
+  const PH = a.review?.status === 'platzhalter'
+  for (const k of PH ? ['taxon', 'name_de', 'family', 'updated'] : ['taxon', 'name_de', 'family', 'soil_note', 'updated'])
+    if (!isStr(a[k])) err(f, `${k} missing`)
   if (!Array.isArray(a.synonyms)) err(f, 'synonyms must be array')
   if (!E.lifecycle.includes(a.lifecycle)) err(f, `lifecycle ${a.lifecycle}`)
   if (!E.frost.includes(a.frost)) err(f, `frost ${a.frost}`)
-  const L = a.location ?? {}
-  for (const k of ['outdoor', 'greenhouse', 'container', 'indoor_only'])
-    if (typeof L[k] !== 'boolean') err(f, `location.${k} must be boolean`)
-  if (L.indoor_only && (L.outdoor || L.greenhouse)) err(f, 'indoor_only conflicts with outdoor/greenhouse')
-  for (const k of ['sand', 'loam', 'clay', 'humus']) if (!E.rating.includes(a.soil?.[k])) err(f, `soil.${k}`)
-  range(f, 'ph', a.ph, { lo: 4, hi: 9 })
-  range(f, 'height_cm', a.height_cm, { nullable: false, lo: 1, hi: 500 })
-  range(f, 'spread_cm', a.spread_cm, { nullable: false, lo: 1, hi: 400 })
-  if (typeof a.area_m2 !== 'number' || a.area_m2 <= 0 || a.area_m2 > 10) err(f, 'area_m2 must be number 0..10')
-  const T = a.timing
-  if (!T) err(f, 'timing missing')
-  else {
-    if (!E.pre.includes(T.pre_cultivate)) err(f, `timing.pre_cultivate ${T.pre_cultivate}`)
-    for (const k of ['indoor_sow_weeks', 'transplant_weeks', 'direct_sow_weeks', 'autumn_sow_weeks'])
-      range(f, `timing.${k}`, T[k], { lo: -40, hi: 40 })
-    range(f, 'timing.weeks_to_transplant', T.weeks_to_transplant, { lo: 1, hi: 30 })
-    if (T.min_soil_temp_c !== null && typeof T.min_soil_temp_c !== 'number') err(f, 'timing.min_soil_temp_c')
-    if (T.pre_cultivate === 'required' && (!T.indoor_sow_weeks || !T.transplant_weeks))
-      err(f, 'pre_cultivate=required needs indoor_sow_weeks and transplant_weeks')
-    if (T.pre_cultivate === 'no' && T.indoor_sow_weeks) warn(f, 'pre_cultivate=no but indoor_sow_weeks set')
-    if (!T.indoor_sow_weeks && !T.direct_sow_weeks && !T.autumn_sow_weeks) err(f, 'no sowing window at all')
+  if (!PH) {
+    const L = a.location ?? {}
+    for (const k of ['outdoor', 'greenhouse', 'container', 'indoor_only'])
+      if (typeof L[k] !== 'boolean') err(f, `location.${k} must be boolean`)
+    if (L.indoor_only && (L.outdoor || L.greenhouse)) err(f, 'indoor_only conflicts with outdoor/greenhouse')
+    for (const k of ['sand', 'loam', 'clay', 'humus']) if (!E.rating.includes(a.soil?.[k])) err(f, `soil.${k}`)
+    range(f, 'ph', a.ph, { lo: 4, hi: 9 })
+    range(f, 'height_cm', a.height_cm, { nullable: false, lo: 1, hi: 500 })
+    range(f, 'spread_cm', a.spread_cm, { nullable: false, lo: 1, hi: 400 })
+    if (typeof a.area_m2 !== 'number' || a.area_m2 <= 0 || a.area_m2 > 10) err(f, 'area_m2 must be number 0..10')
+    const T = a.timing
+    if (!T) err(f, 'timing missing')
+    else {
+      if (!E.pre.includes(T.pre_cultivate)) err(f, `timing.pre_cultivate ${T.pre_cultivate}`)
+      for (const k of ['indoor_sow_weeks', 'transplant_weeks', 'direct_sow_weeks', 'autumn_sow_weeks'])
+        range(f, `timing.${k}`, T[k], { lo: -40, hi: 40 })
+      range(f, 'timing.weeks_to_transplant', T.weeks_to_transplant, { lo: 1, hi: 30 })
+      if (T.min_soil_temp_c !== null && typeof T.min_soil_temp_c !== 'number') err(f, 'timing.min_soil_temp_c')
+      if (T.pre_cultivate === 'required' && (!T.indoor_sow_weeks || !T.transplant_weeks))
+        err(f, 'pre_cultivate=required needs indoor_sow_weeks and transplant_weeks')
+      if (T.pre_cultivate === 'no' && T.indoor_sow_weeks) warn(f, 'pre_cultivate=no but indoor_sow_weeks set')
+      if (!T.indoor_sow_weeks && !T.direct_sow_weeks && !T.autumn_sow_weeks) err(f, 'no sowing window at all')
+    }
+    const P = a.pricking
+    if (!P || typeof P.needed !== 'boolean') err(f, 'pricking.needed')
+    else if (P.needed && (!isStr(P.when) || !isStr(P.how))) err(f, 'pricking.when/how required when needed')
   }
-  const P = a.pricking
-  if (!P || typeof P.needed !== 'boolean') err(f, 'pricking.needed')
-  else if (P.needed && (!isStr(P.when) || !isStr(P.how))) err(f, 'pricking.when/how required when needed')
   for (const side of ['good', 'bad']) {
     const list = a.companions?.[side]
     if (!Array.isArray(list)) {
@@ -93,21 +102,35 @@ for (const file of files) {
       if (c.art === a.art) err(f, 'companion is itself')
     }
   }
-  const C = a.clearing ?? {}
-  if (!E.method.includes(C.method)) err(f, `clearing.method ${C.method}`)
-  if (!E.compost.includes(C.compost)) err(f, `clearing.compost ${C.compost}`)
-  if (!E.compostD.includes(C.compost_diseased)) err(f, `clearing.compost_diseased ${C.compost_diseased}`)
-  if (!isStr(C.note) || !isStr(C.compost_note)) err(f, 'clearing.note/compost_note')
+  if (!PH) {
+    const C = a.clearing ?? {}
+    if (!E.method.includes(C.method)) err(f, `clearing.method ${C.method}`)
+    if (!E.compost.includes(C.compost)) err(f, `clearing.compost ${C.compost}`)
+    if (!E.compostD.includes(C.compost_diseased)) err(f, `clearing.compost_diseased ${C.compost_diseased}`)
+    if (!isStr(C.note) || !isStr(C.compost_note)) err(f, 'clearing.note/compost_note')
+  }
   for (const [k, v] of Object.entries(a.sources ?? {})) {
     if (!(k in a)) err(f, `sources.${k}: no such field`)
     if (!E.src.includes(v)) err(f, `sources.${k} = ${v}`)
     if (v === 'recherche' && !(a.quellen?.[k]?.length)) err(f, `sources.${k}=recherche but no quellen.${k}`)
   }
-  for (const k of ['soil', 'timing', 'companions', 'clearing', 'pricking', 'location', 'height_cm'])
-    if (!a.sources?.[k]) err(f, `sources.${k} missing`)
+  if (PH) {
+    for (const [k, v] of Object.entries(a.sources ?? {}))
+      if (v !== 'schaetzung') err(f, `placeholder: sources.${k} must be schaetzung, not ${v}`)
+    if (Object.keys(a.belege ?? {}).length) err(f, 'placeholder: belege must be empty')
+    for (const k of ['harvest_windows']) if (a[k] != null && !Array.isArray(a[k])) err(f, `${k} must be array or null`)
+    for (const side of ['good', 'bad'])
+      for (const c of a.companions?.[side] ?? [])
+      {
+        if (!E.csrc.includes(c.source)) err(f, `companions.${side} ${c.name}: source ${c.source}`)
+        if (c.source === 'recherche' && !/^https?:\/\//.test(c.quelle ?? '')) err(f, `companions.${side} ${c.name}: recherche needs quelle URL`)
+      }
+  } else
+    for (const k of ['soil', 'timing', 'companions', 'clearing', 'pricking', 'location', 'height_cm'])
+      if (!a.sources?.[k]) err(f, `sources.${k} missing`)
 
   // ---------- schema v2 (required with --strict or when review.status != entwurf)
-  const v2 = STRICT || (a.review && a.review.status !== 'entwurf')
+  const v2 = !PH && (STRICT || (a.review && a.review.status !== 'entwurf'))
   if (v2) {
     if (!Array.isArray(a.harvest_windows) || !a.harvest_windows.length) err(f, 'harvest_windows missing')
     else
@@ -149,6 +172,7 @@ if (!only.length) {
     const d = JSON.parse(fs.readFileSync(path.join(DATA, p), 'utf8'))
     if (!d.art) err(p, 'packet has no art')
     else if (!known.has(d.art)) warn(p, `art ${d.art} has no data/arten record yet`)
+    else if (placeholders.has(d.art)) warn(p, `art ${d.art} is still a placeholder: research the profile and overwrite data/arten/${d.art}.json (see SCHEMA.md)`)
   }
 }
 for (const w of warns) console.log('WARN ', w)

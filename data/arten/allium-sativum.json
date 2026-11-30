@@ -1,0 +1,140 @@
+{
+  "art": "allium-sativum",
+  "taxon": "Allium sativum",
+  "synonyms": [],
+  "name_de": "Knoblauch",
+  "family": "Amaryllidaceae",
+  "lifecycle": "perennial",
+  "frost": "hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Aus dem Eintrag bei Rote Bete übernommen (umgekehrte Richtung): Als gute Nachbarin der Roten Bete gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+      },
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Aus dem Eintrag bei Paprika übernommen (umgekehrte Richtung): Hält laut Gartenjournal schädliche Pilze fern.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Aus dem Eintrag bei Möhre übernommen (umgekehrte Richtung): In der BUND-Tabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Aus dem Eintrag bei Tomate übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Aus dem Eintrag bei Brokkoli übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-gruenkohl",
+        "name": "Grünkohl",
+        "why": "Aus dem Eintrag bei Grünkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Aus dem Eintrag bei Kohlrabi übernommen (umgekehrte Richtung): Knoblauch gilt laut gartengemuesekiosk.de als schlechter Nachbar von Kohlrabi; auch in der BUND-Tabelle bei den Kohlgewächsen ungünstig.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+      },
+      {
+        "art": "brassica-oleracea-rosenkohl",
+        "name": "Rosenkohl",
+        "why": "Aus dem Eintrag bei Rosenkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rotkohl",
+        "name": "Rotkohl",
+        "why": "Aus dem Eintrag bei Rotkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne (Busch- und Stangenbohne)",
+        "why": "Aus dem Eintrag bei Gartenbohne (Busch- und Stangenbohne) übernommen (umgekehrte Richtung): Als ungünstiger Nachbar von Bohnen gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Aus dem Eintrag bei Erbse übernommen (umgekehrte Richtung): Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
+        "why": "Aus dem Eintrag bei Dicke Bohne (Puff-, Sau-, Ackerbohne) übernommen (umgekehrte Richtung): Als ungünstiger Nachbar gelistet; Alliaceen stören laut englischer Quelle die Stickstoffbindung der Bohnen.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+      },
+      {
+        "art": "vigna-unguiculata-sesquipedalis",
+        "name": "Spargelbohne (Meterbohne)",
+        "why": "Aus dem Eintrag bei Spargelbohne (Meterbohne) übernommen (umgekehrte Richtung): In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

@@ -110,9 +110,9 @@
       {
         "art": "ocimum-basilicum",
         "name": "Basilikum",
-        "why": "Leinetal24 nennt Basilikum förderlich (gegen Gurkenmehltau und Weiße Fliege). Der Basilikum-Steckbrief rät dagegen wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab; die Quellenlage ist uneinheitlich.",
+        "why": "Mehrere Quellen (Gartenrat, Biogartenbedarf, Utah State Extension, Leinetal24) nennen Basilikum als förderlichen Nachbarn der Gurke (ätherische Öle gegen Gurkenmehltau und Weiße Fliege). Nur der Utopia-Ratgeber zum Basilikum rät wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab. Die Quellenlage ist uneinheitlich, die Mehrheit spricht für gute Nachbarschaft.",
         "source": "recherche",
-        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+        "quelle": "https://gartenrat.de/gurken-mischkultur-nachbarn/"
       },
       {
         "art": "tropaeolum-majus",
@@ -221,7 +221,10 @@
     "companions": [
       "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
       "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
-      "https://extension.oregonstate.edu/imported-publication/companion-planting"
+      "https://extension.oregonstate.edu/imported-publication/companion-planting",
+      "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+      "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+      "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting"
     ]
   },
   "belege": {
@@ -339,6 +342,18 @@
       {
         "url": "https://extension.oregonstate.edu/imported-publication/companion-planting",
         "quote": "Try using corn stalks as natural trellises for smaller types of vining cucumbers"
+      },
+      {
+        "url": "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+        "quote": "Förderlich ist auch das Basilikum. In diesem Fall sind es aber nicht die Blüten, sondern die speziellen ätherischen Öle, die dieses Kraut produziert."
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Basilikum : gut gegen Gurkenmehltau und Weiße Fliege"
+      },
+      {
+        "url": "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting",
+        "quote": "Basil attracts whiteflies, keeping them away from early-growing cucumbers and tomatoes."
       }
     ]
   },

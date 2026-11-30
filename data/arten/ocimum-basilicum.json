@@ -92,16 +92,16 @@
     "why": "Wird gern als Nachbar von Nachtschattengewächsen wie Tomate und Paprika gepflanzt.",
     "source": "recherche",
     "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   }
-  ],
-  "bad": [
+   },
    {
     "art": "cucumis-sativus",
     "name": "Gurke",
-    "why": "Starkzehrend und wasserhungrig; nimmt dem Basilikum Wasser und Nährstoffe (Kürbisgewächse allgemein ungünstig). Quellen widersprechen sich teils.",
+    "why": "Mehrere Quellen (Gartenrat, Biogartenbedarf, Utah State Extension, Leinetal24) nennen Basilikum als förderlichen Nachbarn der Gurke (ätherische Öle gegen Gurkenmehltau und Weiße Fliege). Nur der Utopia-Ratgeber zum Basilikum rät wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab. Die Quellenlage ist uneinheitlich, die Mehrheit spricht für gute Nachbarschaft.",
     "source": "recherche",
-    "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   },
+    "quelle": "https://gartenrat.de/gurken-mischkultur-nachbarn/"
+   }
+  ],
+  "bad": [
    {
     "art": "foeniculum-vulgare",
     "name": "Fenchel",
@@ -117,7 +117,7 @@
     "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
    },
    {
-    "art": "mentha-spicata",
+    "art": "mentha-x-piperita",
     "name": "Minze",
     "why": "Rasch wuchernde Wurzeln können das Basilikum ersticken.",
     "source": "recherche",
@@ -191,7 +191,10 @@
   ],
   "companions": [
    "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
-   "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+   "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+   "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+   "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting"
   ],
   "clearing": [
    "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
@@ -327,6 +330,18 @@
    {
     "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
     "quote": "Allerdings breiten sich die Wurzeln der Minze sehr rigoros und schnell aus, was dazu führen kann, dass das Basilikum erstickt."
+   },
+   {
+    "url": "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+    "quote": "Förderlich ist auch das Basilikum. In diesem Fall sind es aber nicht die Blüten, sondern die speziellen ätherischen Öle, die dieses Kraut produziert."
+   },
+   {
+    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+    "quote": "Basilikum : gut gegen Gurkenmehltau und Weiße Fliege"
+   },
+   {
+    "url": "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting",
+    "quote": "Basil attracts whiteflies, keeping them away from early-growing cucumbers and tomatoes."
    }
   ],
   "clearing": [

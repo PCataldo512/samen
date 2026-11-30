@@ -10,7 +10,7 @@ import { useClimate } from '@/components/climate/climate-context'
 import { ArtCard } from './art-card'
 import {
   AREA_LABELS, EMPTY_FILTERS, HARDY_LABELS, HEIGHT_LABELS, LOC_LABELS, PRE_LABELS, SORT_LABELS, SOIL_MODE_LABELS, SeedFilters, allPackets, buildData, matches,
-  type AreaKey, type ExpiredMode, type Filters, type HardyKey, type HeightKey, type LocKey, type PreKey, type SoilMode, type SortKey,
+  type AreaKey, type Filters, type HardyKey, type HeightKey, type LocKey, type PreKey, type SoilMode, type SortKey,
 } from './seed-filters'
 
 const list = (s: string | null) => (s ? s.split(',').filter(Boolean) : [])
@@ -21,7 +21,6 @@ const pick = <T extends string>(s: string | null, labels: Record<T, string>) => 
 function parse(search: string): Filters {
   const p = new URLSearchParams(search)
   const sort = p.get('sort') as SortKey
-  const exp = p.get('abgelaufen') as ExpiredMode
   const soil = p.get('boden') as SoilType
   return {
     q: p.get('q') ?? '',
@@ -42,7 +41,7 @@ function parse(search: string): Filters {
     compost: p.get('kompost') === '1',
     compostDiseased: p.get('kompostkrank') === '1',
     hardy: pick<HardyKey>(p.get('frost'), HARDY_LABELS),
-    expired: exp === 'ja' || exp === 'nein' ? exp : 'alle',
+    expired: 'alle',
     good: p.get('gut') === '1',
     sort: sort in SORT_LABELS ? sort : 'name',
   }
@@ -67,7 +66,6 @@ function serialize(f: Filters): string {
   if (f.compost) p.set('kompost', '1')
   if (f.compostDiseased) p.set('kompostkrank', '1')
   if (f.hardy.length) p.set('frost', f.hardy.join(','))
-  if (f.expired !== 'alle') p.set('abgelaufen', f.expired)
   if (f.good) p.set('gut', '1')
   if (f.sort !== 'name') p.set('sort', f.sort)
   return p.toString()
@@ -127,11 +125,10 @@ export function SeedCatalog({ groups }: { groups: ArtGroup[] }) {
   if (filters.compost) add('kp', 'kompostierbar', () => set({ compost: false }))
   if (filters.compostDiseased) add('kpk', 'krank kompostierbar', () => set({ compostDiseased: false }))
   filters.hardy.forEach((k) => add(`fr-${k}`, HARDY_LABELS[k], () => set({ hardy: filters.hardy.filter((x) => x !== k) })))
-  if (filters.expired !== 'alle') add('exp', filters.expired === 'ja' ? 'Abgelaufen' : 'Nicht abgelaufen', () => set({ expired: 'alle' }))
   if (filters.good) add('good', 'Nur gut belegt', () => set({ good: false }))
   const hasAny = active.length > 0 || filters.q.trim() !== ''
 
-  const panel = <SeedFilters groups={groups} filters={filters} onChange={setFilters} />
+  const panel = <SeedFilters groups={groups} data={data} bySlug={bySlug} filters={filters} onChange={setFilters} />
 
   return (
     <section id="catalog" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-8 md:px-6">

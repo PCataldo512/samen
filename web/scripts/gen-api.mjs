@@ -5,6 +5,7 @@ import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { loadReviews, mergeReview } from './reviews.mjs'
 
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DATA = path.resolve(WEB, '..', 'data')
@@ -16,10 +17,12 @@ const packets = fs
   .filter((f) => f.endsWith('.json') && f !== 'status_recherche.json')
   .map((f) => readJson(path.join(DATA, f)))
   .sort((a, b) => a.id.localeCompare(b.id))
-const arten = fs
-  .readdirSync(path.join(DATA, 'arten'))
-  .filter((f) => f.endsWith('.json'))
+const artFiles = fs.readdirSync(path.join(DATA, 'arten')).filter((f) => f.endsWith('.json'))
+// human reviews (data/reviews/<art>.json) are merged into review; validate-reviews.mjs enforces validity
+const { reviews } = loadReviews(DATA, new Set(artFiles.map((f) => f.slice(0, -5))))
+const arten = artFiles
   .map((f) => readJson(path.join(DATA, 'arten', f)))
+  .map((a) => mergeReview(a, reviews.get(a.art)))
   .sort((a, b) => a.art.localeCompare(b.art))
 
 // ---------- inventar.csv: exactly the 46 columns of gewaechshaus M2 (services/inventory/csvfile.py KNOWN_COLUMNS)
@@ -123,9 +126,10 @@ const index = {
   files: Object.fromEntries(
     Object.entries(files).map(([name, body]) => [name, { bytes: Buffer.byteLength(body), sha256: sha(body) }]),
   ),
-  counts: { tueten: packets.length, arten: arten.length },
+  // arten includes placeholder records (review.status "platzhalter", no packets, null profile fields); platzhalter counts them.
+  counts: { tueten: packets.length, arten: arten.length, platzhalter: arten.filter((a) => a.review?.status === 'platzhalter').length },
   // Combined hash: if this is unchanged, nothing changed. Cheap poll target for clients.
   data_sha256: sha(Object.values(files).join('')),
 }
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index, null, 1) + '\n')
-console.log(`api/v1: ${packets.length} tueten, ${arten.length} arten, inventar.csv ${index.files['inventar.csv'].bytes} B`)
+console.log(`api/v1: ${packets.length} tueten, ${arten.length} arten (${index.counts.platzhalter} Platzhalter), inventar.csv ${index.files['inventar.csv'].bytes} B`)

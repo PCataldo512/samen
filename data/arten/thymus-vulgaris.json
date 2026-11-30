@@ -1,0 +1,48 @@
+{
+  "art": "thymus-vulgaris",
+  "taxon": "Thymus vulgaris",
+  "synonyms": [],
+  "name_de": "Thymian",
+  "family": "Lamiaceae",
+  "lifecycle": "perennial",
+  "frost": "hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): In einer litauischen Studie konnten Thymian und Studentenblume zusammen mit Weißkohl angebaut werden, um die Pflanzengesundheit zu verbessern, ohne die Kohlqualität zu mindern; ÖKO-TEST nennt Thymian ebenfalls.",
+        "source": "recherche",
+        "quelle": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244383/"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

@@ -26,8 +26,14 @@ for (const t of tueten) {
   check(/^[a-z0-9-]+$/.test(t.id), `bad packet id ${t.id}`)
   check(slugs.has(t.art), `packet ${t.id}: art ${t.art} missing in arten.json`)
 }
+const isPlaceholder = (a) => a.review?.status === 'platzhalter'
+check(arten.filter(isPlaceholder).length === index.counts.platzhalter, 'counts.platzhalter mismatch')
 for (const a of arten) {
-  check(Array.isArray(a.packets) && a.packets.length > 0, `art ${a.art}: no packets`)
+  if (isPlaceholder(a)) {
+    // Placeholders keep a record so companion slugs resolve; they never have packets (else they should have been replaced).
+    check(Array.isArray(a.packets) && a.packets.length === 0, `art ${a.art}: placeholder with packets, research and overwrite it`)
+    check(Object.values(a.sources ?? {}).every((v) => v === 'schaetzung'), `art ${a.art}: placeholder with non-schaetzung source`)
+  } else check(Array.isArray(a.packets) && a.packets.length > 0, `art ${a.art}: no packets`)
   check(a.aggregates && 'temp_min_c' in a.aggregates, `art ${a.art}: aggregates missing`)
 }
 
@@ -43,4 +49,4 @@ if (fail.length) {
   for (const f of fail) console.log('FAIL', f)
   process.exit(1)
 }
-console.log(`api/v1 contract ok (${tueten.length} tueten, ${arten.length} arten)`)
+console.log(`api/v1 contract ok (${tueten.length} tueten, ${arten.length} arten, ${index.counts.platzhalter} Platzhalter)`)

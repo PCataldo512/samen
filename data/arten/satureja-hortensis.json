@@ -1,0 +1,62 @@
+{
+  "art": "satureja-hortensis",
+  "taxon": "Satureja hortensis",
+  "synonyms": [],
+  "name_de": "Bohnenkraut",
+  "family": "Lamiaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "glycine-max",
+        "name": "Sojabohne (Edamame)",
+        "why": "Aus dem Eintrag bei Sojabohne (Edamame) übernommen (umgekehrte Richtung): Bohnenkraut kann bei Bohnen gegen Blattläuse helfen; in Gartenwiki unter den guten Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://gartenwiki.ch/Sojabohne.html"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne (Busch- und Stangenbohne)",
+        "why": "Aus dem Eintrag bei Gartenbohne (Busch- und Stangenbohne) übernommen (umgekehrte Richtung): Vertreibt laut Mischkulturtabelle Bohnenfliege und Schwarze Bohnenlaus; wächst direkt neben den Bohnen.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "vigna-unguiculata-sesquipedalis",
+        "name": "Spargelbohne (Meterbohne)",
+        "why": "Aus dem Eintrag bei Spargelbohne (Meterbohne) übernommen (umgekehrte Richtung): Mischkultur mit Bohnenkraut soll gegen Schädlinge helfen.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

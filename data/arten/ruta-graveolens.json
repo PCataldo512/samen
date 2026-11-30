@@ -1,0 +1,48 @@
+{
+  "art": "ruta-graveolens",
+  "taxon": "Ruta graveolens",
+  "synonyms": [],
+  "name_de": "Weinraute",
+  "family": "Rutaceae",
+  "lifecycle": "perennial",
+  "frost": "hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [],
+    "bad": [
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Aus dem Eintrag bei Basilikum übernommen (umgekehrte Richtung): Laut Utopia nicht zusammen mit Basilikum pflanzen.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

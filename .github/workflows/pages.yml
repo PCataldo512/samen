@@ -3,6 +3,7 @@ name: Seite bauen und veröffentlichen
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -30,18 +31,25 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
+      - name: Daten prüfen (Arten, Prüfdateien)
+        run: node scripts/validate-reviews.mjs && node scripts/validate-arten.mjs
+      - name: Typen prüfen
+        run: npm run typecheck
       - name: Seite bauen
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
           NEXT_PUBLIC_GITHUB_REPO: ${{ github.repository }}
         run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: web/out
 
+  # Pull requests only run the build job (validators, typecheck, build); deploy happens from main only.
   deploy:
     needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

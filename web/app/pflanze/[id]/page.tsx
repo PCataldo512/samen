@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getAllSeeds, getArt, getSeed, summarize, summarizeArt } from '@/lib/data'
-import { ANBAU_LABELS, type SeedRecord } from '@/lib/types'
+import { ANBAU_LABELS, isPlaceholder, type SeedRecord } from '@/lib/types'
 import { withBase } from '@/lib/url'
 import { AdviceList } from '@/components/advice/advice-list'
 import { PacketCalendar } from '@/components/art-detail/packet-calendar'
@@ -56,10 +56,6 @@ function langName(code: string) {
   }
 }
 
-function isExpired(expiry: string | null) {
-  return !!expiry && /^\d{4}-\d{2}/.test(expiry) && expiry.slice(0, 7) < new Date().toISOString().slice(0, 7)
-}
-
 function host(u: string) {
   try {
     return new URL(u).hostname.replace(/^www\./, '')
@@ -85,7 +81,6 @@ export default async function PflanzePage({ params }: Props) {
   const src = (k: string) => s.sources?.[k] ?? null
   const [family, genus] = s.category.split(',').map((x) => x.trim())
   const photo = summarize(s).photo
-  const expired = isExpired(s.seed.expiry)
   const sd = s.seed
 
   const facts: { label: string; value: string | null; key: string; node?: React.ReactNode }[] = [
@@ -98,21 +93,6 @@ export default async function PflanzePage({ params }: Props) {
     { label: 'Charge', key: 'seed.lot', value: sd.lot || null },
     { label: 'EAN', key: 'seed.ean', value: sd.ean || null },
     { label: 'Abgepackt', key: 'seed.packed', value: sd.packed || null },
-    {
-      label: 'Haltbar bis',
-      key: 'seed.expiry',
-      value: sd.expiry || null,
-      node: sd.expiry ? (
-        <>
-          {sd.expiry}
-          {expired && (
-            <span className="ml-1.5 inline-block rounded-full bg-destructive px-2 py-px text-[10px] font-medium text-white">
-              abgelaufen
-            </span>
-          )}
-        </>
-      ) : undefined,
-    },
   ]
 
   const careRows = CARE_LABELS.filter(([k]) => s.care?.[k])
@@ -228,7 +208,7 @@ export default async function PflanzePage({ params }: Props) {
         <PacketCalendar packet={packetSum} art={artSum} origin={s.origin} />
       </Section>
 
-      {rec && (
+      {rec && !isPlaceholder(rec) && (
         <Section title="Artprofil im Überblick">
           <ArtProfileSummary art={rec} />
         </Section>

@@ -30,7 +30,8 @@ Base URL: `https://pcataldo512.github.io/samen/api/v1/`
 ## Data quality fields
 
 - Packets: `sources["<field path>"]` is `tuete` (printed on the packet), `recherche` (backed by a source in `quellen`) or `schaetzung` (estimate).
-- Species: the same values in `sources`. `review.status` is `entwurf` (AI-compiled draft, not yet checked by a person) or `geprueft` (checked).
+- Species: the same values in `sources`. `review.status` is `platzhalter`, `entwurf` (AI-compiled draft, not yet checked by a person), `recherchiert` (researched, quotes checked) or `geprueft` (checked by a person).
+- Placeholders (`review.status = "platzhalter"`, counted in `index.counts.platzhalter`): species that only appear as a companion of other species, with no packet and no research. They exist so that every `companions[].art` slug resolves. Only `taxon`, `synonyms`, `name_de`, `family`, `lifecycle`, `frost` and `companions` are filled; `location`, `soil`, `soil_note`, `ph`, `height_cm`, `spread_cm`, `area_m2`, `timing`, `days_to_harvest`, `climate_needs`, `pricking` and `clearing` are `null`, `harvest_windows` is `[]`, `packets` is `[]`. All `sources` are `schaetzung`. Skip them for planning data, and expect the record (same `art` slug) to be replaced by a researched one once a packet of that taxon exists.
 - `aggregates` are computed from the species' packets. Ranges are `[lowest, highest]` across those packets, and spacings are the median.
 
 ## Mapping hints for gewaechshaus (plants_species)

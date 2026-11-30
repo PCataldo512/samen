@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { loadReviews, mergeReview } from './reviews.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const WEB = path.resolve(here, '..')
@@ -37,10 +38,14 @@ fs.writeFileSync(path.join(PUB, 'pflanzen.json'), JSON.stringify(all))
 const ARTEN_DIR = path.join(DATA, 'arten')
 const arten = []
 if (fs.existsSync(ARTEN_DIR)) {
-  for (const f of fs.readdirSync(ARTEN_DIR).filter((x) => x.endsWith('.json')).sort()) {
+  const files = fs.readdirSync(ARTEN_DIR).filter((x) => x.endsWith('.json')).sort()
+  // human reviews (data/reviews/<art>.json) are merged into review; validate-reviews.mjs enforces validity
+  const { reviews, errors } = loadReviews(DATA, new Set(files.map((x) => x.slice(0, -5))))
+  for (const e of errors) console.warn(`gen-public: Prüfdatei ignoriert: ${e}`)
+  for (const f of files) {
     const d = JSON.parse(fs.readFileSync(path.join(ARTEN_DIR, f), 'utf8'))
     const slug = path.basename(f, '.json')
-    arten.push({ ...d, art: d.art || slug })
+    arten.push(mergeReview({ ...d, art: d.art || slug }, reviews.get(slug)))
   }
 }
 fs.mkdirSync(path.join(PUB, 'arten'), { recursive: true })
@@ -66,7 +71,7 @@ fs.writeFileSync(
 // SITE_URL (configure-pages base_url) enthaelt bereits den Unterpfad
 const robots = ['User-agent: *', 'Allow: /']
 if (SITE_URL) {
-  const urls = ['/', '/kalender', '/neu', ...all.map((d) => `/pflanze/${d.id}.html`)].map((p) => `${SITE_URL}${p === '/' ? '/' : p}`)
+  const urls = ['/', '/kalender', '/neu', '/pruefen', ...all.map((d) => `/pflanze/${d.id}.html`)].map((p) => `${SITE_URL}${p === '/' ? '/' : p}`)
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
   fs.writeFileSync(
     path.join(PUB, 'sitemap.xml'),

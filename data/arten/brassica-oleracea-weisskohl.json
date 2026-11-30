@@ -146,7 +146,7 @@
       },
       {
         "art": "tagetes-patula",
-        "name": "Studentenblume",
+        "name": "Studentenblume (Tagetes)",
         "why": "Französische Tagetes ließ sich in der Studie von Weißkohl-Mischkultur ohne Qualitätseinbuße zusammen mit Weißkohl anbauen.",
         "source": "recherche",
         "quelle": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244383/"
@@ -162,7 +162,7 @@
     "bad": [
       {
         "art": "brassica-oleracea",
-        "name": "Andere Kohlarten",
+        "name": "Kohl (Kohlgewächse)",
         "why": "Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
         "source": "recherche",
         "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"

@@ -1,0 +1,125 @@
+{
+  "art": "apium-graveolens",
+  "taxon": "Apium graveolens",
+  "synonyms": [],
+  "name_de": "Sellerie",
+  "family": "Apiaceae",
+  "lifecycle": "biennial",
+  "frost": "half_hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Aus dem Eintrag bei Brokkoli übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-gruenkohl",
+        "name": "Grünkohl",
+        "why": "Aus dem Eintrag bei Grünkohl übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt. Auch svsger.de nennt sie als gute Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Aus dem Eintrag bei Kohlrabi übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin von Kohlrabi.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rosenkohl",
+        "name": "Rosenkohl",
+        "why": "Aus dem Eintrag bei Rosenkohl übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rotkohl",
+        "name": "Rotkohl",
+        "why": "Aus dem Eintrag bei Rotkohl übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-rapa-cima-di-rapa",
+        "name": "Cima di Rapa (Stängelkohl)",
+        "why": "Aus dem Eintrag bei Cima di Rapa (Stängelkohl) übernommen (umgekehrte Richtung): Gilt in der BUND-Tabelle als guter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "glycine-max",
+        "name": "Sojabohne (Edamame)",
+        "why": "Aus dem Eintrag bei Sojabohne (Edamame) übernommen (umgekehrte Richtung): Als gute Nachbarin der Sojabohne genannt.",
+        "source": "recherche",
+        "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne (Busch- und Stangenbohne)",
+        "why": "Aus dem Eintrag bei Gartenbohne (Busch- und Stangenbohne) übernommen (umgekehrte Richtung): Als gute Nachbarin der Stangenbohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Aus dem Eintrag bei Tomate übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Aus dem Eintrag bei Spinat übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
+        "why": "Aus dem Eintrag bei Dicke Bohne (Puff-, Sau-, Ackerbohne) übernommen (umgekehrte Richtung): Als gute Nachbarin der Dicken Bohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

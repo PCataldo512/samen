@@ -77,7 +77,7 @@ machine-readable. Free text is German.
 
   "updated": "2026-11-30",
   "review": {
-    "status": "recherchiert",               // entwurf | recherchiert | geprueft
+    "status": "recherchiert",               // platzhalter | entwurf | recherchiert | geprueft
     "note": "German text",
     "checked_by": "ki",                     // ki | mensch
     "checked_on": "2026-11-30"
@@ -87,11 +87,36 @@ machine-readable. Free text is German.
 
 `review.status`:
 
+- `platzhalter`: placeholder, see "Placeholders" below.
 - `entwurf`: compiled without verified sources.
 - `recherchiert`: every `recherche` field has a quote. The quotes were checked against the page by
   script, and an independent second agent confirmed that each quote supports its value. Fields
   that failed the check are downgraded to `schaetzung`.
 - `geprueft`: checked by a person.
+
+## Placeholders (`review.status` = `platzhalter`)
+
+A species that only occurs as a companion of other species (no packet yet, not researched) gets a
+short placeholder record under its own slug, so that every `companions[].art` slug resolves to a
+page and an API record. It is a normal JSON file with the same keys as above:
+
+- Filled: `art`, `taxon`, `synonyms`, `name_de`, `family`, `lifecycle`, `frost` (well-known botanical
+  facts) and `companions`. Companion entries may mirror relations stated in other species files
+  (same `source`/`quelle`; `why` says where it was taken from).
+- `null`: `location`, `soil`, `soil_note`, `ph`, `height_cm`, `spread_cm`, `area_m2`, `timing`,
+  `days_to_harvest`, `climate_needs`, `pricking`, `clearing`. `harvest_windows` is `[]`.
+- Every entry in `sources` is `schaetzung` (never `recherche`), `quellen` and `belege` are empty.
+- `review` = `{ "status": "platzhalter", "note": "Platzhalter: noch keine Tüte und nicht recherchiert. ...", "checked_by": "ki", "checked_on": "<date>" }`.
+
+**Overwrite rule:** when a packet with this botanical name is added (`art` = the placeholder's slug)
+and the profile has been researched per `RESEARCH_GUIDE.md`, the placeholder file is overwritten in
+place (same slug, same file name) by the full record. Do not create a second file. Until then:
+
+- The catalog, calendar and packet pages ignore the placeholder (they list only species with packets);
+  its `/art/<slug>` page shows a placeholder notice and the companions.
+- `validate-arten.mjs` accepts the status, and fails when a placeholder has a `recherche` source or
+  `belege`, and warns when a packet already points at a placeholder.
+- The API (`api/v1/arten.json`) includes placeholders, see `web/API.md`.
 
 ## Climate model
 

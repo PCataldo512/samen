@@ -1,0 +1,140 @@
+{
+  "art": "brassica-oleracea",
+  "taxon": "Brassica oleracea",
+  "synonyms": [],
+  "name_de": "Kohl (Kohlgewächse)",
+  "family": "Brassicaceae",
+  "lifecycle": "biennial",
+  "frost": "hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "cichorium-endivia",
+        "name": "Endivie (Winterendivie, Eskariol)",
+        "why": "Aus dem Eintrag bei Endivie (Winterendivie, Eskariol) übernommen (umgekehrte Richtung): In der BUND-Tabelle als gute Nachbarn (Kohlgewächse) gelistet, dieselbe Tabelle führt Kohlrabi aber als schlechten Nachbarn der Endivie; Gartenwiki.ch nennt Kohlgewächse und Kohlrabi als gut. Quellen widersprechen sich bei Kohlrabi.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-melongena",
+        "name": "Aubergine",
+        "why": "Aus dem Eintrag bei Aubergine übernommen (umgekehrte Richtung): Kohlarten ergänzen sich im Wachstum; Aubergine soll die Weiße Fliege von Kohl fernhalten (Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Aus dem Eintrag bei Spinat übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel (Küchenzwiebel)",
+        "why": "Aus dem Eintrag bei Zwiebel (Küchenzwiebel) übernommen (umgekehrte Richtung): In der BUND-Tabelle schlechte Nachbarn der Zwiebel (umgekehrt auch Zwiebeln bei Kohl).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Aus dem Eintrag bei Brokkoli übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-gruenkohl",
+        "name": "Grünkohl",
+        "why": "Aus dem Eintrag bei Grünkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Aus dem Eintrag bei Kohlrabi übernommen (umgekehrte Richtung): Laut BUND-Tabelle sind andere Kohlarten ungünstig (gleiche Schädlinge und Kohlhernie); als Mischkultur selten sinnvoll.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rosenkohl",
+        "name": "Rosenkohl",
+        "why": "Aus dem Eintrag bei Rosenkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rotkohl",
+        "name": "Rotkohl",
+        "why": "Aus dem Eintrag bei Rotkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-rapa-cima-di-rapa",
+        "name": "Cima di Rapa (Stängelkohl)",
+        "why": "Aus dem Eintrag bei Cima di Rapa (Stängelkohl) übernommen (umgekehrte Richtung): Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile für den Rübenkohl); zudem nicht nach anderen Kohlgewächsen anbauen (Fruchtfolge, SARE).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-rapa-stielmus",
+        "name": "Stielmus (Rübstiel)",
+        "why": "Aus dem Eintrag bei Stielmus (Rübstiel) übernommen (umgekehrte Richtung): Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile); nicht nach anderen Kohlgewächsen anbauen (Kohlhernie).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "diplotaxis-tenuifolia",
+        "name": "Wilde Rauke (Wilde Rucola)",
+        "why": "Aus dem Eintrag bei Wilde Rauke (Wilde Rucola) übernommen (umgekehrte Richtung): Nicht neben anderen Kreuzblütlern wie Kohl pflanzen (gleiche Schädlinge und Krankheiten, Erdflöhe; Utopia).",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "Aus dem Eintrag bei Radieschen übernommen (umgekehrte Richtung): Als Kreuzblütler teilt das Radieschen Schädlinge und Krankheiten mit Kohl (Kohlhernie, Erdflöhe); nicht nach Kohlgewächsen anbauen (SARE, nur Fruchtfolge). Achtung: Die BUND-Tabelle listet Kohlgewächse dagegen als guten Nachbarn, und Radieschen gelten als Fangpflanze für Erdflöhe – die Quellen widersprechen sich.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

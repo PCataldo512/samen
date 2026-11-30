@@ -1,0 +1,57 @@
+{
+  "art": "beta-vulgaris-mangold",
+  "taxon": "Beta vulgaris subsp. vulgaris (Mangold)",
+  "synonyms": [
+    "Beta vulgaris var. cicla"
+  ],
+  "name_de": "Mangold",
+  "family": "Amaranthaceae",
+  "lifecycle": "biennial",
+  "frost": "half_hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [],
+    "bad": [
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Aus dem Eintrag bei Rote Bete übernommen (umgekehrte Richtung): Gleiche Gattung; als ungünstiger Nachbar gelistet, gleiche Krankheiten.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Aus dem Eintrag bei Spinat übernommen (umgekehrte Richtung): In der BUND-Tabelle als schlechter Nachbar gelistet; auch svsger.de nennt ihn.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

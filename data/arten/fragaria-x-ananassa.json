@@ -1,0 +1,119 @@
+{
+  "art": "fragaria-x-ananassa",
+  "taxon": "Fragaria × ananassa",
+  "synonyms": [],
+  "name_de": "Erdbeere",
+  "family": "Rosaceae",
+  "lifecycle": "perennial",
+  "frost": "hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel (Küchenzwiebel)",
+        "why": "Aus dem Eintrag bei Zwiebel (Küchenzwiebel) übernommen (umgekehrte Richtung): Gilt in der BUND-Tabelle als guter Nachbar der Zwiebel.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-schoenoprasum",
+        "name": "Schnittlauch",
+        "why": "Aus dem Eintrag bei Schnittlauch übernommen (umgekehrte Richtung): Soll bei Erdbeeren Pilzkrankheiten verhindern (naturadb; Gartenlore, schwache Quelle).",
+        "source": "recherche",
+        "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat (Kopf-, Pflück- und Wintersalat)",
+        "why": "Aus dem Eintrag bei Salat (Kopf-, Pflück- und Wintersalat) übernommen (umgekehrte Richtung): In der BUND-Tabelle als gute Nachbarin des Kopfsalats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "mischung-kuechenkraeuter",
+        "name": "Küchenkräuter-Mischung",
+        "why": "Aus dem Eintrag bei Küchenkräuter-Mischung übernommen (umgekehrte Richtung): Nach BUND gute Nachbarin der Petersilie.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Aus dem Eintrag bei Spinat übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Aus dem Eintrag bei Brokkoli übernommen (umgekehrte Richtung): Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "brassica-oleracea-gruenkohl",
+        "name": "Grünkohl",
+        "why": "Aus dem Eintrag bei Grünkohl übernommen (umgekehrte Richtung): Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen, und svsger.de nennt sie bei Grünkohl als ungünstig; die BUND-Tabelle führt Erdbeeren dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rosenkohl",
+        "name": "Rosenkohl",
+        "why": "Aus dem Eintrag bei Rosenkohl übernommen (umgekehrte Richtung): Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rotkohl",
+        "name": "Rotkohl",
+        "why": "Aus dem Eintrag bei Rotkohl übernommen (umgekehrte Richtung): Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "levisticum-officinale",
+        "name": "Liebstöckel",
+        "why": "Aus dem Eintrag bei Liebstöckel übernommen (umgekehrte Richtung): Starkes Wurzelwachstum überwuchert Erdbeeren, zudem wachstumshemmende Stoffe.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/erdbeeren-mischkultur"
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

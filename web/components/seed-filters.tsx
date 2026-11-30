@@ -139,7 +139,7 @@ function toggle<T>(arr: T[], v: T): T[] {
   return arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]
 }
 
-function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) {
+function Chip({ active, onClick, children, count }: { active: boolean; onClick: () => void; children: ReactNode; count?: number }) {
   return (
     <button
       type="button"
@@ -148,9 +148,11 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
       className={cn(
         'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50',
         active ? 'border-primary bg-primary text-primary-foreground' : 'border-border bg-background hover:bg-muted',
+        !active && count === 0 && 'opacity-45',
       )}
     >
       {children}
+      {count !== undefined && <span className="tabular-nums opacity-70">{count}</span>}
     </button>
   )
 }
@@ -220,20 +222,20 @@ function Picker({ title, options, selected, onChange }: {
   )
 }
 
-export function SeedFilters({ groups, filters, onChange }: {
+export function SeedFilters({ groups, data, bySlug, filters, onChange }: {
   groups: ArtGroup[]
+  data: GroupData[]
+  bySlug: Map<string, ArtGroup>
   filters: Filters
   onChange: (f: Filters) => void
 }) {
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch })
 
-  const famCount = new Map<string, number>()
-  const brandCount = new Map<string, number>()
-  for (const g of groups) {
-    if (g.art.family) famCount.set(g.art.family, (famCount.get(g.art.family) ?? 0) + 1)
-    for (const b of new Set(allPackets(g).map((p) => p.brand).filter(Boolean))) brandCount.set(b, (brandCount.get(b) ?? 0) + 1)
-  }
-  const toOpts = (m: Map<string, number>) => [...m].map(([value, count]) => ({ value, count }))
+  // Chip counts: number of results the catalog would show if only this chip's value were selected in its
+  // group, with every other active filter applied (facet counts; the group's own selection is replaced).
+  const countWith = (patch: Partial<Filters>) => data.reduce((n, d) => n + (matches(d, { ...filters, ...patch }, bySlug) ? 1 : 0), 0)
+  const famOpts = [...new Set(groups.map((g) => g.art.family).filter(Boolean))].map((value) => ({ value, count: countWith({ family: [value] }) }))
+  const brandOpts = [...new Set(groups.flatMap((g) => allPackets(g).map((p) => p.brand)).filter(Boolean))].map((value) => ({ value, count: countWith({ brand: [value] }) }))
   const arts = groups.map((g) => g.art).sort((a, b) => a.nameDe.localeCompare(b.nameDe, 'de'))
   const nb = filters.neighbor ? arts.find((a) => a.art === filters.neighbor) : null
   const nbName = (slug: string) => groups.find((g) => g.art.art === slug)?.art.nameDe
@@ -245,7 +247,7 @@ export function SeedFilters({ groups, filters, onChange }: {
   const months = (title: string, key: 'sowIn' | 'transplant' | 'sowOut' | 'harvest') => (
     <Group title={title}>
       {MONTHS_DE.map((m, i) => (
-        <Chip key={m} active={filters[key].includes(i + 1)} onClick={() => set({ [key]: toggle(filters[key], i + 1) } as Partial<Filters>)}>{m}</Chip>
+        <Chip key={m} active={filters[key].includes(i + 1)} count={countWith({ [key]: [i + 1] } as Partial<Filters>)} onClick={() => set({ [key]: toggle(filters[key], i + 1) } as Partial<Filters>)}>{m}</Chip>
       ))}
     </Group>
   )
@@ -254,7 +256,7 @@ export function SeedFilters({ groups, filters, onChange }: {
     <Group title={title} hint={hint}>
       {(Object.keys(labels) as K[]).map((k) => {
         const cur = filters[key] as string[]
-        return <Chip key={k} active={cur.includes(k)} onClick={() => set({ [key]: toggle(cur, k) } as Partial<Filters>)}>{labels[k]}</Chip>
+        return <Chip key={k} active={cur.includes(k)} count={countWith({ [key]: [k] } as Partial<Filters>)} onClick={() => set({ [key]: toggle(cur, k) } as Partial<Filters>)}>{labels[k]}</Chip>
       })}
     </Group>
   )
@@ -263,12 +265,12 @@ export function SeedFilters({ groups, filters, onChange }: {
     <div className="flex flex-col gap-5">
       <Group title="Mein Boden" hint={filters.soil ? 'Arten ohne Profil bleiben sichtbar (Profil folgt).' : undefined}>
         {(Object.keys(SOIL_LABELS) as SoilType[]).map((s) => (
-          <Chip key={s} active={filters.soil === s} onClick={() => set({ soil: filters.soil === s ? null : s })}>{SOIL_LABELS[s]}</Chip>
+          <Chip key={s} active={filters.soil === s} count={countWith({ soil: s })} onClick={() => set({ soil: filters.soil === s ? null : s })}>{SOIL_LABELS[s]}</Chip>
         ))}
         {filters.soil && (
           <div className="mt-1 flex w-full flex-wrap gap-1.5">
             {(Object.keys(SOIL_MODE_LABELS) as SoilMode[]).map((m) => (
-              <Chip key={m} active={filters.soilMode === m} onClick={() => set({ soilMode: m })}>{SOIL_MODE_LABELS[m]}</Chip>
+              <Chip key={m} active={filters.soilMode === m} count={countWith({ soilMode: m })} onClick={() => set({ soilMode: m })}>{SOIL_MODE_LABELS[m]}</Chip>
             ))}
           </div>
         )}
@@ -302,19 +304,14 @@ export function SeedFilters({ groups, filters, onChange }: {
         )}
       </div>
       <Group title="Kompost">
-        <Chip active={filters.compost} onClick={() => set({ compost: !filters.compost })}>kompostierbar</Chip>
-        <Chip active={filters.compostDiseased} onClick={() => set({ compostDiseased: !filters.compostDiseased })}>auch krank kompostierbar</Chip>
+        <Chip active={filters.compost} count={countWith({ compost: true })} onClick={() => set({ compost: !filters.compost })}>kompostierbar</Chip>
+        <Chip active={filters.compostDiseased} count={countWith({ compostDiseased: true })} onClick={() => set({ compostDiseased: !filters.compostDiseased })}>auch krank kompostierbar</Chip>
       </Group>
-      <Picker title="Familie" options={toOpts(famCount)} selected={filters.family} onChange={(family) => set({ family })} />
-      <Picker title="Hersteller" options={toOpts(brandCount)} selected={filters.brand} onChange={(brand) => set({ brand })} />
+      <Picker title="Familie" options={famOpts} selected={filters.family} onChange={(family) => set({ family })} />
+      <Picker title="Hersteller" options={brandOpts} selected={filters.brand} onChange={(brand) => set({ brand })} />
       {multi('Frosthärte (Tüte)', HARDY_LABELS, 'hardy')}
-      <Group title="Haltbarkeit">
-        {([['alle', 'Alle'], ['nein', 'Nicht abgelaufen'], ['ja', 'Abgelaufen']] as const).map(([k, label]) => (
-          <Chip key={k} active={filters.expired === k} onClick={() => set({ expired: k })}>{label}</Chip>
-        ))}
-      </Group>
       <Group title="Datenqualität">
-        <Chip active={filters.good} onClick={() => set({ good: !filters.good })}>Nur gut belegt</Chip>
+        <Chip active={filters.good} count={countWith({ good: true })} onClick={() => set({ good: !filters.good })}>Nur gut belegt</Chip>
       </Group>
     </div>
   )

@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useId, useRef, useState } from 'react'
-import { PRESET_RULE, type Climate } from '@/lib/climate'
+import { PRESET_RULE, uncertainHint, type Climate } from '@/lib/climate'
 import { useClimate } from './climate-context'
 import { fmtMmdd } from './art-months'
 
@@ -21,6 +21,7 @@ function Sources({ c }: { c: Climate }) {
   return (
     <div className="mt-1 rounded-md border border-border bg-background p-2 text-xs">
       <p className="font-medium">Woher kommen die Werte?</p>
+      {uncertainHint(c) && <p className="mt-1 text-amber-700 dark:text-amber-400">Hinweis: {uncertainHint(c)}.</p>}
       {PRESET_RULE && <p className="mt-1 text-muted-foreground">{PRESET_RULE}</p>}
       {entries.length === 0 ? (
         <p className="mt-1 text-muted-foreground">Keine Quellen hinterlegt.</p>
@@ -117,6 +118,7 @@ export function ClimateSelect() {
                           <span className="block text-xs text-muted-foreground">{[p.station, p.zone && `Zone ${p.zone}`].filter(Boolean).join(' · ')}</span>
                         )}
                         <span className="block text-xs text-muted-foreground">{climateLine(p)}</span>
+                        {uncertainHint(p) && <span className="block text-xs text-amber-700 dark:text-amber-400">{uncertainHint(p)}</span>}
                       </button>
                       <button
                         type="button"

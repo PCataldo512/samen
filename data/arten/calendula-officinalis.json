@@ -1,0 +1,76 @@
+{
+  "art": "calendula-officinalis",
+  "taxon": "Calendula officinalis",
+  "synonyms": [],
+  "name_de": "Ringelblume",
+  "family": "Asteraceae",
+  "lifecycle": "annual",
+  "frost": "half_hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Aus dem Eintrag bei Paprika übernommen (umgekehrte Richtung): Soll Nematoden abwehren (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "cucumis-melo",
+        "name": "Zuckermelone",
+        "why": "Aus dem Eintrag bei Zuckermelone übernommen (umgekehrte Richtung): Häufig empfohlene Blume im Gemüsebeet; eigene Quelle nicht gefunden.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "cucurbita-maxima",
+        "name": "Riesenkürbis / Hokkaido",
+        "why": "Aus dem Eintrag bei Riesenkürbis / Hokkaido übernommen (umgekehrte Richtung): Toom nennt Ringelblumen als gute Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "cucurbita-moschata",
+        "name": "Moschuskürbis",
+        "why": "Aus dem Eintrag bei Moschuskürbis übernommen (umgekehrte Richtung): Toom nennt Ringelblumen als gute Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "cucurbita-pepo-kuerbis",
+        "name": "Gartenkürbis",
+        "why": "Aus dem Eintrag bei Gartenkürbis übernommen (umgekehrte Richtung): Toom nennt Ringelblumen als gute Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

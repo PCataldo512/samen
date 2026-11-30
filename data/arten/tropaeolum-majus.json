@@ -1,0 +1,69 @@
+{
+  "art": "tropaeolum-majus",
+  "taxon": "Tropaeolum majus",
+  "synonyms": [],
+  "name_de": "Kapuzinerkresse",
+  "family": "Tropaeolaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Aus dem Eintrag bei Paprika übernommen (umgekehrte Richtung): Fangpflanze für Blattläuse (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "citrullus-lanatus",
+        "name": "Wassermelone",
+        "why": "Aus dem Eintrag bei Wassermelone übernommen (umgekehrte Richtung): Weithin empfohlene Beipflanzung in Kürbisgewächsbeeten; eigene Quelle nicht gefunden.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Aus dem Eintrag bei Gurke übernommen (umgekehrte Richtung): Gehört laut Leinetal24 zu den förderlichen Kräutern neben Gurken.",
+        "source": "recherche",
+        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+      },
+      {
+        "art": "cucurbita-pepo-zucchini",
+        "name": "Zucchini",
+        "why": "Aus dem Eintrag bei Zucchini übernommen (umgekehrte Richtung): Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

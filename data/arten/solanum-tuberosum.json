@@ -1,0 +1,175 @@
+{
+  "art": "solanum-tuberosum",
+  "taxon": "Solanum tuberosum",
+  "synonyms": [],
+  "name_de": "Kartoffel",
+  "family": "Solanaceae",
+  "lifecycle": "perennial",
+  "frost": "tender",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Aus dem Eintrag bei Kohlrabi übernommen (umgekehrte Richtung): Kartoffeln sind bei Kohlrabi laut BUND-Tabelle gute Nachbarn (bei den Kohlgewächsen allgemein stehen sie dagegen als ungünstig); auch gartengemuesekiosk.de nennt sie.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "glycine-max",
+        "name": "Sojabohne (Edamame)",
+        "why": "Aus dem Eintrag bei Sojabohne (Edamame) übernommen (umgekehrte Richtung): Als gute Nachbarin der Sojabohne genannt.",
+        "source": "recherche",
+        "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+      },
+      {
+        "art": "matricaria-chamomilla",
+        "name": "Echte Kamille",
+        "why": "Aus dem Eintrag bei Echte Kamille übernommen (umgekehrte Richtung): Laut Plantura verträgt sich Kamille ausgezeichnet mit Kartoffeln.",
+        "source": "recherche",
+        "quelle": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Aus dem Eintrag bei Spinat übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
+        "why": "Aus dem Eintrag bei Dicke Bohne (Puff-, Sau-, Ackerbohne) übernommen (umgekehrte Richtung): Als gute Nachbarin der Dicken Bohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+      },
+      {
+        "art": "vigna-unguiculata-sesquipedalis",
+        "name": "Spargelbohne (Meterbohne)",
+        "why": "Aus dem Eintrag bei Spargelbohne (Meterbohne) übernommen (umgekehrte Richtung): Als gute Nachbarin der Spargelbohne genannt.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Aus dem Eintrag bei Rote Bete übernommen (umgekehrte Richtung): Nicht direkt neben Kartoffeln pflanzen.",
+        "source": "recherche",
+        "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+      },
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Aus dem Eintrag bei Brokkoli übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-gruenkohl",
+        "name": "Grünkohl",
+        "why": "Aus dem Eintrag bei Grünkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rosenkohl",
+        "name": "Rosenkohl",
+        "why": "Aus dem Eintrag bei Rosenkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-rotkohl",
+        "name": "Rotkohl",
+        "why": "Aus dem Eintrag bei Rotkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-rapa-cima-di-rapa",
+        "name": "Cima di Rapa (Stängelkohl)",
+        "why": "Aus dem Eintrag bei Cima di Rapa (Stängelkohl) übernommen (umgekehrte Richtung): Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "cucurbita-pepo-zucchini",
+        "name": "Zucchini",
+        "why": "Aus dem Eintrag bei Zucchini übernommen (umgekehrte Richtung): Beides Starkzehrer: nicht unmittelbar nebeneinander pflanzen (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "cucurbita-spec",
+        "name": "Kürbis (Sorte unbekannt)",
+        "why": "Aus dem Eintrag bei Kürbis (Sorte unbekannt) übernommen (umgekehrte Richtung): Kürbis steht in der Liste schlechter Kartoffel-Nachbarn (Gartenjournal); beides Starkzehrer.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      },
+      {
+        "art": "helianthus-annuus",
+        "name": "Sonnenblume",
+        "why": "Aus dem Eintrag bei Sonnenblume übernommen (umgekehrte Richtung): Sonnenblume steht in der Liste schlechter Kartoffel-Nachbarn (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Aus dem Eintrag bei Erbse übernommen (umgekehrte Richtung): Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Aus dem Eintrag bei Tomate übernommen (umgekehrte Richtung): In der BUND-Tabelle als schlechte Nachbarin gelistet; teilt zudem die Kraut- und Braunfäule (Phytophthora infestans).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-melongena",
+        "name": "Aubergine",
+        "why": "Aus dem Eintrag bei Aubergine übernommen (umgekehrte Richtung): Gleiche Familie: gemeinsame Krankheiten und Schädlinge; in der Gartenjournal-Tabelle als schlechter Nachbar gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      }
+    ]
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

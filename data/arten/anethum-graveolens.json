@@ -1,0 +1,83 @@
+{
+  "art": "anethum-graveolens",
+  "taxon": "Anethum graveolens",
+  "synonyms": [],
+  "name_de": "Dill",
+  "family": "Apiaceae",
+  "lifecycle": "annual",
+  "frost": "half_hardy",
+  "location": null,
+  "soil": null,
+  "soil_note": null,
+  "ph": null,
+  "height_cm": null,
+  "spread_cm": null,
+  "area_m2": null,
+  "timing": null,
+  "harvest_windows": [],
+  "days_to_harvest": null,
+  "climate_needs": null,
+  "pricking": null,
+  "companions": {
+    "good": [
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Aus dem Eintrag bei Rote Bete übernommen (umgekehrte Richtung): Dill fördert die Keimfähigkeit, beschleunigt das Auflaufen und vertreibt Blattläuse.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Weißkohl",
+        "why": "Aus dem Eintrag bei Weißkohl übernommen (umgekehrte Richtung): ÖKO-TEST: Mischkultur mit Kräutern wie Thymian, Salbei oder Dill wirkt abschreckend auf viele Schädlinge.",
+        "source": "recherche",
+        "quelle": "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Aus dem Eintrag bei Gurke übernommen (umgekehrte Richtung): In der BUND-Mischkulturtabelle unter den guten Nachbarn der Gurke gelistet (neben Zwiebeln, Stangenbohnen, Sellerie, Roter Bete, Kopfsalat, Kohlgewächsen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat (Kopf-, Pflück- und Wintersalat)",
+        "why": "Aus dem Eintrag bei Salat (Kopf-, Pflück- und Wintersalat) übernommen (umgekehrte Richtung): In der BUND-Tabelle bei Kopf- und Pflücksalat als guter Nachbar gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Aus dem Eintrag bei Erbse übernommen (umgekehrte Richtung): Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
+        "why": "Aus dem Eintrag bei Dicke Bohne (Puff-, Sau-, Ackerbohne) übernommen (umgekehrte Richtung): Als Pflanzpartner der Ackerbohne in der Mischkultur genannt.",
+        "source": "recherche",
+        "quelle": "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": null,
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "companions": "schaetzung"
+  },
+  "quellen": {},
+  "belege": {},
+  "updated": "2026-11-30",
+  "review": {
+    "status": "platzhalter",
+    "note": "Platzhalter: noch keine Tüte und nicht recherchiert. Wird ersetzt, sobald eine Tüte dieser Art erfasst und das Profil recherchiert ist.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
+}

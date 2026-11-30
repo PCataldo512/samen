@@ -1,7 +1,8 @@
 import 'server-only'
 import fs from 'node:fs'
 import path from 'node:path'
-import type { ArtGroup, ArtRecord, ArtSummary, SeedRecord, SeedSummary } from './types'
+import { loadReviews, mergeReview, type ReviewFile } from '../scripts/reviews.mjs'
+import { isPlaceholder, type ArtGroup, type ArtRecord, type ArtSummary, type SeedRecord, type SeedSummary } from './types'
 
 /** Seed JSON files live in ../data (repo root). Override with SEED_DATA_DIR. */
 export const DATA_DIR = process.env.SEED_DATA_DIR ?? path.resolve(process.cwd(), '..', 'data')
@@ -92,18 +93,36 @@ export function varietyKey(v: string): string {
 }
 
 // ---------- Species layer ----------
+/** Human reviews (data/reviews/<art>.json); invalid files fail the build here (and in validate-reviews.mjs). */
+let reviewCache: Map<string, ReviewFile> | null = null
+export function getReviews(): Map<string, ReviewFile> {
+  if (reviewCache && process.env.NODE_ENV === 'production') return reviewCache
+  const known = new Set(fs.existsSync(ARTEN_DIR) ? fs.readdirSync(ARTEN_DIR).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : [])
+  const { reviews, errors } = loadReviews(DATA_DIR, known)
+  if (errors.length) throw new Error(`Ungültige Prüfdateien in data/reviews:\n${errors.join('\n')}`)
+  return (reviewCache = reviews)
+}
+
+const readArt = (file: string, slug: string): ArtRecord =>
+  mergeReview(JSON.parse(fs.readFileSync(file, 'utf8')) as ArtRecord, getReviews().get(slug))
+
 export function getAllArten(): ArtRecord[] {
   if (!fs.existsSync(ARTEN_DIR)) return []
   return fs
     .readdirSync(ARTEN_DIR)
     .filter((f) => f.endsWith('.json'))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(ARTEN_DIR, f), 'utf8')) as ArtRecord)
+    .map((f) => readArt(path.join(ARTEN_DIR, f), f.slice(0, -5)))
 }
 
 export function getArt(slug: string): ArtRecord | null {
   if (!/^[a-z0-9-]+$/.test(slug)) return null
   const file = path.join(ARTEN_DIR, `${slug}.json`)
-  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, 'utf8')) as ArtRecord) : null
+  return fs.existsSync(file) ? readArt(file, slug) : null
+}
+
+/** Every art slug that has a page: referenced by a packet (even if its arten record is missing) or a placeholder record. */
+export function getAllPageSlugs(): string[] {
+  return [...new Set([...getAllArtSlugs(), ...getAllArten().map((a) => a.art)])].sort()
 }
 
 /** Every art slug referenced by a packet, even if its arten record is still missing. */
@@ -111,12 +130,15 @@ export function getAllArtSlugs(): string[] {
   return [...new Set(getAllSeeds().map((s) => s.art))].sort()
 }
 
-export function summarizeArt(slug: string, rec: ArtRecord | null, fallback: SeedRecord): ArtSummary {
+/** `fallback` (a packet of the art) may be null only when `record` exists (placeholder pages without packets). */
+export function summarizeArt(slug: string, record: ArtRecord | null, fallback: SeedRecord | null): ArtSummary {
+  // A placeholder has no profile data (null fields): summarise it like a missing record, but keep names and companions.
+  const rec = isPlaceholder(record) ? null : record
   return {
     art: slug,
-    taxon: rec?.taxon ?? fallback.scientific_name,
-    nameDe: rec?.name_de ?? fallback.display_pid,
-    family: rec?.family ?? fallback.category.split(',')[0].trim(),
+    taxon: record?.taxon ?? fallback?.scientific_name ?? slug,
+    nameDe: record?.name_de ?? fallback?.display_pid ?? slug,
+    family: record?.family ?? fallback?.category.split(',')[0].trim() ?? '',
     hasProfile: !!rec,
     soil: rec?.soil ?? null,
     indoorOnly: rec?.location.indoor_only ?? false,
@@ -131,11 +153,13 @@ export function summarizeArt(slug: string, rec: ArtRecord | null, fallback: Seed
     harvestWindows: rec?.harvest_windows ?? null,
     daysToHarvest: rec?.days_to_harvest ?? null,
     climateNeeds: rec?.climate_needs ?? null,
-    reviewStatus: rec?.review?.status ?? null,
+    reviewStatus: record?.review?.status ?? null,
+    reviewCheckedOn: record?.review?.checked_on ?? null,
+    reviewBy: record?.review?.checked_by ?? null,
     compost: rec?.clearing.compost ?? null,
     compostDiseased: rec?.clearing.compost_diseased ?? null,
-    companionsGood: (rec?.companions.good ?? []).map((c) => c.art).filter((a): a is string => !!a),
-    companionsBad: (rec?.companions.bad ?? []).map((c) => c.art).filter((a): a is string => !!a),
+    companionsGood: (record?.companions.good ?? []).map((c) => c.art).filter((a): a is string => !!a),
+    companionsBad: (record?.companions.bad ?? []).map((c) => c.art).filter((a): a is string => !!a),
   }
 }
 

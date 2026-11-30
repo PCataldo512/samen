@@ -10,9 +10,9 @@ import {
 import { validateRecord } from '@/lib/seed-validate'
 import { normTaxon, normVariety, slugify, suggestId } from '@/lib/slug'
 import { withBase } from '@/lib/url'
+import { GH_REPO, planHandOff, runHandOff } from '@/lib/github'
 import { Field, Section, areaCls, inputCls, type SourceCtx } from './fields'
 
-const GH_REPO = process.env.NEXT_PUBLIC_GITHUB_REPO
 const DEV_API = process.env.NEXT_PUBLIC_DEV_API ?? (process.env.NODE_ENV === 'development' ? 'http://localhost:3001' : '')
 
 type ArtRow = { art: string; taxon: string; name_de?: string; synonyms?: string[] }
@@ -28,7 +28,7 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
   const [idTouched, setIdTouched] = useState(mode === 'edit')
   const [submitted, setSubmitted] = useState(false)
   const [apiUp, setApiUp] = useState(false)
-  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
+  const [msg, setMsg] = useState<{ ok: boolean; text: string; link?: string } | null>(null)
   const [importText, setImportText] = useState('')
 
   const [arten, setArten] = useState<ArtRow[]>([])
@@ -113,9 +113,12 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
     if (!guard()) return
     try { await navigator.clipboard.writeText(json); flash(true, 'JSON kopiert.') } catch { flash(false, 'Kopieren nicht möglich.') }
   }
-  const ghUrl = GH_REPO
-    ? `https://github.com/${GH_REPO}/new/main?filename=${encodeURIComponent(`data/${record.id}.json`)}&value=${encodeURIComponent(json)}`
-    : ''
+  const saveOnGithub = async () => {
+    if (!guard()) return
+    const path = `data/${record.id}.json`
+    const r = await runHandOff(planHandOff(path, json, mode === 'edit'), json)
+    setMsg({ ok: r.ok, text: r.blockedUrl ? `${r.text} Der Browser hat das neue Fenster blockiert, bitte den Link benutzen.` : r.text, link: r.blockedUrl })
+  }
   const save = async () => {
     if (!guard()) return
     try {
@@ -294,20 +297,32 @@ export function SeedForm({ mode, initial }: { mode: 'new' | 'edit'; initial?: Se
       </Section>
 
       <div className="sticky bottom-0 -mx-4 mt-2 grid gap-2 border-t bg-background/95 px-4 py-3 backdrop-blur">
-        {msg && <p role="status" className={`text-sm ${msg.ok ? 'text-primary' : 'text-destructive'}`}>{msg.text}</p>}
-        <div className="flex flex-wrap gap-2">
+        {msg && (
+          <p role="status" className={`text-sm ${msg.ok ? 'text-primary' : 'text-destructive'}`}>
+            {msg.text}{msg.link && <> <a href={msg.link} target="_blank" rel="noopener noreferrer" className="underline">GitHub öffnen</a></>}
+          </p>
+        )}
+        <div className="flex flex-wrap items-center gap-2">
           {apiUp && <Button type="button" onClick={save}>In data/ speichern</Button>}
-          <Button type="button" variant={apiUp ? 'outline' : 'default'} onClick={download}>JSON herunterladen</Button>
+          {GH_REPO && <Button type="button" variant={apiUp ? 'outline' : 'default'} onClick={saveOnGithub}>Auf GitHub speichern</Button>}
           <Button type="button" variant="outline" onClick={copy}>JSON kopieren</Button>
-          {GH_REPO && (
-            <a href={ghUrl} target="_blank" rel="noreferrer"
-              onClick={(e) => { if (!guard()) e.preventDefault() }}
-              className="inline-flex h-8 items-center rounded-lg border border-border bg-background px-2.5 text-sm font-medium hover:bg-muted">
-              Auf GitHub einreichen
-            </a>
-          )}
         </div>
-        {GH_REPO && ghUrl.length > 7500 && <p className="text-xs text-muted-foreground">Hinweis: Die Daten sind sehr lang; GitHub-Link könnte abgeschnitten werden. Besser JSON herunterladen und hochladen.</p>}
+        {GH_REPO && (
+          <p className="text-xs text-muted-foreground">
+            {mode === 'edit'
+              ? 'GitHub öffnet sich mit dem Editor der Datei und der geänderte Inhalt ist kopiert: dort alles markieren und einfügen.'
+              : 'GitHub öffnet sich mit der neuen Datei; wenn der Inhalt zu lang für den Link ist, ist er kopiert und du fügst ihn nur ein.'}{' '}
+            Du prüfst die Änderung und speicherst sie dort („Commit changes…“, direkt auf main oder als Pull Request); danach baut sich die Seite in ca. 2 Minuten neu.
+            Dafür musst du bei GitHub angemeldet sein und Schreibrechte auf das Repository haben. Es wird nichts heruntergeladen.
+          </p>
+        )}
+        <details className="text-xs text-muted-foreground">
+          <summary className="cursor-pointer select-none">Weitere Optionen</summary>
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            <Button type="button" variant="ghost" size="sm" onClick={download}>JSON herunterladen</Button>
+            <span>Erzeugt die Datei nur lokal im Browser; sie ist danach noch nicht im Repository.</span>
+          </div>
+        </details>
       </div>
     </form>
   )

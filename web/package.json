@@ -5,10 +5,11 @@
   "scripts": {
     "dev": "node scripts/gen-public.mjs && node scripts/gen-api.mjs && next dev",
     "gen": "node scripts/gen-public.mjs && node scripts/gen-api.mjs",
-    "prebuild": "node scripts/gen-public.mjs && node scripts/gen-api.mjs && node scripts/test-api.mjs && node scripts/validate-arten.mjs && node scripts/prepare-photos.mjs",
+    "prebuild": "node scripts/validate-reviews.mjs && node scripts/gen-public.mjs && node scripts/gen-api.mjs && node scripts/test-api.mjs && node scripts/validate-arten.mjs && node scripts/prepare-photos.mjs",
     "build": "next build",
     "api": "node scripts/dev-api.mjs",
     "dev:edit": "node scripts/dev-api.mjs & node scripts/gen-public.mjs && node scripts/gen-api.mjs && next dev",
+    "validate": "node scripts/validate-reviews.mjs && node scripts/validate-arten.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

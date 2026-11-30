@@ -20,6 +20,10 @@ export type Climate = {
   /** mean annual absolute minimum °C; enables the winter-protection rule */
   winter_min_c?: number | null
   zone?: string | null
+  /** years of station data used; new JSON shape only */
+  years?: number
+  /** true when the preset rests on thin data (few years); shown as "weniger sicher" */
+  uncertain?: boolean
   sources?: Record<string, { url: string; quote: string }[]>
 }
 
@@ -36,6 +40,21 @@ export const CLIMATE_PRESETS: Climate[] = ((presetFile as { presets?: Climate[] 
   ? (presetFile as { presets: Climate[] }).presets
   : [FALLBACK_REFERENCE]
 export const PRESET_RULE: string = (presetFile as { rule?: string }).rule ?? ''
+
+export type ClimateSourceCredit = { name: string; licence?: string; licence_url?: string; attribution?: string; dataset_url?: string }
+type MethodFile = { source?: string; sources?: ClimateSourceCredit[]; period?: string; min_years?: number }
+const METHOD = ((presetFile as { method?: MethodFile }).method ?? {}) as MethodFile
+
+/** Data credits (new shape: method.sources[]; old shape: single method.source string, e.g. "Meteostat ..., Lizenz CC BY-NC 4.0"). */
+export const CLIMATE_CREDITS: ClimateSourceCredit[] = Array.isArray(METHOD.sources) && METHOD.sources.length
+  ? METHOD.sources
+  : METHOD.source
+    ? [{ name: METHOD.source }]
+    : [{ name: 'Meteostat', dataset_url: 'https://meteostat.net' }]
+
+/** Hint text for presets resting on few years of data, else null. */
+export const uncertainHint = (c: Climate): string | null =>
+  c.uncertain ? `weniger sicher${c.years ? ` (${c.years} Jahre Daten)` : ''}` : null
 
 /** Owner's home climate, default selection. */
 export const REFERENCE_CLIMATE: Climate =

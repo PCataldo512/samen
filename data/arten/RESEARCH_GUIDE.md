@@ -67,6 +67,9 @@ honestly marked as an estimate. Read `SCHEMA.md` first.
   already uses a safe date (Eisheilige, "nach den Eisheiligen", "when all danger of frost has
   passed"), use 0.. directly. Cross-check: the tomato example gives indoor sowing in
   March/April and planting out mid-May to early June in Nordelsass.
+- If `data/arten/<art>.json` is a placeholder (`review.status` = `platzhalter`, see SCHEMA.md), overwrite
+  it in place with the researched record (same slug). Keep the placeholder's companion entries only where you can
+  confirm them; their `why` texts were mirrored from other species files.
 - Companion slugs that are not in `LISTE.txt`: use a plausible genus-species slug
   (`solanum-tuberosum`). Validator warnings about them are fine.
 

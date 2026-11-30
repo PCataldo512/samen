@@ -1,6 +1,8 @@
+import Link from 'next/link'
 import { LeafLogo } from '@/components/decor/leaf-logo'
 import { Sprig } from '@/components/decor/sprigs'
 import { withBase } from '@/lib/url'
+import { CLIMATE_CREDITS } from '@/lib/climate'
 
 export function SiteFooter() {
   const repo = process.env.NEXT_PUBLIC_GITHUB_REPO
@@ -17,12 +19,26 @@ export function SiteFooter() {
             Eigene Saatgut-Tüten mit Anbauhinweisen. Die Angaben sind eine allgemeine Orientierung – prüfe immer die
             Bedingungen vor Ort.
           </p>
+          <p className="text-xs leading-relaxed text-muted-foreground">
+            Klimadaten (Frostdaten):{' '}
+            {CLIMATE_CREDITS.map((c, i) => (
+              <span key={c.name + i}>
+                {i > 0 && '; '}
+                {c.dataset_url ? <a className="underline-offset-4 hover:text-foreground hover:underline" href={c.dataset_url} rel="noopener noreferrer">{c.name}</a> : c.name}
+                {c.attribution && <> – {c.attribution}</>}
+                {c.licence && <>{' '}(Lizenz: {c.licence_url ? <a className="underline-offset-4 hover:text-foreground hover:underline" href={c.licence_url} rel="noopener noreferrer">{c.licence}</a> : c.licence})</>}
+              </span>
+            ))}
+          </p>
         </div>
         <ul className="flex flex-col gap-1 text-sm text-muted-foreground">
           <li>
             <a className="underline-offset-4 hover:text-foreground hover:underline" href={withBase('/pflanzen.json')}>
               Daten für Apps (pflanzen.json)
             </a>
+          </li>
+          <li>
+            <Link className="underline-offset-4 hover:text-foreground hover:underline" href="/pruefen">Prüfliste</Link>
           </li>
           {repo && (
             <li>

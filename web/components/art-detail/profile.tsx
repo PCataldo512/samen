@@ -121,6 +121,21 @@ const LOC: [keyof ArtRecord['location'], string][] = [
   ['outdoor', 'Freiland'], ['greenhouse', 'Gewächshaus'], ['container', 'Kübel / Balkon'], ['indoor_only', 'Nur drinnen'],
 ]
 
+/** Nachbarn section; also used for placeholder species, which have nothing else. */
+export function CompanionsSection({ art, known }: { art: ArtRecord; known: Set<string> }) {
+  return (
+    <Section title="Nachbarn">
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div><h3 className="mb-2 text-sm font-semibold text-green-700 dark:text-green-400">✓ Gute Nachbarn</h3><Names list={art.companions.good} known={known} /></div>
+        <div><h3 className="mb-2 text-sm font-semibold text-red-700 dark:text-red-400">✗ Schlechte Nachbarn</h3><Names list={art.companions.bad} known={known} /></div>
+      </div>
+      <SourceBadge kind={art.sources?.companions} className="!ml-0 mt-2" />
+      <Quellen art={art} keys={['companions']} />
+      <Belege art={art} keys={['companions']} />
+    </Section>
+  )
+}
+
 export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<string> }) {
   const c = art.clearing
   const perPlant = art.area_m2 > 0 ? 1 / art.area_m2 : null
@@ -168,15 +183,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         <Quellen art={art} keys={['pricking']} />
         <Belege art={art} keys={['pricking']} />
       </Section>
-      <Section title="Nachbarn">
-        <div className="grid gap-4 sm:grid-cols-2">
-          <div><h3 className="mb-2 text-sm font-semibold text-green-700 dark:text-green-400">✓ Gute Nachbarn</h3><Names list={art.companions.good} known={known} /></div>
-          <div><h3 className="mb-2 text-sm font-semibold text-red-700 dark:text-red-400">✗ Schlechte Nachbarn</h3><Names list={art.companions.bad} known={known} /></div>
-        </div>
-        <SourceBadge kind={art.sources?.companions} className="!ml-0 mt-2" />
-        <Quellen art={art} keys={['companions']} />
-        <Belege art={art} keys={['companions']} />
-      </Section>
+      <CompanionsSection art={art} known={known} />
       <Section title="Abräumen & Kompost">
         <p className="text-sm font-medium">{CLEARING_LABELS[c.method]}<SourceBadge kind={art.sources?.clearing} /></p>
         {c.note && <p className="mt-1 text-sm">{c.note}</p>}
@@ -209,6 +216,7 @@ function CompostBox({ title, icon, text, bad }: { title: string; icon: string; t
 export { Title }
 
 const REVIEW = {
+  platzhalter: { label: 'Platzhalter – nicht recherchiert', long: 'Platzhalter – noch nicht recherchiert.', cls: 'border-sky-400/60 bg-sky-50 text-sky-900 dark:bg-sky-950/30 dark:text-sky-200' },
   entwurf: { label: 'Entwurf', long: 'Entwurf – noch nicht von Hand geprüft.', cls: 'border-amber-400/60 bg-amber-50 text-amber-900 dark:bg-amber-950/30 dark:text-amber-200' },
   recherchiert: { label: 'Recherchiert & gegengeprüft (KI)', long: 'Recherchiert & gegengeprüft (KI) – noch nicht von Hand geprüft.', cls: 'border-emerald-500/40 bg-emerald-50 text-emerald-900 dark:bg-emerald-950/30 dark:text-emerald-200' },
   geprueft: { label: 'Von Hand geprüft', long: 'Von Hand geprüft.', cls: 'border-green-600/50 bg-green-100 text-green-900 dark:bg-green-900/30 dark:text-green-100' },

@@ -178,12 +178,20 @@ export type ArtRecord = {
   updated: string
   belege?: Record<string, { url: string; quote: string }[]>
   review?: {
-    status: 'entwurf' | 'recherchiert' | 'geprueft'
+    status: 'entwurf' | 'platzhalter' | 'recherchiert' | 'geprueft'
     note: string
     checked_by?: 'ki' | 'mensch'
     checked_on?: string
+    /** field groups checked by hand (from data/reviews/<art>.json) */
+    fields?: string[]
   }
 }
+
+/**
+ * Placeholder species (review.status "platzhalter"): only taxon, names, family, lifecycle, frost and companions are
+ * meaningful; location/soil/timing/pricking/clearing/... are null at runtime. Never read them without this check.
+ */
+export const isPlaceholder = (r: Pick<ArtRecord, 'review'> | null | undefined): boolean => r?.review?.status === 'platzhalter'
 
 /** Small client-safe subset of ArtRecord for catalog filtering. null fields = art record not written yet. */
 export type ArtSummary = {
@@ -205,7 +213,9 @@ export type ArtSummary = {
   harvestWindows: HarvestWindow[] | null
   daysToHarvest: [number, number] | null
   climateNeeds: ClimateNeeds | null
-  reviewStatus: 'entwurf' | 'recherchiert' | 'geprueft' | null
+  reviewStatus: 'entwurf' | 'platzhalter' | 'recherchiert' | 'geprueft' | null
+  reviewCheckedOn?: string | null
+  reviewBy?: 'ki' | 'mensch' | null
   compost: ArtRecord['clearing']['compost'] | null
   compostDiseased: ArtRecord['clearing']['compost_diseased'] | null
   companionsGood: string[] // art slugs
