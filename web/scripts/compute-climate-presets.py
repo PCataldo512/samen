@@ -74,7 +74,7 @@ STATIONS = [
     ('at-klagenfurt', 'Österreich', 'Kärnten', 'Klagenfurt', 'geosphere', '48', {}),
     ('at-linz', 'Österreich', 'Oberösterreich', 'Linz', 'geosphere', '56', {}),
     ('it-verona', 'Italien', 'Venetien', 'Verona', 'meteostat', '16090', {}),
-    ('it-rom', 'Italien', 'Latium', 'Rom', 'arsial', 'ROMA Lanciani', {'uncertain': True}),
+    ('it-rom', 'Italien', 'Latium', 'Rom', 'meteostat', '16239', {}),
     ('it-brindisi', 'Italien', 'Apulien', 'Brindisi', 'meteostat', '16320', {}),
     ('it-cagliari', 'Italien', 'Sardinien', 'Cagliari', 'meteostat', '16560', {}),
 ]
