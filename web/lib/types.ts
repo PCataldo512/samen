@@ -120,7 +120,21 @@ export const MONTHS_DE = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug
 export type Rating = 'good' | 'ok' | 'poor'
 export type SoilType = 'sand' | 'loam' | 'clay' | 'humus'
 export type WeekRange = [number, number] | null
-export type Companion = { art: string | null; name: string; why: string }
+export type Companion = {
+  art: string | null
+  name: string
+  why: string
+  /** schema v2: per-entry provenance */
+  source?: 'recherche' | 'volkswissen' | 'schaetzung'
+  quelle?: string | null
+}
+export type HarvestWindow = { anchor: 'last_frost' | 'first_frost'; weeks: [number, number] }
+export type ClimateNeeds = {
+  heat: 'low' | 'medium' | 'high'
+  min_july_mean_c: number | null
+  min_frost_free_days: number | null
+  winter_min_c: number | null
+}
 
 export type ArtRecord = {
   art: string
@@ -146,6 +160,10 @@ export type ArtRecord = {
     weeks_to_transplant: WeekRange
     min_soil_temp_c: number | null
   }
+  /** schema v2 (optional until every record is migrated) */
+  harvest_windows?: HarvestWindow[]
+  days_to_harvest?: [number, number] | null
+  climate_needs?: ClimateNeeds
   pricking: { needed: boolean; when: string; how: string }
   companions: { good: Companion[]; bad: Companion[] }
   clearing: {
@@ -158,7 +176,13 @@ export type ArtRecord = {
   sources: Record<string, SourceKind>
   quellen: Record<string, string | string[]>
   updated: string
-  review?: { status: 'entwurf' | 'geprueft'; note: string }
+  belege?: Record<string, { url: string; quote: string }[]>
+  review?: {
+    status: 'entwurf' | 'recherchiert' | 'geprueft'
+    note: string
+    checked_by?: 'ki' | 'mensch'
+    checked_on?: string
+  }
 }
 
 /** Small client-safe subset of ArtRecord for catalog filtering. null fields = art record not written yet. */
@@ -178,6 +202,10 @@ export type ArtSummary = {
   areaM2: number | null
   timing: ArtRecord['timing'] | null
   preCultivate: ArtRecord['timing']['pre_cultivate'] | null
+  harvestWindows: HarvestWindow[] | null
+  daysToHarvest: [number, number] | null
+  climateNeeds: ClimateNeeds | null
+  reviewStatus: 'entwurf' | 'recherchiert' | 'geprueft' | null
   compost: ArtRecord['clearing']['compost'] | null
   compostDiseased: ArtRecord['clearing']['compost_diseased'] | null
   companionsGood: string[] // art slugs

@@ -1,135 +1,251 @@
 {
- "art": "citrullus-lanatus",
- "taxon": "Citrullus lanatus",
- "synonyms": [
-  "Citrullus vulgaris"
- ],
- "name_de": "Wassermelone",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Bevorzugt tiefgründigen, humosen, gut drainierten sandigen Lehm; erwärmt sich schnell. Schwere Tonböden erwärmen sich langsam und bringen schlechtere Früchte – mit Kompost und Sand lockern, Hochbeet oder schwarze Mulchfolie nutzen.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  30,
-  60
- ],
- "spread_cm": [
-  200,
-  400
- ],
- "area_m2": 3.0,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -5,
-   -3
+  "art": "citrullus-lanatus",
+  "taxon": "Citrullus lanatus",
+  "synonyms": [
+    "Citrullus vulgaris"
   ],
-  "transplant_weeks": [
-   1,
-   3
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 18
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren; Wurzeln sind empfindlich.",
-  "how": "Anzucht in Einzeltöpfen (Torf-/Pflanztöpfe) bei 27–29 °C, 2–4 Samen, später auf 1 Pflanze vereinzeln (abschneiden). Mit 1–2 echten Blättern samt Topf auspflanzen, vorher abhärten; Pflanzung erst bei Boden über 18 °C."
- },
- "companions": {
-  "good": [
-   {
-    "art": "tropaeolum-majus",
-    "name": "Kapuzinerkresse",
-    "why": "Zieht Bestäuber an; Wirkung gegen Läuse nicht belegt."
-   },
-   {
-    "art": "zea-mays",
-    "name": "Mais",
-    "why": "Windschutz und Halbschatten; traditionelle Mischkultur, nicht belegt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Gleiche Krankheiten und Schädlinge (Mehltau, Viren, Spinnmilben) bei engem Stand."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte oder vor dem ersten Frost Ranken samt Wurzeln entfernen; Pflanzenreste gründlich abräumen, damit Pilze nicht überdauern.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Ranken zerkleinert kompostieren. Bei Mehltau, Fusarium-Welke oder Stängelfäule entsorgen und Reste anderer Kürbisgewächse fernhalten."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://extension.illinois.edu/gardening-site/watermelon",
-   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
-  ],
+  "name_de": "Wassermelone",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Am besten sandiger Lehm (Illinois Extension); auf Ton lässt sich der Ertrag durch erhöhte Reihen mit schwarzer Mulchfolie deutlich steigern. Die Einstufung von reinem Sand (ok), Ton (ok) und Humus (good) ist abgeleitet; die Quellen nennen sandigen Lehm bzw. Lehm und einen gut durchlässigen, fruchtbaren Boden. Höhe (10-20 cm) und Breite (150-300 cm) gelten für am Boden kriechende Pflanzen (NC State). Die Schwelle für die Gewächshaus-Empfehlung ist geschätzt: LWG Bayern nennt den Freilandanbau von Wassermelonen in Mitteleuropa stark eingeschränkt (Pflanzung frühestens ab Mitte Mai, Ernte nicht vor Mitte August).",
   "ph": [
-   "https://extension.illinois.edu/gardening-site/watermelon"
+    5.5,
+    7.0
   ],
-  "timing": [
-   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
-   "https://www.uaex.uada.edu/publications/PDF/FSA-6012.pdf"
+  "height_cm": [
+    10,
+    20
   ],
-  "pricking": [
-   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+  "spread_cm": [
+    150,
+    300
   ],
-  "clearing": [
-   "https://extension.illinois.edu/gardening-site/watermelon"
+  "area_m2": 2.0,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -5,
+      -3
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      6
+    ],
+    "min_soil_temp_c": 18
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        13,
+        20
+      ]
+    }
   ],
-  "location": [
-   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+  "days_to_harvest": [
+    80,
+    100
   ],
-  "frost": [
-   "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
-  ],
-  "lifecycle": [
-   "https://plants.ces.ncsu.edu/plants/citrullus-lanatus"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 21,
+    "min_frost_free_days": 100,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Kürbisgewächse bilden empfindliche Wurzeln.",
+    "how": "Die Samen gleich einzeln in 9-cm-Töpfe (Kompost- oder Gemüseerde) säen und die Pflanzen später mit ungestörtem Ballen auspflanzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "In der BUND-Mischkulturtabelle steht 'Melonen' (ohne Unterscheidung von Wasser- und Zuckermelone) in der Zeile von Mais bei den guten Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "tropaeolum-majus",
+        "name": "Kapuzinerkresse",
+        "why": "Weithin empfohlene Beipflanzung in Kürbisgewächsbeeten; eigene Quelle nicht gefunden.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ],
+    "bad": []
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte bzw. vor dem ersten Frost die Ranken samt Wurzeln entfernen. Reste befallener Pflanzen (Mehltau, Welke) nicht im Beet liegen lassen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Ranken zerkleinert kompostieren; kranke Pflanzenteile in den Restmüll, da Hauskomposte nicht heiß genug werden."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/"
+    ],
+    "frost": [
+      "https://extension.illinois.edu/gardening-site/watermelon",
+      "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/"
+    ],
+    "soil": [
+      "https://extension.illinois.edu/gardening-site/watermelon"
+    ],
+    "ph": [
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/"
+    ],
+    "spread_cm": [
+      "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/"
+    ],
+    "area_m2": [
+      "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+    ],
+    "timing": [
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+      "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+      "https://lwg.bayern.de/mam/cms06/gartenbau/dateien/melonen_anbauversuch_2025.pdf"
+    ],
+    "days_to_harvest": [
+      "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/"
+    ],
+    "pricking": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/",
+        "quote": "Watermelon is an annual, prostrate, vining vegetable"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.illinois.edu/gardening-site/watermelon",
+        "quote": "Plant after the soil is warm and when all danger of frost is past."
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/",
+        "quote": "Plant after all chance of frost has passed and the ground is warm."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://extension.illinois.edu/gardening-site/watermelon",
+        "quote": "Watermelons grow best on a sandy loam soil, although yields on clay soils can be increased significantly by mulching raised planting rows with black plastic film."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+        "quote": "Plant watermelons in full sun and fertile, well-drained soil with a soil pH of 5.5-7.0."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/",
+        "quote": "Height: 0 ft. 4 in. - 0 ft. 8 in."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/citrullus-lanatus/",
+        "quote": "Width: 5 ft. 0 in. - 10 ft. 0 in."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+        "quote": "Growing watermelon takes a considerable amount of growing area — in excess of 18 to 24 square feet per plant."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+        "quote": "Start seeds indoors 3 to 4 weeks before the anticipated outdoor planting date."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+        "quote": "Allow 6 weeks to grow transplants. Transplants mature about 2 weeks before seeded melons and are recommended in short growing areas of Utah."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden",
+        "quote": "Plant watermelon when soils are 65°F or after all frost danger has past."
+      },
+      {
+        "url": "https://lwg.bayern.de/mam/cms06/gartenbau/dateien/melonen_anbauversuch_2025.pdf",
+        "quote": "Eine Pflanzung ist frühestens ab Mitte Mai möglich"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/watermelon/",
+        "quote": "Watermelons take 80 to 100 days to mature depending on the variety."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "da sämtliche Kürbisgewächse nicht pikiert werden wollen"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kopfsalat, Kürbis, Gurken, Melonen, Kartoffeln"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate gegen die Seiten und die gespeicherten Werte geprüft (elf Felder bestätigt). Schwelle für die Gewächshaus-Empfehlung auf 21 °C Juli-Mittel angehoben (geschätzt, LWG nennt Freiland in Mitteleuropa stark eingeschränkt) und Größenangaben als Wuchs am Boden gekennzeichnet.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

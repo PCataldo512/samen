@@ -1,134 +1,290 @@
 {
- "art": "cynara-cardunculus",
- "taxon": "Cynara cardunculus var. scolymus",
- "synonyms": [
-  "Cynara scolymus"
- ],
- "name_de": "Artischocke",
- "family": "Asteraceae",
- "lifecycle": "perennial",
- "frost": "half_hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Tiefgründiger, gut drainierter, humusreicher Boden in voller Sonne; Staunässe im Winter ist der Hauptgrund für Ausfälle. Reichlich Kompost, Wurzeln gehen tief.",
- "ph": [
-  6.0,
-  7.5
- ],
- "height_cm": [
-  100,
-  150
- ],
- "spread_cm": [
-  90,
-  120
- ],
- "area_m2": 1.0,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -14,
-   -8
+  "art": "cynara-cardunculus",
+  "taxon": "Cynara cardunculus var. scolymus",
+  "synonyms": [
+    "Cynara scolymus"
   ],
-  "transplant_weeks": [
-   0,
-   2
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   8,
-   12
-  ],
-  "min_soil_temp_c": 10
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
-  "how": "Einzeln in tiefe Töpfe (Pfahlwurzel) setzen und hell bei ca. 15–18 °C weiterziehen; vor dem Auspflanzen gründlich abhärten."
- },
- "companions": {
-  "good": [
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Platzsparende Nachbarschaft in den ersten Jahren (Erfahrungswert)."
-   }
-  ],
-  "bad": [
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Starkzehrer-Konkurrenz um Platz und Nährstoffe (Erfahrungswert)."
-   }
-  ]
- },
- "clearing": {
-  "method": "perennial_cutback",
-  "note": "Mehrjährig: im Spätherbst Blätter auf ca. 20–30 cm zurückschneiden und die Pflanzen im 1. Winter mit mind. 5 cm Mulch (Laub, Stroh) abdecken, bei starkem Frost zusätzlich Vlies; abgeerntete Blütenstängel nach der Ernte abschneiden.",
-  "compost": "yes",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub kompostierbar; bei Pilz- oder Fäulnisbefall entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
-   "https://extension.umaine.edu/publications/2075e/"
+  "name_de": "Artischocke",
+  "family": "Asteraceae",
+  "lifecycle": "perennial",
+  "frost": "half_hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Tiefgründig, mittelschwer bis humos, nährstoffreich und gut durchlässig; im Winter keine Staunässe. Die Einzelbewertung der Bodenarten ist daraus abgeleitet.",
+  "ph": [
+    6.5,
+    8.0
   ],
   "height_cm": [
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+    90,
+    200
   ],
-  "timing": [
-   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
-   "https://extension.umaine.edu/publications/2075e/"
+  "spread_cm": [
+    75,
+    100
   ],
-  "clearing": [
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
+  "area_m2": 1.0,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -14,
+      -8
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      10,
+      14
+    ],
+    "min_soil_temp_c": 15
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        11,
+        22
+      ]
+    }
   ],
-  "frost": [
-   "https://www.gartenbau.sachsen.de/download/ID81_Artischocken_2016.pdf",
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/",
-   "https://extension.umaine.edu/publications/2075e/"
+  "days_to_harvest": [
+    140,
+    180
   ],
-  "lifecycle": [
-   "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
-   "https://plants.ces.ncsu.edu/plants/cynara-cardunculus-scolymus-group/common-name/globe-artichokes/"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": 16,
+    "min_frost_free_days": 150,
+    "winter_min_c": -10
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Sobald die Sämlinge kräftig sind (etwa 2–3 echte Blätter).",
+    "how": "Einzeln in größere Töpfe pikieren; Artischocken bilden früh eine Pfahlwurzel, daher tiefe Töpfe nehmen. Vor dem Auspflanzen abhärten."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Buschbohne",
+        "why": "Reichert Stickstoff an; Artischocken sind Starkzehrer. Gartenpraxis, nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "borago-officinalis",
+        "name": "Borretsch",
+        "why": "Zieht Bestäuber an und stört die Artischocke nicht; Gartenpraxis, nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "Schnellwachsende Zwischenkultur zwischen jungen Artischocken; Gartenpraxis, nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Schnellwachsende Zwischenkultur zwischen jungen Artischocken; Gartenpraxis, nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ],
+    "bad": []
+  },
+  "clearing": {
+    "method": "perennial_cutback",
+    "note": "Im Spätherbst die Blätter auf etwa 30 cm zurückschneiden und den Wurzelstock dick mit Laub oder Stroh abdecken (zusätzlich Vlies); abgetragenes Winterschutz-Material erst ab Anfang April entfernen, wenn keine Frostgefahr mehr besteht. In rauem Klima Wurzelstöcke ausgraben und frostfrei überwintern.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Abgeschnittene Blätter und Stängel zerkleinert kompostieren; kranke Teile in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "schaetzung",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "schaetzung",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+      "https://extension.umaine.edu/publications/2075e/"
+    ],
+    "frost": [
+      "https://www.gartenjournal.net/artischocken-ueberwintern",
+      "https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden.php"
+    ],
+    "soil": [
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+      "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+    ],
+    "ph": [
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide"
+    ],
+    "height_cm": [
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf"
+    ],
+    "spread_cm": [
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+      "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own"
+    ],
+    "area_m2": [
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf"
+    ],
+    "timing": [
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+      "https://extension.umaine.edu/publications/2075e/",
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf"
+    ],
+    "clearing": [
+      "https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden.php",
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+      "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+      "https://www.gartenjournal.net/artischocken-ueberwintern"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "Lifecycle: perennial"
+      },
+      {
+        "url": "https://extension.umaine.edu/publications/2075e/",
+        "quote": "The artichoke plant is a perennial that is hardy in USDA Plant Hardiness Zone 7 and greater."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.gartenjournal.net/artischocken-ueberwintern",
+        "quote": "Artischocken sind in unseren Breiten nur eingeschränkt winterhart und tolerieren Temperaturen bis etwa -10 Grad Celsius."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden.php",
+        "quote": "Plants are frost and freeze sensitive so they need to be protected if they are to over-winter outdoors."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "gedeiht am besten auf tiefgründigen mittelschweren Böden"
+      },
+      {
+        "url": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+        "quote": "reasonably fertile, free-draining soil"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "Prefers deep, fertile, well-drained soils high in organic matter with a pH between 6.5 and 8.0."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "Height: 3 to 6 feet Spread: 2 to 4 feet"
+      },
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "bis zu zwei Meter hohen Stängeln"
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "Pflanzabstand: 100 x 100 cm"
+      },
+      {
+        "url": "https://www.rhs.org.uk/vegetables/globe-artichokes/grow-your-own",
+        "quote": "sow two or three seeds at their final spacing, 75-90cm (30-35in) apart"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "ca. 1 m² pro Pflanze"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "start seeds about 8 to 12 weeks before last frost"
+      },
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "Transplant outside after soil has reached 60 F."
+      },
+      {
+        "url": "https://extension.umaine.edu/publications/2075e/",
+        "quote": "Sow seeds 6-12 weeks before the expected last spring frost."
+      },
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "Mitte Februar bis April als Vorkultur"
+      },
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "sollte nicht vor Mitte Mai verpflanzt werden"
+      },
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "Keimtemperatur: 20 – 25 °C"
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden.php",
+        "quote": "cut back the leaves and mulch the root heavily"
+      },
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "To increase chance of overwintering, head back to 12 inches and cover with leaves"
+      },
+      {
+        "url": "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
+        "quote": "bedeckt diese entweder mit Vlies oder einer Strohschicht, um die Wurzelstöcke vor Frost zu schützen"
+      },
+      {
+        "url": "https://www.gartenjournal.net/artischocken-ueberwintern",
+        "quote": "Ab Anfang April, wenn keine Frostgefahr mehr besteht, sollten Sie den Winterschutz entfernen."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft. Klimabedarf (nur Winterhärte belegt) und beide Nachbarn (RHS nennt weder Radieschen noch Salat) auf Schätzung bzw. Volkswissen herabgestuft; Zeitplan, Boden und Räumung bestätigt.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

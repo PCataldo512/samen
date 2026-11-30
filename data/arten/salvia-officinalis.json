@@ -18,20 +18,20 @@
   "clay": "poor",
   "humus": "ok"
  },
- "soil_note": "Durchlässiger, warmer, kalkhaltiger und eher magerer Boden in voller Sonne. Sand und Sandlehm sind ideal; Staunässe auf schwerem Ton führt zum Ausfall (Kies/Sand einarbeiten oder Mauer-/Steinbeet). Kaum düngen.",
+ "soil_note": "Durchlässiger, eher magerer, kalkhaltiger, leicht sandiger Boden in voller Sonne, windgeschützt. Schwere, dauerhaft feuchte Böden führen zu Staunässe und Wurzelfäule; bei Lehm abmagern. Kaum düngen.",
  "ph": [
   6.0,
   8.0
  ],
  "height_cm": [
-  40,
-  70
- ],
- "spread_cm": [
-  40,
+  30,
   80
  ],
- "area_m2": 0.25,
+ "spread_cm": [
+  30,
+  40
+ ],
+ "area_m2": 0.12,
  "timing": {
   "pre_cultivate": "optional",
   "indoor_sow_weeks": [
@@ -40,9 +40,12 @@
   ],
   "transplant_weeks": [
    0,
-   3
+   16
   ],
-  "direct_sow_weeks": null,
+  "direct_sow_weeks": [
+   0,
+   4
+  ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": [
    8,
@@ -50,81 +53,279 @@
   ],
   "min_soil_temp_c": 10
  },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    6,
+    24
+   ]
+  }
+ ],
+ "days_to_harvest": null,
+ "climate_needs": {
+  "heat": "medium",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": -15
+ },
  "pricking": {
   "needed": true,
-  "when": "Sobald die Sämlinge das erste echte Blattpaar zeigen, etwa 3–4 Wochen nach der Aussaat.",
-  "how": "Einzeln in 8-cm-Töpfe setzen, hell und bei 15–18 °C weiterziehen; ab Mai nach den Frösten abhärten und mit 40–50 cm Abstand auspflanzen."
+  "when": "Sobald die Sämlinge handhabbar sind (ca. 2-3 Wochen nach der Aussaat).",
+  "how": "Lichtkeimer: Samen mit 2-3 cm Abstand auf die Erde streuen, nur andrücken, bei 18-22 °C keimen lassen. Sämlinge einzeln in kleine Töpfe setzen, ab Mitte Mai nach den Eisheiligen auspflanzen."
  },
  "companions": {
   "good": [
    {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Traditionelle Mischkultur: Salbei soll Möhrenfliegen irritieren (Volkswissen)."
+    "art": "origanum-vulgare",
+    "name": "Oregano",
+    "why": "Mediterrane Kräuter mit ähnlichen Ansprüchen (sonnig, durchlässig, mager) harmonieren.",
+    "source": "recherche",
+    "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
    }
   ],
   "bad": [
    {
     "art": "ocimum-basilicum",
     "name": "Basilikum",
-    "why": "Gegensätzliche Ansprüche: Salbei trocken und mager, Basilikum feucht und nährstoffreich."
+    "why": "Braucht mehr Wasser und nährstoffreicheren Boden als Salbei.",
+    "source": "recherche",
+    "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+   },
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Braucht mehr Wasser und nährstoffreicheren Boden als Salbei.",
+    "source": "recherche",
+    "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+   },
+   {
+    "art": "allium-schoenoprasum",
+    "name": "Schnittlauch",
+    "why": "Braucht mehr Wasser und nährstoffreicheren Boden als Salbei.",
+    "source": "recherche",
+    "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
    }
   ]
  },
  "clearing": {
   "method": "perennial_cutback",
-  "note": "Mehrjähriger Halbstrauch, nicht abräumen. Im Frühjahr nach den stärksten Frösten auf 2 Augen über dem verholzten Teil zurückschneiden, Blütenstände nach der Blüte abschneiden. Nach 4–5 Jahren erneuern; Winterschutz mit Reisig oder Vlies.",
+  "note": "Mehrjähriger Halbstrauch, nicht abräumen. Im Frühjahr (März/April), sobald keine starken Fröste mehr drohen, um etwa ein Drittel zurückschneiden, nie ins alte, verholzte Holz. Nach 4-5 Jahren erneuern; Winterschutz mit Reisig oder Vlies.",
   "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesunden Schnitt zerkleinert kompostieren (verholzte Triebe lange Rottezeit). Befallene Pflanzenteile über den Restmüll."
+  "compost_note": "Gesunden Schnitt zerkleinert kompostieren (verholzte Triebe verrotten langsam). Befallene Triebe in den Hausmüll."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "spread_cm": "recherche",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "schaetzung",
+  "climate_needs": "recherche",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details",
-   "https://publikationen.sachsen.de/bdb/artikel/13864/documents/16191"
-  ],
-  "ph": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details"
-  ],
-  "height_cm": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details"
-  ],
-  "timing": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
-  ],
-  "clearing": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details"
-  ],
-  "location": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details",
-   "https://publikationen.sachsen.de/bdb/artikel/13864/documents/16191"
+  "lifecycle": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/"
   ],
   "frost": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details"
+   "https://www.oekotest.de/freizeit-technik/Salbei-ist-Arzneipflanze-des-Jahres-So-koennen-Sie-das-mediterrane-Kraut-anpflanzen_13664_1.html",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
   ],
-  "lifecycle": [
-   "https://www.rhs.org.uk/plants/16356/common-sage/details",
-   "https://publikationen.sachsen.de/bdb/artikel/13864/documents/16191"
+  "location": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://www.rhs.org.uk/herbs/sage"
+  ],
+  "soil": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://plants.ces.ncsu.edu/plants/salvia-officinalis/",
+   "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/"
+  ],
+  "ph": [
+   "https://plants.ces.ncsu.edu/plants/salvia-officinalis/"
+  ],
+  "height_cm": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+  ],
+  "spread_cm": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+  ],
+  "area_m2": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+  ],
+  "timing": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://www.rhs.org.uk/herbs/sage"
+  ],
+  "climate_needs": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/"
+  ],
+  "pricking": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
+  ],
+  "companions": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+   "https://utopia.de/ratgeber/gute-nachbarn-schlechte-nachbarn-welche-kraeuter-im-beet-nicht-zusammengehoeren"
+  ],
+  "clearing": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Der Salbei (Salvia officinalis) ist ein mehrjähriger, immergrüner Halbstrauch"
+   },
+   {
+    "url": "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/",
+    "quote": "tends to be a short-lived perennial and is often best replaced every few years"
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://www.oekotest.de/freizeit-technik/Salbei-ist-Arzneipflanze-des-Jahres-So-koennen-Sie-das-mediterrane-Kraut-anpflanzen_13664_1.html",
+    "quote": "Während Echter Salbei winterhart ist"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Winterhärte: bedingt winterhart (bis ca. –15 °C)"
+   }
+  ],
+  "location": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Standort: vollsonnig, warm, windgeschützt"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "gedeiht das mediterrane Kraut Salbei im Beet, Topf oder Hochbeet"
+   },
+   {
+    "url": "https://www.rhs.org.uk/herbs/sage",
+    "quote": "Sage likes full sun in a sheltered spot, in free-draining soil or pots"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Schwere, lehmige oder dauerhaft feuchte Böden bekommen ihm gar nicht"
+   },
+   {
+    "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/",
+    "quote": "Soil Texture: Loam (Silt) Sand Shallow Rocky"
+   },
+   {
+    "url": "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/",
+    "quote": "Sage grows best in a sunny location with well-drained soil"
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/",
+    "quote": "Soil pH: Neutral (6.0-8.0)"
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "ca. 30–80 cm hoch, 40–60 cm breit"
+   }
+  ],
+  "spread_cm": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Halte zwischen mehreren Pflanzen einen Abstand von 30 bis 40 cm ein."
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Halte zwischen mehreren Pflanzen einen Abstand von 30 bis 40 cm ein."
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "startet mit der Aussaat schon früher: ab März auf der Fensterbank oder ab Mai direkt ins Beet"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "warte deshalb mit dem Auspflanzen ins Beet bis nach den Eisheiligen Mitte Mai"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Die beste Pflanzzeit für Salbei liegt zwischen Mitte Mai und Anfang September"
+   },
+   {
+    "url": "https://www.rhs.org.uk/herbs/sage",
+    "quote": "However, if you do wish to grow from seed, sow them indoors in spring."
+   }
+  ],
+  "climate_needs": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Winterhärte: bedingt winterhart (bis ca. –15 °C)"
+   },
+   {
+    "url": "https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/",
+    "quote": "It is hardy in zones 4a to 10b."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Verteile die Samen mit etwa 2 bis 3 cm Abstand auf der Erde."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Stelle die Schale an einen hellen, warmen Ort bei 18 bis 22 °C."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Salbei ist ein Lichtkeimer"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Passende Beetnachbarn: Rosmarin , Thymian , Lavendel , Oregano , Bohnenkraut"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Weniger geeignet: Basilikum , Petersilie , Schnittlauch oder Minze"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/gute-nachbarn-schlechte-nachbarn-welche-kraeuter-im-beet-nicht-zusammengehoeren",
+    "quote": "Oregano, Salbei und Winter-Bohnenkraut"
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "Schneide die Pflanze im Frühjahr (März/April) um etwa ein Drittel zurück, sobald keine starken Fröste mehr drohen."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/salbei-pflanzen/",
+    "quote": "entsorge sie im Hausmüll, nicht auf dem Kompost"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate, Werte und Companions (Oregano gut; Basilikum, Petersilie, Schnittlauch weniger geeignet, inkl. Begründung auf toom) gegen die Seiten geprüft; Timing bezieht sich auf die Eisheiligen und braucht keine Umrechnung. Nichts herabgestuft.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

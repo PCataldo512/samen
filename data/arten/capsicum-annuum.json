@@ -1,134 +1,343 @@
 {
- "art": "capsicum-annuum",
- "taxon": "Capsicum annuum",
- "synonyms": [],
- "name_de": "Paprika / Peperoni",
- "family": "Solanaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Am besten humoser, tiefgründiger, gut durchlässiger Lehm bis Sandlehm, mind. 50 cm tief ohne Verdichtung. Sand trocknet schnell aus, schwerer Ton erwärmt sich langsam – mit Kompost verbessern.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  40,
-  80
- ],
- "spread_cm": [
-  30,
-  50
- ],
- "area_m2": 0.3,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -12,
-   -8
-  ],
-  "transplant_weeks": [
-   0,
-   2
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   8,
-   10
-  ],
-  "min_soil_temp_c": 15
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
-  "how": "Einzeln in 8–10-cm-Töpfe setzen, hell und bei 18–20 °C weiterziehen; mit Heizmatte (ca. 25–30 °C) bis zum Auflaufen keimen lassen."
- },
- "companions": {
-  "good": [
-   {
-    "art": "ocimum-basilicum",
-    "name": "Basilikum",
-    "why": "Gleiche Wärme- und Wasseransprüche; traditionelle Mischkultur."
-   },
-   {
-    "art": "petroselinum-crispum",
-    "name": "Petersilie",
-    "why": "Flachwurzelnd, nutzt den Raum zwischen den Pflanzen."
-   },
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Platzsparende Nachbarschaft; gilt als Gesundheitsförderer im Beet."
-   }
-  ],
-  "bad": [
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Gartenbohne",
-    "why": "Gilt als schlechter Nachbar (Konkurrenz um Nährstoffe, Erfahrungswert)."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost Pflanzen samt Wurzeln entfernen; Stützstäbe und Schnüre abräumen. Grüne Früchte können im Haus nachreifen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub zerkleinert kompostieren; kranke Pflanzen (Viren, Fäulnis) über den Restmüll entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
-   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
-   "https://hgic.clemson.edu/factsheet/pepper/"
-  ],
+  "art": "capsicum-annuum",
+  "taxon": "Capsicum annuum",
+  "synonyms": [],
+  "name_de": "Paprika",
+  "family": "Solanaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Locker, humos, nährstoffreich und warm (Starkzehrer); Paprika reagieren empfindlich auf kalten, nassen Boden. Die Bodenbewertung ist geschätzt. Als Kultur einjährig gezogen, obwohl botanisch eine frostempfindliche Staude.",
   "ph": [
-   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
-   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
-   "https://hgic.clemson.edu/factsheet/pepper/"
+    6.0,
+    7.0
   ],
-  "timing": [
-   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
-   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens",
-   "https://hgic.clemson.edu/factsheet/pepper/"
+  "height_cm": [
+    30,
+    110
   ],
-  "frost": [
-   "https://www.gartenakademie.sachsen.de/download/12_Fachtext_Paprika_GWH_Soe.pdf",
-   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens"
+  "spread_cm": [
+    40,
+    60
   ],
-  "lifecycle": [
-   "https://extension.umn.edu/vegetables/growing-peppers-home-gardens"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "area_m2": 0.5,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -12,
+      -8
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      8,
+      10
+    ],
+    "min_soil_temp_c": 16
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        10,
+        22
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    60,
+    90
+  ],
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 18,
+    "min_frost_free_days": 140,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Sobald die Keimlinge neben den Keimblättern ihre ersten Laubblätter zeigen.",
+    "how": "Einzeln in separate Töpfe vereinzeln; das fördert das Wurzelwachstum. Keimung bei etwa 21–27 °C, Paprika sind Dunkelkeimer."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Hält laut Gartenjournal schädliche Pilze fern.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Duft soll Blattläuse abhalten (Gartenjournal; Wirkung nicht durch Studien belegt).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "petroselinum-crispum",
+        "name": "Petersilie",
+        "why": "Schützt laut Gartenjournal vor Blattläusen.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Lockert laut Gartenjournal den Boden.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "calendula-officinalis",
+        "name": "Ringelblume",
+        "why": "Soll Nematoden abwehren (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "tropaeolum-majus",
+        "name": "Kapuzinerkresse",
+        "why": "Fangpflanze für Blattläuse (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Niedriger Salat als Verdunstungsschutz im Halbschatten (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      }
+    ],
+    "bad": [
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Konkurriert um Nährstoffe (Gartenjournal, Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "Beeinträchtigt laut Gartenjournal die Entwicklung; auch in der BUND-Tabelle als schlecht geführt.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Benötigt viele Nährstoffe (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "solanum-melongena",
+        "name": "Aubergine",
+        "why": "Beides Starkzehrer mit ähnlichen Krankheiten (Gartenjournal, Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      },
+      {
+        "art": "cucurbita-pepo-zucchini",
+        "name": "Zucchini",
+        "why": "Beide Starkzehrer, konkurrieren um Nährstoffe, Wasser und Platz (Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der letzten Ernte oder vor dem ersten Frost die Pflanzen mit Wurzel entfernen; reife Früchte vorher ernten.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Kranke Pflanzen in den Restmüll; gesunde zerkleinert kompostieren."
+  },
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "schaetzung",
+    "ph": "schaetzung",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "schaetzung",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "frost": [
+      "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+      "https://www.gartenjournal.net/paprika-anbau"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/capsicum-annuum/"
+    ],
+    "spread_cm": [
+      "https://www.gartenjournal.net/paprika-anbau"
+    ],
+    "area_m2": [
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
+    ],
+    "timing": [
+      "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+      "https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden.php",
+      "https://www.gartenjournal.net/paprika-anbau",
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
+    ],
+    "pricking": [
+      "https://www.gartenjournal.net/paprika-aussaat",
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
+    ],
+    "companions": [
+      "https://www.gartenjournal.net/paprika-unterpflanzen",
+      "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+    ]
+  },
+  "belege": {
+    "frost": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+        "quote": "Cayenne pepper is a frost-tender perennial in the nightshade family"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-anbau",
+        "quote": "Paprikapflanzen sind sehr kälteempfindlich und sollten erst nach den Eisheiligen, also Mitte Mai, ins Freie gesetzt werden"
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+        "quote": "Height: 1 ft. 0 in. - 3 ft. 8 in."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://www.gartenjournal.net/paprika-anbau",
+        "quote": "Pflanzabstand von 40 bis 60 Zentimetern"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "set the plants 18 to 24 inches apart in rows 3 feet apart"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+        "quote": "start from seed indoors 6-8 weeks before the last frost date and set seedlings or purchased plants out in the garden after any possibility of frost"
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden.php",
+        "quote": "Allow 8-10 weeks to grow transplants."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden.php",
+        "quote": "Peppers should be transplanted when soils are 60ºF or after all frost danger has passed."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-anbau",
+        "quote": "bereits im Februar oder März mit der Vorkultur im Haus zu starten"
+      },
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "Peppers are more sensitive to cold wet soils than tomatoes"
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://www.gartenjournal.net/paprika-aussaat",
+        "quote": "Sobald die Keimlinge neben den Keimblättern ihre ersten Laubblätter zeigen, ist es Zeit zum Pikieren."
+      },
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "keep the soil moderately moist and at a temperature of 70° to 80°F"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-aussaat",
+        "quote": "Da Paprikasamen Dunkelkeimer sind, ist direkte Sonneneinstrahlung während der Keimphase nicht erforderlich."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Knoblauch : Knoblauch ist ein hervorragender Nachbar für Paprika"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Basilikum : Der Duft von Basilikum hält Schädlinge wie Blattläuse ab"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Petersilie : Diese schützt ebenfalls vor Blattläusen und anderen Schädlingen durch ihre ätherischen Öle."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Karotten : Karotten lockern den Boden auf, was die Wasserversorgung der Paprika verbessert."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Ringelblume : Diese Blumen helfen, schädliche Nematoden abzuwehren"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Kapuzinerkresse : Diese Pflanze wirkt als Fangpflanze für Blattläuse und hält sie von den Paprikapflanzen fern."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Salat : Niedrig wachsende Salatsorten fungieren als natürlicher Verdunstungsschutz"
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Erbsen : Diese konkurrieren mit Paprika um Nährstoffe und können das Wachstum hemmen."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Fenchel : Beeinträchtigt die Entwicklung von Paprikapflanzen negativ."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Rote Beete : Benötigt viele Nährstoffe und könnte Paprika schwächen."
+      },
+      {
+        "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+        "quote": "Auch die Mischkultur aus Aubergine und Paprika führt im Beet nicht zur Freundschaft."
+      },
+      {
+        "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+        "quote": "Zucchini und Paprika sind im Beet alles andere als empfehlenswert."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft und bestätigt, Nachbarn mit BUND-Tabelle abgeglichen. Flächenbedarf von 0,35 auf 0,5 m² korrigiert (Quelle: 18-24 Zoll x 3 Fuß = 0,4-0,55 m²).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

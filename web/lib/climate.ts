@@ -1,26 +1,45 @@
 // Climate-dependent calendar computation (pure, client-safe). See data/arten/SCHEMA.md "Climate model".
+import presetFile from './climate-presets.json'
 import type { ArtSummary, SeedSummary, WeekRange } from './types'
 
 export type Climate = {
   id: string
   name: string
-  /** "MM-DD" */
+  /** safe last spring frost "MM-DD" (see SCHEMA.md, Climate model) */
   lastFrost: string
+  /** mean first autumn frost "MM-DD" */
   firstFrost: string
   note?: string
+  country?: string
+  region?: string
+  station?: string
+  mean_last_frost?: string
+  mean_first_frost?: string
+  /** mean July air temperature °C; enables the greenhouse rule */
+  july_mean_c?: number | null
+  /** mean annual absolute minimum °C; enables the winter-protection rule */
+  winter_min_c?: number | null
+  zone?: string | null
+  sources?: Record<string, { url: string; quote: string }[]>
 }
 
-/** Reference climate: packet months are interpreted as months in this climate. */
-export const REFERENCE_CLIMATE: Climate = {
-  id: 'nordelsass-7b',
-  name: 'Nordelsass (Zone 7b)',
-  lastFrost: '05-15',
-  firstFrost: '10-20',
-  note: 'Letzter Frost zu den Eisheiligen (Mitte Mai), erster Frost ca. Ende Oktober',
+const FALLBACK_REFERENCE: Climate = {
+  id: 'fr-nordelsass',
+  name: 'Nordelsass',
+  lastFrost: '05-07',
+  firstFrost: '10-31',
+  note: 'Strasbourg 1991-2020 (Meteostat 07190)',
 }
 
-/** Presets. Add more only with a cited source (see SCHEMA.md). 'custom' is built from user input. */
-export const CLIMATE_PRESETS: Climate[] = [REFERENCE_CLIMATE]
+/** Sourced presets (lib/climate-presets.json). 'custom' is built from user input. */
+export const CLIMATE_PRESETS: Climate[] = ((presetFile as { presets?: Climate[] }).presets ?? []).length
+  ? (presetFile as { presets: Climate[] }).presets
+  : [FALLBACK_REFERENCE]
+export const PRESET_RULE: string = (presetFile as { rule?: string }).rule ?? ''
+
+/** Owner's home climate, default selection. */
+export const REFERENCE_CLIMATE: Climate =
+  CLIMATE_PRESETS.find((c) => c.id === 'fr-nordelsass') ?? CLIMATE_PRESETS[0]
 
 export type CalendarMonths = {
   sowIndoor: number[]
@@ -31,7 +50,7 @@ export type CalendarMonths = {
   computed: boolean
 }
 
-const DAY = 86_400_000
+export const DAY = 86_400_000
 const YEAR = 2025 // non-leap reference year
 
 export function frostDate(mmdd: string): Date {
@@ -60,9 +79,18 @@ export function monthShift(c: Climate): number {
   return Math.round(diffDays / 30.4)
 }
 
+/** Harvest months from art harvest_windows (schema v2), or null if the art has none. */
+export function harvestMonths(art: ArtSummary | null, c: Climate): number[] | null {
+  const ws = art?.harvestWindows
+  if (!ws?.length) return null
+  const out = new Set<number>()
+  for (const w of ws) for (const m of weeksToMonths(frostDate(w.anchor === 'first_frost' ? c.firstFrost : c.lastFrost), w.weeks)) out.add(m)
+  return [...out].sort((a, b) => a - b)
+}
+
 export function computeCalendar(packet: SeedSummary, art: ArtSummary | null, c: Climate): CalendarMonths {
   const shift = monthShift(c)
-  const harvest = shiftMonths(packet.harvest, shift)
+  const harvest = harvestMonths(art, c) ?? shiftMonths(packet.harvest, shift)
   const t = art?.timing
   if (!t) {
     return {
@@ -98,4 +126,9 @@ export const fmtDay = (d: Date) => d.toLocaleDateString('de-DE', { day: 'numeric
 export function areaPerPlant(packet: SeedSummary, art: ArtSummary | null): number | null {
   if (packet.rowSpacingCm && packet.plantSpacingCm) return (packet.rowSpacingCm * packet.plantSpacingCm) / 10_000
   return art?.areaM2 ?? null
+}
+
+/** Frost-free days between safe last frost and first frost. */
+export function frostFreeDays(c: Climate): number {
+  return Math.round((frostDate(c.firstFrost).getTime() - frostDate(c.lastFrost).getTime()) / DAY)
 }

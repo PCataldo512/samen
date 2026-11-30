@@ -1,153 +1,352 @@
 {
- "art": "cucumis-sativus",
- "taxon": "Cucumis sativus",
- "synonyms": [],
- "name_de": "Gurke",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Humoser, lockerer, leicht erwärmbarer Lehm; Flachwurzler, tiefe Bodenbearbeitung vermeiden. Tonige Böden bringen Mindererträge (kalt, schlecht durchlüftet), reiner Sand trocknet zu schnell aus – mit reichlich Kompost verbessern.",
- "ph": [
-  6.0,
-  7.3
- ],
- "height_cm": [
-  150,
-  250
- ],
- "spread_cm": [
-  40,
-  60
- ],
- "area_m2": 1.0,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -4,
-   -1
-  ],
-  "transplant_weeks": [
-   0,
-   3
-  ],
-  "direct_sow_weeks": [
-   1,
-   4
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 12
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren; Gurken vertragen Wurzelstörungen schlecht.",
-  "how": "Direkt in Einzeltöpfe säen (2–3 cm tief, 1–2 Samen, 20–25 °C), nur den kräftigsten Keimling lassen. Mit 3–4 Wochen und 1–2 echten Blättern samt Ballen auspflanzen, nicht vor Mitte Mai."
- },
- "companions": {
-  "good": [
-   {
-    "art": "anethum-graveolens",
-    "name": "Dill",
-    "why": "Klassische Gurkenbegleiter in der Praxis; Wirkung nicht belegt."
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Buschbohne",
-    "why": "Bodendeckung, Stickstoffsammler; Wirkung nicht belegt."
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Beschattet den Boden, hält ihn feucht; Praxis, nicht belegt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Gurken wollen feuchtes Klima, Tomaten ein trockenes Blatt; Pilzdruck steigt."
-   },
-   {
-    "art": "cucurbita-pepo-zucchini",
-    "name": "Zucchini",
-    "why": "Gleiche Krankheiten (Mehltau, Gurkenmosaikvirus) und Schädlinge."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der letzten Ernte bzw. bei den ersten Nachtfrösten (Oktober) Pflanzen samt Wurzeln ausreißen, Schnüre und Netze entfernen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Pflanzen zerkleinert kompostieren. Bei Echtem/Falschem Mehltau, Gurkenkrätze oder Viren entsorgen, da Erreger an Pflanzenresten überdauern."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf",
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
-  ],
+  "art": "cucumis-sativus",
+  "taxon": "Cucumis sativus",
+  "synonyms": [],
+  "name_de": "Gurke",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Am besten lockerer, humusreicher, nährstoffreicher, gleichmäßig feuchter und gut durchlässiger Boden (NC State, ÖKO-TEST). Die Einstufung von Sand (ok, trocknet schnell aus) und Ton (ok, erwärmt sich langsam) ist abgeleitet. Starkzehrer: Kompost oder Mist einarbeiten. Höhe (20-45 cm) und Breite (90-240 cm) gelten für nicht aufgebundene, am Boden wachsende Pflanzen (NC State); an einer Rankhilfe wachsen Gurken deutlich höher und brauchen weniger Grundfläche.",
   "ph": [
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
-   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf"
-  ],
-  "timing": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf",
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
-   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Gurken_Leitfaden.pdf"
-  ],
-  "pricking": [
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
-  ],
-  "clearing": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
-  ],
-  "location": [
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf",
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
-  ],
-  "frost": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
-  ],
-  "lifecycle": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20064.pdf"
+    6.0,
+    6.8
   ],
   "height_cm": [
-   "https://www.gartenakademie.sachsen.de/download/13_Fachtext_Gurke1_GWH._Soe.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+    20,
+    45
+  ],
+  "spread_cm": [
+    90,
+    240
+  ],
+  "area_m2": 0.6,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -4,
+      -2
+    ],
+    "transplant_weeks": [
+      0,
+      3
+    ],
+    "direct_sow_weeks": [
+      0,
+      2
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      4
+    ],
+    "min_soil_temp_c": 18
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        8,
+        22
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    50,
+    65
+  ],
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": 16,
+    "min_frost_free_days": 70,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Kürbisgewächse vertragen das Umsetzen schlecht.",
+    "how": "Samen gleich in 9-cm-Töpfe mit Kompost- oder Gemüseerde säen, etwa 2 cm tief, und die Jungpflanzen mit Ballen auspflanzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "anethum-graveolens",
+        "name": "Dill",
+        "why": "In der BUND-Mischkulturtabelle unter den guten Nachbarn der Gurke gelistet (neben Zwiebeln, Stangenbohnen, Sellerie, Roter Bete, Kopfsalat, Kohlgewächsen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin der Gurke gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Stangenbohne",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin der Gurke gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin der Gurke gelistet; flach und schattenspendend.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Leinetal24 nennt Basilikum förderlich (gegen Gurkenmehltau und Weiße Fliege). Der Basilikum-Steckbrief rät dagegen wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab; die Quellenlage ist uneinheitlich.",
+        "source": "recherche",
+        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+      },
+      {
+        "art": "tropaeolum-majus",
+        "name": "Kapuzinerkresse",
+        "why": "Gehört laut Leinetal24 zu den förderlichen Kräutern neben Gurken.",
+        "source": "recherche",
+        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+      },
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Dient als natürliche Rankhilfe für kleinere, rankende Gurken (Oregon State Extension).",
+        "source": "recherche",
+        "quelle": "https://extension.oregonstate.edu/imported-publication/companion-planting"
+      }
+    ],
+    "bad": [
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "In der BUND-Mischkulturtabelle als schlechte Nachbarn der Gurke aufgeführt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Leinetal24 rät ab (Konkurrenz um Wasser, Nährstoffe und Licht, gemeinsame Krankheiten wie Mehltau). In der BUND-Mischkulturtabelle steht die Kombination weder bei den guten noch bei den schlechten Nachbarn; die Quellenlage ist nicht einheitlich.",
+        "source": "recherche",
+        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+      },
+      {
+        "art": "cucurbita-pepo-zucchini",
+        "name": "Zucchini",
+        "why": "Leinetal24 rät ab: Starkzehrer, die um Wasser, Nährstoffe und Licht konkurrieren und dieselben Krankheiten (Mehltau) und Schädlinge teilen.",
+        "source": "recherche",
+        "quelle": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte bzw. vor dem ersten Frost die Pflanzen samt Wurzeln entfernen und Rankhilfen abräumen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Ranken zerkleinert kompostieren; Pflanzen mit Mehltau, Welke oder Viren in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-sativus/"
+    ],
+    "frost": [
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-cucumbers-home-garden",
+      "https://extension.umd.edu/resource/growing-cucumbers-home-garden"
+    ],
+    "location": [
+      "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+      "https://plants.ces.ncsu.edu/plants/cucumis-sativus/"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+      "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html"
+    ],
+    "ph": [
+      "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers",
+      "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-sativus/"
+    ],
+    "spread_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-sativus/"
+    ],
+    "area_m2": [
+      "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html"
+    ],
+    "timing": [
+      "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html",
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-cucumbers-home-garden",
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+      "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers"
+    ],
+    "days_to_harvest": [
+      "https://extension.umd.edu/resource/growing-cucumbers-home-garden"
+    ],
+    "pricking": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+      "https://extension.oregonstate.edu/imported-publication/companion-planting"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+        "quote": "Cucumber is an annual climbing or spreading vine"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-cucumbers-home-garden",
+        "quote": "Plant cucumbers after the danger of frost is past and soil temperatures have warmed to 60 to 70°F."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-cucumbers-home-garden",
+        "quote": "Very tender warm-season annual. Frost will injure top growth"
+      }
+    ],
+    "location": [
+      {
+        "url": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+        "quote": "Ob im Hochbeet, im Freiland oder im Gewächshaus"
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+        "quote": "It can also be grown in a container of a minimum size of 1 gallon and 8 inches depth."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+        "quote": "Cucumber grows best in full sun and moist, rich, well-drained soil."
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html",
+        "quote": "Der Boden sollte locker, humusreich und gut durchlässig sein."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers",
+        "quote": "Soil pH: The ideal pH for cucumber growth is between 6.0 and 6.8."
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html",
+        "quote": "Ein pH-Wert zwischen 6 und 7 gilt als optimal."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+        "quote": "Cucumber plants can grow 8 to 18 inches high and 3 to 8 feet wide."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+        "quote": "Cucumber plants can grow 8 to 18 inches high and 3 to 8 feet wide."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html",
+        "quote": "Ein Abstand von 40 bis 60 cm zwischen den Pflanzen und 100 bis 150 cm zwischen den Reihen"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Gurken-aus-dem-eigenen-Garten-Tipps-fuer-den-Anbau_16172_1.html",
+        "quote": "Da Gurken erst nach den Eisheiligen ins Freiland dürfen und nur etwa drei bis vier Wochen Vorkultur benötigen"
+      },
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-cucumbers-home-garden",
+        "quote": "Start seeds indoors 2 to 3 weeks before the anticipated outdoor planting date."
+      },
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "Ab Mitte Mai also nach den Eisheiligen ist auch eine Direktsaat"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers",
+        "quote": "Ensure the soil temperature is at least 65°F for optimal germination."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-cucumbers-home-garden",
+        "quote": "Days to maturity: 50 - 65 from seed."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "da sämtliche Kürbisgewächse nicht pikiert werden wollen"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Gurken Zwiebeln, Stangenbohnen, Sellerie, Rote Beete, Kopfsalat, Kohlgewächse, Knoblauch, Busch bohnen, Dill, Fenchel Radieschen/Rettich"
+      },
+      {
+        "url": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+        "quote": "Keine guten Beetnachbarn für Gurken: Zucchini und Tomaten"
+      },
+      {
+        "url": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+        "quote": "Kräuter wie Dill, Kümmel, Petersilie, Kapuzinerkresse sind sogar meist noch in anderer Hinsicht förderlich"
+      },
+      {
+        "url": "https://www.leinetal24.de/leben/wohnen/beetpartner-nachbarn-mischkultur-kraeuter-gurken-tomaten-zucchini-pflanzen-zr-93053722.html",
+        "quote": "So wirkt Basilikum beispielsweise gegen Gurkenmehltau und die Weiße Fliege"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/imported-publication/companion-planting",
+        "quote": "Try using corn stalks as natural trellises for smaller types of vining cucumbers"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate gegen die Seiten geprüft, BUND-Spalten (gut/schlecht) im PDF kontrolliert (alle 21 Felder-Einträge bestätigt). Höhe/Breite als unaufgebunden gekennzeichnet; Begründungen der widersprüchlichen Begleiter (Tomate, Basilikum) ehrlicher formuliert.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

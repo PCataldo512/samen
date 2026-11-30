@@ -4,7 +4,7 @@
  "synonyms": [
   "Sisymbrium tenuifolium"
  ],
- "name_de": "Wilde Rauke (Rucola)",
+ "name_de": "Wilde Rauke (Wilde Rucola)",
  "family": "Brassicaceae",
  "lifecycle": "perennial",
  "frost": "hardy",
@@ -20,94 +20,230 @@
   "clay": "ok",
   "humus": "ok"
  },
- "soil_note": "Anspruchslos; bevorzugt durchlässigen, mäßig nährstoffreichen Boden in sonniger bis halbschattiger Lage. Staunässe auf schwerem Ton vermeiden.",
+ "soil_note": "Bevorzugt sandig-lehmigen, gut durchlässigen Boden, stellt aber keine hohen Ansprüche und wächst auch auf armen, trockeneren Böden. Staunässe vermeiden. Tonboden-Bewertung geschätzt.",
  "ph": [
   6.0,
   7.5
  ],
  "height_cm": [
-  30,
-  60
+  20,
+  75
  ],
  "spread_cm": [
-  20,
+  15,
   30
  ],
- "area_m2": 0.05,
+ "area_m2": 0.03,
  "timing": {
-  "pre_cultivate": "no",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
-  "direct_sow_weeks": [
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
    -10,
+   -6
+  ],
+  "transplant_weeks": [
+   -4,
+   0
+  ],
+  "direct_sow_weeks": [
+   -6,
    16
   ],
   "autumn_sow_weeks": null,
-  "weeks_to_transplant": null,
-  "min_soil_temp_c": 5
+  "weeks_to_transplant": [
+   4,
+   6
+  ],
+  "min_soil_temp_c": 15
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    -1,
+    20
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  21,
+  49
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": -15
  },
  "pricking": {
   "needed": false,
-  "when": "Direktsaat, Vereinzeln nicht erforderlich.",
-  "how": "Breitwürfig oder in Reihen säen; zu dichte Bestände ausdünnen."
+  "when": "Nicht nötig, flache Direktsaat; bei Vorkultur in Töpfen büschelweise pflanzen.",
+  "how": "Auf 15–20 cm in der Reihe vereinzeln; Pflanzen nicht tief setzen."
  },
  "companions": {
   "good": [
    {
     "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+    "name": "Salate (Kopfsalat, Pflücksalat)",
+    "why": "Andere Salatsorten gelten als gute Nachbarn der wilden Rauke (Utopia).",
+    "source": "recherche",
+    "quelle": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
    }
   ],
-  "bad": []
+  "bad": [
+   {
+    "art": "brassica-oleracea",
+    "name": "Kohl",
+    "why": "Nicht neben anderen Kreuzblütlern wie Kohl pflanzen (gleiche Schädlinge und Krankheiten, Erdflöhe; Utopia).",
+    "source": "recherche",
+    "quelle": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
+   },
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Als Kreuzblütler nicht in direkter Nachbarschaft oder Fruchtfolge pflanzen (Utopia).",
+    "source": "recherche",
+    "quelle": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
+   }
+  ]
  },
  "clearing": {
-  "method": "cut_at_ground",
-  "note": "Pflanze nach der Ernte bodennah zurückschneiden; sie treibt wieder aus. Bei Blüte rechtzeitig schneiden oder samen lassen.",
+  "method": "perennial_cutback",
+  "note": "Mehrjährig: im Herbst oder Frühjahr auf ca. 5 cm zurückschneiden; nach 2–3 Jahren erneuern oder neu säen, da die Pflanze sonst verholzt/blüht.",
   "compost": "yes",
-  "compost_diseased": "hot_only",
-  "compost_note": "Gesundes Laub kompostierbar; bei Befall (Kohlhernie, Mehltau) nicht auf den Kompost."
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Reste kompostieren; bei Befall (Falscher Mehltau, Kohlhernie) in den Restmüll."
  },
  "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
   "lifecycle": "recherche",
+  "frost": "recherche",
   "location": "recherche",
-  "clearing": "schaetzung",
-  "height_cm": "schaetzung",
+  "soil": "recherche",
+  "ph": "schaetzung",
+  "height_cm": "recherche",
   "spread_cm": "schaetzung",
   "area_m2": "schaetzung",
+  "timing": "recherche",
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
   "pricking": "schaetzung",
-  "companions": "schaetzung"
+  "companions": "recherche",
+  "clearing": "schaetzung"
+ },
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://www.rhs.org.uk/vegetables/rocket/grow-your-own",
+    "quote": "Wild rocket ( Diplotaxis tenuifolia ) is a perennial"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "überlebt die mehrjährige wilde Rauke auch unsere Winter, solange es nicht zu kalt ist."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://www.gartenjournal.net/rucola-ueberwintern",
+    "quote": "Diese mehrjährige Sorte ist winterhart und übersteht Temperaturen bis zu -15 °C."
+   }
+  ],
+  "location": [
+   {
+    "url": "https://www.rhs.org.uk/vegetables/rocket/grow-your-own",
+    "quote": "In autumn, you can also plant rocket in a greenhouse border to crop over winter."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "Du kannst sie ab März im Haus vorziehen oder von Ende April bis August im Freiland aussäen."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+    "quote": "Er bevorzugt einen sandig-lehmigen Boden in sonniger bis halbschattiger Lage."
+   },
+   {
+    "url": "https://plants.ces.ncsu.edu/plants/diplotaxis-tenuifolia/",
+    "quote": "It prefers well-drained sandy soils but is not picky about soil type or pH and tolerates poor soils."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
+    "quote": "A perennial, Mediterranean leafy wild rocket to around 20cm in height"
+   },
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+    "quote": "Mehrjährig, Rosette wächst langsamer, ohne Schnitt erreicht sie 75 cm Höhe"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+    "quote": "Im Freiland wird von Anfang April bis Anfang September in Reihen flachausgesät, max. 0,5 cm tief, Reihenabstand 15 cm. Rucola keimt ab 15 – 20 °C."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "Du kannst sie ab März im Haus vorziehen oder von Ende April bis August im Freiland aussäen."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+    "quote": "Im Frühjahr und Herbst kann nach ca. 7 Wochen und im Sommer bereits nach 3 Wochen geerntet werden."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "Während andere Salatsorten gute Nachbarn für die würzige Rauke sind"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "solltest du sie nicht neben anderen Kreuzblütlern wie Kohl oder Radieschen pflanzen"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/",
+    "quote": "solltest du sie nicht neben anderen Kreuzblütlern wie Kohl oder Radieschen pflanzen"
+   }
+  ]
  },
  "quellen": {
-  "soil": [
-   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf"
+  "lifecycle": [
+   "https://www.rhs.org.uk/vegetables/rocket/grow-your-own",
+   "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
   ],
-  "ph": [
+  "frost": [
+   "https://www.gartenjournal.net/rucola-ueberwintern"
+  ],
+  "location": [
+   "https://www.rhs.org.uk/vegetables/rocket/grow-your-own",
+   "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
+  ],
+  "soil": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
+   "https://plants.ces.ncsu.edu/plants/diplotaxis-tenuifolia/"
+  ],
+  "height_cm": [
+   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
    "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf"
   ],
   "timing": [
    "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
+   "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
   ],
-  "frost": [
-   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details"
+  "days_to_harvest": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/bilder/2168-2016.pdf"
   ],
-  "lifecycle": [
-   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details",
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1028648-2"
-  ],
-  "location": [
-   "https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details"
+  "companions": [
+   "https://utopia.de/ratgeber/wilde-rauke-richtig-saeen-und-ernten_194640/"
   ]
  },
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Alle Zitate stützen die Werte; Frostfestigkeit (hardy, bis -15 °C laut gartenjournal) bleibt trotz abweichender Quellen bestehen, Aussaatfenster passen zu LWG Bayern und Utopia. Nachbarn (Salat gut, Kohl/Radieschen schlecht) durch Utopia belegt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

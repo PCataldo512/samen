@@ -1,0 +1,86 @@
+# Research guide for species records (schema v2)
+
+Goal: every value in `data/arten/<art>.json` is either backed by a source you actually opened, or
+honestly marked as an estimate. Read `SCHEMA.md` first.
+
+## Procedure per species
+
+1. Read the current `data/arten/<art>.json` (a draft) and the packets listed in `LISTE.txt`
+   (`data/<packet-id>.json`, read-only). Packet sources (`quellen`, `urls`) are good leads, but
+   you must open them yourself before you cite them.
+2. Research with **WebSearch** and **WebFetch**. Preferred sources, in this order:
+   university and extension services (e.g. Illinois, Minnesota, Cornell, NC State, UC IPM,
+   Penn State), LWG Bayern, LfL, Landwirtschaftskammern, Bayerische Gartenakademie,
+   BZfE / aid, RHS, Agroscope, FiBL, GeoSphere/AGES, INRAE, seed company cultivation guides
+   (Sperli, Kiepenkerl, Bingenheimer, Dreschflegel, Vilmorin). Avoid content farms and SEO blogs
+   unless nothing else exists.
+3. For each field you mark `"recherche"` in `sources`, add to `belege[field]` at least one
+   **verbatim** quote (20-300 characters, copied exactly from the fetched page text, in the
+   original language) plus its URL, and list the URL in `quellen[field]`. No quote means
+   `"schaetzung"`.
+4. Fields to cover (each gets an entry in `sources`): lifecycle, frost, location, soil, ph,
+   height_cm, spread_cm, area_m2, timing, harvest_windows, days_to_harvest, climate_needs,
+   pricking, companions, clearing.
+5. **Companions:** run at least one search per species (German and English, e.g.
+   "<Art> Mischkultur gute Nachbarn", "<species> companion planting research"). Give every
+   companion entry its own `source`: `recherche` (with `quelle` URL and a quote in
+   `belege.companions`) when a source states the relation, otherwise `volkswissen` (common
+   gardening lore, `quelle: null`). Mischkultur tables (e.g. BUND, Bioland, Landwirtschaftskammer)
+   count as sources.
+6. **Timing** is in weeks relative to the climate anchors in `SCHEMA.md` ("Climate model"):
+   `last_frost` is the *safe* last frost (Nordelsass reference: 7 May), and `first_frost` is the
+   mean first autumn frost (Nordelsass: 31 Oct). Sources usually say "plant out 1-2 weeks after the
+   last frost" or "sow 6-8 weeks before the last frost": convert carefully, because "average last
+   frost" in a source is about 2-4 weeks before our safe anchor (Nordelsass: mean 8 Apr, safe 7 May).
+7. **harvest_windows**: windows relative to the anchors, derived from the timing plus
+   days_to_harvest and the harvest duration. Overwintering crops (Feldsalat, winter spinach,
+   autumn-sown broad beans) use `first_frost` with weeks > 20 for spring harvests.
+8. **climate_needs**: `heat`, `min_july_mean_c` (heat lovers: below which outdoor cultivation is
+   unreliable, so a greenhouse is recommended; null for cool-season crops),
+   `min_frost_free_days`, `winter_min_c` (perennials and overwintered sowings only). Back them
+   with sources where possible (e.g. "melons need 90-100 frost-free days", "requires warm
+   temperatures of ..."), otherwise mark them `schaetzung`.
+9. Keep German free text concise and practical. Packets are never edited.
+10. Set `review` to `{ "status": "entwurf", "note": "Recherchiert, Gegenprüfung ausstehend",
+    "checked_by": "ki", "checked_on": "<today>" }`. The checker sets `recherchiert`.
+
+## Lessons from the pilot (tomato)
+
+- WebFetch returns a model paraphrase, **not** the page text, so never copy quotes from it. Get the
+  verbatim text with `curl -sL <url>` (strip tags, e.g. with python's html.parser) or
+  `curl -sL <url> -o x.pdf && pdftotext x.pdf -`, and copy quotes from that. Then run
+  check-belege.
+- PDF tables (e.g. BUND Mischkultur) interleave columns: quote short fragments from a single column.
+  Watch out for soft hyphens.
+- Many German shop and garden sites are JS-rendered or truncated (hornbach, some Sachsen PDFs),
+  so prefer static pages. gartenjournal.net quotes often fail.
+- **Derived fields** (`harvest_windows`, `climate_needs`, usually `spread_cm` and `height_cm`)
+  default to `schaetzung` unless a source states the number. A typical case is a source that says
+  "melons need 80-90 frost-free days": quote it and mark `climate_needs` as `recherche`.
+- **Soil ratings:** when a source supports only part of them (e.g. "loamy, humus-rich"), you may
+  still mark `soil` as `recherche`. State in `soil_note` which ratings are inferred
+  ("Sand/Ton abgeleitet").
+- **Anchor conversion, worked example.** The source says "sow indoors 6-8 weeks before the average
+  last frost". Our `last_frost` is about 2 weeks after the average last frost, so the source's
+  -8..-6 weeks become -10..-8 relative to `last_frost`. "Transplant 1-2 weeks after the last frost
+  date" (= the average last frost) means about -1..0 relative to our safe anchor. If a source
+  already uses a safe date (Eisheilige, "nach den Eisheiligen", "when all danger of frost has
+  passed"), use 0.. directly. Cross-check: the tomato example gives indoor sowing in
+  March/April and planting out mid-May to early June in Nordelsass.
+- Companion slugs that are not in `LISTE.txt`: use a plausible genus-species slug
+  (`solanum-tuberosum`). Validator warnings about them are fine.
+
+## Self-check before reporting
+
+```
+cd /home/pc/Code/samen-datenbank/web
+node scripts/validate-arten.mjs --strict <art> [...]     # must be 0 errors
+node scripts/check-belege.mjs <art> [...]                # every quote "ok"
+```
+
+`missing` means your quote is not verbatim on the page: fix the quote or drop the claim to
+`schaetzung`. For `unreadable` (PDF without text, JS-rendered page, blocked), prefer another source;
+otherwise leave it for the checker and name it in your report.
+
+Use your own scratch directory for temporary files. Never write into `/tmp` paths shared with
+others, never run `next build`, and never commit.

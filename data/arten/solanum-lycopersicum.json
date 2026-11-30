@@ -1,145 +1,381 @@
 {
- "art": "solanum-lycopersicum",
- "taxon": "Solanum lycopersicum",
- "synonyms": [
-  "Lycopersicon lycopersicum",
-  "Lycopersicon esculentum"
- ],
- "name_de": "Tomate",
- "family": "Solanaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Am besten humoser, tiefgründiger, gut durchlässiger Lehm bis Sandlehm. Reiner Sand trocknet zu schnell aus (Blütenendfäule), schwerer Ton staunässt und erwärmt sich langsam – mit Kompost lockern.",
- "ph": [
-  6.0,
-  6.8
- ],
- "height_cm": [
-  100,
-  200
- ],
- "spread_cm": [
-  50,
-  70
- ],
- "area_m2": 0.5,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -9,
-   -6
+  "art": "solanum-lycopersicum",
+  "taxon": "Solanum lycopersicum",
+  "synonyms": [
+    "Lycopersicon lycopersicum",
+    "Lycopersicon esculentum"
   ],
-  "transplant_weeks": [
-   0,
-   3
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   6,
-   8
-  ],
-  "min_soil_temp_c": 12
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald das erste echte Laubblatt erscheint, etwa 2–3 Wochen nach der Aussaat.",
-  "how": "Einzeln in 8–10-cm-Töpfe setzen und dabei tiefer als zuvor pflanzen (bis knapp unter die Keimblätter); der Stängel bildet zusätzliche Wurzeln. Danach hell und bei 16–18 °C weiterkultivieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "ocimum-basilicum",
-    "name": "Basilikum",
-    "why": "Gleiche Ansprüche an Wärme und Wasser; traditionell gemeinsam gepflanzt."
-   },
-   {
-    "art": "petroselinum-crispum",
-    "name": "Petersilie",
-    "why": "Flachwurzelnd, nutzt den Raum unter den Tomaten."
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Schnelle Zwischenkultur, bevor die Tomaten den Platz brauchen."
-   }
-  ],
-  "bad": [
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Gleiche Krankheit (Kraut- und Braunfäule, Phytophthora infestans) springt über."
-   },
-   {
-    "art": "foeniculum-vulgare",
-    "name": "Fenchel",
-    "why": "Gilt als wachstumshemmend für viele Gemüse."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost Pflanzen samt Wurzel ausreißen, Stützen und Schnüre entfernen; grüne Früchte drinnen nachreifen lassen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub zerkleinert kompostieren. Mit Kraut- und Braunfäule befallene Pflanzen über den Restmüll entsorgen, da die Erreger im Kompost überdauern können."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://extension.illinois.edu/gardening/tomato"
+  "name_de": "Tomate",
+  "family": "Solanaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Am besten lockerer, humusreicher, nährstoffreicher und gleichmäßig feuchter Lehmboden. Reiner Sand trocknet zu schnell aus (Blütenendfäule), schwerer Ton staunässt und erwärmt sich langsam – mit Kompost lockern. Gleichmäßig gießen und nicht zu stark stickstoffdüngen (sonst viel Laub, wenig Frucht).",
+  "ph": [
+    6.0,
+    6.8
   ],
   "height_cm": [
-   "https://extension.illinois.edu/gardening/tomato"
+    100,
+    200
   ],
-  "timing": [
-   "https://extension.illinois.edu/gardening/tomato",
-   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
+  "spread_cm": [
+    50,
+    70
   ],
-  "pricking": [
-   "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041"
+  "area_m2": 0.4,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -8,
+      -6
+    ],
+    "transplant_weeks": [
+      0,
+      3
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      6,
+      8
+    ],
+    "min_soil_temp_c": 15
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        10,
+        22
+      ]
+    }
   ],
-  "clearing": [
-   "https://extension.illinois.edu/gardening/tomato"
+  "days_to_harvest": [
+    65,
+    90
   ],
-  "frost": [
-   "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-508/spes-508.html"
-  ],
-  "location": [
-   "https://extension.illinois.edu/gardening/tomato"
-  ],
-  "lifecycle": [
-   "https://extension.illinois.edu/gardening/tomato"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 18,
+    "min_frost_free_days": 130,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Etwa drei Wochen nach der Aussaat, sobald nach den Keimblättern das erste echte Blattpaar erscheint.",
+    "how": "Einzeln in saubere Töpfe mit höchstens 10 cm Durchmesser setzen und dabei tiefer einsetzen als zuvor (bis etwa 1,5 cm unter die Keimblätter), damit der Stängel zusätzliche Wurzeln bildet. In den ersten Tagen danach nicht in die pralle Sonne stellen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Zwischen Tomaten gepflanzt, maskiert er die Tomaten vor Thripsen und mindert die Eiablage des Tabakschwärmers (Penn State Extension).",
+        "source": "recherche",
+        "quelle": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions"
+      },
+      {
+        "art": "petroselinum-crispum",
+        "name": "Petersilie",
+        "why": "Flachwurzelnd; in der BUND-Mischkulturtabelle als gute Nachbarin der Tomate gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Kopf- und Pflücksalat stehen in der BUND-Tabelle als gute Nachbarn; schnelle Zwischenkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "tagetes",
+        "name": "Studentenblume (Tagetes)",
+        "why": "Soll Nematoden im Boden vertreiben; Wirkung gegen andere Schädlinge ist laut Extension-Quellen umstritten.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ],
+    "bad": [
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "In der BUND-Tabelle als schlechte Nachbarin gelistet; teilt zudem die Kraut- und Braunfäule (Phytophthora infestans).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "In der BUND-Tabelle als schlechter Nachbar gelistet (hemmt viele Gemüse im Wuchs).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "In der BUND-Mischkulturtabelle als schlechte Nachbarin der Tomate gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "cucurbita-pepo-kuerbis",
+        "name": "Kürbis",
+        "why": "In der BUND-Tabelle als schlechter Nachbar gelistet (starkzehrend, wuchert ins Beet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Andere Ansprüche an Luftfeuchte und Wasser; häufig als ungünstige Nachbarin genannt.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": {
+    "method": "cut_at_ground",
+    "note": "Gesunde Pflanzen nach der letzten Ernte bzw. vor dem ersten Frost knapp über dem Boden abschneiden (die Wurzeln verrotten im Boden), Stützen und Schnüre entfernen. Vor dem ersten Frost alle reifen, grünlich-weißen Früchte abnehmen, einzeln in Zeitungspapier wickeln und kühl und dunkel nachreifen lassen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Pflanzen in 20–30 cm lange Stücke zerkleinert kompostieren. Befallene Pflanzen (z. B. Kraut- und Braunfäule) in den Restmüll, da Hauskomposte meist nicht heiß genug werden."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+    ],
+    "frost": [
+      "https://www.leinetal24.de/verbraucher/ernte-tomaten-pflanzen-pflege-zeitpunkt-standort-wann-ins-freie-temperatur-nachts-eisheiligen-2026-zr-93748913.html"
+    ],
+    "location": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+      "https://www.aldi-sued.de/tipps-trends/kueche/tomaten-aussaen"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+    ],
+    "ph": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+      "https://hgic.clemson.edu/factsheet/tomato/"
+    ],
+    "area_m2": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Tomate"
+    ],
+    "timing": [
+      "https://hgic.clemson.edu/factsheet/tomato/",
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Tomate",
+      "https://www.aldi-sued.de/tipps-trends/kueche/tomaten-aussaen",
+      "https://www.extension.umd.edu/resource/growing-tomatoes-home-garden"
+    ],
+    "days_to_harvest": [
+      "https://www.extension.umd.edu/resource/growing-tomatoes-home-garden",
+      "https://extension.illinois.edu/gardening/tomato"
+    ],
+    "pricking": [
+      "https://utopia.de/ratgeber/tomaten-pikieren-der-richtige-zeitpunkt-und-wie-es-funktioniert_150535/"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions"
+    ],
+    "clearing": [
+      "https://www.gardeningknowhow.com/edible/tomato/tomato-plants-after-harvest",
+      "https://yardandgarden.extension.iastate.edu/faq/can-i-ripen-green-tomatoes-indoors-frost"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Tomatoes are usually grown as an annual, but in frost-free climates, they are perennials."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.leinetal24.de/verbraucher/ernte-tomaten-pflanzen-pflege-zeitpunkt-standort-wann-ins-freie-temperatur-nachts-eisheiligen-2026-zr-93748913.html",
+        "quote": "Dann sind die Nächte meist frostfrei und das ist ein Muss, denn Kälte schädigt Tomaten massiv."
+      }
+    ],
+    "location": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Tomatoes can also be grown in containers at a minimum of 5 gallons and 1 to 2 feet deep, one plant per pot."
+      },
+      {
+        "url": "https://www.aldi-sued.de/tipps-trends/kueche/tomaten-aussaen",
+        "quote": "Setze die Pflanzen erst nach den Eisheiligen (Mitte Mai) ins Freiland, um Frostschäden zu vermeiden."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Tomatoes need full sun and prefer moist, loamy and slightly acidic soil with a pH of 5.8 to 6.8."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "prefer moist, loamy and slightly acidic soil with a pH of 5.8 to 6.8."
+      },
+      {
+        "url": "https://hgic.clemson.edu/factsheet/tomato/",
+        "quote": "Follow the soil test results to maintain a soil pH between 6.0 and 6.5."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Tomate",
+        "quote": "Dabei wird ein Reihenabstand 80 cm und ein Abstand in der Reihe 50 cm (2,5 Pfl./m²) vorausgesetzt."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://hgic.clemson.edu/factsheet/tomato/",
+        "quote": "Sow seed indoors six to eight weeks before the last frost date in your area."
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Tomatoes can be started by seed indoors 5 to 6 weeks before planting or bought as transplants."
+      },
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Tomate",
+        "quote": "Die beste Aussaatzeit für Freilandtomaten ist zwischen dem 25.- 30.3., für warme Gewächshäuser Aussaat Ende Februar"
+      },
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-tomatoes-home-garden",
+        "quote": "Transplant after all danger of frost is past and when the soil has warmed."
+      },
+      {
+        "url": "https://www.aldi-sued.de/tipps-trends/kueche/tomaten-aussaen",
+        "quote": "Im Freiland sollte sie mindestens 15 Grad Celsius betragen, um ein gesundes Wachstum zu gewährleisten."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-tomatoes-home-garden",
+        "quote": "Days to maturity: 65 - 90 from transplant."
+      },
+      {
+        "url": "https://extension.illinois.edu/gardening/tomato",
+        "quote": "(up to 100 days from transplanting for most varieties)"
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://utopia.de/ratgeber/tomaten-pikieren-der-richtige-zeitpunkt-und-wie-es-funktioniert_150535/",
+        "quote": "Etwa drei Wochen nach der Aussaat kannst du deine Tomatenkeimlinge pikieren."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/tomaten-pikieren-der-richtige-zeitpunkt-und-wie-es-funktioniert_150535/",
+        "quote": "Saubere Töpfchen mit maximal zehn Zentimetern Durchmesser und Löchern im Boden"
+      },
+      {
+        "url": "https://utopia.de/ratgeber/tomaten-pikieren-der-richtige-zeitpunkt-und-wie-es-funktioniert_150535/",
+        "quote": "Dein Pflänzchen kannst du nun bis etwa eineinhalb Zentimeter unter den Keimblättern in die Erde setzen."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten Zichoriensalat, Spinat, Sellerie, Rüben,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Petersilie, Mais, Kopfsalat, Kohlrabi"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "gewächse, Knoblauch, Karotten/Möhren,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
+      },
+      {
+        "url": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
+        "quote": "Interplant basil with tomatoes, and the basil will help mask the tomato plants from thrips."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kartoffeln, Fenchel, Erbsen"
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.gardeningknowhow.com/edible/tomato/tomato-plants-after-harvest",
+        "quote": "cut the stems off at the soil line, and the roots will break down in place"
+      },
+      {
+        "url": "https://www.gardeningknowhow.com/edible/tomato/tomato-plants-after-harvest",
+        "quote": "diseased ones should be bagged and disposed of according to your local guidance."
+      },
+      {
+        "url": "https://www.gardeningknowhow.com/edible/tomato/tomato-plants-after-harvest",
+        "quote": "Chop them into short lengths first"
+      },
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/faq/can-i-ripen-green-tomatoes-indoors-frost",
+        "quote": "Just before the first frost, remove all mature, greenish white fruit from the vines."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft und bestätigt. Anzucht von -9..-6 auf -8..-6 Wochen korrigiert (Clemson 6-8 Wochen vor mittlerem letzten Frost, Wikibooks Ende März); Pflanzzeit passt zum Sicherheitsanker.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

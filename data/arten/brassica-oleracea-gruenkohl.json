@@ -1,133 +1,390 @@
 {
- "art": "brassica-oleracea-gruenkohl",
- "taxon": "Brassica oleracea var. sabellica",
- "synonyms": [
-  "Brassica oleracea convar. acephala var. sabellica"
- ],
- "name_de": "Grünkohl",
- "family": "Brassicaceae",
- "lifecycle": "biennial",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": false,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "good",
-  "humus": "good"
- },
- "soil_note": "Anspruchslos, aber nährstoffreicher, tiefgründiger Lehmboden mit guter Wasserführung ist ideal; auch auf schwererem Boden gut, auf Sand mit Kompost und gleichmäßiger Wassergabe.",
- "ph": [
-  6.5,
-  7.5
- ],
- "height_cm": [
-  40,
-  80
- ],
- "spread_cm": [
-  50,
-  60
- ],
- "area_m2": 0.2,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -2,
-   8
+  "art": "brassica-oleracea-gruenkohl",
+  "taxon": "Brassica oleracea var. sabellica",
+  "synonyms": [
+    "Brassica oleracea convar. acephala var. sabellica"
   ],
-  "transplant_weeks": [
-   4,
-   16
-  ],
-  "direct_sow_weeks": [
-   -2,
-   10
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   5,
-   7
-  ],
-  "min_soil_temp_c": 8
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint, etwa 10-14 Tage nach der Aussaat.",
-  "how": "Einzeln in 6-8-cm-Töpfe setzen (bis zu den Keimblättern einsetzen), danach hell und kühl bei 12-16 °C weiterkultivieren, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
-   },
-   {
-    "art": "apium-graveolens",
-    "name": "Sellerie",
-    "why": "Wird traditionell als Mischkultur gegen Kohlweißling genannt (Wirkung nicht belegt)."
-   }
-  ],
-  "bad": [
-   {
-    "art": "brassica-oleracea",
-    "name": "andere Kohlarten (Folgekultur)",
-    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte (bis Februar/März, vor dem Blütenschossen) Pflanzen samt Wurzel ausgraben.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche",
-  "location": "recherche",
-  "clearing": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
-  ],
+  "name_de": "Grünkohl",
+  "family": "Brassicaceae",
+  "lifecycle": "biennial",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "good",
+    "humus": "good"
+  },
+  "soil_note": "Humoser, nährstoffreicher, tiefgründiger Boden mit gleichmäßiger Feuchte; kommt auch mit schwererem Lehm gut zurecht. Auf Sand Kompost einarbeiten und mulchen. (Sand/Ton abgeleitet.)",
   "ph": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+    6.0,
+    7.5
   ],
-  "timing": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+  "height_cm": [
+    40,
+    80
   ],
-  "frost": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+  "spread_cm": [
+    40,
+    60
   ],
-  "lifecycle": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+  "area_m2": 0.25,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -2,
+      6
+    ],
+    "transplant_weeks": [
+      2,
+      10
+    ],
+    "direct_sow_weeks": [
+      -2,
+      5
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      5,
+      7
+    ],
+    "min_soil_temp_c": 8
+  },
+  "harvest_windows": [
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        -3,
+        20
+      ]
+    }
   ],
-  "location": [
-   "https://www.gartenakademie.sachsen.de/download/10_Gruenkohl_-_Winterhart_und_kraeftig_im_Geschmack.pdf"
+  "days_to_harvest": [
+    50,
+    75
   ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 100,
+    "winter_min_c": -15
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
+    "how": "Einzeln in 6-8-cm-Töpfe setzen und bis zu den Keimblättern einsetzen; danach hell und kühl (12-16 °C) weiterziehen, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne",
+        "why": "Buschbohnen (und Stangenbohnen) stehen in der BUND-Mischkulturtabelle als gute Nachbarn der Kohlgewächse; die Cornell-Hinweise raten nur bei Stangenbohnen ab.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse. Auch svsger.de nennt sie als gute Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt. Auch svsger.de nennt sie als gute Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Kopf- und Pflücksalat sind in der BUND-Tabelle gute Nachbarn der Kohlgewächse. Auch svsger.de nennt sie als gute Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Erbsen stehen in der BUND-Tabelle in der Spalte guter Nachbarn der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Laut BUND-Tabelle gute Nachbarin der Kohlgewächse; die Cornell-Gartenhinweise raten dagegen ab (widersprüchliche Quellen). Auch svsger.de nennt Tomaten als gute Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://svsger.de/gruenkohl-anbauen/"
+      },
+      {
+        "art": "salvia-officinalis",
+        "name": "Salbei",
+        "why": "Aromatische Kräuter wie Dill, Sellerie, Kamille, Salbei, Pfefferminze und Rosmarin gelten laut Cornell-Gartenhinweisen als gute Begleiter von Kohlgewächsen.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "matricaria-chamomilla",
+        "name": "Echte Kamille",
+        "why": "Von Cornell als aromatische Begleitpflanze von Kohlgewächsen genannt.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "svsger.de nennt Rote Bete unter den guten Nachbarn von Grünkohl.",
+        "source": "recherche",
+        "quelle": "https://svsger.de/gruenkohl-anbauen/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea",
+        "name": "Andere Kohlarten",
+        "why": "Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar; Cornell nennt Zwiebeln dagegen verträglich mit allen Kohlgewächsen (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen, und svsger.de nennt sie bei Grünkohl als ungünstig; die BUND-Tabelle führt Erdbeeren dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Erntezeit im Frühjahr, bevor die Pflanze schosst und blüht, ganz ziehen. Nach der Ernte die ganze Pflanze samt Strunk und Wurzeln ziehen und die Wurzeln auf Knoten und Verdickungen prüfen (Kohlhernie). Gesunde Strünke und Blätter zerkleinern; dicke Strünke trocknen langsam, deshalb klein hacken.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Bei Kohlhernie-Verdacht Pflanzen samt Wurzeln nicht kompostieren, sondern in den Restmüll. Die Dauersporen halten im Boden viele Jahre (10 Jahre und länger) und überstehen auch das Kompostieren im Hausgarten. Auch kreuzblütige Unkräuter entfernen; Anbaupause 4 bis 6 Jahre einhalten."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "recherche",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://plantvillage.psu.edu/topics/kale/infos"
+    ],
+    "frost": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden"
+    ],
+    "soil": [
+      "https://content.ces.ncsu.edu/publication/kale",
+      "https://svsger.de/gruenkohl-anbauen/"
+    ],
+    "ph": [
+      "https://content.ces.ncsu.edu/publication/kale",
+      "https://svsger.de/gruenkohl-anbauen/"
+    ],
+    "area_m2": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://plantvillage.psu.edu/topics/kale/infos"
+    ],
+    "timing": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html"
+    ],
+    "harvest_windows": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+      "https://content.ces.ncsu.edu/publication/kale",
+      "https://plantvillage.psu.edu/topics/kale/infos"
+    ],
+    "days_to_harvest": [
+      "https://content.ces.ncsu.edu/publication/kale"
+    ],
+    "pricking": [],
+    "companions": [
+      "https://svsger.de/gruenkohl-anbauen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+    ],
+    "clearing": [
+      "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+      "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+      "https://svsger.de/rotkohl-anbauen/"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Grünkohl ist zweijährig: Er bildet im ersten Jahr Blätter und blüht erst im folgenden Frühjahr."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/kale/infos",
+        "quote": "Kale, Brassica oleracea variant acephala, is a leafy herbaceous biennial or perennial plant"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Grünkohl ist winterhart bis etwa minus 15 °C"
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden",
+        "quote": "Mature plants are extremely hardy"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://content.ces.ncsu.edu/publication/kale",
+        "quote": "Kale grows best in well-drained, fertile soil high in organic matter and a pH of 6.0 to 7.5."
+      },
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Standort Sonnig bis halbschattig, humos, pH 6,5–7,5"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://content.ces.ncsu.edu/publication/kale",
+        "quote": "Kale grows best in well-drained, fertile soil high in organic matter and a pH of 6.0 to 7.5."
+      },
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Standort Sonnig bis halbschattig, humos, pH 6,5–7,5"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Abstand: 40–50 cm in der Reihe , 50–60 cm zwischen den Reihen."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/kale/infos",
+        "quote": "Thin seedlings to a final within row spacing of 45–60 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Aussaat im Mai und Juni , Auspflanzen von Mitte Juni bis Mitte Juli."
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+        "quote": "Vorkultur: Optional, bis Anfang Juli Pflanzung ins Beet: Juni bis Ende Juli Ernte: Ab November, idealerweise nach dem ersten Frost"
+      }
+    ],
+    "harvest_windows": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Ernte Oktober bis März"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+        "quote": "Ernte: Ab November, idealerweise nach dem ersten Frost"
+      },
+      {
+        "url": "https://content.ces.ncsu.edu/publication/kale",
+        "quote": "For sweeter-tasting leaves, wait to harvest until frost or cold weather arrives."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/kale/infos",
+        "quote": "Kale leaves are sweeter when they are harvested after frost."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://content.ces.ncsu.edu/publication/kale",
+        "quote": "harvest mature leaves 50 to 75 days after seeding."
+      }
+    ],
+    "pricking": [],
+    "companions": [
+      {
+        "url": "https://svsger.de/gruenkohl-anbauen/",
+        "quote": "Gute Nachbarn Sellerie , Salat , Spinat , Rote Bete , Tomaten Schlechte Nachbarn Andere Kohlarten, Zwiebeln , Knoblauch , Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Do not plant with tomatoes, pole beans or strawberries."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "They do well when planted with aromatic plants such as dill, celery, chamomile, sage, peppermint, and rosemary."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Tomatoes and all Cole crops should be kept apart."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+        "quote": "Außerdem Pflanzen, die für einen Befall mit der Kohlhernie anfällig sind, nur alle vier bis sechs Jahre auf gleicher Fläche anbauen. Bei aufgetretenem Befall außerdem alle kranken Pflanzen samt Wurzeln beseitigen, diese aber nicht kompostieren."
+      },
+      {
+        "url": "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+        "quote": "The fungus persists in soil as thick-walled resting spores that can remain viable for 10 years or longer."
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate geprüft; Winterhärte (-15 °C) und Erntefenster Okt–Mär passen. days_to_harvest 50–75 ist der NC-State-Wert für Blatternte ab Aussaat, die Winterernte steht in harvest_windows. Begleiter-Begründungen bereinigt (Delaware-Behauptung ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

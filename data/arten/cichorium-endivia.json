@@ -1,13 +1,11 @@
 {
  "art": "cichorium-endivia",
- "taxon": "Cichorium endivia var. latifolium",
- "synonyms": [
-  "Cichorium endivia subsp. endivia"
- ],
- "name_de": "Endivie (Escariol)",
+ "taxon": "Cichorium endivia",
+ "synonyms": [],
+ "name_de": "Endivie (Winterendivie, Eskariol)",
  "family": "Asteraceae",
  "lifecycle": "annual",
- "frost": "hardy",
+ "frost": "half_hardy",
  "location": {
   "outdoor": true,
   "greenhouse": true,
@@ -20,113 +18,289 @@
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Gut drainierter, humoser Lehm, mittel bis nährstoffreich; gleichmäßige Feuchte nötig. Auf Sand mit Kompost anreichern, Staunässe meiden.",
+ "soil_note": "Tiefgründiger, lockerer, humoser und mittelschwerer Lehmboden, kalkhaltig und ohne Staunässe; pH ab etwa 6,5. Sand und Ton als „ok“ eingestuft (abgeleitet: Sand braucht Humus und Wasser, Ton darf nicht staunass sein). Mittelzehrer. pH-Untergrenze 6,5 laut Oregon State („6.5 and above“); die Obergrenze 7,5 ist geschätzt.",
  "ph": [
-  5.5,
-  7.0
+  6.5,
+  7.5
  ],
  "height_cm": [
   25,
-  40
+  35
  ],
  "spread_cm": [
   30,
   40
  ],
- "area_m2": 0.12,
+ "area_m2": 0.1,
  "timing": {
   "pre_cultivate": "optional",
   "indoor_sow_weeks": [
-   -11,
-   -8
+   4,
+   10
   ],
   "transplant_weeks": [
-   -6,
-   -3
+   8,
+   13
   ],
   "direct_sow_weeks": [
-   0,
-   6
-  ],
-  "autumn_sow_weeks": [
-   -14,
-   -8
-  ],
-  "weeks_to_transplant": [
    4,
+   10
+  ],
+  "autumn_sow_weeks": null,
+  "weeks_to_transplant": [
+   3,
    5
   ],
-  "min_soil_temp_c": 10
+  "min_soil_temp_c": null
+ },
+ "harvest_windows": [
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    -8,
+    2
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  60,
+  90
+ ],
+ "climate_needs": {
+  "heat": "medium",
+  "min_july_mean_c": null,
+  "min_frost_free_days": 90,
+  "winter_min_c": null
  },
  "pricking": {
   "needed": true,
-  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat (nur bei Anzucht in Schalen).",
-  "how": "Einzeln in kleine Töpfe oder Presstöpfe setzen; kühl (ca. 15 °C) und hell halten. Direktsaat in Reihe wird auf 30 cm vereinzelt."
+  "when": "Nach dem Erscheinen des zweiten echten Laubblatts.",
+  "how": "Einzeln in Töpfe oder Presstöpfe setzen; etwa vier Wochen nach der Aussaat auspflanzen. Bei Direktsaat entfällt das Pikieren, dann auf 30–40 cm vereinzeln."
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Ernte oder dem ersten starken Frost ganze Pflanzen samt Wurzel ziehen.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Reste kompostieren; faulige oder kranke Pflanzen in den Hausmüll."
  },
  "companions": {
   "good": [
    {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Gleiche Ansprüche, Reihen lassen sich gut kombinieren."
+    "art": "phaseolus-vulgaris",
+    "name": "Stangenbohne",
+    "why": "In der BUND-Tabelle als gute Nachbarin (Stangenbohnen) gelistet; dieselbe Tabelle führt in der Spalte der schlechten Nachbarn aber auch „Bohnen“ allgemein, die Quelle ist hier selbst uneinheitlich. Gartenwiki.ch nennt Stangen- und Buschbohne als gut.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    },
    {
-    "art": "brassica-oleracea-kohlrabi",
-    "name": "Kohlrabi",
-    "why": "Platzsparende Mischkultur (Erfahrungswert)."
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "In der BUND-Tabelle als gute Nachbarin gelistet; auch Gartenwiki.ch nennt Lauch.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "brassica-oleracea",
+    "name": "Kohlgewächse",
+    "why": "In der BUND-Tabelle als gute Nachbarn (Kohlgewächse) gelistet, dieselbe Tabelle führt Kohlrabi aber als schlechten Nachbarn der Endivie; Gartenwiki.ch nennt Kohlgewächse und Kohlrabi als gut. Quellen widersprechen sich bei Kohlrabi.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "In der BUND-Tabelle als guter Nachbar der Endivie gelistet (Fenchel führt Endivien ebenfalls als gute Nachbarn).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Gartenwiki.ch nennt Karotte unter den guten Nachbarn der Endivie.",
+    "source": "recherche",
+    "quelle": "https://www.gartenwiki.ch/Endivie.html"
    }
   ],
   "bad": [
    {
-    "art": "brassica-oleracea-weisskohl",
-    "name": "Weißkohl",
-    "why": "Konkurriert um Nährstoffe, ähnlicher Zeitraum (Erfahrungswert)."
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "In der BUND-Tabelle als schlechte Nachbarin der Endivie gelistet; Gartenwiki.ch führt Tomate dagegen als gute Nachbarin. Quellen widersprechen sich.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "petroselinum-crispum",
+    "name": "Petersilie",
+    "why": "Gartenwiki.ch nennt Petersilie unter den schlechten Nachbarn der Endivie.",
+    "source": "recherche",
+    "quelle": "https://www.gartenwiki.ch/Endivie.html"
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Salat",
+    "why": "Widersprüchlich: Bingenheimer Saatgut nennt andere Korbblütler wie Salate schlechte Vorkulturen und Mischkulturpartner (gleiche Krankheiten und Schädlinge), Gartenwiki.ch führt Kopfsalat dagegen als guten Nachbarn; die BUND-Tabelle nennt Salat bei Endivien nicht.",
+    "source": "recherche",
+    "quelle": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
    }
   ]
  },
- "clearing": {
-  "method": "pull",
-  "note": "Pflanzen nach der Ernte samt Wurzel entfernen; bei Frost im Beet Reste vor dem Winter abräumen.",
-  "compost": "yes",
-  "compost_diseased": "hot_only",
-  "compost_note": "Gesunde Reste kompostierbar; bei Fäule nur heiß kompostieren oder entsorgen."
- },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "schaetzung",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "schaetzung",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "schaetzung"
  },
  "quellen": {
-  "soil": [
-   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
-   "https://extension.umn.edu/vegetables/growing-lettuce-endive-and-radicchio"
-  ],
-  "ph": [
-   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
-   "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=693"
-  ],
-  "timing": [
-   "https://www.uaex.uada.edu/publications/PDF/FSA-6068.pdf",
-   "https://harvesttotable.com/how_to_grow_endive_and_escarol/",
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/"
+  "lifecycle": [
+   "https://www.gartenwiki.ch/Endivie.html"
   ],
   "frost": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/escarole/",
-   "https://harvesttotable.com/how_to_grow_endive_and_escarol/"
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
+  ],
+  "soil": [
+   "https://www.gartenwiki.ch/Endivie.html",
+   "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0"
+  ],
+  "ph": [
+   "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0"
+  ],
+  "area_m2": [
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
+  ],
+  "timing": [
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
+  ],
+  "days_to_harvest": [
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+   "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0"
+  ],
+  "pricking": [
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
+  ],
+  "companions": [
+   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+   "https://www.gartenwiki.ch/Endivie.html",
+   "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://www.gartenwiki.ch/Endivie.html",
+    "quote": "einjährig bis zweijährig"
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Endivien vertragen leichte Fröste. Sinken die Temperaturen unter -4 °C , können die Pflanzen mit einem Vlies geschützt werden."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.gartenwiki.ch/Endivie.html",
+    "quote": "tiefgründiger, lockerer Lehmboden, kalkhaltig, keine Staunässe"
+   },
+   {
+    "url": "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0",
+    "quote": "Loose fertile loams, and muck soils are best."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0",
+    "quote": "a pH of 6.5 and above"
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Abstände von 30-40 cm"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Aussaat Mitte Juni bis Ende Juli . Es kann direkt ins Beet oder in Aussaatscha"
+   },
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Circa vier Wochen nach der Aussaat ab Mitte Juli bis Mitte August können die Jungpflanzen gesetzt werden."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Endivien sind nach ca. 10 Wochen erntereif ,"
+   },
+   {
+    "url": "https://horticulture.oregonstate.edu/oregon-vegetables/endive-and-escarole-0",
+    "quote": "VARIETIES (approximately 90 days)"
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Nach dem Erscheinen des zweiten echten Laubblatts werden die Pflänzchen pikiert ."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Endivien Stangenbohnen, Lauch/Porree, Kohlgewächse,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Endivien Stangenbohnen, Lauch/Porree, Kohlgewächse,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Endivien Stangenbohnen, Lauch/Porree, Kohlgewächse,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Gurken, Erbsen, Endivien"
+   },
+   {
+    "url": "https://www.gartenwiki.ch/Endivie.html",
+    "quote": "Fenchel , Kohlgewächse , Karotte , Lauch"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Tomaten, Bohnen, Paprika,"
+   },
+   {
+    "url": "https://www.gartenwiki.ch/Endivie.html",
+    "quote": "Petersilie , Stangensellerie , Knollensellerie"
+   },
+   {
+    "url": "https://blog.bingenheimersaatgut.de/endivien-frischer-herbst-und-wintersalat",
+    "quote": "Schlechte Vorkulturen und Mischkulturpartner sind andere Korbblütler wie zum Beispiel Salate ."
+   },
+   {
+    "url": "https://www.gartenwiki.ch/Endivie.html",
+    "quote": "Erbsen , Gurke , Kohlrabi , Kopfsalat , Tomate"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate und Kalender (Aussaat Juni–Juli, Ernte Aug–Nov) geprüft. Widersprüche zwischen BUND, Gartenwiki und Bingenheimer (Tomate, Kohlrabi, Bohnen, Salat) in den Begründungen offengelegt; pH-Obergrenze als geschätzt vermerkt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

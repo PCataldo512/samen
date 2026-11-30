@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import { getAllSeeds, getArt, getSeed, summarize, summarizeArt } from '@/lib/data'
 import { ANBAU_LABELS, type SeedRecord } from '@/lib/types'
 import { withBase } from '@/lib/url'
+import { AdviceList } from '@/components/advice/advice-list'
 import { PacketCalendar } from '@/components/art-detail/packet-calendar'
 import { ArtProfileSummary } from '@/components/art-detail/art-card'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
@@ -223,7 +224,8 @@ export default async function PflanzePage({ params }: Props) {
       )}
 
       <Section title="Aussaat- & Erntekalender">
-        <PacketCalendar packet={packetSum} art={artSum} />
+        <div className="mb-3"><AdviceList art={artSum} compact /></div>
+        <PacketCalendar packet={packetSum} art={artSum} origin={s.origin} />
       </Section>
 
       {rec && (

@@ -2,7 +2,7 @@
  "art": "vicia-faba",
  "taxon": "Vicia faba",
  "synonyms": [],
- "name_de": "Ackerbohne / Puffbohne",
+ "name_de": "Dicke Bohne (Puff-, Sau-, Ackerbohne)",
  "family": "Fabaceae",
  "lifecycle": "annual",
  "frost": "hardy",
@@ -15,110 +15,410 @@
  "soil": {
   "sand": "ok",
   "loam": "good",
-  "clay": "ok",
+  "clay": "good",
   "humus": "good"
  },
- "soil_note": "Tiefgründiger, humoser Lehm mit gutem Wasserspeichervermögen. Auf kaltem, schwerem Ton staunass und spät befahrbar, auf Sand Trockenstress in der Blüte. Kalk-, Bor- und Molybdänversorgung sichern, keine Stickstoffdüngung.",
+ "soil_note": "Mittlere bis schwere, tiefgründige Böden; verträgt schwere und lehmige Böden, Staunässe und Verdichtung nicht. Hoher Wasserbedarf, vor allem in Blüte und Hülsenbildung; Schwachzehrer, kein Stickstoffdünger. Sand 'ok' abgeleitet (leichte Böden brauchen tiefere Saat und mehr Wasser).",
  "ph": [
-  6.5,
-  7.0
+  6.0,
+  7.2
  ],
  "height_cm": [
-  75,
-  150
+  30,
+  200
  ],
  "spread_cm": [
-  20,
+  15,
   30
  ],
- "area_m2": 0.1,
+ "area_m2": 0.06,
  "timing": {
-  "pre_cultivate": "no",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
+  "pre_cultivate": "optional",
+  "indoor_sow_weeks": [
+   -13,
+   -10
+  ],
+  "transplant_weeks": [
+   -6,
+   -5
+  ],
   "direct_sow_weeks": [
    -11,
-   -4
+   -6
   ],
   "autumn_sow_weeks": [
    -3,
-   2
+   1
   ],
-  "weeks_to_transplant": null,
+  "weeks_to_transplant": [
+   5,
+   6
+  ],
   "min_soil_temp_c": 3
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    4,
+    11
+   ]
+  },
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    28,
+    34
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  84,
+  98
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": -5
  },
  "pricking": {
   "needed": false,
   "when": "Entfällt.",
-  "how": "Direktsaat 5–8 cm tief; frühe Saat verringert den Befall durch Bohnenblattläuse."
+  "how": "Ein Korn je Topf vorziehen, nicht pikieren; Jungpflanzen Anfang April tiefer setzen und leicht anhäufeln."
  },
  "companions": {
   "good": [
    {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Erfahrungswert, kein belegter Effekt."
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Als gute Nachbarin der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
    },
    {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Als Randkultur, Erfahrungswert."
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Als gute Nachbarin der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "spinacia-oleracea",
+    "name": "Spinat",
+    "why": "Als gute Nachbarin der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Als gute Nachbarin der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "apium-graveolens",
+    "name": "Sellerie",
+    "why": "Als gute Nachbarin der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "anethum-graveolens",
+    "name": "Dill",
+    "why": "Als Pflanzpartner der Ackerbohne in der Mischkultur genannt.",
+    "source": "recherche",
+    "quelle": "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
+   },
+   {
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Als Pflanzpartner der Ackerbohne in der Mischkultur genannt.",
+    "source": "recherche",
+    "quelle": "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
    }
   ],
   "bad": [
    {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
-   },
-   {
     "art": "pisum-sativum",
     "name": "Erbse",
-    "why": "Gleiche Familie, teilt Krankheiten (Fußkrankheiten); Anbaupause einhalten."
+    "why": "Als ungünstiger Nachbar gelistet; andere Leguminose.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Als ungünstiger Nachbar der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "Als ungünstiger Nachbar der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "allium-sativum",
+    "name": "Knoblauch",
+    "why": "Als ungünstiger Nachbar gelistet; Alliaceen stören laut englischer Quelle die Stickstoffbindung der Bohnen.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Als ungünstiger Nachbar der Dicken Bohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Buschbohne",
+    "why": "Als ungünstiger Nachbar der Ackerbohne gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
    }
   ]
  },
  "clearing": {
   "method": "leave_roots",
-  "note": "Nach der Ernte (Ende Juli) Pflanzen bodennah abschneiden bzw. häckseln und die Wurzeln mit den Stickstoffknöllchen im Boden lassen; Nachfrucht profitiert vom Stickstoff.",
+  "note": "Nach der Ernte die Pflanzen abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie sind Stickstoffdünger für die Nachkultur (z. B. Lauch, Kohl, Kohlrabi).",
   "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Brennflecken oder Rost entsorgen. Anbaupause von mehreren Jahren einhalten."
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch nutzen. Anbaupause von drei bis vier Jahren zu Hülsenfrüchten einhalten."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
-  "height_cm": "schaetzung",
+  "height_cm": "recherche",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "recherche",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
-   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Ackerbohne_IGW.pdf",
-   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf"
-  ],
-  "ph": [
-   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf"
-  ],
-  "timing": [
-   "https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/fileadmin/einrichtungen/lehrgarten-agrarwissenschaften/Beschreibungen_Lehrgarten/Eiweissreiche_Koernerfruechte/Ackerbohne_eigen.pdf",
-   "https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Ackerbohne_IGW.pdf",
-   "https://www.oekolandbau.nrw.de/sites/default/files/2023-11/Anbautelegramm_oeko-AckerbohneNEU.pdf"
+  "lifecycle": [
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
   ],
   "frost": [
-   "https://www.oekolandbau.nrw.de/sites/default/files/2023-11/Anbautelegramm_oeko-AckerbohneNEU.pdf"
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+  ],
+  "location": [
+   "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own"
+  ],
+  "soil": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+   "https://www.oekolandbau.de/bio-in-der-praxis/oekologische-landwirtschaft/oekologischer-pflanzenbau/bio-anbausteckbriefe/koernerleguminosen/ackerbohne/"
+  ],
+  "ph": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+   "https://www.oekolandbau.de/bio-in-der-praxis/oekologische-landwirtschaft/oekologischer-pflanzenbau/bio-anbausteckbriefe/koernerleguminosen/ackerbohne/"
+  ],
+  "height_cm": [
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
+  ],
+  "area_m2": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+  ],
+  "timing": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+   "https://ig-pflanzenzucht.de/news/warum-winterbohne-anbauen/",
+   "https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-broad-beans/"
+  ],
+  "days_to_harvest": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+  ],
+  "climate_needs": [
+   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+  ],
+  "pricking": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/"
+  ],
+  "companions": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+   "https://everydayhomesteading.com/gardening/companion-planting-for-beans-what-to-plant-and-avoid-nearby/"
+  ],
+  "clearing": [
+   "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+   "https://www.plantura.garden/gemuese/bohnen/ackerbohne"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "Die Ackerbohne ist eine krautige, einjährige Pflanze mit einer Pfahlwurzel, die bis zu 1 m tief wachsen kann."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+    "quote": "Ackerbohnen sind bis – 5 °C frostunempfindlich."
+   },
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Deshalb mag sie es kühl, verträgt leichte Fröste und darf sogar roh genascht werden."
+   }
+  ],
+  "location": [
+   {
+    "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+    "quote": "Dwarf varieties, which only reach about 50cm (20in) tall, are useful where space is limited and for growing in containers or in windy sites."
+   },
+   {
+    "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+    "quote": "like a sunny, sheltered site in rich, free-draining soil"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+    "quote": "Ackerbohnen wachsen auf mittleren bis schweren, tiefgründigen Böden bei einem pH-Wert von 6,5 bis 7,2 am besten."
+   },
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "Sie verträgt schwere und lehmige Böden, die aber vor der Pflanzung leicht gelockert werden sollten."
+   },
+   {
+    "url": "https://www.oekolandbau.de/bio-in-der-praxis/oekologische-landwirtschaft/oekologischer-pflanzenbau/bio-anbausteckbriefe/koernerleguminosen/ackerbohne/",
+    "quote": "Staunässe und Verdichtungen verträgt sie nicht gut."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+    "quote": "Ackerbohnen wachsen auf mittleren bis schweren, tiefgründigen Böden bei einem pH-Wert von 6,5 bis 7,2 am besten."
+   },
+   {
+    "url": "https://www.oekolandbau.de/bio-in-der-praxis/oekologische-landwirtschaft/oekologischer-pflanzenbau/bio-anbausteckbriefe/koernerleguminosen/ackerbohne/",
+    "quote": "Wichtig ist zudem eine gute Kalkversorgung mit pH-Werten über sechs."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "Je nach Dicke-Bohnen-Sorte kann sie eine Wuchshöhe von 0,3 bis 2 m erreichen."
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Pflanzung Anfang April, 10 cm in der Reihe, Reihen 60 cm"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Aussaat Februar im Haus vorziehen, Ende Februar bis März direkt ins Beet, Juli für die Herbsternte"
+   },
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Anfang April kommen die Jungpflanzen ins Beet, ein bisschen Frost macht ihnen nichts."
+   },
+   {
+    "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+    "quote": "Die Keimung erfolgt bereits bei 2 bis 3 °C Bodentemperatur."
+   },
+   {
+    "url": "https://ig-pflanzenzucht.de/news/warum-winterbohne-anbauen/",
+    "quote": "Die Aussaat erfolgt zwischen Ende September und Ende Oktober."
+   },
+   {
+    "url": "https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-broad-beans/",
+    "quote": "Hardy varieties, such as 'Aquadulce Claudia', can be sown in autumn (October or November) for an early crop the following May."
+   },
+   {
+    "url": "https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-broad-beans/",
+    "quote": "Plant out after six weeks, when the roots have filled their pot"
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Kulturdauer 12 bis 14 Wochen ab Aussaat"
+   }
+  ],
+  "climate_needs": [
+   {
+    "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/ackerbohnen.pdf",
+    "quote": "Ackerbohnen sind bis – 5 °C frostunempfindlich."
+   },
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "Die einjährigen Exemplare sind bis – 5 °C frostunempfindlich, also nur mäßig winterhart."
+   },
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "denn junge Pflanzen halten etwa minus fünf bis minus zehn Grad aus, nicht mehr."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Pikieren nein, ein Korn je Töpfchen"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Dicke Bohnen stehen gern mit Kohlrabi, Kartoffeln, Tomaten, Spinat, Gurken und Sellerie"
+   },
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Nicht in die direkte Nachbarschaft gehören Erbsen, Lauch, Fenchel, Knoblauch und Zwiebeln."
+   },
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "eignen sich als Pflanzpartner beispielsweise Dill ( Anethum graveolens ), Kartoffeln ( Solanum tuberosum ), Kohl ( Brassica ), Radieschen ( Raphanus sativus var. sativus )"
+   },
+   {
+    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+    "quote": "Ackerbohne ( Puffbohne , Dicke Bohne) I LEG Dill , Kartoffeln , Kohl , Radies , Rettich , Spinat Buschbohnen , Erbsen"
+   },
+   {
+    "url": "https://everydayhomesteading.com/gardening/companion-planting-for-beans-what-to-plant-and-avoid-nearby/",
+    "quote": "Avoid planting beans near onions, garlic, and other alliums, as they can interfere with the beans’ ability to fix nitrogen in the soil."
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Nach der Ernte schneiden wir die Pflanzen ab und lassen die Wurzeln in der Erde."
+   },
+   {
+    "url": "https://www.plantura.garden/gemuese/bohnen/ackerbohne",
+    "quote": "die oberirdischen Pflanzenteile nach der Ernte abgeschnitten und die Wurzel wird im Boden gelassen"
+   },
+   {
+    "url": "https://www.gartengemuesekiosk.de/dicke-bohnen-anbauen/",
+    "quote": "Auf demselben Beet sollten Dicke Bohnen erst nach drei bis vier Jahren wieder stehen, wie alle Hülsenfrüchte."
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate und Stützung geprüft; Herbstsaat (29. Sep.-27. Okt.), Winterschutz-Hinweis und Erntefenster (Mai-Juni nach Überwinterung) plausibel. Unvollständige Zitate für Radieschen (Plantura) und Buschbohne als ungünstig (Biogartenbedarf) durch Zitate mit Nennung ersetzt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

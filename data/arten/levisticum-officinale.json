@@ -20,31 +20,34 @@
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Nährstoffreicher, tiefgründiger, frischer bis feuchter Boden (Sandlehm bis Lehm). Auf Sand häufig gießen und Kompost zugeben; auf schwerem Ton Staunässe vermeiden. Starkzehrer, jährlich Kompost.",
+ "soil_note": "Humusreicher, kalkhaltiger, frischer bis feuchter, tiefgründiger Boden (Pfahlwurzel); Staunässe vermeiden. Starkzehrer: nicht dauerhaft an derselben Stelle, jährlich Kompost.",
  "ph": [
   6.0,
-  7.5
+  7.0
  ],
  "height_cm": [
-  100,
-  200
+  120,
+  180
  ],
  "spread_cm": [
-  60,
-  90
+  45,
+  60
  ],
- "area_m2": 0.5,
+ "area_m2": 0.36,
  "timing": {
-  "pre_cultivate": "required",
+  "pre_cultivate": "optional",
   "indoor_sow_weeks": [
    -10,
    -6
   ],
   "transplant_weeks": [
    0,
-   2
+   4
   ],
-  "direct_sow_weeks": null,
+  "direct_sow_weeks": [
+   -4,
+   4
+  ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": [
    8,
@@ -52,75 +55,270 @@
   ],
   "min_soil_temp_c": 8
  },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    -4,
+    22
+   ]
+  }
+ ],
+ "days_to_harvest": null,
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": -25
+ },
  "pricking": {
   "needed": true,
-  "when": "Sobald die ersten echten Blätter erscheinen, etwa 2–3 Wochen nach der Aussaat.",
-  "how": "Einzeln in tiefere Töpfe (ca. 9–10 cm) setzen, da sich früh eine Pfahlwurzel bildet; hell und bei ca. 15–18 °C weiterziehen, vor dem Auspflanzen abhärten."
+  "when": "Sobald die Sämlinge etwa 4 echte Blätter haben.",
+  "how": "Einzeln in tiefe Töpfe setzen (früh bildet sich eine Pfahlwurzel); vor dem Auspflanzen abhärten. Meist genügt eine einzige Pflanze pro Haushalt."
  },
  "companions": {
   "good": [],
   "bad": [
    {
+    "art": "fragaria-vesca",
+    "name": "Erdbeere",
+    "why": "Starkes Wurzelwachstum überwuchert Erdbeeren, zudem wachstumshemmende Stoffe.",
+    "source": "recherche",
+    "quelle": "https://www.gartenjournal.net/erdbeeren-mischkultur"
+   },
+   {
+    "art": "origanum-vulgare",
+    "name": "Oregano",
+    "why": "Einzelgänger mit großem Platzbedarf; nicht in die Nachbarschaft anderer Kräuter pflanzen.",
+    "source": "volkswissen",
+    "quelle": null
+   },
+   {
     "art": "foeniculum-vulgare",
     "name": "Fenchel",
-    "why": "Doldenblütler mit starker Konkurrenz um Nährstoffe und Platz; getrennt halten."
+    "why": "Doldenblütler mit starker Konkurrenz um Nährstoffe und Platz; getrennt halten.",
+    "source": "volkswissen",
+    "quelle": null
    }
   ]
  },
  "clearing": {
   "method": "perennial_cutback",
-  "note": "Staude: stirbt im Herbst oberirdisch ab und treibt im Frühjahr neu aus. Abgestorbene Stängel nach starkem Frost oder im Frühjahr entfernen; alle paar Jahre teilen.",
+  "note": "Staude: stirbt im Herbst oberirdisch ab und treibt im Frühjahr neu aus. Altes Laub zurückschneiden, abgestorbene Stängel im Frühjahr entfernen; alle paar Jahre teilen.",
   "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesunde Stängel zerkleinert kompostieren (grobe, hohle Stängel verrotten langsam). Befallenes Laub (z. B. Blattfleckenpilze, Lauchmotte-Larven) über den Restmüll."
+  "compost_note": "Gesunde Stängel zerkleinert kompostieren (hohle Stängel verrotten langsam). Befallenes Laub in den Restmüll."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "spread_cm": "recherche",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "schaetzung",
+  "climate_needs": "recherche",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
+  "lifecycle": [
    "https://www.rhs.org.uk/herbs/lovage",
-   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html"
+   "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/"
   ],
-  "ph": [
-   "https://www.rhs.org.uk/herbs/lovage"
-  ],
-  "height_cm": [
-   "https://www.rhs.org.uk/herbs/lovage"
-  ],
-  "timing": [
+  "frost": [
    "https://www.rhs.org.uk/herbs/lovage",
-   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf"
-  ],
-  "clearing": [
-   "https://www.rhs.org.uk/herbs/lovage"
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html"
   ],
   "location": [
    "https://www.rhs.org.uk/herbs/lovage",
-   "https://omafra.gov.on.ca/CropOp/en/herbs/culinary/lovag.html"
+   "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/",
+   "https://www.epicgardening.com/lovage-plant/"
   ],
-  "frost": [
+  "soil": [
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+   "https://www.t-online.de/heim-garten/garten/id_68774030/liebstoeckel-pflanzen-anbau-und-pflege-des-maggikrauts.html"
+  ],
+  "ph": [
+   "https://www.t-online.de/heim-garten/garten/id_68774030/liebstoeckel-pflanzen-anbau-und-pflege-des-maggikrauts.html"
+  ],
+  "height_cm": [
+   "https://extension.illinois.edu/herbs/lovage"
+  ],
+  "spread_cm": [
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+   "https://www.epicgardening.com/lovage-plant/"
+  ],
+  "area_m2": [
+   "https://www.epicgardening.com/lovage-plant/",
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html"
+  ],
+  "timing": [
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+   "https://www.epicgardening.com/lovage-plant/",
    "https://www.rhs.org.uk/herbs/lovage"
   ],
-  "lifecycle": [
+  "climate_needs": [
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html"
+  ],
+  "pricking": [
+   "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
    "https://www.rhs.org.uk/herbs/lovage"
+  ],
+  "companions": [
+   "https://www.gartenjournal.net/erdbeeren-mischkultur"
+  ],
+  "clearing": [
+   "https://www.rhs.org.uk/herbs/lovage",
+   "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "Lovage ( Levisticum officinale ) is a hardy herbaceous perennial"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/",
+    "quote": "Liebstöckel ist eine mehrjährige Pflanze, die im Frühjahr neu sprießt und ab April geerntet werden kann."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "Lovage ( Levisticum officinale ) is a hardy herbaceous perennial"
+   },
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "HARDINESS ZONES: Zones 4-8."
+   }
+  ],
+  "location": [
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "Give it plenty of space in a sunny or partially shaded spot, in a herb garden, veg plot or flower border."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/",
+    "quote": "Liebstöckel wächst auch im Blumentopf auf der Fensterbank."
+   },
+   {
+    "url": "https://www.epicgardening.com/lovage-plant/",
+    "quote": "ensure your container is large and deep enough to accommodate a large plant with a long taproot"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "Performs best in moist, fertile soil, but will grow in most soils."
+   },
+   {
+    "url": "https://www.t-online.de/heim-garten/garten/id_68774030/liebstoeckel-pflanzen-anbau-und-pflege-des-maggikrauts.html",
+    "quote": "Wer Liebstöckel im Garten pflanzen will, sollte einen humusreichen, kalkhaltigen Boden bereitstellen."
+   },
+   {
+    "url": "https://www.t-online.de/heim-garten/garten/id_68774030/liebstoeckel-pflanzen-anbau-und-pflege-des-maggikrauts.html",
+    "quote": "Vermeiden Sie zudem Staunässe"
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.t-online.de/heim-garten/garten/id_68774030/liebstoeckel-pflanzen-anbau-und-pflege-des-maggikrauts.html",
+    "quote": "Das Maggikraut gedeiht am besten, wenn der pH-Wert des Bodens zwischen sechs und sieben liegt."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://extension.illinois.edu/herbs/lovage",
+    "quote": "Lovage is a large, vigorous hardy perennial growing 4-6 feet tall."
+   }
+  ],
+  "spread_cm": [
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "PLANT SPACING: 18-24\"."
+   },
+   {
+    "url": "https://www.epicgardening.com/lovage-plant/",
+    "quote": "Space plants two feet apart."
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.epicgardening.com/lovage-plant/",
+    "quote": "Space plants two feet apart."
+   },
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "PLANT SPACING: 18-24\"."
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "Transplant (recommended): Start 6-8 weeks before the last spring frost."
+   },
+   {
+    "url": "https://www.epicgardening.com/lovage-plant/",
+    "quote": "Sow seeds into modules or pots, five to six weeks before the last frost date"
+   },
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "Late spring/early summer is the best time to plant lovage"
+   },
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "Direct seed: Lovage may be directed seeded in the spring or in early fall for germination in the spring."
+   }
+  ],
+  "climate_needs": [
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "HARDINESS ZONES: Zones 4-8."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/lovage/lovage-key-growing-information.html",
+    "quote": "Transplant to individual containers when seedlings have 4 true leaves."
+   },
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "are growing strongly, move them into individual pots."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.gartenjournal.net/erdbeeren-mischkultur",
+    "quote": "Topinambur und Liebstöckel : Aufgrund ihres starken Wurzelwachstums können sie Erdbeerpflanzen schnell überwuchern."
+   },
+   {
+    "url": "https://www.gartenjournal.net/erdbeeren-mischkultur",
+    "quote": "Liebstöckel sondert zudem wachstumshemmende Substanzen ab, die sich negativ auf benachbarte Pflanzen auswirken können."
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://www.rhs.org.uk/herbs/lovage",
+    "quote": "Cut back and compost old growth"
+   },
+   {
+    "url": "https://utopia.de/ratgeber/liebstoeckel-anbau-und-wissenswertes-zum-maggikraut/",
+    "quote": "Liebstöckel ist eine mehrjährige Pflanze, die im Frühjahr neu sprießt"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate, Werte und Timing (Johnnys/Epic mit Ankerumrechnung) bestätigt. Erdbeere als schlechter Nachbar jetzt mit Zitat belegt, das Liebstöckel und Erdbeere nennt; Oregano auf Volkswissen herabgestuft, da das Utopia-Zitat den Partner nicht nennt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

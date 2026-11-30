@@ -16,14 +16,14 @@
   "indoor_only": false
  },
  "soil": {
-  "sand": "good",
+  "sand": "ok",
   "loam": "good",
   "clay": "ok",
-  "humus": "ok"
+  "humus": "good"
  },
- "soil_note": "Anspruchslos; durchlässiger, sandiger bis lehmiger Boden in voller Sonne. Toleriert auch leicht salzige und verdichtete Böden, Staunässe meiden; Lichtkeimer, nur andrücken, nicht abdecken.",
+ "soil_note": "Genügsam; gute Erträge auf humosem, sandigem Lehm, nur staunasse und saure Böden sind ungeeignet (auf sauren Böden reichert Kamille Schwermetalle in den Blüten an). Feinkrümeliges, nicht verkrustetes Saatbett, Lichtkeimer. Sonnig; Ton als „ok“ eingestuft (abgeleitet aus der Staunässe-Warnung).",
  "ph": [
-  6.0,
+  6.5,
   7.5
  ],
  "height_cm": [
@@ -32,87 +32,238 @@
  ],
  "spread_cm": [
   15,
-  25
+  30
  ],
- "area_m2": 0.05,
+ "area_m2": 0.09,
  "timing": {
   "pre_cultivate": "no",
   "indoor_sow_weeks": null,
   "transplant_weeks": null,
   "direct_sow_weeks": [
-   -7,
-   6
+   -8,
+   0
   ],
   "autumn_sow_weeks": [
-   -11,
-   -4
+   -7,
+   -3
   ],
   "weeks_to_transplant": null,
-  "min_soil_temp_c": 8
+  "min_soil_temp_c": null
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    8,
+    16
+   ]
+  },
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    28,
+    34
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  60,
+  100
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": 80,
+  "winter_min_c": null
  },
  "pricking": {
   "needed": false,
-  "when": "Nicht nötig; Direktsaat.",
-  "how": "Zu dichte Saaten auf ca. 15 cm in der Reihe ausdünnen."
+  "when": "Nicht nötig; Kamille wird direkt gesät (Lichtkeimer).",
+  "how": "Samen nur auf den Boden streuen und andrücken, nicht mit Erde bedecken; bei dichtem Aufgang auf 15–30 cm vereinzeln."
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Nach der Blüte und letzten Ernte ganze Pflanzen ziehen; einige Blütenköpfe ausreifen lassen, wenn sie sich selbst aussäen soll.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Reste kompostieren; Pflanzen mit Mehltau in den Hausmüll."
  },
  "companions": {
   "good": [
    {
-    "art": "brassica-oleracea-weisskohl",
-    "name": "Weißkohl",
-    "why": "Traditionell als Kohlnachbar genannt (Erfahrungswert)."
-   },
-   {
     "art": "allium-cepa",
     "name": "Zwiebel",
-    "why": "Traditionell als gute Nachbarschaft genannt (Erfahrungswert)."
+    "why": "In der BUND-Tabelle steht Kamille als gute Nachbarin der Zwiebel (und Zwiebeln bei Kamille).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Laut Plantura verträgt sich Kamille ausgezeichnet mit Kartoffeln.",
+    "source": "recherche",
+    "quelle": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Laut Plantura gute Nachbarin der Kamille.",
+    "source": "recherche",
+    "quelle": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
+   },
+   {
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Laut Plantura gut verträglich; auch andere Kohlarten werden genannt.",
+    "source": "recherche",
+    "quelle": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
    }
   ],
-  "bad": []
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Blütenernte (Juli–September) Pflanzen abschneiden oder ausziehen; einige Pflanzen zur Selbstaussaat stehen lassen.",
-  "compost": "yes",
-  "compost_diseased": "hot_only",
-  "compost_note": "Gesundes Kraut kompostierbar; samentragende Reste vor dem Kompostieren entfernen, wenn keine Selbstaussaat gewünscht ist."
+  "bad": [
+   {
+    "art": "mentha-x-piperita",
+    "name": "Pfefferminze",
+    "why": "In der BUND-Tabelle als schlechte Nachbarin der Kamille gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   }
+  ]
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "schaetzung",
   "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "schaetzung",
+  "ph": "recherche",
+  "height_cm": "recherche",
   "spread_cm": "schaetzung",
   "area_m2": "schaetzung",
   "timing": "recherche",
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "schaetzung",
+  "climate_needs": "schaetzung",
   "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "recherche"
+  "companions": "recherche",
+  "clearing": "schaetzung"
  },
  "quellen": {
-  "soil": [
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00020352/2019-0015.pdf",
-   "https://www.topagrar.com/acker/news/so-bauen-sie-kamille-als-kulturpflanze-an-20024878.html"
-  ],
-  "timing": [
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00020352/2019-0015.pdf",
-   "https://www.topagrar.com/acker/news/so-bauen-sie-kamille-als-kulturpflanze-an-20024878.html",
-   "https://www.plantura.garden/kraeuter/kamille/kamille-ernten-und-trocknen"
+  "lifecycle": [
+   "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+   "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla"
   ],
   "frost": [
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00020352/2019-0015.pdf",
-   "https://www.topagrar.com/acker/news/so-bauen-sie-kamille-als-kulturpflanze-an-20024878.html"
+   "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla",
+   "https://www.krautundrueben.de/echte-kamille-pflanzen-und-fuer-die-hausapotheke-ernten-3061"
   ],
-  "lifecycle": [
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00020352/2019-0015.pdf",
-   "https://www.topagrar.com/acker/news/so-bauen-sie-kamille-als-kulturpflanze-an-20024878.html"
+  "soil": [
+   "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+   "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla"
+  ],
+  "ph": [
+   "https://www.hausgarten.net/kamille/",
+   "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
+  ],
+  "height_cm": [
+   "https://www.hausgarten.net/kamille/"
+  ],
+  "timing": [
+   "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+   "https://www.krautundrueben.de/echte-kamille-pflanzen-und-fuer-die-hausapotheke-ernten-3061"
+  ],
+  "companions": [
+   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+   "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+    "quote": "Echte Kamille ist ein einjähriger Korbblütler"
+   },
+   {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla",
+    "quote": "Matricaria chamomilla is a ANNUAL growing to 0.5 m"
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla",
+    "quote": "hardy to UK zone 6 and is not frost tender"
+   },
+   {
+    "url": "https://www.krautundrueben.de/echte-kamille-pflanzen-und-fuer-die-hausapotheke-ernten-3061",
+    "quote": "Da Kamillen-Keimlinge etwas frostempfindlich sind, sollte die Aussaat im Freien nicht vor Anfang Mai erfolgen."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+    "quote": "Lediglich staunasse Lagen und saure Böden sind für einen Anbau nicht geeignet."
+   },
+   {
+    "url": "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+    "quote": "liefert auf Schwarzerde-, Aue- und sandigen Lehmböden gute Erträge bei hoher Qualität"
+   },
+   {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Matricaria+chamomilla",
+    "quote": "prefers well-drained soil and can grow in nutritionally poor soil"
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.hausgarten.net/kamille/",
+    "quote": "einen Wert zwischen 6,5 und 8 aufweisen"
+   },
+   {
+    "url": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen",
+    "quote": "Ein pH-Wert von etwa sieben sowie hoher Nährstoff- und Humusgehalt tut der Kamille ebenfalls gut."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://www.hausgarten.net/kamille/",
+    "quote": "Die gesamte Pflanze kann eine Höhe von 20-50 cm erreichen."
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://www.tlllr.de/www/daten/publikationen/anbautelegramm/at_kamille.pdf",
+    "quote": "Direktsaat mit herkömmlicher Drilltechnik für Feinsämereien Ende August bis Ende September bzw. ab Anfang März"
+   },
+   {
+    "url": "https://www.krautundrueben.de/echte-kamille-pflanzen-und-fuer-die-hausapotheke-ernten-3061",
+    "quote": "Da Kamillen-Keimlinge etwas frostempfindlich sind, sollte die Aussaat im Freien nicht vor Anfang Mai erfolgen."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Gurken, Kopfsalat, Karotten/Möhren, Kamille,"
+   },
+   {
+    "url": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen",
+    "quote": "verträgt sich ausgezeichnet mit Kartoffeln ( Solanum tuberosum ), Lauch ( Allium porrum ), Kohlrabi"
+   },
+   {
+    "url": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen",
+    "quote": "verträgt sich ausgezeichnet mit Kartoffeln ( Solanum tuberosum ), Lauch ( Allium porrum ), Kohlrabi"
+   },
+   {
+    "url": "https://www.plantura.garden/kraeuter/kamille/kamille-pflanzen",
+    "quote": "Lauch ( Allium porrum ), Kohlrabi ( Brassica oleracea var. gongylodes ) und anderen Kohlarten"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Kamille Zwiebeln Pfefferminze"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate geprüft; Direktsaat -8..0 Wochen ist ein Kompromiss (Thüringen ab Anfang März, Kraut&Rüben nicht vor Anfang Mai) und vertretbar; Herbstaussaat Sept. passt zur Quelle. Keine Korrekturen.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

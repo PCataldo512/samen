@@ -1,0 +1,1114 @@
+{
+  "rule": "Berechnet aus Tageswerten der Wetterstation (Meteostat, 1991-2020, nur Jahre mit ausreichender Datenabdeckung, mind. 20 Jahre). letzter Frost (sicher) = Tag, nach dem in 9 von 10 Jahren keine Nacht mit Tmin <= +2 °C in 2 m Höhe mehr folgt. +2 °C in 2 m entspricht in klaren Nächten etwa 0 °C am Boden (Bodenfrost), daher ist das der Auspflanztermin für frostempfindliche Pflanzen. erster Frost = mittlerer erster Herbsttag mit Tmin <= 0 °C (Jahre ohne Herbstfrost zählen als 31.12.). Juli Ø = Mittel der Juli-Tagesmittel. Wintertief = Mittel der jährlichen Tiefstwerte; Zone = USDA-Winterhärtezone aus diesem Wert. Lokale Lagen (Senken, Hanglagen, Höhe) können um 1-3 Wochen abweichen.",
+  "method": {
+    "source": "Meteostat daily (bulk.meteostat.net), Lizenz CC BY-NC 4.0",
+    "period": "1991-2020",
+    "safe_threshold_c": 2.0,
+    "safe_quantile": 0.9,
+    "min_years": 20
+  },
+  "presets": [
+    {
+      "id": "de-hamburg",
+      "country": "Deutschland",
+      "region": "Norddeutschland",
+      "name": "Hamburg",
+      "station": "Hamburg Airport (Meteostat 10147, 16 m)",
+      "mean_last_frost": "04-25",
+      "mean_first_frost": "10-28",
+      "lastFrost": "05-19",
+      "firstFrost": "10-28",
+      "july_mean_c": 18.3,
+      "winter_min_c": -11.6,
+      "zone": "8a",
+      "note": "Station Hamburg Airport (16 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10147",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-berlin",
+      "country": "Deutschland",
+      "region": "Nordostdeutschland",
+      "name": "Berlin",
+      "station": "Berlin / Tempelhof (Meteostat 10384, 50 m)",
+      "mean_last_frost": "04-06",
+      "mean_first_frost": "11-04",
+      "lastFrost": "05-09",
+      "firstFrost": "11-04",
+      "july_mean_c": 20.2,
+      "winter_min_c": -12.4,
+      "zone": "7b",
+      "note": "Station Berlin / Tempelhof (50 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10384",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-koeln",
+      "country": "Deutschland",
+      "region": "Rheinland",
+      "name": "Köln/Bonn",
+      "station": "Köln-Bonn Airport (Meteostat 10513, 91 m)",
+      "mean_last_frost": "04-26",
+      "mean_first_frost": "10-27",
+      "lastFrost": "05-25",
+      "firstFrost": "10-27",
+      "july_mean_c": 19.0,
+      "winter_min_c": -11.9,
+      "zone": "8a",
+      "note": "Station Köln-Bonn Airport (91 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10513",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-erfurt",
+      "country": "Deutschland",
+      "region": "Thüringen",
+      "name": "Erfurt",
+      "station": "Erfurt / Bindersleben (Meteostat 10554, 315 m)",
+      "mean_last_frost": "04-24",
+      "mean_first_frost": "10-22",
+      "lastFrost": "05-25",
+      "firstFrost": "10-22",
+      "july_mean_c": 18.3,
+      "winter_min_c": -14.8,
+      "zone": "7b",
+      "note": "Station Erfurt / Bindersleben (315 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10554",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-frankfurt",
+      "country": "Deutschland",
+      "region": "Rhein-Main",
+      "name": "Frankfurt am Main",
+      "station": "Frankfurt Airport (Meteostat 10637, 111 m)",
+      "mean_last_frost": "04-16",
+      "mean_first_frost": "11-01",
+      "lastFrost": "05-18",
+      "firstFrost": "11-01",
+      "july_mean_c": 20.5,
+      "winter_min_c": -11.2,
+      "zone": "8a",
+      "note": "Station Frankfurt Airport (111 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10637",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-stuttgart",
+      "country": "Deutschland",
+      "region": "Württemberg",
+      "name": "Stuttgart (Filder)",
+      "station": "Stuttgart-Echterdingen (Meteostat 10738, 396 m)",
+      "mean_last_frost": "04-17",
+      "mean_first_frost": "10-24",
+      "lastFrost": "05-18",
+      "firstFrost": "10-24",
+      "july_mean_c": 19.3,
+      "winter_min_c": -13.4,
+      "zone": "7b",
+      "note": "Station Stuttgart-Echterdingen (396 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10738",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-oberrhein",
+      "country": "Deutschland",
+      "region": "Oberrhein",
+      "name": "Freiburg im Breisgau",
+      "station": "Freiburg (Meteostat 10803, 269 m)",
+      "mean_last_frost": "04-05",
+      "mean_first_frost": "11-08",
+      "lastFrost": "05-13",
+      "firstFrost": "11-08",
+      "july_mean_c": 20.8,
+      "winter_min_c": -11.1,
+      "zone": "8a",
+      "note": "Station Freiburg (269 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10803",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-muenchen",
+      "country": "Deutschland",
+      "region": "Südbayern",
+      "name": "München",
+      "station": "München (Meteostat 10865, 520 m)",
+      "mean_last_frost": "04-08",
+      "mean_first_frost": "11-06",
+      "lastFrost": "05-09",
+      "firstFrost": "11-06",
+      "july_mean_c": 19.6,
+      "winter_min_c": -12.0,
+      "zone": "8a",
+      "note": "Station München (520 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/10865",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-nordelsass",
+      "country": "Frankreich",
+      "region": "Elsass",
+      "name": "Nordelsass (Strasbourg)",
+      "station": "Strasbourg (Meteostat 07190, 153 m)",
+      "mean_last_frost": "04-08",
+      "mean_first_frost": "10-31",
+      "lastFrost": "05-07",
+      "firstFrost": "10-31",
+      "july_mean_c": 20.5,
+      "winter_min_c": -10.7,
+      "zone": "8a",
+      "note": "Station Strasbourg (153 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07190",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-suedelsass",
+      "country": "Frankreich",
+      "region": "Elsass",
+      "name": "Südelsass (Basel-Mulhouse)",
+      "station": "Bale-Mulhouse (Meteostat 07299, 270 m)",
+      "mean_last_frost": "04-17",
+      "mean_first_frost": "10-31",
+      "lastFrost": "05-25",
+      "firstFrost": "10-31",
+      "july_mean_c": 20.2,
+      "winter_min_c": -12.1,
+      "zone": "8a",
+      "note": "Station Bale-Mulhouse (270 m), 21 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07299",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-lothringen",
+      "country": "Frankreich",
+      "region": "Lothringen",
+      "name": "Nancy",
+      "station": "Nancy / Essey (Meteostat 07180, 225 m)",
+      "mean_last_frost": "04-15",
+      "mean_first_frost": "10-31",
+      "lastFrost": "05-25",
+      "firstFrost": "10-31",
+      "july_mean_c": 20.0,
+      "winter_min_c": -11.3,
+      "zone": "8a",
+      "note": "Station Nancy / Essey (225 m), 25 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07180",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-paris",
+      "country": "Frankreich",
+      "region": "Île-de-France",
+      "name": "Paris",
+      "station": "Paris-Montsouris (Meteostat 07156, 75 m)",
+      "mean_last_frost": "02-22",
+      "mean_first_frost": "12-04",
+      "lastFrost": "04-20",
+      "firstFrost": "12-04",
+      "july_mean_c": 20.7,
+      "winter_min_c": -5.4,
+      "zone": "9a",
+      "note": "Station Paris-Montsouris (75 m), 25 Jahre 1991-2020. In 2 von 25 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07156",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-nantes",
+      "country": "Frankreich",
+      "region": "Westen",
+      "name": "Nantes",
+      "station": "Nantes (Meteostat 07222, 27 m)",
+      "mean_last_frost": "03-31",
+      "mean_first_frost": "11-21",
+      "lastFrost": "05-05",
+      "firstFrost": "11-21",
+      "july_mean_c": 19.6,
+      "winter_min_c": -6.0,
+      "zone": "9a",
+      "note": "Station Nantes (27 m), 30 Jahre 1991-2020. In 1 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07222",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-auvergne",
+      "country": "Frankreich",
+      "region": "Zentralmassiv",
+      "name": "Clermont-Ferrand",
+      "station": "Clermont-Ferrand (Meteostat 07460, 332 m)",
+      "mean_last_frost": "04-16",
+      "mean_first_frost": "11-01",
+      "lastFrost": "05-27",
+      "firstFrost": "11-01",
+      "july_mean_c": 20.7,
+      "winter_min_c": -10.1,
+      "zone": "8a",
+      "note": "Station Clermont-Ferrand (332 m), 20 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07460",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-lyon",
+      "country": "Frankreich",
+      "region": "Rhône",
+      "name": "Lyon",
+      "station": "Lyon / Bron (Meteostat 07480, 200 m)",
+      "mean_last_frost": "03-23",
+      "mean_first_frost": "11-13",
+      "lastFrost": "04-27",
+      "firstFrost": "11-13",
+      "july_mean_c": 22.7,
+      "winter_min_c": -8.2,
+      "zone": "8b",
+      "note": "Station Lyon / Bron (200 m), 30 Jahre 1991-2020. In 1 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07480",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-bordeaux",
+      "country": "Frankreich",
+      "region": "Südwesten",
+      "name": "Bordeaux",
+      "station": "Bordeaux / Merignac (Meteostat 07510, 49 m)",
+      "mean_last_frost": "03-04",
+      "mean_first_frost": "11-28",
+      "lastFrost": "04-21",
+      "firstFrost": "11-28",
+      "july_mean_c": 21.3,
+      "winter_min_c": -5.7,
+      "zone": "9a",
+      "note": "Station Bordeaux / Merignac (49 m), 30 Jahre 1991-2020. In 3 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07510",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-toulouse",
+      "country": "Frankreich",
+      "region": "Südwesten",
+      "name": "Toulouse",
+      "station": "Toulouse / Blagnac (Meteostat 07630, 152 m)",
+      "mean_last_frost": "03-07",
+      "mean_first_frost": "11-24",
+      "lastFrost": "04-22",
+      "firstFrost": "11-24",
+      "july_mean_c": 22.4,
+      "winter_min_c": -5.9,
+      "zone": "9a",
+      "note": "Station Toulouse / Blagnac (152 m), 30 Jahre 1991-2020. In 3 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07630",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "fr-marseille",
+      "country": "Frankreich",
+      "region": "Mittelmeer",
+      "name": "Marseille",
+      "station": "Marseille / Marignane (Meteostat 07650, 6 m)",
+      "mean_last_frost": "02-22",
+      "mean_first_frost": "12-06",
+      "lastFrost": "04-14",
+      "firstFrost": "12-06",
+      "july_mean_c": 25.1,
+      "winter_min_c": -4.4,
+      "zone": "9a",
+      "note": "Station Marseille / Marignane (6 m), 30 Jahre 1991-2020. In 2 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/07650",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "be-bruessel",
+      "country": "Benelux",
+      "region": "Belgien",
+      "name": "Brüssel",
+      "station": "Bruxelles National (Meteostat 06451, 55 m)",
+      "mean_last_frost": "04-05",
+      "mean_first_frost": "11-14",
+      "lastFrost": "05-10",
+      "firstFrost": "11-14",
+      "july_mean_c": 18.5,
+      "winter_min_c": -8.4,
+      "zone": "8b",
+      "note": "Station Bruxelles National (55 m), 28 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06451",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "nl-amsterdam",
+      "country": "Benelux",
+      "region": "Niederlande",
+      "name": "Amsterdam",
+      "station": "Amsterdam Airport Schiphol (Meteostat 06240, -4 m)",
+      "mean_last_frost": "03-28",
+      "mean_first_frost": "11-19",
+      "lastFrost": "05-14",
+      "firstFrost": "11-19",
+      "july_mean_c": 18.1,
+      "winter_min_c": -8.0,
+      "zone": "8b",
+      "note": "Station Amsterdam Airport Schiphol (-4 m), 29 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06240",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "nl-debilt",
+      "country": "Benelux",
+      "region": "Niederlande",
+      "name": "Utrecht (De Bilt)",
+      "station": "De Bilt (Meteostat 06260, 2 m)",
+      "mean_last_frost": "04-20",
+      "mean_first_frost": "11-03",
+      "lastFrost": "05-20",
+      "firstFrost": "11-03",
+      "july_mean_c": 18.2,
+      "winter_min_c": -9.6,
+      "zone": "8a",
+      "note": "Station De Bilt (2 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06260",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "nl-groningen",
+      "country": "Benelux",
+      "region": "Niederlande",
+      "name": "Groningen",
+      "station": "Groningen Airport Eelde (Meteostat 06280, 4 m)",
+      "mean_last_frost": "04-25",
+      "mean_first_frost": "11-03",
+      "lastFrost": "05-26",
+      "firstFrost": "11-03",
+      "july_mean_c": 17.5,
+      "winter_min_c": -10.5,
+      "zone": "8a",
+      "note": "Station Groningen Airport Eelde (4 m), 28 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06280",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "nl-maastricht",
+      "country": "Benelux",
+      "region": "Niederlande",
+      "name": "Maastricht",
+      "station": "Maastricht Airport Zuid Limburg (Meteostat 06380, 114 m)",
+      "mean_last_frost": "04-11",
+      "mean_first_frost": "11-05",
+      "lastFrost": "05-15",
+      "firstFrost": "11-05",
+      "july_mean_c": 18.8,
+      "winter_min_c": -9.6,
+      "zone": "8a",
+      "note": "Station Maastricht Airport Zuid Limburg (114 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06380",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "lu-luxemburg",
+      "country": "Benelux",
+      "region": "Luxemburg",
+      "name": "Luxemburg",
+      "station": "Luxembourg / Luxembourg (Meteostat 06590, 376 m)",
+      "mean_last_frost": "04-09",
+      "mean_first_frost": "11-04",
+      "lastFrost": "05-16",
+      "firstFrost": "11-04",
+      "july_mean_c": 18.8,
+      "winter_min_c": -10.8,
+      "zone": "8a",
+      "note": "Station Luxembourg / Luxembourg (376 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06590",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-basel",
+      "country": "Schweiz",
+      "region": "Nordwestschweiz",
+      "name": "Basel",
+      "station": "Basel / Binningen (Meteostat 06601, 316 m)",
+      "mean_last_frost": "04-06",
+      "mean_first_frost": "11-09",
+      "lastFrost": "05-07",
+      "firstFrost": "11-09",
+      "july_mean_c": 20.4,
+      "winter_min_c": -10.7,
+      "zone": "8a",
+      "note": "Station Basel / Binningen (316 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06601",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-zuerich",
+      "country": "Schweiz",
+      "region": "Mittelland",
+      "name": "Zürich",
+      "station": "Zurich Town / Ville. (Meteostat 06660, 556 m)",
+      "mean_last_frost": "04-09",
+      "mean_first_frost": "11-09",
+      "lastFrost": "05-07",
+      "firstFrost": "11-09",
+      "july_mean_c": 19.0,
+      "winter_min_c": -10.4,
+      "zone": "8a",
+      "note": "Station Zurich Town / Ville. (556 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06660",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-payerne",
+      "country": "Schweiz",
+      "region": "Mittelland",
+      "name": "Payerne (Broye)",
+      "station": "Payerne (Meteostat 06610, 490 m)",
+      "mean_last_frost": "04-19",
+      "mean_first_frost": "10-29",
+      "lastFrost": "05-17",
+      "firstFrost": "10-29",
+      "july_mean_c": 19.4,
+      "winter_min_c": -11.5,
+      "zone": "8a",
+      "note": "Station Payerne (490 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06610",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-genf",
+      "country": "Schweiz",
+      "region": "Genferseegebiet",
+      "name": "Genf",
+      "station": "Geneve-Cointrin (Meteostat 06700, 420 m)",
+      "mean_last_frost": "04-06",
+      "mean_first_frost": "11-07",
+      "lastFrost": "05-15",
+      "firstFrost": "11-07",
+      "july_mean_c": 20.6,
+      "winter_min_c": -8.5,
+      "zone": "8b",
+      "note": "Station Geneve-Cointrin (420 m), 30 Jahre 1991-2020. In 1 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06700",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-sion",
+      "country": "Schweiz",
+      "region": "Wallis",
+      "name": "Sion",
+      "station": "Sion (Meteostat 06720, 482 m)",
+      "mean_last_frost": "04-07",
+      "mean_first_frost": "11-03",
+      "lastFrost": "05-15",
+      "firstFrost": "11-03",
+      "july_mean_c": 20.7,
+      "winter_min_c": -10.4,
+      "zone": "8a",
+      "note": "Station Sion (482 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06720",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch-lugano",
+      "country": "Schweiz",
+      "region": "Tessin",
+      "name": "Lugano",
+      "station": "Lugano (Meteostat 06770, 273 m)",
+      "mean_last_frost": "02-25",
+      "mean_first_frost": "12-09",
+      "lastFrost": "04-10",
+      "firstFrost": "12-09",
+      "july_mean_c": 22.8,
+      "winter_min_c": -3.8,
+      "zone": "9b",
+      "note": "Station Lugano (273 m), 30 Jahre 1991-2020. In 2 von 30 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/06770",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "at-wien",
+      "country": "Österreich",
+      "region": "Osten",
+      "name": "Wien",
+      "station": "Wien / Hohe Warte (Meteostat 11035, 203 m)",
+      "mean_last_frost": "03-28",
+      "mean_first_frost": "11-07",
+      "lastFrost": "04-30",
+      "firstFrost": "11-07",
+      "july_mean_c": 21.3,
+      "winter_min_c": -11.3,
+      "zone": "8a",
+      "note": "Station Wien / Hohe Warte (203 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/11035",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "at-salzburg",
+      "country": "Österreich",
+      "region": "Salzburg",
+      "name": "Salzburg",
+      "station": "Salzburg (Meteostat 11150, 430 m)",
+      "mean_last_frost": "04-14",
+      "mean_first_frost": "10-23",
+      "lastFrost": "05-10",
+      "firstFrost": "10-23",
+      "july_mean_c": 19.3,
+      "winter_min_c": -15.4,
+      "zone": "7a",
+      "note": "Station Salzburg (430 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/11150",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "at-innsbruck",
+      "country": "Österreich",
+      "region": "Tirol",
+      "name": "Innsbruck",
+      "station": "Innsbruck-Flughafen (Meteostat 11120, 581 m)",
+      "mean_last_frost": "04-11",
+      "mean_first_frost": "10-30",
+      "lastFrost": "05-05",
+      "firstFrost": "10-30",
+      "july_mean_c": 18.8,
+      "winter_min_c": -12.1,
+      "zone": "8a",
+      "note": "Station Innsbruck-Flughafen (581 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/11120",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "at-graz",
+      "country": "Österreich",
+      "region": "Steiermark",
+      "name": "Graz",
+      "station": "Graz Airport (Meteostat 11240, 340 m)",
+      "mean_last_frost": "04-06",
+      "mean_first_frost": "11-04",
+      "lastFrost": "04-25",
+      "firstFrost": "11-04",
+      "july_mean_c": 20.8,
+      "winter_min_c": -12.0,
+      "zone": "8a",
+      "note": "Station Graz Airport (340 m), 30 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/11240",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "it-verona",
+      "country": "Italien",
+      "region": "Venetien",
+      "name": "Verona",
+      "station": "Verona / Villafranca (Meteostat 16090, 67 m)",
+      "mean_last_frost": "03-19",
+      "mean_first_frost": "11-15",
+      "lastFrost": "04-19",
+      "firstFrost": "11-15",
+      "july_mean_c": 25.0,
+      "winter_min_c": -8.0,
+      "zone": "8b",
+      "note": "Station Verona / Villafranca (67 m), 22 Jahre 1991-2020.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/16090",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "it-rom",
+      "country": "Italien",
+      "region": "Latium",
+      "name": "Rom",
+      "station": "Roma / Ciampino (Meteostat 16239, 129 m)",
+      "mean_last_frost": "02-25",
+      "mean_first_frost": "12-14",
+      "lastFrost": "04-18",
+      "firstFrost": "12-14",
+      "july_mean_c": 25.2,
+      "winter_min_c": -3.5,
+      "zone": "9b",
+      "note": "Station Roma / Ciampino (129 m), 23 Jahre 1991-2020. In 7 von 24 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/16239",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "it-brindisi",
+      "country": "Italien",
+      "region": "Apulien",
+      "name": "Brindisi",
+      "station": "Brindisi (Meteostat 16320, 15 m)",
+      "mean_last_frost": "01-13",
+      "mean_first_frost": "12-20",
+      "lastFrost": "03-24",
+      "firstFrost": "12-20",
+      "july_mean_c": 25.8,
+      "winter_min_c": 0.1,
+      "zone": "10a",
+      "note": "Station Brindisi (15 m), 23 Jahre 1991-2020. In 19 von 24 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/16320",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "it-cagliari",
+      "country": "Italien",
+      "region": "Sardinien",
+      "name": "Cagliari",
+      "station": "Cagliari / Elmas (Meteostat 16560, 4 m)",
+      "mean_last_frost": "02-01",
+      "mean_first_frost": "12-25",
+      "lastFrost": "04-01",
+      "firstFrost": "12-25",
+      "july_mean_c": 25.6,
+      "winter_min_c": -1.1,
+      "zone": "10a",
+      "note": "Station Cagliari / Elmas (4 m), 27 Jahre 1991-2020. In 16 von 28 Jahren kein Herbstfrost bis Jahresende.",
+      "sources": {
+        "Stationsdaten": [
+          {
+            "url": "https://meteostat.net/de/station/16560",
+            "quote": ""
+          }
+        ],
+        "Berechnung": [
+          {
+            "url": "https://github.com/PCataldo512/samen/blob/main/web/scripts/compute-climate-presets.py",
+            "quote": ""
+          }
+        ]
+      }
+    }
+  ]
+}

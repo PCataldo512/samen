@@ -1,139 +1,386 @@
 {
- "art": "brassica-oleracea-kohlrabi",
- "taxon": "Brassica oleracea var. gongylodes",
- "synonyms": [
-  "Brassica oleracea convar. acephala var. gongylodes"
- ],
- "name_de": "Kohlrabi",
- "family": "Brassicaceae",
- "lifecycle": "biennial",
- "frost": "half_hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": false,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Humoser, lockerer, gleichmäßig feuchter Lehm; Trockenstress macht die Knollen holzig, platzend oder bitter. Auf Sand regelmäßig wässern und mulchen.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  25,
-  40
- ],
- "spread_cm": [
-  25,
-  35
- ],
- "area_m2": 0.15,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -10,
-   2
+  "art": "brassica-oleracea-kohlrabi",
+  "taxon": "Brassica oleracea var. gongylodes",
+  "synonyms": [
+    "Brassica oleracea convar. acephala var. gongylodes"
   ],
-  "transplant_weeks": [
-   -4,
-   6
-  ],
-  "direct_sow_weeks": [
-   -6,
-   2
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   4,
-   5
-  ],
-  "min_soil_temp_c": 8
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint, etwa 10-14 Tage nach der Aussaat.",
-  "how": "Einzeln in 6-8-cm-Töpfe setzen (bis zu den Keimblättern einsetzen), danach hell und kühl bei 12-16 °C weiterkultivieren, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
-   },
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Wird in Mischkultur genannt, Wirkung gegen Kohlfliege nicht belegt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "brassica-oleracea",
-    "name": "andere Kohlarten (Folgekultur)",
-    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte Wurzelreste ausgraben (Kohlhernie), Beet für Kohlgewächse 3-4 Jahre meiden.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche",
-  "location": "recherche",
-  "clearing": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
-  ],
+  "name_de": "Kohlrabi",
+  "family": "Brassicaceae",
+  "lifecycle": "biennial",
+  "frost": "half_hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Humoser, lockerer, gleichmäßig feuchter Lehm; bei Trockenheit werden die Knollen holzig und scharf (Virginia Tech). Auf Sand regelmäßig wässern und mulchen. (Sand/Ton abgeleitet.)",
   "ph": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
+    6.0,
+    7.0
   ],
-  "timing": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
+  "height_cm": [
+    30,
+    40
   ],
-  "frost": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
+  "spread_cm": [
+    25,
+    30
   ],
-  "lifecycle": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
+  "area_m2": 0.09,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -14,
+      8
+    ],
+    "transplant_weeks": [
+      -8,
+      15
+    ],
+    "direct_sow_weeks": [
+      -6,
+      8
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      5,
+      7
+    ],
+    "min_soil_temp_c": 8
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        -2,
+        22
+      ]
+    }
   ],
-  "location": [
-   "https://www.gartenakademie.sachsen.de/download/1_Kohlrabi_im_Haus-_und_Kleingarten.pdf",
-   "https://extension.umn.edu/vegetables/growing-kohlrabi"
+  "days_to_harvest": [
+    56,
+    84
   ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 70,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Im Keimblattstadium, etwa 2 bis 3 Wochen nach der Aussaat.",
+    "how": "Einzeln in nährstoffreiche Pflanzerde in Töpfchen pikieren; nach dem Keimen kühler stellen, aber nicht unter 12 °C, sonst droht Herzlosigkeit ohne Knolle (Bingenheimer). Jungpflanzen etwa 6 Wochen vor der Pflanzung säen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne",
+        "why": "Busch- und Stangenbohnen stehen in der BUND-Tabelle in der Spalte guter Nachbarn von Kohlrabi; die Cornell-Hinweise raten bei Kohlgewächsen von Stangenbohnen ab (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "In der BUND-Tabelle gute Nachbarin von Kohlrabi; auch von gartengemuesekiosk.de genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Tabelle gute Nachbarin von Kohlrabi.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Kopfsalat ist in der BUND-Tabelle als guter Nachbar von Kohlrabi gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Erbsen sind in der BUND-Tabelle als gute Nachbarn von Kohlrabi gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Rote Beete in der BUND-Tabelle als gute Nachbarin gelistet; das University-of-Delaware-Merkblatt nennt Kohlrabi mit Zwiebeln und Roten Beten als Mischkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "Radies/Rettich steht in der BUND-Tabelle als guter Nachbar. Als Kreuzblütler teilt er aber die Kohlhernie, daher in der Fruchtfolge mitzählen.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Kartoffeln sind bei Kohlrabi laut BUND-Tabelle gute Nachbarn (bei den Kohlgewächsen allgemein stehen sie dagegen als ungünstig); auch gartengemuesekiosk.de nennt sie.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Laut BUND-Tabelle und gartengemuesekiosk.de gute Nachbarin; die Cornell-Gartenhinweise raten dagegen von Tomaten neben Kohlgewächsen ab (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "salvia-officinalis",
+        "name": "Salbei",
+        "why": "Aromatische Kräuter wie Dill, Sellerie, Kamille, Salbei, Pfefferminze und Rosmarin gelten laut Cornell-Gartenhinweisen als gute Begleiter von Kohlgewächsen.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Das University-of-Delaware-Merkblatt nennt Kohlrabi als Mischkultur mit Zwiebeln und Roten Beten; gartengemuesekiosk.de rät dagegen ab (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.udel.edu/content/dam/udelImages/canr/factsheets/KOHLRABI-Grow-Your-Own.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "Fenchel gilt laut gartengemuesekiosk.de als schlechter Nachbar von Kohlrabi.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+      },
+      {
+        "art": "brassica-napus-napobrassica",
+        "name": "Steckrübe",
+        "why": "Steckrüben gelten laut gartengemuesekiosk.de als schlechte Nachbarn von Kohlrabi (gleiche Familie, gleiche Schädlinge).",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Knoblauch gilt laut gartengemuesekiosk.de als schlechter Nachbar von Kohlrabi; auch in der BUND-Tabelle bei den Kohlgewächsen ungünstig.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+      },
+      {
+        "art": "brassica-oleracea",
+        "name": "Andere Kohlarten",
+        "why": "Laut BUND-Tabelle sind andere Kohlarten ungünstig (gleiche Schädlinge und Kohlhernie); als Mischkultur selten sinnvoll.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte die ganze Pflanze samt Strunk und Wurzeln ziehen und die Wurzeln auf Knoten und Verdickungen prüfen (Kohlhernie). Gesunde Strünke und Blätter zerkleinern; dicke Strünke trocknen langsam, deshalb klein hacken.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Bei Kohlhernie-Verdacht Pflanzen samt Wurzeln nicht kompostieren, sondern in den Restmüll. Die Dauersporen halten im Boden viele Jahre (10 Jahre und länger) und überstehen auch das Kompostieren im Hausgarten. Auch kreuzblütige Unkräuter entfernen; Anbaupause 4 bis 6 Jahre einhalten."
+  },
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "recherche",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "frost": [
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+    ],
+    "height_cm": [
+      "https://www.udel.edu/content/dam/udelImages/canr/factsheets/KOHLRABI-Grow-Your-Own.pdf"
+    ],
+    "ph": [
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
+    ],
+    "area_m2": [
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten"
+    ],
+    "timing": [
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+    ],
+    "harvest_windows": [
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+    ],
+    "days_to_harvest": [
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten"
+    ],
+    "pricking": [
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+    ],
+    "soil": [
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+      "https://www.udel.edu/content/dam/udelImages/canr/factsheets/KOHLRABI-Grow-Your-Own.pdf",
+      "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+    ],
+    "clearing": [
+      "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+      "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+      "https://svsger.de/rotkohl-anbauen/"
+    ]
+  },
+  "belege": {
+    "frost": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Jungpflanzen vertragen leichte Fröste"
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://www.udel.edu/content/dam/udelImages/canr/factsheets/KOHLRABI-Grow-Your-Own.pdf",
+        "quote": "Mature plants will be 12-16 inches in height"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Soil : Well-drained loam, high in organic matter. pH : 6.0 - 7.0"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die Pflanzabstände betragen 30x30 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Wie bei den meisten Gemüsearten dauert die Jungpflanzenentwicklung von Kohlrabi ca. 6 Wochen. Man sollte also ungefähr 6 Wochen , bevor man den Kohlrabi pflanzen möchte, mit der Au"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die Pflanzung im Freiland beginnt im März"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Späte Sätze für die Herbsternte können noch bis Mitte Juli ausgesät werden"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die letzten Pflanzungen von Kohlrabi erfolgen Ende August"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Pikieren ja, nach zwei bis drei Wochen in Töpfchen"
+      }
+    ],
+    "harvest_windows": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Ernte Mai bis Oktober, je nach Satz"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Dies ist ca. 8-12 Wochen nach dem Auspflanzen der Fall."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die Pflänzchen werden im Keimblattstadium in nährstoffreiche Pflanzerde pikiert"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Pikieren ja, nach zwei bis drei Wochen in Töpfchen"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Dry soils will produce woody, strong-flavored “bulbs.”"
+      },
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Soil : Well-drained loam, high in organic matter."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Spinat, Spargel, Sellerie, Lauch/Porree, Kartoffeln, Buschbohnen, Erbsen, Schwarzwurzeln, Rote Beete, Radies/ Rettich, Kopfsalat"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Gute Nachbarn und Fruchtfolge Kohlrabi ist der verträglichste Kohl: Er steht gern mit Tomaten, Auberginen, Mais, Spinat, Salat, Mangold, Bohnen, Erbsen, Rote Bete, Knollensellerie, Kartoffeln, Radieschen, Pastinaken und mit Kräutern. Nicht so gern mit Fenchel, Steckrüben, Zwiebeln, Knoblauch"
+      },
+      {
+        "url": "https://www.udel.edu/content/dam/udelImages/canr/factsheets/KOHLRABI-Grow-Your-Own.pdf",
+        "quote": "Can be companion planted with onions and beets!"
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Do not plant with tomatoes, pole beans or strawberries."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "They do well when planted with aromatic plants such as dill, celery, chamomile, sage, peppermint, and rosemary."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+        "quote": "Außerdem Pflanzen, die für einen Befall mit der Kohlhernie anfällig sind, nur alle vier bis sechs Jahre auf gleicher Fläche anbauen. Bei aufgetretenem Befall außerdem alle kranken Pflanzen samt Wurzeln beseitigen, diese aber nicht kompostieren."
+      },
+      {
+        "url": "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+        "quote": "The fungus persists in soil as thick-walled resting spores that can remain viable for 10 years or longer."
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate geprüft, die 15 Begleiter stützen sich auf BUND, gartengemuesekiosk, Delaware bzw. Cornell (Widersprüche bei Tomate, Zwiebel, Kartoffel, Bohnen genannt). Unbelegte Begründungen (Sellerie-Bodenschichten, Salat) gestrichen, Pikier-Hinweis nach Bingenheimer korrigiert (nicht unter 12 °C, sonst Herzlosigkeit).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

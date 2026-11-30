@@ -1,93 +1,139 @@
-# Species records (`data/arten/<art>.json`)
+# Species records (`data/arten/<art>.json`), schema v2
 
-One file per taxon (species / cultivar group). Every packet in `data/<id>.json` points at
-its taxon via the field `"art": "<art>"`. Variety- or packet-specific data stays in the packet;
+One file per taxon (species or cultivar group). Every packet `data/<id>.json` points at its taxon
+through the field `"art"`. Data that is specific to a variety or a packet stays in the packet;
 knowledge that holds for the whole taxon lives here. Keys are English and enum values are
-machine-readable, so the file can be served as-is to other apps (project00).
+machine-readable. Free text is German.
 
 ```jsonc
 {
   "art": "solanum-lycopersicum",          // slug = file name, ^[a-z0-9-]+$
-  "taxon": "Solanum lycopersicum",         // canonical accepted name
+  "taxon": "Solanum lycopersicum",
   "synonyms": ["Lycopersicon lycopersicum"],
   "name_de": "Tomate",
   "family": "Solanaceae",
   "lifecycle": "annual",                   // annual | biennial | perennial
-  "frost": "tender",                       // tender (<0 °C dies) | half_hardy (to ~-3 °C) | hardy (< -5 °C)
+  "frost": "tender",                       // tender (damaged at 0 °C) | half_hardy (to about -5 °C) | hardy (below -5 °C)
 
-  // Where it can be grown. indoor_only = only on a windowsill/indoors, NOT greenhouse.
   "location": { "outdoor": true, "greenhouse": true, "container": true, "indoor_only": false },
-
-  // Soil suitability: good | ok | poor
-  "soil": { "sand": "ok", "loam": "good", "clay": "ok", "humus": "good" },
-  "soil_note": "Short German text: why, what to amend",
+  "soil": { "sand": "ok", "loam": "good", "clay": "ok", "humus": "good" },   // good | ok | poor
+  "soil_note": "German text",
   "ph": [6.0, 6.8],
-
-  // Final plant size and space need
   "height_cm": [100, 200],
   "spread_cm": [50, 70],
-  "area_m2": 0.5,                           // space per plant incl. path share, m²
+  "area_m2": 0.5,
 
-  // Timing relative to the LAST SPRING FROST date of the user's climate (weeks, negative = before).
-  // Used to compute calendars for any climate profile. null = not applicable.
+  // Weeks relative to the climate anchors (see "Climate model"); negative = before.
   "timing": {
     "pre_cultivate": "required",           // required | optional | no
-    "indoor_sow_weeks": [-10, -6],         // start indoors this many weeks relative to last frost
-    "transplant_weeks": [0, 3],            // plant out window relative to last frost
-    "direct_sow_weeks": null,              // outdoor sowing window (spring) relative to last frost
-    "autumn_sow_weeks": null,              // late-summer/autumn sowing window relative to FIRST AUTUMN FROST
-                                           // (e.g. [-10,-4] Feldsalat; overwintering crops can be > 0), or null
-    "weeks_to_transplant": [6, 8],         // age of seedling at transplant
-    "min_soil_temp_c": 12                  // soil temperature needed for planting out/direct sowing
+    "indoor_sow_weeks": [-9, -6],          // relative to last_frost
+    "transplant_weeks": [0, 3],            // relative to last_frost
+    "direct_sow_weeks": null,              // spring/summer outdoor sowing, relative to last_frost
+    "autumn_sow_weeks": null,              // late-summer/autumn sowing, relative to first_frost
+    "weeks_to_transplant": [6, 8],
+    "min_soil_temp_c": 12
   },
 
-  "pricking": {                            // Pikieren
-    "needed": true,
-    "when": "German text: stage (e.g. when first true leaves show, ~2-3 weeks after sowing)",
-    "how": "German text: technique, pot size, planting deeper, etc."
+  // Harvest windows in the user's climate. Each window is relative to one anchor.
+  // Spring/summer crops: anchor last_frost. Autumn crops and overwintering: anchor first_frost
+  // (weeks may be > 20 for harvest in the following spring).
+  "harvest_windows": [{ "anchor": "last_frost", "weeks": [10, 22] }],
+  // Typical days from sowing (direct sowing) or from planting out (pre-cultivated) to the first harvest.
+  "days_to_harvest": [70, 90],
+
+  // Climate needs, used for warnings ("Gewächshaus empfohlen", "Winterschutz nötig", ...).
+  "climate_needs": {
+    "heat": "high",                         // low | medium | high
+    "min_july_mean_c": 18,                  // below this July mean temperature, recommend a greenhouse/tunnel; null = no limit
+    "min_frost_free_days": 110,             // frost-free days needed outdoors from planting to the end of the main harvest
+    "winter_min_c": null                    // lowest temperature the plant survives (perennials, overwintering sowings); null = not overwintered
   },
 
+  "pricking": { "needed": true, "when": "German text", "how": "German text" },
+
+  // Each companion has its own provenance.
+  //   source "recherche":  quelle = URL that states the relation (also in belege["companions"])
+  //   source "volkswissen": no source found; common gardening lore, quelle = null
   "companions": {
-    "good": [{ "art": "ocimum-basilicum", "name": "Basilikum", "why": "German text" }],
-    "bad":  [{ "art": "solanum-tuberosum", "name": "Kartoffel", "why": "German text" }]
-    // "art" is the slug when it exists in data/arten, otherwise a best-guess slug; "name" always German
+    "good": [{ "art": "ocimum-basilicum", "name": "Basilikum", "why": "German text", "source": "recherche", "quelle": "https://..." }],
+    "bad":  [{ "art": "solanum-tuberosum", "name": "Kartoffel", "why": "German text", "source": "volkswissen", "quelle": null }]
   },
 
-  "clearing": {                            // Abräumen
+  "clearing": {
     "method": "pull",                      // pull | cut_at_ground | leave_roots | perennial_cutback | harvest_whole
-    "note": "German text: how to clear the bed at season end",
-    "compost": "yes",                      // yes | chopped (yes, but shred first) | no
-    "compost_diseased": "no",              // yes | hot_only (only hot composting >60 °C) | no
-    "compost_note": "German text, e.g. Kraut- und Braunfäule nicht kompostieren"
+    "note": "German text",
+    "compost": "chopped",                  // yes | chopped | no
+    "compost_diseased": "no",              // yes | hot_only | no
+    "compost_note": "German text"
   },
 
-  // Where each field came from, same vocabulary as packets: recherche | schaetzung
-  "sources": { "soil": "recherche", "timing": "recherche", "companions": "schaetzung" },
-  "quellen": { "soil": ["https://..."], "timing": ["https://..."] },
-  "updated": "2026-11-29",
-  // entwurf = AI-compiled draft, not yet checked by a person; geprueft = reviewed
-  "review": { "status": "entwurf", "note": "German text" }
+  // Provenance per field: recherche (backed by belege) | schaetzung (estimate)
+  "sources": { "soil": "recherche", "timing": "recherche", "...": "..." },
+  "quellen": { "soil": ["https://..."] },
+  // Evidence: for each field marked "recherche", at least one verbatim quote (original language,
+  // 20-300 characters) from the page at url that supports the value.
+  // scripts/check-belege.mjs re-fetches the URL and checks that the quote is on the page.
+  "belege": { "soil": [{ "url": "https://...", "quote": "Tomatoes grow best in ..." }] },
+
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",               // entwurf | recherchiert | geprueft
+    "note": "German text",
+    "checked_by": "ki",                     // ki | mensch
+    "checked_on": "2026-11-30"
+  }
 }
 ```
 
-## Climate model (used by the website calendars)
+`review.status`:
 
-A climate profile has two dates: `last_frost` (last spring frost) and `first_frost` (first autumn frost).
-Reference profile = **Nordelsass 7b**: last frost 15 May (Eisheilige), first frost 20 Oct.
-Users can enter their own two dates; further presets are added only with a cited source.
+- `entwurf`: compiled without verified sources.
+- `recherchiert`: every `recherche` field has a quote. The quotes were checked against the page by
+  script, and an independent second agent confirmed that each quote supports its value. Fields
+  that failed the check are downgraded to `schaetzung`.
+- `geprueft`: checked by a person.
 
-- Indoor sowing / transplant / direct sowing = `last_frost + timing.*_weeks`.
-- Autumn sowing = `first_frost + timing.autumn_sow_weeks`.
-- Harvest = the packet's `harvest_months`, shifted by the difference between the user's `last_frost` and the
-  reference `last_frost` (rounded to whole months). Packet months are treated as reference-climate months.
-- If an art has no `timing`, the packet months are shifted the same way.
+## Climate model
+
+A climate profile (see `web/lib/climate-presets.json`) has two anchors. All presets are computed the
+same way by `web/scripts/compute-climate-presets.py` from Meteostat daily station data, 1991-2020,
+using only stations with at least 20 usable years:
+
+- `last_frost`, the **safe last spring frost**: the date after which frost-tender plants can be
+  planted out. It is the day after which, in 9 of 10 years, no night with Tmin <= +2 °C at 2 m
+  follows. On clear nights +2 °C at 2 m corresponds to about 0 °C at ground level (ground frost).
+  Nordelsass (Strasbourg): 7 May, mean last air frost (Tmin <= 0 °C) 8 Apr.
+- `first_frost`, the **mean** first autumn frost (Tmin <= 0 °C); years without autumn frost count
+  as 31 Dec. Nordelsass: 31 Oct.
+
+Every preset also stores the mean last air frost (`mean_last_frost`), `july_mean_c` (mean of the
+July daily means), `winter_min_c` (mean annual absolute minimum), the derived USDA `zone` and the
+station.
+
+Calendar computation:
+
+- indoor sowing, transplanting and direct sowing = `last_frost + timing.*_weeks`
+- autumn sowing = `first_frost + timing.autumn_sow_weeks`
+- harvest = `harvest_windows`, each relative to its own anchor
+
+The months printed on a packet are **not** used to compute calendars. Packets come from different
+climates (Italy, France, Germany), so their months only appear in the "laut Tüte" view.
+
+Warnings for the chosen climate (`web/lib/advice.ts`):
+
+| Rule | Trigger |
+|---|---|
+| Greenhouse recommended | `climate_needs.min_july_mean_c` > climate `july_mean_c` |
+| Season too short outdoors | frost-free days (first_frost - last_frost) < `climate_needs.min_frost_free_days` |
+| Winter protection | `winter_min_c` of the plant is not null and > climate `winter_min_c` |
+| Pre-cultivation needed | `timing.pre_cultivate` = required (indoors or under glass) |
 
 ## Size
 
-Space per plant on the site = packet `row_spacing_cm × plant_spacing_cm` when both are set,
-otherwise `area_m2` from the art record. Height/spread here are typical values for the taxon.
+Space per plant = the packet's `row_spacing_cm × plant_spacing_cm` when both are set, otherwise
+`area_m2` from the species record.
 
 ## Dedup
 
-Catalog groups packets by `art`; inside an art, packets with the same normalised `seed.variety`
-form one variety ("2 Tüten").
+The catalog groups packets by `art`. Within one art, packets with the same normalised
+`seed.variety` count as one variety ("2 Tüten").

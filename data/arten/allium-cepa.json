@@ -1,122 +1,301 @@
 {
- "art": "allium-cepa",
- "taxon": "Allium cepa",
- "synonyms": [],
- "name_de": "Zwiebel",
- "family": "Amaryllidaceae",
- "lifecycle": "biennial",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Lockerer, humoser, unkrautarmer Boden, nicht frisch gedüngt. Schwerer, nasser Ton fördert Fäulnis und Mehltau und erschwert das Abtrocknen der Zwiebeln; leichte Böden vorteilhaft, aber gleichmäßige Feuchte nötig.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  30,
-  60
- ],
- "spread_cm": [
-  10,
-  20
- ],
- "area_m2": 0.02,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
-  "direct_sow_weeks": [
-   -9,
-   -4
+  "art": "allium-cepa",
+  "taxon": "Allium cepa",
+  "synonyms": [
+    "Allium cepa var. cepa"
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": null,
-  "min_soil_temp_c": 5
- },
- "pricking": {
-  "needed": false,
-  "when": "Entfällt.",
-  "how": "Zwiebeln werden direkt gesät (1–2 cm tief) oder als Steckzwiebeln gesetzt; später auf ca. 5–10 cm vereinzeln."
- },
- "companions": {
-  "good": [
-   {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Der Zwiebelgeruch soll die Möhrenfliege irritieren; Wirkung nur teilweise belegt."
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flache Randkultur, Erfahrungswert."
-   }
-  ],
-  "bad": [
-   {
-    "art": "pisum-sativum",
-    "name": "Erbse",
-    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Gartenbohne",
-    "why": "Zwiebelgewächse gelten traditionell als hemmend für Bohnen."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Ernte, wenn das Laub zu mehr als der Hälfte eingeknickt und vergilbt ist; Zwiebeln ausheben und an luftigem, trockenem Ort abtrocknen. Putzabfälle nicht auf dem Beet oder Kompost verteilen; mind. 4 Jahre Anbaupause für Zwiebelgewächse.",
-  "compost": "no",
-  "compost_diseased": "no",
-  "compost_note": "Putzabfälle und befallene Zwiebeln (Zwiebelfliege, Falscher Mehltau, Halsfäule) nicht kompostieren, sondern entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
-  ],
+  "name_de": "Zwiebel (Küchenzwiebel)",
+  "family": "Amaryllidaceae",
+  "lifecycle": "biennial",
+  "frost": "half_hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "poor",
+    "loam": "good",
+    "clay": "poor",
+    "humus": "good"
+  },
+  "soil_note": "Milde, humus- und nährstoffreiche Böden mit guter Krümelstruktur, steinfrei und unkrautarm; sandige Lehme und Lößböden ideal. Neigung zu Vernässung vermeiden. Reiner Sand und schwerer Ton ungeeignet (FiBL: Sand- oder schwere Tonböden), Humusbewertung geschätzt.",
   "ph": [
-   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+    6.0,
+    7.2
   ],
-  "timing": [
-   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
-   "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=551"
+  "height_cm": [
+    15,
+    45
   ],
-  "clearing": [
-   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+  "spread_cm": [
+    5,
+    10
   ],
-  "frost": [
-   "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "area_m2": 0.01,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -15,
+      -13
+    ],
+    "transplant_weeks": [
+      -5,
+      -2
+    ],
+    "direct_sow_weeks": [
+      -9,
+      -5
+    ],
+    "autumn_sow_weeks": [
+      -9,
+      -8
+    ],
+    "weeks_to_transplant": [
+      8,
+      10
+    ],
+    "min_soil_temp_c": null
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        11,
+        20
+      ]
+    },
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        -20,
+        -16
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    90,
+    140
+  ],
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 130,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht nötig; bei Direktsaat zu dicht aufgelaufene Pflanzen vereinzeln.",
+    "how": "Auf ca. 4 cm in der Reihe vereinzeln (Reihenabstand 25 cm)."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Zur Einschränkung des Befalls mit Zwiebelfliege empfiehlt die Sächsische Gartenakademie Mischkultur mit Möhren; BUND führt Möhren ebenfalls als guten Nachbarn. Die Wirkung gilt als umstritten (unterschiedliche Nährstoff- und Wasseransprüche).",
+        "source": "recherche",
+        "quelle": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Kopfsalat",
+        "why": "Salat gilt in der BUND-Tabelle als guter Nachbar der Zwiebel.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Gilt in der BUND-Tabelle als guter Nachbar der Zwiebel.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Gilt in der BUND-Tabelle als guter Nachbar der Zwiebel.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Bohne",
+        "why": "In der BUND-Tabelle sind Stangen- und Buschbohnen schlechte Nachbarn der Zwiebel.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea",
+        "name": "Kohlgewächse",
+        "why": "In der BUND-Tabelle schlechte Nachbarn der Zwiebel (umgekehrt auch Zwiebeln bei Kohl).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "harvest_whole",
+    "note": "Zwiebeln ernten, wenn das Laub zu zwei Dritteln eingezogen ist, abtrocknen lassen und trocken lagern; Laub und Reste vom Beet entfernen.",
+    "compost": "yes",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Blätter kompostieren; bei Falschem Mehltau, Grauschimmel, Zwiebelbrand oder Stengelälchen in den Restmüll. Nachbau auf der Fläche erst nach 4–5 Jahren."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Onion",
+        "quote": "The onion is a biennial plant but is usually grown as an annual."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+        "quote": "Leichter Frost im Keimlingsstadium schadet kaum."
+      },
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Sie sind zwar weitgehend frosthart, leiden aber unter Kahlfrösten, wodurch sie letztlich auswintern."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Zwiebeln bevorzugen milde, humus- und nährstoffreiche Böden, die über eine gute Krümelstruktur verfügen."
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+        "quote": "Sand- oder schwere Tonböden, sowie vernässte"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Die optimale Bodenreaktion liegt für Zwiebeln im leicht saueren Bereich, d. h. pH-Wert 6- 7."
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+        "quote": "Optimaler Boden-pH-Wert: 6,5 –7,2"
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Onion",
+        "quote": "Modern varieties typically grow to a height of 15 to 45 cm"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Der Reihenabstand beläuft sich auf 25 cm und in der Reihe auf ca. 4 cm."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+        "quote": "März (bis Mitte April)"
+      },
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Die als Winterzwiebeln ausgewiesenen Sorten werden Mitte bis Ende August ausgesät."
+      },
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Die Aussaat erfolgt im Frühjahr sobald als möglich."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+        "quote": "Kulturdauer 13–20 Wochen 41–46 Wochen"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+        "quote": "Zur Einschränkung des Befalls mit Zwiebelfliege bietet sich die Mischkultur mit Möhren an."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Gurken, Kopfsalat, Karotten/Möhren, Kamille, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Zucchini, Schwarzwurzeln, Rote Beete, Dill, Gurken, Kopfsalat"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Gurken, Kopfsalat, Karotten/Möhren, Kamille, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Stangenbohnen, Kohlgewächse, Buschbohnen"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Stangenbohnen, Kohlgewächse, Buschbohnen"
+      }
+    ]
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://en.wikipedia.org/wiki/Onion"
+    ],
+    "frost": [
+      "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501"
+    ],
+    "soil": [
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+      "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+    ],
+    "ph": [
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+      "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+    ],
+    "height_cm": [
+      "https://en.wikipedia.org/wiki/Onion"
+    ],
+    "area_m2": [
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501"
+    ],
+    "timing": [
+      "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf",
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501"
+    ],
+    "days_to_harvest": [
+      "https://www.fibl.org/fileadmin/documents/shop/1436-zwiebeln.pdf"
+    ],
+    "companions": [
+      "https://publikationen.sachsen.de/bdb/artikel/15287/documents/18501",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft; Sandboden auf poor (FiBL: Sand ungeeignet) und Flächenbedarf auf 0,01 m² (25 x 4 cm laut Sachsen) korrigiert, unbelegten Markiersaat-Hinweis beim Salat entfernt. Möhre bleibt gut (Sachsen/BUND), Gegenmeinung LWG Bayern im Text vermerkt, aber hier nicht belegt.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

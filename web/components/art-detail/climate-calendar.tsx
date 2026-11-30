@@ -26,11 +26,16 @@ export function ClimateCalendar({ packet, art }: { packet: SeedSummary | null; a
     if (aut) lines.push(`Herbstaussaat ${aut}`)
     if (t.pre_cultivate === 'optional') lines.push('Vorziehen ist optional')
   }
+  for (const h of art.harvestWindows ?? []) {
+    const w = win(h.anchor === 'first_frost' ? climate.firstFrost : climate.lastFrost, h.weeks)
+    if (w) lines.push(`Ernte ca. ${w}`)
+  }
+  if (art.daysToHarvest) lines.push(`Von der Aussaat bis zur Ernte: ${art.daysToHarvest[0]}–${art.daysToHarvest[1]} Tage`)
   return (
     <div className="space-y-3">
       <p className="text-xs text-muted-foreground">
         Klima: <strong>{climate.name}</strong> (letzter Frost {fmtDay(new Date(Date.UTC(2025, +climate.lastFrost.slice(0, 2) - 1, +climate.lastFrost.slice(3))))})
-        {isRef ? ' – Referenzklima, Tütenangaben gelten unverändert.' : ' – Termine sind auf dein Klima umgerechnet.'}
+        {isRef ? ' – Referenzklima.' : ' – Termine sind auf dein Klima umgerechnet.'}
       </p>
       {cal ? (
         <SowingCalendar sowIndoor={cal.sowIndoor} transplant={t ? cal.transplant : undefined} sowOutdoor={cal.sowOutdoor} harvest={cal.harvest} />

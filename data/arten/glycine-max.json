@@ -4,10 +4,10 @@
  "synonyms": [
   "Glycine soja subsp. max"
  ],
- "name_de": "Sojabohne",
+ "name_de": "Sojabohne (Edamame)",
  "family": "Fabaceae",
  "lifecycle": "annual",
- "frost": "tender",
+ "frost": "half_hardy",
  "location": {
   "outdoor": true,
   "greenhouse": false,
@@ -20,7 +20,7 @@
   "clay": "poor",
   "humus": "good"
  },
- "soil_note": "Humoser, lockerer Sand- bis Lehmboden, der sich leicht erwärmt. Auf schwerem Ton Verschlämmungsgefahr und kalter Boden; steinige Böden ungeeignet. Kaum Stickstoff düngen (Knöllchenbakterien), Saatgut ggf. impfen.",
+ "soil_note": "Humusreicher, lockerer, tiefgründiger Boden, der sich leicht erwärmt (Wurzeln bis 1,5 m). Auf schwerem Ton Verschlämmungsgefahr und kalter Boden (Einstufung 'poor' abgeleitet), Sand trocknet schnell aus (abgeleitet). Kaum Stickstoff düngen, Saatgut ggf. mit Knöllchenbakterien impfen; zur Blüte und Hülsenfüllung gleichmäßig feucht halten.",
  "ph": [
   6.0,
   7.0
@@ -30,10 +30,10 @@
   100
  ],
  "spread_cm": [
-  15,
+  10,
   30
  ],
- "area_m2": 0.1,
+ "area_m2": 0.025,
  "timing": {
   "pre_cultivate": "optional",
   "indoor_sow_weeks": [
@@ -42,11 +42,11 @@
   ],
   "transplant_weeks": [
    0,
-   2
+   1
   ],
   "direct_sow_weeks": [
    0,
-   3
+   6
   ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": [
@@ -55,80 +55,318 @@
   ],
   "min_soil_temp_c": 10
  },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    11,
+    19
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  70,
+  90
+ ],
+ "climate_needs": {
+  "heat": "high",
+  "min_july_mean_c": 18,
+  "min_frost_free_days": 120,
+  "winter_min_c": null
+ },
  "pricking": {
   "needed": false,
   "when": "Entfällt.",
-  "how": "Direktsaat bevorzugt. Bei Vorkultur in Einzeltöpfen ohne Pikieren, hülsenfrüchte vertragen verpflanzen schlecht."
+  "how": "Direktsaat 3–4 cm tief bevorzugen. Bei Vorkultur zwei Bohnen je Topf (Anzuchterde) und die Jungpflanzen nach den Eisheiligen ohne Pikieren auspflanzen."
  },
  "companions": {
   "good": [
    {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Unterschiedliche Wurzeltiefen, Erfahrungswert."
+    "art": "zea-mays",
+    "name": "Mais",
+    "why": "Mais und Edamame lassen sich in derselben Reihe mischen; der Mais wird laut Praxisbericht von der Soja nicht beeinträchtigt, die Soja verträgt die Beschattung.",
+    "source": "recherche",
+    "quelle": "https://www.mofga.org/resources/companion-planting/companion-planting/"
+   },
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Als gute Nachbarin der Sojabohne genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Als gute Nachbarin der Sojabohne genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
    },
    {
     "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Als Zwischen- und Randkultur im selben Beet, Erfahrungswert."
+    "name": "Kopfsalat",
+    "why": "Als gute Nachbarin der Sojabohne genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+   },
+   {
+    "art": "apium-graveolens",
+    "name": "Sellerie",
+    "why": "Als gute Nachbarin der Sojabohne genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+   },
+   {
+    "art": "satureja-hortensis",
+    "name": "Bohnenkraut",
+    "why": "Bohnenkraut kann bei Bohnen gegen Blattläuse helfen; in Gartenwiki unter den guten Nachbarn.",
+    "source": "recherche",
+    "quelle": "https://gartenwiki.ch/Sojabohne.html"
    }
   ],
   "bad": [
    {
     "art": "allium-cepa",
     "name": "Zwiebel",
-    "why": "Zwiebelgewächse gelten traditionell als hemmend für Hülsenfrüchte."
+    "why": "Als ungünstige Nachbarin genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Als ungünstiger Nachbar genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
    },
    {
     "art": "pisum-sativum",
     "name": "Erbse",
-    "why": "Gleiche Familie, teilt Krankheiten und Schädlinge; Anbaupause einhalten."
+    "why": "Andere Hülsenfrüchte als Nachbarn meiden (gleiche Familie, teilen Krankheiten; Anbaupause einhalten).",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+   },
+   {
+    "art": "foeniculum-vulgare",
+    "name": "Fenchel",
+    "why": "Knollenfenchel als ungünstiger Nachbar genannt.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
    }
   ]
  },
  "clearing": {
   "method": "leave_roots",
-  "note": "Pflanzen nach der Ernte bodennah abschneiden und die Wurzeln mit den Stickstoffknöllchen im Boden lassen; die Nachkultur profitiert vom Stickstoff.",
+  "note": "Nach der Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie geben beim Absterben Stickstoff an die Nachkultur ab (Starkzehrer, Kohl).",
   "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesundes Kraut zerkleinert kompostieren; bei Pilzbefall (z. B. Weißstängeligkeit) über den Restmüll entsorgen."
+  "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch nutzen; bei Pilzbefall (z. B. Weißstängeligkeit/Sclerotinia) in den Restmüll. Anbaupause von mindestens 3 Jahren (Sclerotinia-Wirtspflanzen wie Sonnenblume, Raps meiden)."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
-  "height_cm": "schaetzung",
+  "height_cm": "recherche",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
   "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
-   "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf"
+  "lifecycle": [
+   "https://s3.wp.wsu.edu/uploads/sites/2056/2023/05/Edamame-Production.pdf"
   ],
-  "ph": [
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf"
-  ],
-  "timing": [
+  "frost": [
+   "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it",
    "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf"
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+   "https://www.mofga.org/resources/companion-planting/companion-planting/"
   ],
   "location": [
    "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf"
   ],
-  "frost": [
+  "soil": [
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+  ],
+  "ph": [
+   "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf",
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+   "https://extension.umd.edu/sites/extension.umd.edu/files/2026-02/Edamame.pdf"
+  ],
+  "height_cm": [
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+   "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it"
+  ],
+  "area_m2": [
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+  ],
+  "timing": [
+   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+   "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/"
+  ],
+  "days_to_harvest": [
+   "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it"
+  ],
+  "companions": [
+   "https://www.mofga.org/resources/companion-planting/companion-planting/",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+   "https://gartenwiki.ch/Sojabohne.html"
+  ],
+  "clearing": [
+   "https://heimatwurzel.de/huelsenfruechte-anbauen/",
    "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://s3.wp.wsu.edu/uploads/sites/2056/2023/05/Edamame-Production.pdf",
+    "quote": "Edamame is a warm season annual crop."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it",
+    "quote": "After danger of frost is past, plant seeds 2 inches apart"
+   },
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+    "quote": "Auspflanzung nach den Eisheiligen."
+   },
+   {
+    "url": "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+    "quote": "Die Sojabohne übersteht Frost ab dem 1. Laubblattpaar bis maximal – 5 °C ohne bleibende Schäden."
+   },
+   {
+    "url": "https://www.mofga.org/resources/companion-planting/companion-planting/",
+    "quote": "since both corn and soy tolerate some frost"
+   }
+  ],
+  "location": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+    "quote": "in Kisten und Hochbeete ab Anfang Mai"
+   },
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+    "quote": "ab Mitte Mai ins Freiland"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+    "quote": "Sojabohnen bevorzugen leicht erwärmbare Böden mit einer lockeren Struktur und einer hohen Wasserkapazität"
+   },
+   {
+    "url": "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+    "quote": "Auf schweren Böden besteht Verschlämmungsgefahr."
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "Der Boden sollte humusreich und locker sein."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf",
+    "quote": "pH-Wert 6,5-7, N-min unter 60 kg"
+   },
+   {
+    "url": "https://lfl.bayern.de/mam/cms07/publikationen/daten/informationen/eiweisspflanze-soja_lfl-information.pdf",
+    "quote": "Die Böden sollten eine neutrale Bodenreaktion aufweisen – pH-Wert 6,5 bis 7,5."
+   },
+   {
+    "url": "https://extension.umd.edu/sites/extension.umd.edu/files/2026-02/Edamame.pdf",
+    "quote": "The optimum soil pH for edamame is between 6.0 and 6.5."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "Die Pflanzen werden 80 bis 100 Zentimeter hoch."
+   },
+   {
+    "url": "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it",
+    "quote": "Mature plants are roughly the size of bush green beans at about 18 to 24 inches"
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "Pflanzabstand: 5 cm Reihenabstand: 40 – 50 cm"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+    "quote": "Voranzucht in Töpfen ab Ende April zur"
+   },
+   {
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2180_-_edamame_bf.pdf",
+    "quote": "ab Mitte Mai ins Freiland, zur fortlaufenden Ernte mehrere Sätze bis Ende Juni."
+   },
+   {
+    "url": "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf",
+    "quote": "Bodentemperatur mind. 10 °C"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "Sobald die Temperaturen nicht mehr unter 10-12°C fallen, kannst du deine Sojabohnen aussäen."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://extension.usu.edu/archive/what-is-edamame-and-should-i-grow-it",
+    "quote": "Edamame pods are ready to harvest from 70 to 90 days after planting."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.mofga.org/resources/companion-planting/companion-planting/",
+    "quote": "The corn seems unfazed by the presence of the soy."
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "In der Nähe von Gurken , Kartoffeln , Kohl , Kohlrabi , Kopfsalat , Rettich , Spinat , Sellerie und Tomaten fühlen die Sojabohnen sich wohl."
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/edamame/",
+    "quote": "Besser vermeiden als Nachbarn solltest du Erbsen, Knollenfenchel, Möhren, Lauch und Zwiebeln."
+   },
+   {
+    "url": "https://gartenwiki.ch/Sojabohne.html",
+    "quote": "Bohnenkraut kann bei Bohnen gegen Blattläuse helfen."
+   },
+   {
+    "url": "https://gartenwiki.ch/Sojabohne.html",
+    "quote": "Schlechte Nachbarn Hülsenfrüchte , Lauch , Zwiebel , Peperoni , Sonnenblume"
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+    "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
+   },
+   {
+    "url": "https://www.oekolandbau.nrw.de/sites/default/files/2024-10/Anbautelegramm-Sojabohne_oeko6.pdf",
+    "quote": "Anbaupausen mind. 3 Jahre"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate und Stützung geprüft. Frost von tender auf half_hardy korrigiert (LfL: Soja übersteht Frost ab 1. Laubblattpaar bis -5 °C; Auspflanzung nach den Eisheiligen bleibt, da Keimlinge empfindlich sind). Erntefenster (Schätzung) auf Woche 11-19 vorgezogen, passend zu 70-90 Tagen.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

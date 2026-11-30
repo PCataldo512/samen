@@ -3,6 +3,7 @@ import type { ArtGroup } from '@/lib/types'
 import { familyColor } from '@/lib/family-colors'
 import { LANES, type LaneKey, artMonths } from './art-months'
 import type { Climate } from '@/lib/climate'
+import { AdviceBadges } from '@/components/advice/advice-list'
 
 export function MonthLanes({ groups, climate, month, compact = false }: { groups: ArtGroup[]; climate: Climate; month: number; compact?: boolean }) {
   const rows = groups.map((g) => ({ g, m: artMonths(g, climate) }))
@@ -31,6 +32,7 @@ export function MonthLanes({ groups, climate, month, compact = false }: { groups
                       <span className="size-2 rounded-full" style={{ background: familyColor(g.art.family) }} aria-hidden="true" />
                       {g.art.nameDe}
                       {!m.computed && <span aria-hidden="true" className="text-muted-foreground">~</span>}
+                      {l.key !== 'harvest' && <AdviceBadges art={g.art} climate={climate} />}
                     </Link>
                   </li>
                 ))}

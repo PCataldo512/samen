@@ -1,130 +1,257 @@
 {
- "art": "cucumis-melo",
- "taxon": "Cucumis melo",
- "synonyms": [
-  "Cucumis melo var. cantalupensis"
- ],
- "name_de": "Zuckermelone",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Gut drainierter, organisch reicher sandiger Lehm. Schwerer Ton staut Nässe und bleibt kalt; Hochbeet (15–20 cm) und schwarze Folie erwärmen den Boden. In unseren Regionen Glasschutz bis Juni nötig.",
- "ph": [
-  6.0,
-  6.5
- ],
- "height_cm": [
-  30,
-  60
- ],
- "spread_cm": [
-  150,
-  300
- ],
- "area_m2": 1.5,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -8,
-   -4
+  "art": "cucumis-melo",
+  "taxon": "Cucumis melo",
+  "synonyms": [
+    "Cucumis melo var. cantalupensis"
   ],
-  "transplant_weeks": [
-   2,
-   4
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   4,
-   5
-  ],
-  "min_soil_temp_c": 18
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren; Wurzeln sind empfindlich.",
-  "how": "Im März/April 4–5 Samen in einen Topf (Boden ca. 20 °C), nach dem Aufgang nur 1 Pflanze je Topf behalten (überzählige abschneiden). Samt Topf mit Ballen auspflanzen, nicht vor Mitte/Ende Mai und nur bei Boden über 18 °C."
- },
- "companions": {
-  "good": [
-   {
-    "art": "tropaeolum-majus",
-    "name": "Kapuzinerkresse",
-    "why": "Zieht Bestäuber an; Wirkung nicht belegt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Kreuzung nicht möglich, aber gleiche Krankheiten (Mehltau, Viren, Bakterienwelke) und Schädlinge."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte im September/Oktober Pflanzen samt Wurzeln entfernen; Ernterückstände nicht auf dem Beet liegenlassen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Pflanzenteile zerkleinert kompostieren. Bei Mehltau, Bakterienwelke oder Viren entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden",
-   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
-  ],
+  "name_de": "Zuckermelone",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Wächst in Lehm oder Ton (NC State) und braucht einen wasserhaltenden, aber gut durchlässigen Boden (Penn State); Kompost fördert. Die Einstufung von Sand (ok), Ton (ok) und Humus (good) ist abgeleitet. Das Tütenfoto nennt sandigen Lehm; Hochbeet hilft bei Drainage und Erwärmung. Höhe (180-270 cm) und Breite (30-90 cm) gelten für an Gitter oder Stäben aufgeleitete Pflanzen (NC State); am Boden ausgelegt kriechen die Ranken weiter. Schwelle für die Gewächshaus-Empfehlung geschätzt: Melonen haben hohen Wärmebedarf (LWG Bayern), die Tüte (Graines Hubert, Elsass) nennt Glasschutz bis Juni.",
   "ph": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+    5.8,
+    6.6
   ],
-  "timing": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden",
-   "https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.pdf"
+  "height_cm": [
+    180,
+    270
   ],
-  "pricking": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  "spread_cm": [
+    30,
+    90
   ],
-  "clearing": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  "area_m2": 1.0,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -4,
+      -2
+    ],
+    "transplant_weeks": [
+      0,
+      3
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      4
+    ],
+    "min_soil_temp_c": 18
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        12,
+        20
+      ]
+    }
   ],
-  "location": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
+  "days_to_harvest": [
+    80,
+    100
   ],
-  "frost": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
-  ],
-  "lifecycle": [
-   "https://extension.umn.edu/fruit/growing-melons-home-garden"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 20,
+    "min_frost_free_days": 100,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Kürbisgewächse bilden empfindliche Wurzeln.",
+    "how": "Samen einzeln in Töpfe säen (Kompost- oder Gemüseerde) und mit ungestörtem Ballen auspflanzen; Bodenwärme um 20 °C."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "In der BUND-Mischkulturtabelle zählen Melonen zu den guten Nachbarn von Mais.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "calendula-officinalis",
+        "name": "Ringelblume",
+        "why": "Häufig empfohlene Blume im Gemüsebeet; eigene Quelle nicht gefunden.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ],
+    "bad": []
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte bzw. vor dem ersten Frost die Ranken samt Wurzeln entfernen; Rankhilfen abräumen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Ranken zerkleinert kompostieren; kranke Pflanzenteile (Mehltau, Welke) in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-melo/"
+    ],
+    "frost": [
+      "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+      "https://extension.psu.edu/cantaloupe-muskmelon-production"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-melo/",
+      "https://extension.psu.edu/cantaloupe-muskmelon-production"
+    ],
+    "ph": [
+      "https://extension.psu.edu/cantaloupe-muskmelon-production"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-melo/"
+    ],
+    "spread_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucumis-melo/"
+    ],
+    "area_m2": [
+      "https://www.extension.umd.edu/resource/growing-melons-home-garden"
+    ],
+    "timing": [
+      "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+      "https://extension.psu.edu/cantaloupe-muskmelon-production",
+      "https://extension.sdstate.edu/melons-how-grow-it",
+      "https://utopia.de/ratgeber/melone-pflanzen-alles-zu-anbau-pflege-und-ernte/"
+    ],
+    "days_to_harvest": [
+      "https://www.extension.umd.edu/resource/growing-melons-home-garden"
+    ],
+    "pricking": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-melo/",
+        "quote": "Cantaloupe is a warm season, annual climber"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+        "quote": "Very tender warm-season annual. Frost will injure top growth"
+      },
+      {
+        "url": "https://extension.psu.edu/cantaloupe-muskmelon-production",
+        "quote": "even a mild frost can injure the crop"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-melo/",
+        "quote": "It will grow in loam or clay, but will appreciate the addition of organic matter"
+      },
+      {
+        "url": "https://extension.psu.edu/cantaloupe-muskmelon-production",
+        "quote": "Cantaloupes grow best on soils that hold water well and have good drainage."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://extension.psu.edu/cantaloupe-muskmelon-production",
+        "quote": "Soil should have a pH of 5.8 to 6.6."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-melo/",
+        "quote": "Height: 6 ft. 0 in. - 9 ft. 0 in."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucumis-melo/",
+        "quote": "Width: 1 ft. 0 in. - 3 ft. 0 in."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+        "quote": "Muskmelon (Cantaloupe) 24\" in-rows x 60\"- 72\" between rows"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+        "quote": "For earlier fruit, start seeds indoors 3 weeks prior to transplanting."
+      },
+      {
+        "url": "https://extension.psu.edu/cantaloupe-muskmelon-production",
+        "quote": "started as transplants in the greenhouse 18 to 24 days before being planted in the field."
+      },
+      {
+        "url": "https://extension.sdstate.edu/melons-how-grow-it",
+        "quote": "at least 65°F and preferably 70°F"
+      },
+      {
+        "url": "https://utopia.de/ratgeber/melone-pflanzen-alles-zu-anbau-pflege-und-ernte/",
+        "quote": "Zeitpunkt: Die gezogenen Melonen-Pflanzen sollten erst ins Freiland, wenn der Boden warm genug ist. Das ist meistens Anfang Juni der Fall."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+        "quote": "Days to maturity: 80 - 100 days from transplanting."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "da sämtliche Kürbisgewächse nicht pikiert werden wollen"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kopfsalat, Kürbis, Gurken, Melonen, Kartoffeln"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate gegen die Seiten und Werte geprüft (zehn Felder bestätigt). climate_needs auf Schätzung herabgestuft (Quellen nennen keine Juli-Schwelle; Schwelle 20 °C, 100 frostfreie Tage), Größenangaben als Wuchs an Rankhilfe gekennzeichnet, Radieschen als Begleiter entfernt (widerspricht der BUND-Tabelle für die verwandte Gurke).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

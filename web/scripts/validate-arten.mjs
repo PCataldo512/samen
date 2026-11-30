@@ -17,6 +17,9 @@ const E = {
   compost: ['yes', 'chopped', 'no'],
   compostD: ['yes', 'hot_only', 'no'],
   src: ['recherche', 'schaetzung', 'tuete'],
+  heat: ['low', 'medium', 'high'],
+  csrc: ['recherche', 'volkswissen', 'schaetzung'],
+  review: ['entwurf', 'recherchiert', 'geprueft'],
 }
 const errors = []
 const warns = []
@@ -33,7 +36,8 @@ const range = (f, k, v, { nullable = true, lo = -Infinity, hi = Infinity } = {})
 
 const all = fs.readdirSync(ARTEN).filter((f) => f.endsWith('.json'))
 const known = new Set(all.map((f) => f.slice(0, -5)))
-const only = process.argv.slice(2)
+const STRICT = process.argv.includes('--strict')
+const only = process.argv.slice(2).filter((a) => !a.startsWith('--'))
 const files = only.length ? only.map((s) => `${s}.json`) : all
 
 for (const file of files) {
@@ -101,6 +105,41 @@ for (const file of files) {
   }
   for (const k of ['soil', 'timing', 'companions', 'clearing', 'pricking', 'location', 'height_cm'])
     if (!a.sources?.[k]) err(f, `sources.${k} missing`)
+
+  // ---------- schema v2 (required with --strict or when review.status != entwurf)
+  const v2 = STRICT || (a.review && a.review.status !== 'entwurf')
+  if (v2) {
+    if (!Array.isArray(a.harvest_windows) || !a.harvest_windows.length) err(f, 'harvest_windows missing')
+    else
+      for (const w of a.harvest_windows) {
+        if (!['last_frost', 'first_frost'].includes(w.anchor)) err(f, `harvest_windows.anchor ${w.anchor}`)
+        range(f, 'harvest_windows.weeks', w.weeks, { nullable: false, lo: -30, hi: 60 })
+      }
+    range(f, 'days_to_harvest', a.days_to_harvest, { lo: 5, hi: 400 })
+    const N = a.climate_needs
+    if (!N) err(f, 'climate_needs missing')
+    else {
+      if (!E.heat.includes(N.heat)) err(f, `climate_needs.heat ${N.heat}`)
+      for (const k of ['min_july_mean_c', 'min_frost_free_days', 'winter_min_c'])
+        if (!(k in N) || (N[k] !== null && typeof N[k] !== 'number')) err(f, `climate_needs.${k} must be number or null`)
+    }
+    for (const side of ['good', 'bad'])
+      for (const c of a.companions?.[side] ?? []) {
+        if (!E.csrc.includes(c.source)) err(f, `companions.${side} ${c.name}: source ${c.source}`)
+        if (c.source === 'recherche' && !/^https?:\/\//.test(c.quelle ?? '')) err(f, `companions.${side} ${c.name}: recherche needs quelle URL`)
+      }
+    for (const [k, v] of Object.entries(a.sources ?? {})) {
+      if (v !== 'recherche') continue
+      const b = a.belege?.[k]
+      if (!Array.isArray(b) || !b.length) err(f, `sources.${k}=recherche but no belege.${k}`)
+      else
+        for (const e of b) {
+          if (!/^https?:\/\//.test(e.url ?? '')) err(f, `belege.${k}: bad url`)
+          if (typeof e.quote !== 'string' || e.quote.length < 20 || e.quote.length > 400) err(f, `belege.${k}: quote must be 20-400 chars`)
+        }
+    }
+    if (!a.review || !E.review.includes(a.review.status)) err(f, 'review.status')
+  }
   for (const [k, v] of Object.entries(a.quellen ?? {}))
     for (const u of [v].flat()) if (!/^https?:\/\//.test(u)) err(f, `quellen.${k}: not a URL ${u}`)
 }

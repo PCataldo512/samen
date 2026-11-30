@@ -1,146 +1,318 @@
 {
- "art": "cucurbita-moschata",
- "taxon": "Cucurbita moschata",
- "synonyms": [],
- "name_de": "Moschuskürbis",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Lockerer, humoser, gut durchlässiger Lehm mit guter Nährstoffversorgung (Starkzehrer, Kompost/Mist einarbeiten). Schwere Tonböden erwärmen sich langsam und stauen Nässe; leichte Sandböden brauchen viel Kompost und Wasser. Moschuskürbisse sind besonders wärmebedürftig und brauchen eine lange, warme Saison; bei uns frühe, kleinfruchtige Sorten bevorzugen.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  40,
-  100
- ],
- "spread_cm": [
-  300,
-  400
- ],
- "area_m2": 2.5,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -4,
-   -2
-  ],
-  "transplant_weeks": [
-   0,
-   2
-  ],
-  "direct_sow_weeks": [
-   1,
-   3
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 17
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren: Kürbisgewächse vertragen Wurzelstörungen schlecht.",
-  "how": "Direkt in Einzeltöpfe (6–8 cm, Torffrei- oder Pflanztöpfe) säen, je Topf 1–2 Samen hochkant mit der Spitze nach unten, 2 cm tief; schwächeren Keimling abkneifen statt auszuziehen. Beim Auspflanzen den Wurzelballen nicht stören."
- },
- "companions": {
-  "good": [
-   {
-    "art": "zea-mays",
-    "name": "Mais",
-    "why": "Traditionelle Mischkultur (Drei Schwestern): Kürbis beschattet den Boden; Wirkung nicht belegt."
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Buschbohne",
-    "why": "Bodendeckung und Stickstoffversorgung durch Knöllchenbakterien; gute Nachbarschaft in der Praxis."
-   },
-   {
-    "art": "tropaeolum-majus",
-    "name": "Kapuzinerkresse",
-    "why": "Blüten ziehen Bestäuber an; Blattläuse werden angeblich abgelenkt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Konkurrenz um Nährstoffe und Wasser; beide Starkzehrer."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte (vor dem ersten harten Frost) Ranken und Reste entfernen; Früchte 2–3 Wochen bei 20–25 °C nachreifen, dann kühl und frostfrei lagern.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub und Ranken zerkleinert kompostieren. Bei Befall mit Mehltau oder Mosaikviren über den Restmüll entsorgen; Mehltausporen und Viren können auf Pflanzenresten überdauern, Mosaikviren sind sehr stabil."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
-   "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf"
-  ],
+  "art": "cucurbita-moschata",
+  "taxon": "Cucurbita moschata",
+  "synonyms": [],
+  "name_de": "Moschuskürbis",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Am besten lehmiger, gut durchlässiger, humus- und nährstoffreicher Boden (NC State: mäßig feucht; Wikibooks: leichte bis mittelschwere, humose Böden). Sand (ok), Ton (ok) und Humus (good) sind abgeleitet. Kürbisse sind Starkzehrer und gedeihen auf Kompost. Moschata braucht eine längere warme Saison als Maxima und Pepo. Die Höhe (120-300 cm) gilt für an Rankhilfen kletternde Pflanzen (NC State); am Boden kriechend deutlich niedriger.",
   "ph": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+    6.0,
+    7.2
   ],
-  "timing": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
-   "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf"
+  "height_cm": [
+    120,
+    300
   ],
-  "pricking": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  "spread_cm": [
+    200,
+    400
   ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze",
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  "area_m2": 2.0,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -4,
+      -2
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": [
+      0,
+      2
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      4
+    ],
+    "min_soil_temp_c": 17
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        17,
+        22
+      ]
+    }
   ],
-  "location": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  "days_to_harvest": [
+    120,
+    130
   ],
-  "frost": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ],
-  "lifecycle": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 18,
+    "min_frost_free_days": 110,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Kürbisgewächse vertragen das Umsetzen schlecht.",
+    "how": "Samen einzeln (2-3 pro Topf, später auf die stärkste Pflanze vereinzeln) in 7-9-cm-Töpfe säen und mit ungestörtem Ballen auspflanzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Bohne",
+        "why": "Toom und BUND nennen Bohnen als gute Nachbarn (Drei-Schwestern-Mischkultur mit Mais).",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Toom und BUND nennen Mais als guten Nachbarn; dient als Rankhilfe für Bohnen.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Toom und BUND nennen Erbsen als gute Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "calendula-officinalis",
+        "name": "Ringelblume",
+        "why": "Toom nennt Ringelblumen als gute Nachbarn.",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      },
+      {
+        "art": "brassica-oleracea-brokkoli",
+        "name": "Brokkoli",
+        "why": "Toom nennt Brokkoli als guten Nachbarn (Quelle nur teils zitierbar, daher Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Laut BUND-Mischkulturtabelle gute Nachbarin des Kürbis.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Laut BUND-Mischkulturtabelle gute Nachbarin des Kürbis.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Toom und BUND führen Gurken als schlechte Nachbarn (gleiche Familie, Starkzehrer).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Toom und BUND führen Tomaten als schlechte Nachbarn des Kürbis.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "cucurbita-pepo-zucchini",
+        "name": "Zucchini",
+        "why": "Toom: Zucchini und andere Kürbisgewächse eignen sich nicht neben Kürbissen (Starkzehrer, gleiche Krankheiten).",
+        "source": "recherche",
+        "quelle": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte der Früchte (vor starkem Frost) die Ranken entfernen oder abschneiden; Früchte vorher mit Stielansatz ernten.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Ranken zerkleinert kompostieren; Pflanzen mit Mehltau oder Viren in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/"
+    ],
+    "frost": [
+      "https://extension.illinois.edu/gardening/winter-squash",
+      "https://extension.umd.edu/resource/growing-winter-squash-home-garden/"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/",
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_K%C3%BCrbis"
+    ],
+    "ph": [
+      "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/"
+    ],
+    "area_m2": [
+      "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+      "https://www.gartenjournal.net/muskatkuerbis"
+    ],
+    "timing": [
+      "https://extension.umd.edu/resource/growing-pumpkins-home-garden",
+      "https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html",
+      "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/"
+    ],
+    "days_to_harvest": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_K%C3%BCrbis"
+    ],
+    "climate_needs": [
+      "https://www.almanac.com/plant/winter-squash"
+    ],
+    "pricking": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke"
+    ],
+    "companions": [
+      "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/",
+        "quote": "Butternut squash is a warm-season annual vegetable vine"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.illinois.edu/gardening/winter-squash",
+        "quote": "the seedlings are injured by frost. Do not plant until all danger of frost is past and the soil is thoroughly warmed."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-winter-squash-home-garden/",
+        "quote": "Very tender warm-season annual. Frost will injure top growth"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/",
+        "quote": "prefers moderately moist soil with full access to sunlight"
+      },
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_K%C3%BCrbis",
+        "quote": "Leichte bis mittelschwere, humose Böden."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://www.uaex.uada.edu/publications/pdf/FSA-6078.pdf",
+        "quote": "Fertility – mediumrich pH – 6.0 to 7.2 Temperature – warm"
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/",
+        "quote": "Height: 4 ft. 0 in. - 10 ft. 0 in."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+        "quote": "pro Pflanze etwa ein bis drei Quadratmeter Fläche einplanen"
+      },
+      {
+        "url": "https://www.gartenjournal.net/muskatkuerbis",
+        "quote": "Pflanzabstand von einem bis drei Quadratmetern"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-pumpkins-home-garden",
+        "quote": "sow seed indoors in 3-inch diameter containers 3 weeks before planting time (about mid-May)"
+      },
+      {
+        "url": "https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html",
+        "quote": "minimum 62°F (17°C) for treated seeds and 70°F (21°C) for untreated seeds"
+      },
+      {
+        "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+        "quote": "Pflanzzeitpunkt: ab Mitte Mai"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_K%C3%BCrbis",
+        "quote": "Die Kulturdauer beträgt etwas 120-130 Tage"
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "da sämtliche Kürbisgewächse nicht pikiert werden wollen"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+        "quote": "Als solche kannst du Bohnen, Mais, Erbsen, Ringelblumen oder"
+      },
+      {
+        "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
+        "quote": "(allgemein: andere Kürbisgewächse und Starkzehrer) eignen sich nicht neben Kürbissen."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate gegen die Seiten geprüft. days_to_harvest auf 120-130 Tage korrigiert (nur Wikibooks stützt Zahlen, das NC-State-Zitat nennt keine); Höhe als Wuchs an Rankhilfe gekennzeichnet.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

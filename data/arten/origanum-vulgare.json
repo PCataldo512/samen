@@ -18,120 +18,294 @@
   "clay": "poor",
   "humus": "ok"
  },
- "soil_note": "Durchlässiger, eher magerer, kalkhaltiger Boden in voller Sonne. Sand und sandiger Lehm sind ideal; auf schwerem Ton drohen Staunässe und Wurzelfäule, daher Kies/Sand einarbeiten. Zu viel Humus und Dünger macht aromaärmer.",
+ "soil_note": "Durchlässiger, sandig-lehmiger, kalkhaltiger Boden in voller Sonne (toom: pH 6-8). Staunässe vermeiden (Wurzelfäule); auf schwerem Ton Kies oder Sand einarbeiten. Kaum düngen.",
  "ph": [
   6.0,
   8.0
  ],
  "height_cm": [
-  30,
+  20,
   60
  ],
  "spread_cm": [
-  30,
-  50
+  20,
+  40
  ],
- "area_m2": 0.1,
+ "area_m2": 0.11,
  "timing": {
   "pre_cultivate": "optional",
   "indoor_sow_weeks": [
-   -8,
-   -5
+   -12,
+   -8
   ],
   "transplant_weeks": [
    0,
    2
   ],
   "direct_sow_weeks": [
-   -5,
-   -3
+   0,
+   4
   ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": [
    8,
    10
   ],
-  "min_soil_temp_c": 12
+  "min_soil_temp_c": 20
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    6,
+    22
+   ]
+  }
+ ],
+ "days_to_harvest": null,
+ "climate_needs": {
+  "heat": "medium",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": -23
  },
  "pricking": {
   "needed": true,
-  "when": "Sobald die Sämlinge handhabbar sind und das erste echte Blattpaar zeigen, etwa 3 Wochen nach der Aussaat (Samen sind sehr fein).",
-  "how": "Büschelweise (3–5 Sämlinge) in 8-cm-Töpfe setzen. Lichtkeimer: bei der Aussaat nur andrücken, nicht mit Erde bedecken."
+  "when": "Sobald die Sämlinge etwa 3 Zoll (ca. 7 cm) hoch sind.",
+  "how": "Büschelweise in kleine Töpfe setzen. Lichtkeimer: Samen nur andrücken, nicht mit Erde bedecken; Keimdauer ca. 2-3 Wochen."
  },
  "companions": {
   "good": [
    {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Gleicher Standort in der Sonne; blühender Oregano lockt Nützlinge an (Volkswissen)."
+    "art": "salvia-officinalis",
+    "name": "Salbei",
+    "why": "Gedeiht mit ähnlichen Ansprüchen (sonnig, trocken, kalkhaltig) im Kräuterbeet gut neben Oregano.",
+    "source": "recherche",
+    "quelle": "https://utopia.de/ratgeber/gute-nachbarn-schlechte-nachbarn-welche-kraeuter-im-beet-nicht-zusammengehoeren"
    }
   ],
   "bad": [
    {
-    "art": "ocimum-basilicum",
-    "name": "Basilikum",
-    "why": "Gegensätzliche Wasser- und Nährstoffansprüche (Oregano trocken und mager)."
+    "art": "levisticum-officinale",
+    "name": "Liebstöckel",
+    "why": "Großer Einzelgänger mit hohem Platzbedarf; nicht in die Nachbarschaft anderer Kräuter pflanzen.",
+    "source": "volkswissen",
+    "quelle": null
    }
   ]
  },
  "clearing": {
   "method": "perennial_cutback",
-  "note": "Mehrjährig, nicht abräumen. Im Frühjahr bodennah zurückschneiden, nach der Blüte nochmals kürzen. Nach 4–6 Jahren erneuern; im Kübel leichter Winterschutz.",
-  "compost": "yes",
+  "note": "Mehrjährig, nicht abräumen. Im Frühjahr nach dem letzten Frost auf etwa ein Drittel zurückschneiden, nach der Blüte im Spätsommer nochmals kürzen. Alle 4 Jahre erneuern; Winterschutz mit Reisig oder Stroh.",
+  "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesunder Schnitt kann kompostiert werden. Von Rost oder Mehltau befallenes Laub besser über den Restmüll."
+  "compost_note": "Gesunder Schnitt zerkleinert kompostieren; von Rost befallenes Laub in den Restmüll."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "spread_cm": "recherche",
+  "area_m2": "recherche",
   "timing": "recherche",
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "schaetzung",
+  "climate_needs": "recherche",
   "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
-  ],
-  "ph": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
-  ],
-  "height_cm": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
-  ],
-  "timing": [
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf",
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
-  ],
-  "pricking": [
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
-  ],
-  "clearing": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
-  ],
-  "location": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+  "lifecycle": [
+   "https://extension.psu.edu/herb-garden-plants-oregano",
+   "https://www.rhs.org.uk/herbs/oregano"
   ],
   "frost": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf",
-   "https://lfu.brandenburg.de/sixcms/media.php/9/wvk_origanum.pdf"
+   "https://extension.illinois.edu/herbs/oregano",
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/"
   ],
-  "lifecycle": [
-   "https://boku.ac.at/fileadmin/data/H03000/H85000/H85200/Pflanzenverwendung_Sabine_Plenk/Stauden_Garten_Grundsortiment/Origanum_vulgare.pdf"
+  "location": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+   "https://extension.illinois.edu/herbs/oregano"
+  ],
+  "soil": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-oregano/"
+  ],
+  "ph": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/"
+  ],
+  "height_cm": [
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/"
+  ],
+  "spread_cm": [
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/"
+  ],
+  "area_m2": [
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/"
+  ],
+  "timing": [
+   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-oregano/",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/"
+  ],
+  "climate_needs": [
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+   "https://extension.illinois.edu/herbs/oregano"
+  ],
+  "pricking": [
+   "https://extension.psu.edu/herb-garden-plants-oregano",
+   "https://extension.illinois.edu/herbs/oregano",
+   "https://www.naturadb.de/pflanzen/origanum-vulgare/"
+  ],
+  "companions": [
+   "https://utopia.de/ratgeber/gute-nachbarn-schlechte-nachbarn-welche-kraeuter-im-beet-nicht-zusammengehoeren"
+  ],
+  "clearing": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+   "https://extension.psu.edu/herb-garden-plants-oregano"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://extension.psu.edu/herb-garden-plants-oregano",
+    "quote": "Oregano is a perennial that thrives in USDA Plant Hardiness Zones 5"
+   },
+   {
+    "url": "https://www.rhs.org.uk/herbs/oregano",
+    "quote": "and generally survives UK winters when grown in free-draining soil."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://extension.illinois.edu/herbs/oregano",
+    "quote": "True oregano is marginally hardy in zone 5."
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "frostverträglich: bis -28 °C (bis Klimazone 5)"
+   }
+  ],
+  "location": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Ein halbschattiger Standort ist ebenfalls möglich, allerdings wird das Aroma der Blätter dann nicht so intensiv wie bei Vollsonne."
+   },
+   {
+    "url": "https://extension.illinois.edu/herbs/oregano",
+    "quote": "Oregano must be planted in a full sun location and good drainage is required for best growth and overwintering."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Um Staunässe zu vermeiden, lege am Boden des Topfes eine Drainageschicht aus Kies oder Blähton aus."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Im Garten eignet sich ein sandig-lehmiger Boden mit einem pH-Wert zwischen 6 und 8."
+   },
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-oregano/",
+    "quote": "Herbs will do well on a wide range of soils and especially in well-drained soils."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Im Garten eignet sich ein sandig-lehmiger Boden mit einem pH-Wert zwischen 6 und 8."
+   }
+  ],
+  "height_cm": [
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "Höhe: 20 - 50 cm Breite: 20 - 40 cm"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Oregano ist eine mehrjährige, buschige Pflanze, die eine Höhe von 40 bis 60 cm erreichen kann."
+   }
+  ],
+  "spread_cm": [
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "Höhe: 20 - 50 cm Breite: 20 - 40 cm"
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "Keimdauer: ca. 2-3 Wochen Pflanzen je ㎡: 9"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-oregano/",
+    "quote": "Seeds can also be started indoors 6 to 10 weeks prior to the last frost date."
+   },
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-oregano/",
+    "quote": "Plant seeds or transplants in ground when the risk of spring frost has passed."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Ab Mitte April kannst du die Samen bei mindestens 20 °C direkt ins Beet oder in Töpfe auf dem Balkon säen"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Bereits ab Mitte Februar kannst du die Pflanzen drinnen auf der Fensterbank vorziehen."
+   }
+  ],
+  "climate_needs": [
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "frostverträglich: bis -28 °C (bis Klimazone 5)"
+   },
+   {
+    "url": "https://extension.illinois.edu/herbs/oregano",
+    "quote": "True oregano is marginally hardy in zone 5."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://extension.psu.edu/herb-garden-plants-oregano",
+    "quote": "Transplant when seedlings reach about 3 inches in height."
+   },
+   {
+    "url": "https://extension.illinois.edu/herbs/oregano",
+    "quote": "Do not cover the seeds as light is needed for germination."
+   },
+   {
+    "url": "https://www.naturadb.de/pflanzen/origanum-vulgare/",
+    "quote": "Keimer: Lichtkeimer Warmkeimer Keimtiefe: 0 cm Keimdauer: ca. 2-3 Wochen"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://utopia.de/ratgeber/gute-nachbarn-schlechte-nachbarn-welche-kraeuter-im-beet-nicht-zusammengehoeren",
+    "quote": "Oregano, Salbei und Winter-Bohnenkraut"
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/kraeutergarten-anlegen/oregano-pflanzen/",
+    "quote": "Im Frühjahr, nach dem letzten Frost, kannst du den Oregano auf etwa ein Drittel zurückschneiden."
+   },
+   {
+    "url": "https://extension.psu.edu/herb-garden-plants-oregano",
+    "quote": "replace plants every four years"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate und Werte geprüft. Vorzucht korrigiert auf -12..-8 Wochen (UC: 6-10 Wochen vor mittlerem letzten Frost, +2 Wochen Ankerumrechnung). Liebstöckel als schlechter Nachbar auf Volkswissen herabgestuft, da das Utopia-Zitat weder Oregano noch Liebstöckel nennt; Salbei (gut) bestätigt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

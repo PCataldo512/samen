@@ -2,7 +2,7 @@
  "art": "lactuca-sativa",
  "taxon": "Lactuca sativa",
  "synonyms": [],
- "name_de": "Salat",
+ "name_de": "Salat (Kopf-, Pflück- und Wintersalat)",
  "family": "Asteraceae",
  "lifecycle": "annual",
  "frost": "half_hardy",
@@ -18,7 +18,7 @@
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Humoser, lockerer, gut drainierter und gleichmäßig feuchter Lehm; kein frischer Stallmist. Sand mit Kompost anreichern, schwerer Ton verschlämmt und fördert Fäulnis.",
+ "soil_note": "Gut dränierter, humoser Lehmboden ist ideal; Salat passt sich vielen Böden an, solange das Wasser abzieht. Sand mit Kompost anreichern, auf schwerem Ton Staunässe und Fäulnis vermeiden (Einstufung von Sand und Ton als „ok“ ist aus der Dränage-Aussage abgeleitet). Kein frischer Stallmist. pH-Quellen: 6,0–6,5 (UGA) bis 6,0–7,0 (Arkansas Extension).",
  "ph": [
   6.0,
   7.0
@@ -35,107 +35,345 @@
  "timing": {
   "pre_cultivate": "optional",
   "indoor_sow_weeks": [
-   -10,
-   -6
+   -12,
+   -8
   ],
   "transplant_weeks": [
    -6,
-   0
-  ],
-  "direct_sow_weeks": [
-   -8,
    2
   ],
+  "direct_sow_weeks": [
+   -6,
+   4
+  ],
   "autumn_sow_weeks": [
-   -9,
-   -3
+   -8,
+   -4
   ],
   "weeks_to_transplant": [
    4,
-   5
+   6
   ],
-  "min_soil_temp_c": 5
+  "min_soil_temp_c": null
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    2,
+    16
+   ]
+  },
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    22,
+    29
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  40,
+  80
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": 60,
+  "winter_min_c": -10
  },
  "pricking": {
   "needed": true,
-  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2 Wochen nach der Aussaat (bei Anzucht in Schalen).",
-  "how": "Einzeln in Töpfe oder Presstöpfe setzen und nicht tiefer als zuvor pflanzen: Das Herz muss frei bleiben, sonst fault der Kopfsalat. Kühl (ca. 12–16 °C) halten."
+  "when": "Bei Anzucht in Schale oder Frühbeet etwa 15 Tage bis 3 Wochen nach der Aussaat, bevor die Sämlinge zu dicht stehen.",
+  "how": "Einzeln in Töpfe oder Presstöpfe setzen und mit 6–8 Blättern ins Freie pflanzen. Bei Wintersalat nicht zu große Pflanzen auspflanzen, sie wintern stärker aus."
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Geerntete oder geschossene Salate samt Wurzel ziehen; Wintersalat nach der Ernte im Frühjahr abräumen.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Reste kompostieren. Von Mehltau oder Grauschimmel befallene Pflanzen in den Hausmüll."
  },
  "companions": {
   "good": [
    {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Klassische Mischkultur, nutzt Platz zeitlich versetzt."
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "In der BUND-Tabelle als gute Nachbarin von Kopf- und Pflücksalat gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    },
    {
     "art": "raphanus-sativus",
     "name": "Radieschen",
-    "why": "Schnelle Zwischenkultur in derselben Reihe."
+    "why": "Schnelle Zwischenkultur; in der BUND-Tabelle bei Kopf- und Pflücksalat als gute Nachbarn gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "anethum-graveolens",
+    "name": "Dill",
+    "why": "In der BUND-Tabelle bei Kopf- und Pflücksalat als guter Nachbar gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "fragaria-x-ananassa",
+    "name": "Erdbeere",
+    "why": "In der BUND-Tabelle als gute Nachbarin des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "In der BUND-Tabelle als gute Nachbarin des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "In der BUND-Tabelle als gute Nachbarin des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    },
    {
     "art": "brassica-oleracea-kohlrabi",
     "name": "Kohlrabi",
-    "why": "Platzsparende Mischkultur, ähnliche Ansprüche."
+    "why": "In der BUND-Tabelle als guter Nachbar des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "In der BUND-Tabelle als gute Nachbarin des Kopfsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "lobularia-maritima",
+    "name": "Duftsteinrich (Alyssum)",
+    "why": "Blüten fördern blattlausfressende Schwebfliegen; in Salatfeldern untersucht (Gardenia, mit Verweis auf Studie von 2011). Nicht verwenden, wenn die Bagrada-Wanze auftritt.",
+    "source": "recherche",
+    "quelle": "https://www.gardenia.net/guide/best-worst-companions-for-lettuce"
    }
   ],
   "bad": [
    {
     "art": "petroselinum-crispum",
     "name": "Petersilie",
-    "why": "Gilt als schlechter Nachbar (Erfahrungswert)."
+    "why": "In der BUND-Tabelle als schlechte Nachbarin des Kopfsalats gelistet (andere Quellen, z. B. Gardenia, sehen dafür keinen Beleg).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    }
   ]
  },
- "clearing": {
-  "method": "pull",
-  "note": "Kopf bzw. Pflanze bodennah mit der Wurzel entfernen; geschossene Pflanzen sofort abräumen, Reste nicht liegen lassen (Schnecken, Grauschimmel).",
-  "compost": "yes",
-  "compost_diseased": "hot_only",
-  "compost_note": "Gesunde Reste kompostierbar; bei Fäule oder Grauschimmel nur heiß kompostieren oder entsorgen."
- },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "schaetzung",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "schaetzung"
  },
  "quellen": {
-  "soil": [
+  "lifecycle": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "frost": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "location": [
    "https://extension.umd.edu/resource/growing-lettuce-home-garden",
-   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
-   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf"
+  ],
+  "soil": [
+   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf"
   ],
   "ph": [
-   "https://extension.umd.edu/resource/growing-lettuce-home-garden",
    "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+   "https://fieldreport.caes.uga.edu/publications/C1018/home-garden-lettuce/"
+  ],
+  "area_m2": [
+   "https://www.plantura.garden/gemuese/salat/kopfsalat"
   ],
   "timing": [
    "https://extension.umd.edu/resource/growing-lettuce-home-garden",
-   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
-   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf"
+   "https://fieldreport.caes.uga.edu/publications/C1018/home-garden-lettuce/",
+   "https://www.garten-des-lebens.de/gemueseportrait-ueberwinterungssalate/"
   ],
-  "frost": [
-   "https://ipm.ucanr.edu/home-and-landscape/lettuce/cultural-tips",
-   "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf"
+  "days_to_harvest": [
+   "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+  ],
+  "pricking": [
+   "https://orgprints.org/id/eprint/21068/4/Wintersalat%20-%20Diplomarbeitklein.pdf"
+  ],
+  "companions": [
+   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+   "https://www.gardenia.net/guide/best-worst-companions-for-lettuce"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "Lettuce is a semi-hardy annual plant."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "It can withstand light frosts but needs protection against heavy frosts or freezing."
+   }
+  ],
+  "location": [
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "Lettuce grows well in containers"
+   },
+   {
+    "url": "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20060.pdf",
+    "quote": "Von Mai bis Oktober ist deutscher FreilandKopfsalat erhältlich, die übrige Zeit stammt er aus Unterglasanbau."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+    "quote": "Soil – well-drained loam"
+   },
+   {
+    "url": "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+    "quote": "Lettuce adapts to many types of soil as long as there is good drainage."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.uaex.uada.edu/publications/pdf/FSA-6011.pdf",
+    "quote": "Fertility – rich pH – 6.0 to 7.0"
+   },
+   {
+    "url": "https://fieldreport.caes.uga.edu/publications/C1018/home-garden-lettuce/",
+    "quote": "lettuce prefers a slightly acidic soil with a pH of 6.0 to 6.5"
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.plantura.garden/gemuese/salat/kopfsalat",
+    "quote": "Pflanzabstand: 25 – 30 cm"
+   },
+   {
+    "url": "https://www.plantura.garden/gemuese/salat/kopfsalat",
+    "quote": "Reihenabstand: 25 – 30 cm"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "Sow leaf or butterhead types as soon as soil can be worked in the spring, or in late summer."
+   },
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "3 to 4 week old transplants can produce earlier harvests"
+   },
+   {
+    "url": "https://fieldreport.caes.uga.edu/publications/C1018/home-garden-lettuce/",
+    "quote": "started 5 or 6 weeks earlier inside the house or greenhouse"
+   },
+   {
+    "url": "https://www.garten-des-lebens.de/gemueseportrait-ueberwinterungssalate/",
+    "quote": "Die Aussaat erfolgt am besten Anfang bis Mitte September."
+   },
+   {
+    "url": "https://www.garten-des-lebens.de/gemueseportrait-ueberwinterungssalate/",
+    "quote": "Im Laufe des Oktobers sollten die Pflänzchen an ihren Überwinterungsstandort gepflanzt werden"
+   },
+   {
+    "url": "https://www.garten-des-lebens.de/gemueseportrait-ueberwinterungssalate/",
+    "quote": "Die Ernte beginnt meist Ende März."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
+    "quote": "Days to maturity: 40 - 80, depending on the type."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://orgprints.org/id/eprint/21068/4/Wintersalat%20-%20Diplomarbeitklein.pdf",
+    "quote": "nach 15 Tagen bis 3 Wochen zu pikieren und, wenn die Pflanzen 6-8 Blätter gebildet haben, ins freie Land zu pflanzen"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Zwiebeln, Zichoriensalat, Tomaten, Stangen"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Zwiebeln, Zichoriensalat, Tomaten, Stangen"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Radieschen/Rettich, Gurken, Fenchel, Erdbeeren,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Rhabarber, Dill, Radieschen/Rettich"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Radieschen/Rettich, Gurken, Fenchel, Erdbeeren,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Radieschen/Rettich, Gurken, Fenchel, Erdbeeren,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Erbsen, Pfefferminze, Mais, Lauch/Porree"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Buschbohnen, Kohlrabi, Kohlgewächse,"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Erbsen, Pfefferminze, Mais, Lauch/Porree"
+   },
+   {
+    "url": "https://www.gardenia.net/guide/best-worst-companions-for-lettuce",
+    "quote": "Others, particularly sweet alyssum, have been studied for their potential role in pest management."
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Erbsen, Pfefferminze, Mais, Lauch/Porree Petersilie"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Alle Zitate per Skript und inhaltlich geprüft (BUND-Tabelle stützt Gut/Schlecht-Einstufungen); Kalender für Nordelsass plausibel (Anzucht Feb–Mär, Wintersalat Sept., Ernte ab Ende März). Keine Korrekturen nötig.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

@@ -1,139 +1,385 @@
 {
- "art": "brassica-oleracea-rotkohl",
- "taxon": "Brassica oleracea convar. capitata var. rubra",
- "synonyms": [
-  "Brassica oleracea var. capitata f. rubra"
- ],
- "name_de": "Rotkohl",
- "family": "Brassicaceae",
- "lifecycle": "biennial",
- "frost": "half_hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": false,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "good",
-  "humus": "good"
- },
- "soil_note": "Tiefgründiger, humoser, nährstoffreicher Lehm mit guter Wasserhaltung; auf Sand häufiger gießen, auf Ton nach der Pflanzung lockern. Kohlhernie bevorzugt saure, verdichtete Böden.",
- "ph": [
-  6.5,
-  7.5
- ],
- "height_cm": [
-  25,
-  35
- ],
- "spread_cm": [
-  50,
-  60
- ],
- "area_m2": 0.3,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -10,
-   -4
+  "art": "brassica-oleracea-rotkohl",
+  "taxon": "Brassica oleracea convar. capitata var. rubra",
+  "synonyms": [
+    "Brassica oleracea var. capitata f. rubra"
   ],
-  "transplant_weeks": [
-   -2,
-   4
-  ],
-  "direct_sow_weeks": [
-   -2,
-   2
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   5,
-   7
-  ],
-  "min_soil_temp_c": 8
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint, etwa 10-14 Tage nach der Aussaat.",
-  "how": "Einzeln in 6-8-cm-Töpfe setzen (bis zu den Keimblättern einsetzen), danach hell und kühl bei 12-16 °C weiterkultivieren, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
-   },
-   {
-    "art": "apium-graveolens",
-    "name": "Sellerie",
-    "why": "Wird traditionell als Mischkultur gegen Kohlweißling genannt (Wirkung nicht belegt)."
-   }
-  ],
-  "bad": [
-   {
-    "art": "brassica-oleracea",
-    "name": "andere Kohlarten (Folgekultur)",
-    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte Strunk samt Wurzel ausgraben (Kohlhernie); Beet 3-4 Jahre für Kohl meiden.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche",
-  "location": "recherche",
-  "clearing": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf"
-  ],
+  "name_de": "Rotkohl",
+  "family": "Brassicaceae",
+  "lifecycle": "biennial",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "good",
+    "humus": "good"
+  },
+  "soil_note": "Tiefgründiger, humoser, wasserhaltender Lehm in sonniger Lage; auf Sand häufiger gießen und Kompost einarbeiten, auf Ton nach der Pflanzung lockern. Kohlhernie bevorzugt saure, verdichtete Böden, deshalb bei Bedarf auf pH 6,5 bis 7 aufkalken. (Sand/Ton abgeleitet.)",
   "ph": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf",
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf"
+    6.5,
+    7.5
   ],
-  "timing": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  "height_cm": [
+    30,
+    60
   ],
-  "frost": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  "spread_cm": [
+    50,
+    60
   ],
-  "lifecycle": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  "area_m2": 0.25,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -11,
+      2
+    ],
+    "transplant_weeks": [
+      -6,
+      8
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      5,
+      7
+    ],
+    "min_soil_temp_c": 8
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        3,
+        24
+      ]
+    }
   ],
-  "location": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20114.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  "days_to_harvest": [
+    80,
+    180
   ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 110,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
+    "how": "Einzeln in 6-8-cm-Töpfe setzen und bis zu den Keimblättern einsetzen; danach hell und kühl (12-16 °C) weiterziehen, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne",
+        "why": "Buschbohnen (und Stangenbohnen) stehen in der BUND-Mischkulturtabelle als gute Nachbarn der Kohlgewächse; die Cornell-Hinweise raten nur bei Stangenbohnen ab.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse; schnelle Zwischenkultur, die vor dem Kohl abgeerntet ist.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Kopf- und Pflücksalat sind in der BUND-Tabelle gute Nachbarn der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Erbsen stehen in der BUND-Tabelle in der Spalte guter Nachbarn der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Laut BUND-Tabelle gute Nachbarin der Kohlgewächse; die Cornell-Gartenhinweise raten dagegen ab (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "salvia-officinalis",
+        "name": "Salbei",
+        "why": "Aromatische Kräuter wie Dill, Sellerie, Kamille, Salbei, Pfefferminze und Rosmarin gelten laut Cornell-Gartenhinweisen als gute Begleiter von Kohlgewächsen.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "matricaria-chamomilla",
+        "name": "Echte Kamille",
+        "why": "Von Cornell als aromatische Begleitpflanze von Kohlgewächsen genannt.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea",
+        "name": "Andere Kohlarten",
+        "why": "Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar; Cornell nennt Zwiebeln dagegen verträglich mit allen Kohlgewächsen (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte die ganze Pflanze samt Strunk und Wurzeln ziehen und die Wurzeln auf Knoten und Verdickungen prüfen (Kohlhernie). Gesunde Strünke und Blätter zerkleinern; dicke Strünke trocknen langsam, deshalb klein hacken.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Bei Kohlhernie-Verdacht Pflanzen samt Wurzeln nicht kompostieren, sondern in den Restmüll. Die Dauersporen halten im Boden viele Jahre (10 Jahre und länger) und überstehen auch das Kompostieren im Hausgarten. Auch kreuzblütige Unkräuter entfernen; Anbaupause 4 bis 6 Jahre einhalten."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "recherche",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "frost": [
+      "https://extension.umd.edu/resource/growing-cabbage-home-garden",
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
+    ],
+    "soil": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+      "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "ph": [
+      "https://svsger.de/rotkohl-anbauen/",
+      "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm"
+    ],
+    "height_cm": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html"
+    ],
+    "spread_cm": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html"
+    ],
+    "area_m2": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html"
+    ],
+    "timing": [
+      "https://svsger.de/rotkohl-anbauen/",
+      "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html"
+    ],
+    "harvest_windows": [
+      "https://www.gartenjournal.net/rotkohl-anbauen",
+      "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html"
+    ],
+    "days_to_harvest": [
+      "https://www.gartenjournal.net/rotkohl-anbauen"
+    ],
+    "companions": [
+      "https://svsger.de/rotkohl-anbauen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+    ],
+    "clearing": [
+      "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+      "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+      "https://svsger.de/rotkohl-anbauen/"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Rotkohl ist zweijährig: Im ersten Jahr bildet er den Kopf, erst im zweiten blüht er und setzt Samen an."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-cabbage-home-garden",
+        "quote": "Hardiness: Hardy (can withstand heavy frosts in spring and fall)."
+      },
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "will withstand temperatures as low as 15 to 20°F"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Boden tiefgründig, gut durchlässig, humusreich"
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Standort Sonnig, tiefgründiger, wasserhaltender Lehmboden, pH 6,5–7,5"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Standort Sonnig, tiefgründiger, wasserhaltender Lehmboden, pH 6,5–7,5"
+      },
+      {
+        "url": "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+        "quote": "Auf den Anbauflächen im Garten außerdem den Boden mit ausreichend Kalk versorgen (pH-Wert 7 anstreben)."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Wuchshöhe 30 bis 60 cm Wuchsbreite 50 bis 60 cm"
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Wuchshöhe 30 bis 60 cm Wuchsbreite 50 bis 60 cm"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Abstand in der Reihe 40 bis 50 cm Reihenabstand 50 bis 60 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Frühe Sorten März unter Glas, späte Sorten April bis Mitte Mai"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+        "quote": "Vorkultur: Frühsorten: Februar/März und Spätsorten: Mai/Juni Pflanzung ins Beet: Frühsorten: Ab April und Spätsorten: Juni/Juli Ernte: Ab September"
+      },
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Pflanzung März bis April aus beheizter Anzucht, spätere Sätze ab Juni"
+      }
+    ],
+    "harvest_windows": [
+      {
+        "url": "https://www.gartenjournal.net/rotkohl-anbauen",
+        "quote": "Während frühe Sorten bereits ab Juni erntereif sind, kann die Ernte der späten Sorten bis in den Spätherbst hinein andauern."
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Kohl-anbauen-leicht-gemacht-So-gelingt-die-Ernte-von-Gruenkohl-Rotkohl-Co-_12241_1.html",
+        "quote": "Vorkultur: Frühsorten: Februar/März und Spätsorten: Mai/Juni Pflanzung ins Beet: Frühsorten: Ab April und Spätsorten: Juni/Juli Ernte: Ab September"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.gartenjournal.net/rotkohl-anbauen",
+        "quote": "Rotkohl zwischen 80 und 180 Tagen vom Pflanzen bis zur Ernte"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Salat, Spinat und Radieschen als schnelle Zwischenkulturen, die geerntet sind, bevor der Kohl die Fläche beschattet"
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "Ungünstig sind andere Kreuzblütler wie Rucola, Senf oder weitere Kohlarten in direkter Nachbarschaft, da sie dieselben Schädlinge und Krankheiten teilen."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Do not plant with tomatoes, pole beans or strawberries."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "They do well when planted with aromatic plants such as dill, celery, chamomile, sage, peppermint, and rosemary."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Tomatoes and all Cole crops should be kept apart."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+        "quote": "Außerdem Pflanzen, die für einen Befall mit der Kohlhernie anfällig sind, nur alle vier bis sechs Jahre auf gleicher Fläche anbauen. Bei aufgetretenem Befall außerdem alle kranken Pflanzen samt Wurzeln beseitigen, diese aber nicht kompostieren."
+      },
+      {
+        "url": "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+        "quote": "The fungus persists in soil as thick-walled resting spores that can remain viable for 10 years or longer."
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate geprüft; Frost hardy für den Kopf im Freiland durch UMD und Virginia Tech (-9 bis -6 °C) gedeckt, samen.de meint die Überwinterung. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch zu BUND ergänzt); Sand/Ton als abgeleitet gekennzeichnet.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

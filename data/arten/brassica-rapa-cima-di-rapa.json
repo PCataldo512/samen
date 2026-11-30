@@ -2,8 +2,8 @@
  "art": "brassica-rapa-cima-di-rapa",
  "taxon": "Brassica rapa var. cymosa",
  "synonyms": [
-  "Brassica rapa Ruvo Group",
-  "Brassica rapa subsp. sylvestris var. esculenta"
+  "Brassica rapa subsp. sylvestris var. esculenta",
+  "Brassica rapa subsp. rapa var. cymosa"
  ],
  "name_de": "Cima di Rapa (Stängelkohl)",
  "family": "Brassicaceae",
@@ -12,124 +12,254 @@
  "location": {
   "outdoor": true,
   "greenhouse": false,
-  "container": false,
+  "container": true,
   "indoor_only": false
  },
  "soil": {
-  "sand": "good",
+  "sand": "ok",
   "loam": "good",
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Durchlässiger, humoser, mäßig nährstoffreicher Boden; Verpflanzschock und Hitze fördern das Schossen. Staunässe und schwerer Ton vermeiden.",
+ "soil_note": "Sonnig bis leicht schattig, durchlässiger Boden, der mit reichlich gut verrottetem Kompost angereichert wurde. Schwere Böden mit Kompost lockern, sehr leichte Sandböden regelmäßig wässern (Bewertung von Sand/Ton geschätzt).",
  "ph": [
   6.0,
-  7.0
+  7.5
  ],
  "height_cm": [
   30,
-  100
+  45
  ],
  "spread_cm": [
-  25,
-  40
+  15,
+  30
  ],
- "area_m2": 0.1,
+ "area_m2": 0.06,
  "timing": {
-  "pre_cultivate": "optional",
+  "pre_cultivate": "no",
   "indoor_sow_weeks": null,
-  "transplant_weeks": [
-   -4,
-   0
-  ],
+  "transplant_weeks": null,
   "direct_sow_weeks": [
-   -6,
-   0
+   -8,
+   -6
   ],
   "autumn_sow_weeks": [
-   -11,
-   -3
+   -10,
+   -8
   ],
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 8
+  "weeks_to_transplant": null,
+  "min_soil_temp_c": null
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    -4,
+    4
+   ]
+  },
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    -5,
+    2
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  30,
+  70
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": null
  },
  "pricking": {
   "needed": false,
-  "when": "Wird bevorzugt direkt gesät und nicht pikiert.",
-  "how": "Bei Anzucht in Multitopfplatten ohne Pikieren auspflanzen (bei 5-6 Blättern); Verpflanzschock fördert vorzeitiges Schossen."
+  "when": "Nicht nötig, Direktsaat an Ort und Stelle.",
+  "how": "Auf 10–15 cm in der Reihe vereinzeln, sobald die Sämlinge gedrängt stehen."
  },
  "companions": {
   "good": [
    {
     "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
+    "name": "Kopfsalat",
+    "why": "Gilt in der BUND-Tabelle als guter Nachbar der Kohlgewächse (hier als Stellvertreter für den Stängelkohl, einen Rübenkohl).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "apium-graveolens",
+    "name": "Sellerie",
+    "why": "Gilt in der BUND-Tabelle als guter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "spinacia-oleracea",
+    "name": "Spinat",
+    "why": "Gilt in der BUND-Tabelle als guter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    }
   ],
   "bad": [
    {
     "art": "brassica-oleracea",
-    "name": "andere Kohlarten (Folgekultur)",
-    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
+    "name": "Andere Kohlarten",
+    "why": "Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile für den Rübenkohl); zudem nicht nach anderen Kohlgewächsen anbauen (Fruchtfolge, SARE).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "allium-cepa",
+    "name": "Zwiebel",
+    "why": "Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Gilt in der BUND-Tabelle als schlechter Nachbar der Kohlgewächse (Stellvertreter-Zeile).",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    }
   ]
  },
  "clearing": {
   "method": "pull",
-  "note": "Nach der Ernte der Blütentriebe Pflanzen samt Wurzeln entfernen.",
+  "note": "Nach der Ernte der Blütentriebe Pflanzen mitsamt Wurzel herausziehen (Kohlhernie-Gefahr: Wurzeln nicht im Boden lassen).",
   "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
+  "compost_note": "Gesunde Pflanzen zerkleinert kompostieren; Pflanzen mit Kohlhernie oder Wurzelfliegenbefall in den Restmüll."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "schaetzung",
+  "location": "schaetzung",
   "soil": "recherche",
   "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche",
-  "location": "recherche",
-  "clearing": "recherche",
-  "height_cm": "schaetzung",
+  "height_cm": "recherche",
   "spread_cm": "schaetzung",
   "area_m2": "schaetzung",
+  "timing": "recherche",
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
   "pricking": "schaetzung",
-  "companions": "schaetzung"
+  "companions": "recherche",
+  "clearing": "schaetzung"
  },
- "quellen": {
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://pubs.ext.vt.edu/426/426-403.html",
+    "quote": "It can be sown in spring to raise as an annual or sown in fall to raise as a biennial."
+   },
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "Broccoli rabe is a cool-season plant that can be grown as an annual in USDA Hardiness Zones 3 through 10, planted either in spring or in fall."
+   }
+  ],
   "soil": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "Broccoli rabe should be grown in full sun or light shade in well-drained soil that has been amended with plenty of well-rotted compost."
+   }
   ],
   "ph": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "Soil pH: 6.0-7.5, slightly acidic to neutral"
+   }
   ],
   "timing": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "For spring plantings, start seeds four to six weeks before your last average spring frost date. For an autumn crop, sow eight to 10 weeks before your first average fall frost."
+   },
+   {
+    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+    "quote": "In the northern United States, start planting in April and end in May"
+   }
   ],
-  "frost": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  "days_to_harvest": [
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "Time to maturity: 30-70 days"
+   },
+   {
+    "url": "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+    "quote": "Your crop should be ready for its first harvest about six to eight weeks after sowing, depending on your selected variety."
+   }
   ],
-  "lifecycle": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
+  "height_cm": [
+   {
+    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+    "quote": "For mature harvest, the greens are 12–18 inches tall with small broccoli heads."
+   }
   ],
-  "location": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
-   "https://www.rhs.org.uk/plants/157220/brassica-rapa-ruvo-group/details"
-  ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
+  "companions": [
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+   },
+   {
+    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/",
+    "quote": "Broccoli rabe should not follow after other cole crops."
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+   },
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+   }
   ]
  },
- "updated": "2026-11-29",
+ "quellen": {
+  "lifecycle": [
+   "https://pubs.ext.vt.edu/426/426-403.html",
+   "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/"
+  ],
+  "soil": [
+   "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/"
+  ],
+  "ph": [
+   "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/"
+  ],
+  "timing": [
+   "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/"
+  ],
+  "days_to_harvest": [
+   "https://gardenerspath.com/plants/vegetables/grow-broccoli-rabe/"
+  ],
+  "height_cm": [
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/"
+  ],
+  "companions": [
+   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/broccoli-rabe/"
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate geprüft; pH auf 6,0–7,5 und Kulturdauer auf 30–70 Tage an die Zitate angepasst, Aussaatfenster (Frühjahr -8..-6, Herbst -10..-8 Wochen) nach Quelle umgerechnet. Nachbarn stammen aus der BUND-Zeile Kohlgewächse (Stellvertreter, im Text vermerkt).",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

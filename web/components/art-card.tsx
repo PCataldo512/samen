@@ -6,6 +6,8 @@ import { cn } from 'cn'
 import { areaPerPlant, type CalendarMonths } from '@/lib/climate'
 import { familyColor } from '@/lib/family-colors'
 import { withBase } from '@/lib/url'
+import { useClimate } from '@/components/climate/climate-context'
+import { AdviceBadges } from '@/components/advice/advice-list'
 import { MONTHS_DE, RATING_LABELS, SOIL_LABELS, type ArtGroup, type Rating, type SoilType } from '@/lib/types'
 
 const ROWS = [
@@ -50,6 +52,7 @@ const num = (n: number) => n.toLocaleString('de-DE', { maximumFractionDigits: 2 
 
 export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }) {
   const { art, varieties } = group
+  const { climate } = useClimate()
   const first = varieties[0].packets[0]
   const [imgOk, setImgOk] = useState(!!first.photo)
   const area = areaPerPlant(first, art)
@@ -77,7 +80,10 @@ export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }
             </Link>
           </h3>
           <p className="text-xs italic text-muted-foreground">{art.taxon}</p>
-          <p className="mt-0.5 text-xs font-medium" style={{ color }}>{art.family}</p>
+          <p className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium" style={{ color }}>
+            {art.family}
+            <AdviceBadges art={art} climate={climate} />
+          </p>
         </div>
       </div>
 

@@ -7,7 +7,8 @@ import { familyColor } from '@/lib/family-colors'
 import { Section } from '@/components/seed-detail/section'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
 import { ClimateCalendar } from '@/components/art-detail/climate-calendar'
-import { Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
+import { AdviceList } from '@/components/advice/advice-list'
+import { ClimateNeedsBlock, Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
 
 export const dynamicParams = false
 
@@ -59,6 +60,8 @@ export default async function ArtPage({ params }: Props) {
         </div>
       </header>
 
+      <AdviceList art={art} />
+
       {rec && <ReviewNotice art={rec} />}
 
       <Section title="Sorten & Tüten">
@@ -87,6 +90,8 @@ export default async function ArtPage({ params }: Props) {
         <ClimateCalendar packet={first} art={art} />
         {rec ? <><SourceBadge kind={rec.sources?.timing} className="!ml-0 mt-2" /><Quellen art={rec} keys={['timing']} /></> : <Pending />}
       </Section>
+
+      {rec && <ClimateNeedsBlock art={rec} />}
 
       {rec ? (
         <ProfileSections art={rec} known={known} />

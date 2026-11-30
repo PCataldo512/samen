@@ -20,7 +20,7 @@
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Humoser, tiefgründiger, lockerer Lehm. Auf schwerem Ton bleiben die Knollen klein und verformt, Krustenbildung stört den Auflauf; auf Sand Trockenheit. Borbedürftig; Kalk- und Humusversorgung sichern, kein frischer Mist.",
+ "soil_note": "Tiefgründiger, humoser, lockerer Boden ohne Staunässe, möglichst steinarm; sonniger Standort. Kompost vor der Saat einarbeiten, kein frischer Mist. Sand und Ton 'ok' aus den Bodenhinweisen abgeleitet.",
  "ph": [
   6.0,
   7.5
@@ -30,92 +30,349 @@
   50
  ],
  "spread_cm": [
-  15,
-  25
+  10,
+  30
  ],
- "area_m2": 0.04,
+ "area_m2": 0.03,
  "timing": {
   "pre_cultivate": "no",
   "indoor_sow_weeks": null,
   "transplant_weeks": null,
   "direct_sow_weeks": [
-   -4,
-   6
+   -5,
+   9
   ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": null,
   "min_soil_temp_c": 8
  },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    4,
+    22
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  60,
+  150
+ ],
+ "climate_needs": {
+  "heat": "medium",
+  "min_july_mean_c": null,
+  "min_frost_free_days": null,
+  "winter_min_c": null
+ },
  "pricking": {
   "needed": false,
-  "when": "Entfällt.",
-  "how": "Direktsaat 2–3 cm tief; die Knäuel enthalten mehrere Keimlinge, daher später auf 8–10 cm vereinzeln."
+  "when": "Entfällt; Vereinzeln nach den ersten Laubblättern.",
+  "how": "Direktsaat 2–3 cm tief; Knäuelsamen ergeben mehrere Sämlinge, überzählige auf mindestens 10 cm Abstand vereinzeln."
  },
  "companions": {
   "good": [
    {
     "art": "allium-cepa",
     "name": "Zwiebel",
-    "why": "Traditionelle Mischkultur-Empfehlung, kein belegter Effekt."
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "allium-sativum",
+    "name": "Knoblauch",
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
    },
    {
     "art": "brassica-oleracea-kohlrabi",
     "name": "Kohlrabi",
-    "why": "Traditionelle Mischkultur-Empfehlung, kein belegter Effekt."
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "brassica-oleracea-weisskohl",
+    "name": "Kohl",
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+   },
+   {
+    "art": "cucumis-sativus",
+    "name": "Gurke",
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+   },
+   {
+    "art": "lactuca-sativa",
+    "name": "Kopfsalat",
+    "why": "Als gute Nachbarin der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+   },
+   {
+    "art": "anethum-graveolens",
+    "name": "Dill",
+    "why": "Dill fördert die Keimfähigkeit, beschleunigt das Auflaufen und vertreibt Blattläuse.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
    }
   ],
   "bad": [
    {
     "art": "spinacia-oleracea",
     "name": "Spinat",
-    "why": "Gleiche Familie (Fuchsschwanzgewächse), teilt Krankheiten und Nährstoffbedarf."
+    "why": "Als ungünstiger Nachbar der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "zea-mays",
+    "name": "Mais",
+    "why": "Als ungünstiger Nachbar der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
    },
    {
     "art": "beta-vulgaris-mangold",
     "name": "Mangold",
-    "why": "Gleiche Art, gleiche Schädlinge und Krankheiten."
+    "why": "Gleiche Gattung; als ungünstiger Nachbar gelistet, gleiche Krankheiten.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "daucus-carota",
+    "name": "Möhre",
+    "why": "Als ungünstiger Nachbar der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Als ungünstiger Nachbar der Roten Bete gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+   },
+   {
+    "art": "solanum-tuberosum",
+    "name": "Kartoffel",
+    "why": "Nicht direkt neben Kartoffeln pflanzen.",
+    "source": "recherche",
+    "quelle": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
    }
   ]
  },
  "clearing": {
   "method": "pull",
-  "note": "Knollen im Herbst vor starkem Frost (ab ca. -3 °C) mit der Grabegabel lockern, ausziehen, Laub 2–3 cm über der Knolle abdrehen; Laub als Mulch oder Kompost nutzen.",
+  "note": "Knollen im Herbst vor starkem Frost aus dem Beet ziehen (Grabegabel lockern), Laub abdrehen statt schneiden, damit sie nicht ausbluten.",
   "compost": "yes",
   "compost_diseased": "no",
-  "compost_note": "Gesundes Laub kompostieren; bei Blattfleckenkrankheiten (Cercospora) entsorgen."
+  "compost_note": "Gesundes Laub kompostieren oder mulchen; bei Blattfleckenkrankheiten entsorgen. Mindestens drei Jahre Anbaupause zu Rote Bete, Mangold und Spinat."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "recherche",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "schaetzung",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "schaetzung",
-  "lifecycle": "recherche"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
+  "lifecycle": [
+   "https://pflanzjahr.de/rote-bete-anbauen/"
+  ],
+  "frost": [
+   "https://www.farmersalmanac.com/how-to-grow-beets",
+   "https://pflanzjahr.de/rote-bete-anbauen/"
+  ],
+  "location": [
+   "https://pflanzjahr.de/rote-bete-anbauen/"
+  ],
   "soil": [
-   "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf",
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf"
+   "https://pflanzjahr.de/rote-bete-anbauen/",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
   ],
   "ph": [
-   "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_35406.pdf"
+   "https://pflanzjahr.de/rote-bete-anbauen/",
+   "https://www.farmersalmanac.com/how-to-grow-beets",
+   "https://www.growseed.co.uk/growing-beetroot-the-complete-guide-from-seed-to-harvest.html"
+  ],
+  "area_m2": [
+   "https://pflanzjahr.de/rote-bete-anbauen/"
   ],
   "timing": [
-   "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf"
+   "https://pflanzjahr.de/rote-bete-anbauen/",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+   "https://www.farmersalmanac.com/how-to-grow-beets"
   ],
-  "lifecycle": [
-   "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_rote_beete_flyer_bf.pdf"
+  "days_to_harvest": [
+   "https://pflanzjahr.de/rote-bete-anbauen/",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+  ],
+  "pricking": [
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/"
+  ],
+  "companions": [
+   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+   "https://www.gardeningknowhow.com/edible/vegetables/beets/beet-companion-plants.htm"
+  ],
+  "clearing": [
+   "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+   "https://pflanzjahr.de/rote-bete-anbauen/"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Lebensform zweijährig, für die Rübenernte einjährig kultiviert"
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://www.farmersalmanac.com/how-to-grow-beets",
+    "quote": "In the fall, beets can be left in the ground until after a hard frost."
+   },
+   {
+    "url": "https://www.farmersalmanac.com/how-to-grow-beets",
+    "quote": "They sweeten after a light freeze."
+   },
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Lagerware zu spät oder verletzt ernten: Vor Frost herausnehmen"
+   }
+  ],
+  "location": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Im Kübel: Runde Sorten in einem ausreichend großen, tiefen Gefäß mit Abzugslöchern anbauen."
+   },
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Standort sonnig; heller Halbschatten bedingt möglich"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "tiefgründiger, humoser Boden ohne Staunässe"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Da Rote Bete zu den Tiefwurzlern zählt, eignen sich für den Anbau der Pflanzen tiefgründige Böden"
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Ein pH-Wert um 6–7 ist eine Orientierung"
+   },
+   {
+    "url": "https://www.farmersalmanac.com/how-to-grow-beets",
+    "quote": "Aim for a pH of 6.0 to 7.5."
+   },
+   {
+    "url": "https://www.growseed.co.uk/growing-beetroot-the-complete-guide-from-seed-to-harvest.html",
+    "quote": "Beetroot prefers a light, fertile, well-drained bed with a pH around 6.5–7.5."
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Ein gut handhabbarer Standard ist 10 × 30 cm mit rund 33 Pflanzen pro m²"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Direktsaat: Meist April bis Juli in erwärmten Boden säen. Etwa 8 °C sind eine Orientierung für den Start"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Hat sich Ende April der Boden genügend erwärmt, kannst du die Rote Bete im Freiland aussäen."
+   },
+   {
+    "url": "https://www.farmersalmanac.com/how-to-grow-beets",
+    "quote": "Sow direct about 2 to 4 weeks before your last frost, then again for a fall crop."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "junge Rüben oft nach etwa 60–90 Tagen; größere Lagerrüben häufig nach 120–150 Tagen"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Kulturdauer/Erntereif: etwa 3-4 Monate"
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "vereinzele die Pflanzen nach Ausbildung der ersten Laubblätter auf mindestens 10 cm"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+    "quote": "Bohnenkraut , Buschbohnen , Dill , Fenchel , Gurken , Knoblauch, Kohl , Kohlrabi , Koriander, Pastinake, Pflücksalat , Tomaten , Zucchini , Zwiebeln"
+   },
+   {
+    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+    "quote": "Kartoffeln , Lauch , Mais , Mangold , Möhren , Spinat"
+   },
+   {
+    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+    "quote": "Dill : fördert die Keimfähigkeit und beschleunigt das Auflaufen, vertreibt Blattläuse"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Rote Bete verträgt sich im Beet gut mit Kohl, Knoblauch, Gurken, Salat und Kräutern wie Dill, Kümmel und Koriander."
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Du solltest die roten Schönheiten allerdings nicht direkt neben Kartoffeln, Mais oder Spinat pflanzen."
+   },
+   {
+    "url": "https://www.gardeningknowhow.com/edible/vegetables/beets/beet-companion-plants.htm",
+    "quote": "Broccoli Brussels sprouts Bush beans Cabbage Cauliflower Chard Kohlrabi Lettuce Onions"
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Im Herbst ziehst du die Knollen aus dem Beet"
+   },
+   {
+    "url": "https://www.meine-ernte.de/pflanzen-a-z/gemuese/rote-bete/",
+    "quote": "Laub abdrehen, nicht schneiden, damit sie nicht ausbluten"
+   },
+   {
+    "url": "https://pflanzjahr.de/rote-bete-anbauen/",
+    "quote": "Auf derselben Fläche mindestens drei volle Jahre ohne diese Familie einplanen."
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate und Stützung geprüft; zweijährig bleibt botanisch richtig, Rodung (ziehen, Laub abdrehen) und Ernte bis Oktober entsprechen einer einjährig kultivierten Rübe. Erntefenster (Schätzung) auf Woche 4-22 vorgezogen (Junge Rüben nach 60 Tagen); Kartoffel als ungünstige Nachbarin aus vorhandenem Zitat ergänzt.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

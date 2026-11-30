@@ -20,18 +20,18 @@
   "clay": "poor",
   "humus": "good"
  },
- "soil_note": "Tiefgründiger, steinfreier, tief gelockerter sandiger Lehm bis humoser Sandboden. Schwerer Ton führt zu kurzen, verformten, gegabelten Wurzeln und Krustenbildung. Kein frischer Mist oder Kompost im Saatjahr (Möhrenfliege, Beinigkeit).",
+ "soil_note": "Tiefgründiger, lockerer, steinfreier, humusreicher Sand- bis Lehmboden. Zu fester Lehm und schwerer Ton führen zu krummen, verzweigten Wurzeln; dort Dämme, Hochbeet oder kurze Sorten wählen (Sand abgeleitet aus \"sandy loam\"). Kein frischer Mist oder Kompost im Saatjahr.",
  "ph": [
   6.0,
-  7.0
+  6.8
  ],
  "height_cm": [
   30,
   50
  ],
  "spread_cm": [
-  10,
-  20
+  5,
+  10
  ],
  "area_m2": 0.03,
  "timing": {
@@ -40,93 +40,289 @@
   "transplant_weeks": null,
   "direct_sow_weeks": [
    -8,
-   2
+   6
   ],
   "autumn_sow_weeks": null,
   "weeks_to_transplant": null,
-  "min_soil_temp_c": 8
+  "min_soil_temp_c": 5
+ },
+ "harvest_windows": [
+  {
+   "anchor": "last_frost",
+   "weeks": [
+    8,
+    26
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  80,
+  140
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": 60,
+  "winter_min_c": null
  },
  "pricking": {
   "needed": false,
-  "when": "Entfällt.",
-  "how": "Möhren bilden eine Pfahlwurzel und werden direkt gesät (1–2 cm tief); später auf 3–5 cm vereinzeln, Samen keimen langsam (2–3 Wochen), feucht halten."
+  "when": "Entfällt; Möhren werden direkt gesät.",
+  "how": "Nicht pikieren (Pfahlwurzel). Stattdessen vereinzeln, sobald die Pflanzen 3-4 echte Blätter haben: auf 3-5 cm Abstand in der Reihe (bei knolligen Sorten 10 cm)."
  },
  "companions": {
   "good": [
    {
     "art": "allium-cepa",
     "name": "Zwiebel",
-    "why": "Der Zwiebelgeruch soll die Möhrenfliege irritieren; in Reihenkultur verbreitet empfohlen, Wirkung nur teilweise belegt."
+    "why": "Der Zwiebelgeruch hält laut Ratgebern die Möhrenfliege fern; in der BUND-Tabelle als gute Nachbarin gelistet. Die Wirkung ist nur teilweise belegt.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Wie Zwiebel gegen die Möhrenfliege empfohlen; BUND-Tabelle: gute Nachbarin.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "allium-sativum",
+    "name": "Knoblauch",
+    "why": "In der BUND-Tabelle als gute Nachbarin gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    },
    {
     "art": "raphanus-sativus",
     "name": "Radieschen",
-    "why": "Markiert die Reihe und lockert beim Ernten; Erfahrungswert."
+    "why": "In der BUND-Tabelle als gute Nachbarin gelistet; markiert die langsam keimende Reihe.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "pisum-sativum",
+    "name": "Erbse",
+    "why": "In der BUND-Tabelle als gute Nachbarin gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+   },
+   {
+    "art": "solanum-lycopersicum",
+    "name": "Tomate",
+    "why": "In der BUND-Tabelle als gute Nachbarin gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
    }
   ],
   "bad": [
    {
-    "art": "levisticum-officinale",
-    "name": "Liebstöckel",
-    "why": "Gleiche Familie (Doldenblütler), teilt Möhrenfliege und Krankheiten."
-   },
-   {
     "art": "petroselinum-crispum",
     "name": "Petersilie",
-    "why": "Gleiche Familie, teilt Möhrenfliege; Anbaupause einhalten."
+    "why": "Gleiche Familie (Doldenblütler), teilt Möhrenfliege und Krankheiten; Anbaupause einhalten.",
+    "source": "volkswissen",
+    "quelle": null
+   },
+   {
+    "art": "levisticum-officinale",
+    "name": "Liebstöckel",
+    "why": "Gleiche Familie (Doldenblütler), teilt Möhrenfliege und Krankheiten.",
+    "source": "volkswissen",
+    "quelle": null
    }
   ]
  },
  "clearing": {
   "method": "pull",
-  "note": "Möhren vor starkem Frost mit der Grabegabel lockern und herausziehen; Laub entfernen. Nur gesunde, unverletzte Möhren in feuchtem Sand einlagern (2–6 Monate).",
-  "compost": "yes",
+  "note": "Bei festem Boden zuerst mit der Grabegabel lockern, dann herausziehen. Kraut abdrehen; nur gesunde, unverletzte Möhren in feuchtem Sand einlagern. Im Beet überwinternde Möhren vor Frost mit Stroh oder Vlies abdecken.",
+  "compost": "chopped",
   "compost_diseased": "no",
-  "compost_note": "Laub und Reste gesunder Pflanzen kompostieren; bei Fäule oder Schwärze (Alternaria) entsorgen. Anbaupause 3–4 Jahre."
+  "compost_note": "Laub und Reste gesunder Pflanzen kompostieren; bei Fäule oder Schwärze (Alternaria) in den Restmüll. Anbaupause 3-5 Jahre."
  },
  "sources": {
+  "lifecycle": "recherche",
+  "frost": "recherche",
+  "location": "schaetzung",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "schaetzung",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "recherche"
+  "harvest_windows": "schaetzung",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
+  "pricking": "recherche",
+  "companions": "recherche",
+  "clearing": "recherche"
  },
  "quellen": {
-  "soil": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
-   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
-  ],
-  "ph": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
-   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
-  ],
-  "timing": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20105.pdf",
-   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
-  ],
-  "clearing": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20105.pdf"
+  "lifecycle": [
+   "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia"
   ],
   "frost": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf",
-   "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips"
+   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+   "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php"
   ],
-  "lifecycle": [
-   "https://www.gartenakademie.sachsen.de/download/2_GAK_Fachtext_Moehre.pdf"
+  "soil": [
+   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+   "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/carrots.php",
+   "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/"
+  ],
+  "ph": [
+   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+   "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia"
+  ],
+  "area_m2": [
+   "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php"
+  ],
+  "timing": [
+   "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+   "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/"
+  ],
+  "days_to_harvest": [
+   "https://www.oekotest.de/bauen-wohnen/Karotten-anbauen-10-Tipps-fuer-Aussaat-und-Pflege_12694_1.html",
+   "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php"
+  ],
+  "pricking": [
+   "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/"
+  ],
+  "companions": [
+   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+   "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/"
+  ],
+  "clearing": [
+   "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+   "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+   "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "lifecycle": [
+   {
+    "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+    "quote": "Technically, carrots are an edible biennial herb."
+   }
+  ],
+  "frost": [
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+    "quote": "Carrots are hardy and can tolerate light frost."
+   },
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Temperatures down to 32°F do not seriously damage plants."
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+    "quote": "Deep loose fertile soils; sandy loam or soils with high organic content; avoid rocky soils"
+   },
+   {
+    "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/carrots.php",
+    "quote": "In heavy clay soils, grow shorter varieties of carrots on raised beds of soil."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/",
+    "quote": "wobei ein zu fester Lehmboden allerdings für krumme und verzweigte Möhren sorgen kann."
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+    "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
+   },
+   {
+    "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+    "quote": "an optimal soil pH of 6.0 to 6.8."
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Thin seedling carrots to 3 inches apart in the row with rows 12-18 inches apart."
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Plant 2-3 weeks before the last frost."
+   },
+   {
+    "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+    "quote": "approximately four weeks before the last frost date."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+    "quote": "frühe Sorten im März säen und ab Mai ernten mittlere Sorten im April säen und im Sommer ernten späte Lagersorten von Mai bis Juli säen und im Herbst ernten"
+   },
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Seeds germinate best at 55-65°F and require 14-21 days to emerge."
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://www.oekotest.de/bauen-wohnen/Karotten-anbauen-10-Tipps-fuer-Aussaat-und-Pflege_12694_1.html",
+    "quote": "Frühe Karottensorten benötigen ungefähr 80 bis 90 Tage von der Aussaat bis zur Ernte."
+   },
+   {
+    "url": "https://www.oekotest.de/bauen-wohnen/Karotten-anbauen-10-Tipps-fuer-Aussaat-und-Pflege_12694_1.html",
+    "quote": "Mittelfrühe und mittelspäte Sorten : 100 bis 140 Tage von der Aussaat bis zur Ernte."
+   },
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Generally roots are mature in 70-100 days from seeding."
+   }
+  ],
+  "pricking": [
+   {
+    "url": "https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php",
+    "quote": "Seeded carrots should be spaced 2-3 inches between plants in the row with rows 12-18 inches apart."
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+    "quote": "Der Pflanzabstand zwischen den einzelnen Pflänzchen sollte nach dem sogenannten Pikieren etwa fünf Zentimeter betragen, bei sehr knolligen Sorten eher zehn Zentimeter."
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+    "quote": "Möhren Zwiebeln, Zichoriensalat, Tomaten, Schwarz­ wurzeln, Erbsen, Dill, Lauch/Porree, Knoblauch, Radieschen/Rettich, Mangold"
+   },
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+    "quote": "Gute Nachbarn für Möhren: Zwiebeln , Lauch, Knoblauch , Radieschen, Salat , Mangold und Erbsen."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/",
+    "quote": "Lauch und Zwiebeln eignen sich besonders gut als Pflanzpartner, da ihr Geruch Schädlinge wie die Möhrenfliege abschreckt."
+   }
+  ],
+  "clearing": [
+   {
+    "url": "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/moehren-pflanzen/",
+    "quote": "Ist die Erde etwas fester und lehmig, lockerst du sie zuerst vorsichtig mit einer Grabegabel und ziehst die Rüben anschließend heraus."
+   },
+   {
+    "url": "https://extension.wvu.edu/lawn-gardening-pests/gardening/wv-garden-guide/growing-carrots-in-west-virginia",
+    "quote": "Fall plantings can be left in the garden after a light frost; however, they should be mulched with straw before a freeze."
+   },
+   {
+    "url": "https://utopia.de/ratgeber/moehren-saeen-so-baust-du-das-wurzelgemuese-selbst-an/",
+    "quote": "Es müssen mindestens drei Jahre vergehen, bevor du an diesem Standort wieder Möhren säen kannst."
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Alle Zitate per Skript und gegen die BUND-Tabelle (Möhren-Zeile, nur gute Nachbarn) geprüft; Werte, Anker-Umrechnung und Kalender (Saat ab Ende März, Ernte Juni bis Anfang November) stimmen mit den Belegen überein. Nichts herabgestuft.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }

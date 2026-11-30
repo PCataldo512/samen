@@ -5,6 +5,7 @@ import { useClimate } from './climate-context'
 import { MONTHS_LONG } from './art-months'
 import { MonthLanes } from './month-lanes'
 import { FrostTimeline } from './frost-timeline'
+import { ClimateBanner } from './climate-banner'
 
 export function ThisMonth({ groups }: { groups: ArtGroup[] }) {
   const { climate } = useClimate()
@@ -19,6 +20,7 @@ export function ThisMonth({ groups }: { groups: ArtGroup[] }) {
 
   return (
     <section aria-labelledby="this-month" className="mx-auto max-w-6xl px-4 py-8 md:px-6">
+      <ClimateBanner />
       <div className="rounded-2xl border border-border bg-gradient-to-b from-secondary/60 to-card p-4 md:p-6">
         <div className="flex flex-wrap items-center gap-3">
           <div>

@@ -1,153 +1,315 @@
 {
- "art": "cucurbita-pepo-zucchini",
- "taxon": "Cucurbita pepo",
- "synonyms": [
-  "Cucurbita pepo subsp. pepo convar. giromontiina"
- ],
- "name_de": "Zucchini",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Lockerer, humoser, tiefgründiger Boden; Starkzehrer (ca. 3 l Kompost je Pflanze). Auf leichten, sauren Sandböden Magnesiummangel möglich (Bodenprobe, ggf. dolomitischer Kalk). Auf schwerem Ton Staunässe und Fäulnis vermeiden. Gilt auch für die rankende Sorte 'Rondini' (rankend, Platz ca. 2 m × 1 m).",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  40,
-  80
- ],
- "spread_cm": [
-  80,
-  120
- ],
- "area_m2": 1.0,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -4,
-   -1
+  "art": "cucurbita-pepo-zucchini",
+  "taxon": "Cucurbita pepo",
+  "synonyms": [
+    "Cucurbita pepo subsp. pepo convar. giromontiina"
   ],
-  "transplant_weeks": [
-   0,
-   2
-  ],
-  "direct_sow_weeks": [
-   0,
-   4
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 15
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren; Zucchini vertragen Wurzelstörungen schlecht.",
-  "how": "Ab April in Einzeltöpfe säen (1–2 Samen, 2–3 cm tief, 15–25 °C), nur eine Pflanze je Topf behalten (überzählige abschneiden). Alternativ ab Mai in Pöckchen mit Erde direkt aussäen."
- },
- "companions": {
-  "good": [
-   {
-    "art": "tropaeolum-majus",
-    "name": "Kapuzinerkresse",
-    "why": "Zieht Bestäuber an; Blattlauswirkung nicht belegt."
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Buschbohne",
-    "why": "Bodendeckung und Stickstoffsammler; Praxis, nicht belegt."
-   },
-   {
-    "art": "zea-mays",
-    "name": "Mais",
-    "why": "Traditionelle Mischkultur mit Kürbis; nicht belegt."
-   }
-  ],
-  "bad": [
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Gleiche Krankheiten (Mehltau, Gurkenmosaikvirus) und Schädlinge."
-   },
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Konkurrenz um Nährstoffe und Wasser; beide Starkzehrer."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der letzten Ernte bzw. vor dem ersten Frost (Oktober) Pflanzen samt Wurzeln entfernen; alte Blätter bei Mehltau früh abschneiden.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Pflanzen zerkleinert kompostieren. Bei Echtem Mehltau, Sclerotinia-Welke, Weichfäule oder Gurkenmosaikvirus entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "recherche",
-  "location": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "soil": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ],
+  "name_de": "Zucchini",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Locker, humos und nährstoffreich (Starkzehrer), keine Staunässe. Die Bodenbewertung ist geschätzt, nur der pH-Wert ist belegt. Gilt auch für die rankende Sorte 'Rondini'.",
   "ph": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+    6.0,
+    6.5
   ],
-  "timing": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  "height_cm": [
+    30,
+    90
   ],
-  "pricking": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  "spread_cm": [
+    100,
+    150
   ],
-  "clearing": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
-   "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Boden_Pflanze"
+  "area_m2": 1.5,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -5,
+      -3
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": [
+      0,
+      4
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      4
+    ],
+    "min_soil_temp_c": 21
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        7,
+        22
+      ]
+    }
   ],
-  "location": [
-   "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf",
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
+  "days_to_harvest": [
+    50,
+    65
   ],
-  "frost": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ],
-  "lifecycle": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 17,
+    "min_frost_free_days": 120,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren: Einzeln in Töpfe säen und nur eine Pflanze je Topf behalten.",
+    "how": "Ab Mitte April je 1–2 Samen in einen Einzeltopf säen (Keimtemperatur 18–22 °C), ab Mitte Mai mit Ballen auspflanzen. Alternativ ab Mitte Mai direkt ins Beet säen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-coccineus",
+        "name": "Stangenbohne",
+        "why": "Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "allium-porrum",
+        "name": "Lauch",
+        "why": "Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "tropaeolum-majus",
+        "name": "Kapuzinerkresse",
+        "why": "Gut neben Zucchini platziert (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Gute Zucchini-Nachbarn laut Für Sie; klassische Drei-Schwestern-Mischkultur mit Bohne und Kürbis.",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      },
+      {
+        "art": "tagetes",
+        "name": "Studentenblume (Tagetes)",
+        "why": "Gute Zucchini-Nachbarn laut Für Sie.",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      }
+    ],
+    "bad": [
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Beides Starkzehrer: nicht unmittelbar nebeneinander pflanzen (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Beide Starkzehrer, konkurrieren um Nährstoffe, Wasser und Platz (Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Laut BUND-Tabelle schlechter Nachbar der Kürbisgewächse (Kürbis-Zeile); gemeinsame Krankheiten wie Mehltau.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der letzten Ernte oder vor dem ersten Frost die Pflanzen mitsamt Wurzel entfernen; reife Früchte vorher ernten.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Bei Mehltau oder Virusbefall in den Restmüll; gesunde Ranken zerkleinert kompostieren."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "schaetzung",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
+    ],
+    "frost": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+      "https://www.gartenjournal.net/zucchini-standort"
+    ],
+    "ph": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/"
+    ],
+    "height_cm": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
+    ],
+    "area_m2": [
+      "https://www.gartenjournal.net/zucchini-standort"
+    ],
+    "timing": [
+      "https://extension.sdstate.edu/how-grow-it-summer-squash",
+      "https://www.gartenjournal.net/zucchini-anzucht",
+      "https://utopia.de/ratgeber/zucchini-vorziehen-schritt-fuer-schritt-anleitung/"
+    ],
+    "days_to_harvest": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+      "https://www.gartenjournal.net/zucchini-anzucht"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.gartenjournal.net/zucchini-standort",
+      "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
+        "quote": "Life Cycle: Annual Recommended Propagation Strategy: Seed"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "they do not tolerate frost"
+      },
+      {
+        "url": "https://www.gartenjournal.net/zucchini-standort",
+        "quote": "Da die Pflanzen sehr frostempfindlich sind, gelingt der Zucchini-Anbau für Anfänger am besten, wenn sie erst nach den Eisheiligen ins Freiland gesetzt werden."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
+        "quote": "Height: 1 ft. 0 in. - 3 ft. 0 in."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.gartenjournal.net/zucchini-standort",
+        "quote": "Etwa 1,5 bis 2m² benötigt die Zucchini."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://extension.sdstate.edu/how-grow-it-summer-squash",
+        "quote": "Plant summer squash after the chance of frost has passed, or when soil temperatures reach 70° Fahrenheit"
+      },
+      {
+        "url": "https://extension.sdstate.edu/how-grow-it-summer-squash",
+        "quote": "Direct seeding is the preferred method for starting squash"
+      },
+      {
+        "url": "https://www.gartenjournal.net/zucchini-anzucht",
+        "quote": "Beginnen Sie ungefähr Mitte April mit der Aussaat"
+      },
+      {
+        "url": "https://www.gartenjournal.net/zucchini-anzucht",
+        "quote": "ab Mitte Mai ins Freie gepflanzt werden"
+      },
+      {
+        "url": "https://utopia.de/ratgeber/zucchini-vorziehen-schritt-fuer-schritt-anleitung/",
+        "quote": "beginnst du mit der Anzucht drei bis vier Wochen vor dem letzten Frost"
+      },
+      {
+        "url": "https://utopia.de/ratgeber/zucchini-vorziehen-schritt-fuer-schritt-anleitung/",
+        "quote": "Nach spätestens vier Wochen sollten die Zucchini neben den Keimblättern noch zwei weitere Blätter gebildet haben."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "Summer squash is ready to be harvested 50 to 65 days after seeds are planted."
+      },
+      {
+        "url": "https://www.gartenjournal.net/zucchini-anzucht",
+        "quote": "Die ersten Früchte können etwa sechs bis acht Wochen nach der Aussaat geerntet werden"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.gartenjournal.net/zucchini-standort",
+        "quote": "Im Gemüsebeet ist sie gut neben Stangenbohnen , Lauch, Spinat , Kapuzinerkresse und Zwiebeln platziert."
+      },
+      {
+        "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+        "quote": "Setzen Sie bei der Mischkultur stattdessen auf gute Zucchini-Nachbarn wie Bohnen, Erbsen, Mangold, Mais, Zwiebeln, Petunien und Tagetes."
+      },
+      {
+        "url": "https://www.gartenjournal.net/zucchini-standort",
+        "quote": "Da auch Kartoffeln Starkzehrer sind, sollte Zucchini nicht unmittelbar daneben angebaut werden."
+      },
+      {
+        "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+        "quote": "Zucchini und Paprika sind im Beet alles andere als empfehlenswert."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate auf den Seiten geprüft und mit den Werten abgeglichen; Stangenbohne bei den Nachbarn auf die Gartenjournal-Quelle umgestellt, da das BUND-Zitat aus der Gurken-Zeile stammte. Übrige Felder bestätigt.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

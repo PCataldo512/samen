@@ -1,124 +1,320 @@
 {
- "art": "solanum-melongena",
- "taxon": "Solanum melongena",
- "synonyms": [],
- "name_de": "Aubergine",
- "family": "Solanaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Tiefgründiger, nährstoffreicher, humoser und warmer Boden; leichte bis mittlere Böden ideal. Schwerer, kalter Ton ist ungeeignet – Kompost einarbeiten, Standort vollsonnig und windgeschützt.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  60,
-  100
- ],
- "spread_cm": [
-  40,
-  60
- ],
- "area_m2": 0.4,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -12,
-   -8
+  "art": "solanum-melongena",
+  "taxon": "Solanum melongena",
+  "synonyms": [],
+  "name_de": "Aubergine",
+  "family": "Solanaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "poor",
+    "humus": "good"
+  },
+  "soil_note": "Locker, humusreich, durchlässig und nährstoffreich; Staunässe vermeiden (Gartenjournal). Die Bewertung der einzelnen Bodenarten (schwerer Ton schlecht, Sand mittel) ist daraus abgeleitet.",
+  "ph": [
+    6.0,
+    7.0
   ],
-  "transplant_weeks": [
-   1,
-   4
+  "height_cm": [
+    60,
+    100
   ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   9,
-   11
+  "spread_cm": [
+    45,
+    60
   ],
-  "min_soil_temp_c": 15
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die ersten echten Laubblätter erscheinen, ca. 2–3 Wochen nach der Aussaat.",
-  "how": "Einzeln in 8–10-cm-Töpfe pikieren und bei ca. 18 °C hell weiterkultivieren; später in 12–14-cm-Töpfe umtopfen. Vor dem Auspflanzen abhärten."
- },
- "companions": {
-  "good": [
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Gartenbohne",
-    "why": "Traditionell als Mischkultur genannt (Erfahrungswert)."
-   },
-   {
-    "art": "ocimum-basilicum",
-    "name": "Basilikum",
-    "why": "Gleiche Wärmeansprüche."
-   }
+  "area_m2": 0.35,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -12,
+      -8
+    ],
+    "transplant_weeks": [
+      1,
+      4
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      8,
+      10
+    ],
+    "min_soil_temp_c": 18
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        12,
+        22
+      ]
+    }
   ],
-  "bad": [
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Gleiche Familie, teilen Krankheiten und Schädlinge (Kartoffelkäfer, Spinnmilben)."
-   },
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Gleiche Familie, Krankheits- und Käferdruck."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der letzten Ernte oder vor dem ersten Frost Pflanzen samt Wurzeln entfernen, Stützen abräumen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub zerkleinert kompostieren; kranke Pflanzen (Welke, Fäulnis) über den Restmüll."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "recherche",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+  "days_to_harvest": [
+    60,
+    80
   ],
-  "timing": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
-  ],
-  "pricking": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
-  ],
-  "frost": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 19,
+    "min_frost_free_days": 150,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Nach etwa 4 bis 6 Wochen, wenn die Keimlinge kräftig genug sind.",
+    "how": "Einzeln in Töpfe pikieren und warm (ab ca. 20 °C) und hell weiterziehen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Buschbohne",
+        "why": "Bohnen reichern den Boden mit Stickstoff an und gelten als gute Nachbarn (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/zucchini-standort"
+      },
+      {
+        "art": "brassica-oleracea",
+        "name": "Kohl",
+        "why": "Kohlarten ergänzen sich im Wachstum; Aubergine soll die Weiße Fliege von Kohl fernhalten (Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+      },
+      {
+        "art": "tagetes",
+        "name": "Studentenblume (Tagetes)",
+        "why": "Häufig empfohlen, um Nematoden und Schädlinge fernzuhalten; Wirkung nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "ocimum-basilicum",
+        "name": "Basilikum",
+        "why": "Häufig empfohlener Mischkulturpartner; Wirkung gegen Schädlinge nicht belegt.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ],
+    "bad": [
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Beides Starkzehrer mit ähnlichen Krankheiten (Gartenjournal, Für Sie).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/paprika-unterpflanzen"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Gleiche Familie: gemeinsame Krankheiten und Schädlinge; in der Gartenjournal-Tabelle als schlechter Nachbar gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der letzten Ernte oder vor dem ersten Frost die Pflanzen mit Wurzel entfernen; reife Früchte vorher ernten.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Kranke Pflanzen in den Restmüll; gesunde zerkleinert kompostieren."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://www.gartenjournal.net/aubergine-anbau",
+      "https://www.extension.umd.edu/resource/growing-eggplant-home-garden"
+    ],
+    "frost": [
+      "https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden.php",
+      "https://www.extension.umd.edu/resource/growing-eggplant-home-garden"
+    ],
+    "location": [
+      "https://www.gartenjournal.net/aubergine-anbau"
+    ],
+    "soil": [
+      "https://www.gartenjournal.net/aubergine-anbau"
+    ],
+    "ph": [
+      "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/"
+    ],
+    "spread_cm": [
+      "https://www.gartenjournal.net/aubergine-anbau",
+      "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/"
+    ],
+    "area_m2": [
+      "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/"
+    ],
+    "timing": [
+      "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+      "https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden.php",
+      "https://www.gartenjournal.net/aubergine-anbau"
+    ],
+    "days_to_harvest": [
+      "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+      "https://www.extension.umd.edu/resource/growing-eggplant-home-garden"
+    ],
+    "pricking": [
+      "https://www.gartenjournal.net/aubergine-anbau"
+    ],
+    "companions": [
+      "https://www.gartenjournal.net/zucchini-standort",
+      "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+      "https://www.gartenjournal.net/paprika-unterpflanzen",
+      "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Lebenszyklus Einjährig"
+      },
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-eggplant-home-garden",
+        "quote": "Hardiness : Very tender warm-season annual."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden.php",
+        "quote": "Do not plant too early as plants are killed by light frost and grow poorly in cool conditions."
+      },
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-eggplant-home-garden",
+        "quote": "Hardiness : Very tender warm-season annual. Frost will injure top growth; needs warm weather to grow."
+      }
+    ],
+    "location": [
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "In kühleren Regionen ist die Kultur im Gewächshaus oder unter einem Folientunnel empfehlenswert, da Auberginen sehr wärmebedürftig sind und bei Temperaturen unter 15°C Wachstumsstockungen auftreten."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Auberginen bevorzugen einen lockeren, humusreichen und durchlässigen Boden."
+      },
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Staunässe muss vermieden werden, da diese zu Wurzelfäule führen kann."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "The soil pH should be between 6.0 and 7.0 for best growth."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Pflanzabstand von etwa 50 cm"
+      },
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "spacing them 18 inches apart, with at least 30 inches in between rows"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "spacing them 18 inches apart, with at least 30 inches in between rows"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "Start the seeds indoors about six to eight weeks before the last frost."
+      },
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "The soil temperature should reach 65-70°F before planting the transplants in the garden."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden.php",
+        "quote": "Eggplant should be transplanted when soils are 60ºF or after all frost danger has passed."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden.php",
+        "quote": "allow 8-10 weeks to grow the plant"
+      },
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Die Aussaat erfolgt von Ende Januar bis Ende Februar in Anzuchttöpfen bei einer Keimtemperatur von 22 bis 25°C."
+      },
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Ab Mitte Mai, wenn keine Frostgefahr mehr besteht"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1028/home-garden-eggplant/",
+        "quote": "Eggplants will be ready for harvest, depending on the variety, in 64 to 80 days."
+      },
+      {
+        "url": "https://www.extension.umd.edu/resource/growing-eggplant-home-garden",
+        "quote": "Days to maturity: 55 - 80 from transplanting."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://www.gartenjournal.net/aubergine-anbau",
+        "quote": "Nach etwa 4 bis 6 Wochen können die Keimlinge pikiert"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.gartenjournal.net/zucchini-standort",
+        "quote": "so gelten Bohnen als gute Nachbarn für Auberginen , da sie den Boden mit Stickstoff anreichern"
+      },
+      {
+        "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
+        "quote": "Schlauer ist es, wenn Sie Kohlarten neben die Aubergine pflanzen."
+      },
+      {
+        "url": "https://www.gartenjournal.net/paprika-unterpflanzen",
+        "quote": "Aubergine : Zieht ähnliche Krankheiten wie Paprika an."
+      },
+      {
+        "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
+        "quote": "Aubergine Gute Nachbarn Bohnen Radieschen Salat Schlechte Nachbarn Paprika Kartoffeln Tomaten"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft und bestätigt; Zeitplan plausibel für das Nordelsass. Kartoffel als schlechter Nachbar mit Gartenjournal-Tabelle belegt (vorher Volkswissen).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

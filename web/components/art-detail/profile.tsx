@@ -25,6 +25,44 @@ export function Quellen({ art, keys }: { art: ArtRecord; keys: string[] }) {
   )
 }
 
+/** Disclosure listing the quotes + links behind a section (belege[field]). */
+export function Belege({ art, keys }: { art: ArtRecord; keys: string[] }) {
+  const items = keys.flatMap((k) => (art.belege?.[k] ?? []).map((b) => ({ k, ...b })))
+  if (!items.length) return null
+  return (
+    <details className="mt-3 text-xs">
+      <summary className="cursor-pointer text-muted-foreground">Belege ({items.length})</summary>
+      <ul className="mt-2 space-y-2">
+        {items.map((b, i) => (
+          <li key={i} className="border-l-2 border-border pl-3">
+            <q className="text-foreground">{b.quote}</q>
+            <a href={b.url} target="_blank" rel="noopener noreferrer" className="ml-1.5 text-primary underline underline-offset-2">{host(b.url)}</a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
+const HEAT = { low: 'gering', medium: 'mittel', high: 'hoch' } as const
+
+export function ClimateNeedsBlock({ art }: { art: ArtRecord }) {
+  const n = art.climate_needs
+  if (!n) return null
+  const rows: [string, string][] = [['Wärmebedarf', HEAT[n.heat]]]
+  if (n.min_july_mean_c != null) rows.push(['Min. Juli-Mittel', `${fmt(n.min_july_mean_c)} °C`])
+  if (n.min_frost_free_days != null) rows.push(['Frostfreie Tage', `ca. ${n.min_frost_free_days}`])
+  if (n.winter_min_c != null) rows.push(['Winterhärte bis', `${fmt(n.winter_min_c)} °C`])
+  return (
+    <Section title="Klimaansprüche">
+      <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {rows.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}
+      </dl>
+      <Belege art={art} keys={['climate_needs', 'harvest_windows', 'days_to_harvest']} />
+    </Section>
+  )
+}
+
 /** Section title with source badge(s). */
 function Title({ children, art, keys }: { children: string; art: ArtRecord | null; keys: string[] }) {
   const kinds = art ? [...new Set(keys.map((k) => art.sources?.[k]).filter(Boolean))] : []
@@ -54,6 +92,14 @@ export function SoilScale({ soil }: { soil: Record<SoilType, Rating> }) {
 const rng = (r: [number, number], unit: string) => (r[0] === r[1] ? `${r[0]} ${unit}` : `${r[0]}–${r[1]} ${unit}`)
 const fmt = (n: number) => n.toLocaleString('de-DE', { maximumFractionDigits: 1 })
 
+function Provenance({ c }: { c: Companion }) {
+  if (c.source === 'recherche' || c.quelle)
+    return c.quelle && /^https?:\/\//.test(c.quelle)
+      ? <a href={c.quelle} target="_blank" rel="noopener noreferrer" title="Belegt – zur Quelle" className="ml-1.5 inline-block rounded-full bg-teal-100 px-1.5 py-px align-middle text-[10px] font-medium leading-4 text-teal-800 hover:underline dark:bg-teal-900/40 dark:text-teal-200">belegt ↗</a>
+      : <span title={c.quelle ?? 'Belegt'} className="ml-1.5 inline-block rounded-full bg-teal-100 px-1.5 py-px align-middle text-[10px] font-medium leading-4 text-teal-800 dark:bg-teal-900/40 dark:text-teal-200">belegt</span>
+  return <span title="Traditionelles Gärtnerwissen, nicht einzeln belegt" className="ml-1.5 inline-block rounded-full bg-muted px-1.5 py-px align-middle text-[10px] font-medium leading-4 text-muted-foreground">Gärtnerwissen</span>
+}
+
 function Names({ list, known }: { list: Companion[]; known: Set<string> }) {
   if (!list.length) return <p className="text-sm text-muted-foreground">–</p>
   return (
@@ -64,6 +110,7 @@ function Names({ list, known }: { list: Companion[]; known: Set<string> }) {
             ? <Link href={`/art/${c.art}`} className="font-medium text-primary underline underline-offset-2">{c.name}</Link>
             : <span className="font-medium">{c.name}</span>}
           {c.why && <span className="text-muted-foreground"> – {c.why}</span>}
+          <Provenance c={c} />
         </li>
       ))}
     </ul>
@@ -84,6 +131,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         {art.soil_note && <p className="mt-3 text-sm">{art.soil_note}</p>}
         {art.ph && <p className="mt-2 text-sm"><span className="text-muted-foreground">pH-Wert: </span>{fmt(art.ph[0])}–{fmt(art.ph[1])}<SourceBadge kind={art.sources?.ph} /></p>}
         <Quellen art={art} keys={['soil', 'ph']} />
+        <Belege art={art} keys={['soil', 'soil_note', 'ph']} />
       </Section>
       <Section title="Größe & Platz">
         <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -93,6 +141,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
           <Fact label="Pflanzen pro m²">{perPlant ? `≈ ${fmt(perPlant)}` : '–'}</Fact>
         </dl>
         <Quellen art={art} keys={['height_cm', 'spread_cm', 'area_m2']} />
+        <Belege art={art} keys={['height_cm', 'spread_cm', 'area_m2']} />
       </Section>
       <Section title="Standort">
         <ul className="flex flex-wrap gap-2 text-sm">
@@ -104,6 +153,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         </ul>
         <SourceBadge kind={art.sources?.location} className="!ml-0 mt-2" />
         <Quellen art={art} keys={['location']} />
+        <Belege art={art} keys={['location']} />
       </Section>
       <Section title="Pikieren">
         {art.pricking.needed ? (
@@ -116,6 +166,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
           <p className="text-sm">Pikieren nicht nötig.<SourceBadge kind={art.sources?.pricking} /></p>
         )}
         <Quellen art={art} keys={['pricking']} />
+        <Belege art={art} keys={['pricking']} />
       </Section>
       <Section title="Nachbarn">
         <div className="grid gap-4 sm:grid-cols-2">
@@ -124,6 +175,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         </div>
         <SourceBadge kind={art.sources?.companions} className="!ml-0 mt-2" />
         <Quellen art={art} keys={['companions']} />
+        <Belege art={art} keys={['companions']} />
       </Section>
       <Section title="Abräumen & Kompost">
         <p className="text-sm font-medium">{CLEARING_LABELS[c.method]}<SourceBadge kind={art.sources?.clearing} /></p>
@@ -139,6 +191,7 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         </div>
         {c.compost_note && <p className="mt-3 text-sm">{c.compost_note}</p>}
         <Quellen art={art} keys={['clearing']} />
+        <Belege art={art} keys={['clearing']} />
       </Section>
     </>
   )
@@ -155,14 +208,23 @@ function CompostBox({ title, icon, text, bad }: { title: string; icon: string; t
 
 export { Title }
 
+const REVIEW = {
+  entwurf: { label: 'Entwurf', long: 'Entwurf – noch nicht von Hand geprüft.', cls: 'border-amber-400/60 bg-amber-50 text-amber-900 dark:bg-amber-950/30 dark:text-amber-200' },
+  recherchiert: { label: 'Recherchiert & gegengeprüft (KI)', long: 'Recherchiert & gegengeprüft (KI) – noch nicht von Hand geprüft.', cls: 'border-emerald-500/40 bg-emerald-50 text-emerald-900 dark:bg-emerald-950/30 dark:text-emerald-200' },
+  geprueft: { label: 'Von Hand geprüft', long: 'Von Hand geprüft.', cls: 'border-green-600/50 bg-green-100 text-green-900 dark:bg-green-900/30 dark:text-green-100' },
+} as const
+
 export function ReviewNotice({ art, compact = false }: { art: ArtRecord; compact?: boolean }) {
-  if (art.review?.status !== 'entwurf') return null
+  const st = art.review?.status
+  if (!st || !REVIEW[st]) return null
+  const m = REVIEW[st]
+  const when = art.review?.checked_on ? ` (${art.review.checked_on})` : ''
   if (compact)
-    return <span title={art.review.note} className="mb-2 inline-block rounded-full border border-amber-400/60 bg-amber-50 px-2 py-0.5 text-[11px] text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">Entwurf – noch nicht von Hand geprüft</span>
+    return <span title={art.review?.note} className={`mb-2 inline-block rounded-full border px-2 py-0.5 text-[11px] ${m.cls}`}>{m.label}</span>
   return (
-    <div className="rounded-xl border border-amber-400/50 bg-amber-50 px-4 py-2.5 text-sm text-amber-900 dark:bg-amber-950/30 dark:text-amber-200">
-      <strong>Entwurf – noch nicht von Hand geprüft.</strong>
-      {art.review.note && <span className="ml-1">{art.review.note}</span>}
+    <div className={`rounded-xl border px-4 py-2.5 text-sm ${m.cls}`}>
+      <strong>{m.long}</strong>{when}
+      {art.review?.note && <span className="ml-1">{art.review.note}</span>}
     </div>
   )
 }

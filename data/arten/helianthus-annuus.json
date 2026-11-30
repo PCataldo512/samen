@@ -1,126 +1,277 @@
 {
- "art": "helianthus-annuus",
- "taxon": "Helianthus annuus",
- "synonyms": [],
- "name_de": "Sonnenblume",
- "family": "Asteraceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "ok"
- },
- "soil_note": "Tiefgründiger, leicht erwärmbarer sandiger Lehm bis lehmiger Ton; schwere, kalte, staunasse Böden meiden. Tiefe Pfahlwurzel nutzt Wasser aus der Tiefe.",
- "ph": [
-  6.5,
-  7.0
- ],
- "height_cm": [
-  150,
-  300
- ],
- "spread_cm": [
-  40,
-  60
- ],
- "area_m2": 0.25,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -4,
-   -2
-  ],
-  "transplant_weeks": [
-   0,
-   1
-  ],
-  "direct_sow_weeks": [
-   -3,
-   5
-  ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
-  ],
-  "min_soil_temp_c": 8
- },
- "pricking": {
-  "needed": false,
-  "when": "Normalerweise nicht nötig, da Direktsaat; bei Vorkultur in Töpfen ohne Pikieren direkt in 8-cm-Töpfe säen.",
-  "how": "Pfahlwurzel nicht beschädigen: einzeln in Töpfe säen und mit Ballen auspflanzen."
- },
- "companions": {
-  "good": [
-   {
-    "art": "cucurbita-pepo-kuerbis",
-    "name": "Gartenkürbis",
-    "why": "Sonnenblume dient als Stützpflanze/Hecke; Erfahrungswert."
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Kann als Rankhilfe und Windschutz dienen (Erfahrungswert)."
-   }
-  ],
-  "bad": [
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Gilt als wachstumshemmender Nachbar (Erfahrungswert)."
-   }
-  ]
- },
- "clearing": {
-  "method": "cut_at_ground",
-  "note": "Stängel nach dem Abtrocknen bodennah abschneiden oder samt Wurzel ziehen; Blütenköpfe zuvor für Vögel stehen lassen. Dicke Stängel häckseln.",
-  "compost": "chopped",
-  "compost_diseased": "hot_only",
-  "compost_note": "Dicke Stängel zerkleinert kompostieren; bei Pilzbefall (Sklerotinia, Mehltau) nur heiß kompostieren oder entsorgen."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
-  ],
+  "art": "helianthus-annuus",
+  "taxon": "Helianthus annuus",
+  "synonyms": [],
+  "name_de": "Sonnenblume",
+  "family": "Asteraceae",
+  "lifecycle": "annual",
+  "frost": "half_hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Wächst auf Ton, Lehm und Sand, am besten auf nährstoffreichem, leicht feuchtem Boden mit guter Drainage (NC State, Öko-Test). Die Einzelbewertung ist daraus abgeleitet.",
   "ph": [
-   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+    6.0,
+    7.0
   ],
-  "timing": [
-   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
+  "height_cm": [
+    100,
+    300
   ],
-  "frost": [
-   "https://cms2.lko.at/bio-sonnenblume-helianthus-annuus+2400+3413450",
-   "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00047362/39.%20Sonnenblume.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "spread_cm": [
+    30,
+    60
+  ],
+  "area_m2": 0.25,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -8,
+      -4
+    ],
+    "transplant_weeks": [
+      0,
+      1
+    ],
+    "direct_sow_weeks": [
+      -2,
+      4
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      4,
+      6
+    ],
+    "min_soil_temp_c": 10
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        10,
+        22
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    56,
+    84
+  ],
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": 16,
+    "min_frost_free_days": 110,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Sonnenblumen mögen Wurzelstörungen nicht.",
+    "how": "Bei Vorkultur in Einzeltöpfe säen (2–3 cm tief, Dunkelkeimer, 15–20 °C) und mit Wurzelballen auspflanzen. Alternativ direkt ins Beet säen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Gurken gelten als gute Nachbarn der Sonnenblume (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      },
+      {
+        "art": "asparagus-officinalis",
+        "name": "Spargel",
+        "why": "Spargel gilt als guter Nachbar der Sonnenblume (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      },
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Sonnenblumen als Randpflanzung um ein Mais-Bohnen-Kürbis-Beet (Cornell Cooperative Extension).",
+        "source": "recherche",
+        "quelle": "https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/creating-a-three-sisters-garden"
+      }
+    ],
+    "bad": [
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Sonnenblume steht in der Liste schlechter Kartoffel-Nachbarn (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "cut_at_ground",
+    "note": "Nach der Samenreife oder dem ersten Frost die Stängel knapp über dem Boden abschneiden; die Wurzeln bleiben als Lockerung im Boden. Samenköpfe nach Wunsch für Vögel stehen lassen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Die dicken Stängel vor dem Kompostieren zerkleinern; befallene Pflanzen nicht kompostieren."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "schaetzung",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+    ],
+    "frost": [
+      "https://plantvillage.psu.edu/topics/sunflower/infos",
+      "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+      "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html"
+    ],
+    "ph": [
+      "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+      "https://plantvillage.psu.edu/topics/sunflower/infos"
+    ],
+    "height_cm": [
+      "https://plantvillage.psu.edu/topics/sunflower/infos"
+    ],
+    "spread_cm": [
+      "https://plantvillage.psu.edu/topics/sunflower/infos",
+      "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html"
+    ],
+    "timing": [
+      "https://plantvillage.psu.edu/topics/sunflower/infos",
+      "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+      "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html"
+    ],
+    "days_to_harvest": [
+      "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html"
+    ],
+    "companions": [
+      "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
+      "https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/creating-a-three-sisters-garden"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+        "quote": "Life Cycle: Annual Recommended Propagation Strategy: Seed"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "the seeds can be planted a week or two before the last frost date as the plants are tolerant to cold"
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+        "quote": "It is best grown in temperatures between 70 and 85 degrees Fahrenheit and is not frost-tolerant."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/",
+        "quote": "Soil Texture: Clay Loam (Silt) Sand"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "nährstoffreichem, leicht feuchtem Boden"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+        "quote": "Sunflowers do best when grown in slightly acidic soil with a pH from 6.0 to 6.8."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "grown successfully at a pH ranging from 6.0 to 7.5"
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "can reach 1–3.5 m (3.3–11.5 ft) in height"
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "thin the plants to a final within row spacing of 60 cm (2 ft)"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "Die Sonnenblumenkerne werden im Abstand von zehn bis 40 Zentimetern (je nach Sorte)"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "the seeds can be planted a week or two before the last frost date as the plants are tolerant to cold"
+      },
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+        "quote": "Sunflowers should be planted several weeks after the last frost."
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "Die Bodentemperatur sollte dabei mindestens zehn Grad Celsius betragen"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "ab Mitte März mit der Vorkultur im Haus beginnen"
+      },
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "Bevor die jungen Sonnenblumen ab Mitte Mai, nach den Eisheiligen"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.oekotest.de/freizeit-technik/Sonnenblumen-im-Garten-und-auf-dem-Balkon-So-gelingt-Vorziehen-Saeen-und-die-perfekte-Pflege_15342_1.html",
+        "quote": "Sonnenblumen brauchen von der Aussaat bis zur Blüte etwa acht bis zwölf Wochen."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
+        "quote": "Sonnenblume Gute Nachbarn Gurken Spargel"
+      },
+      {
+        "url": "https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/creating-a-three-sisters-garden",
+        "quote": "sunflowers or Jerusalem artichokes around at the edge of the three sisters"
+      },
+      {
+        "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
+        "quote": "Schlechte Nachbarn Erbsen Gurken Kürbis Rote Bete Sellerie Sonnenblume Tomaten Zwiebel"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft. Pikieren auf Schätzung herabgestuft (Zitate zu Feuchte und Saattiefe stützen 'nicht pikieren' nicht); Nachbarn gegen die Gartenjournal-Tabelle und Cornell bestätigt, übrige Felder bestätigt.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

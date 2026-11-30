@@ -1,116 +1,270 @@
 {
- "art": "cucurbita-spec",
- "taxon": "Cucurbita spec.",
- "synonyms": [],
- "name_de": "Kürbis (Art unbekannt)",
- "family": "Cucurbitaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Pauschalprofil: Die Art ist bei den handschriftlichen Tüten nicht bekannt, daher sind alle Angaben konservativ geschätzt. Allgemein gilt für Kürbisse: lockerer, humoser, durchlässiger Lehm, Kompost/Mist einarbeiten.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  40,
-  100
- ],
- "spread_cm": [
-  300,
-  400
- ],
- "area_m2": 3.0,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -4,
-   -2
+  "art": "cucurbita-spec",
+  "taxon": "Cucurbita spec.",
+  "synonyms": [],
+  "name_de": "Kürbis (Sorte unbekannt)",
+  "family": "Cucurbitaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Generisches, vorsichtiges Kürbis-Profil für unbestimmte Cucurbita aus handschriftlichen Tütchen; die Quellen gelten für Cucurbita allgemein (Sommer- und Winterkürbis). Locker, humos, nährstoffreich (Starkzehrer, Kompost- oder Mistbeet ideal); Bodenbewertung geschätzt.",
+  "ph": [
+    6.0,
+    6.5
   ],
-  "transplant_weeks": [
-   1,
-   3
+  "height_cm": [
+    30,
+    100
   ],
-  "direct_sow_weeks": [
-   1,
-   3
+  "spread_cm": [
+    200,
+    400
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   3,
-   4
+  "area_m2": 2.0,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -5,
+      -3
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": [
+      0,
+      4
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      3,
+      4
+    ],
+    "min_soil_temp_c": 21
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        14,
+        22
+      ]
+    }
   ],
-  "min_soil_temp_c": 17
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht pikieren: Kürbisgewächse vertragen Wurzelstörungen schlecht.",
-  "how": "Direkt in Einzeltöpfe (6–8 cm, Torffrei- oder Pflanztöpfe) säen, je Topf 1–2 Samen hochkant mit der Spitze nach unten, 2 cm tief; schwächeren Keimling abkneifen statt auszuziehen. Beim Auspflanzen den Wurzelballen nicht stören."
- },
- "companions": {
-  "good": [
-   {
-    "art": "zea-mays",
-    "name": "Mais",
-    "why": "Traditionelle Mischkultur; nicht belegt."
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Buschbohne",
-    "why": "Bodendeckung; nicht belegt."
-   }
+  "days_to_harvest": [
+    90,
+    120
   ],
-  "bad": [
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Konkurrenz um Nährstoffe und Wasser."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte (vor dem ersten harten Frost) Ranken und Reste entfernen; Früchte 2–3 Wochen bei 20–25 °C nachreifen, dann kühl und frostfrei lagern.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Laub und Ranken zerkleinert kompostieren. Bei Befall mit Mehltau oder Mosaikviren über den Restmüll entsorgen; Mehltausporen und Viren können auf Pflanzenresten überdauern, Mosaikviren sind sehr stabil."
- },
- "sources": {
-  "soil": "schaetzung",
-  "ph": "schaetzung",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "recherche"
- },
- "quellen": {
-  "frost": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ],
-  "lifecycle": [
-   "https://www.canr.msu.edu/resources/how_to_grow_pumpkin_and_squash"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 17,
+    "min_frost_free_days": 130,
+    "winter_min_c": null
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht pikieren; Kürbisse vertragen Wurzelstörungen schlecht.",
+    "how": "Ab Mitte April je 1–2 Samen in Einzeltöpfe säen und nur die kräftigste Pflanze behalten; ab Mitte Mai mit Ballen auspflanzen oder ab Mitte Mai direkt säen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Bietet den Kürbissen eine natürliche Rankhilfe (Gartenjournal); auch in der BUND-Tabelle gut.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/kuerbis-anbau"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Bohne",
+        "why": "Bohnen und Erbsen arbeiten in Symbiose mit Kürbissen (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/kuerbis-anbau"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Bohnen und Erbsen arbeiten in Symbiose mit Kürbissen (Gartenjournal).",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/kuerbis-anbau"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Vertreibt laut Gartenjournal Schädlinge.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/kuerbis-anbau"
+      },
+      {
+        "art": "allium-porrum",
+        "name": "Lauch",
+        "why": "Vertreibt laut Gartenjournal Schädlinge.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/kuerbis-anbau"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Gute Mischkultur laut BUND-Tabelle (Kürbis-Zeile).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Laut BUND-Tabelle schlechter Nachbar des Kürbis; gemeinsame Krankheiten.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Laut BUND-Tabelle schlechter Nachbar des Kürbis.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Kürbis steht in der Liste schlechter Kartoffel-Nachbarn (Gartenjournal); beides Starkzehrer.",
+        "source": "recherche",
+        "quelle": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte (vor dem ersten Frost) Ranken entfernen; Früchte vor Frost ernten. Winterkürbisse vor dem Lagern aushärten lassen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Befallene Ranken (Mehltau, Viren) nicht kompostieren; gesunde zerkleinert."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "schaetzung",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "schaetzung",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
+    ],
+    "frost": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+      "https://extension.oregonstate.edu/node/236256"
+    ],
+    "ph": [
+      "https://www.gartenjournal.net/kuerbis-anbau",
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/"
+    ],
+    "area_m2": [
+      "https://www.gartenjournal.net/kuerbis-anbau"
+    ],
+    "days_to_harvest": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/"
+    ],
+    "companions": [
+      "https://www.gartenjournal.net/kuerbis-anbau",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
+        "quote": "Life Cycle: Annual Recommended Propagation Strategy: Seed"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "they do not tolerate frost"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/node/236256",
+        "quote": "This warm-season crop grows best when soil temperatures have warmed to 70 degrees F."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://www.gartenjournal.net/kuerbis-anbau",
+        "quote": "optimalen pH-Wert zwischen 6,0 und 6,5"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.gartenjournal.net/kuerbis-anbau",
+        "quote": "Pro Pflanze sollten mindestens 1,5 bis 2 m² eingeplant werden"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-squash/",
+        "quote": "Winter squash develops in about 100 days."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.gartenjournal.net/kuerbis-anbau",
+        "quote": "Besonders geeignet sind: Mais : Bietet den Kürbissen eine natürliche Rankhilfe"
+      },
+      {
+        "url": "https://www.gartenjournal.net/kuerbis-anbau",
+        "quote": "Bohnen und Erbsen : Arbeiten in Symbiose mit Kürbissen"
+      },
+      {
+        "url": "https://www.gartenjournal.net/kuerbis-anbau",
+        "quote": "Lauch und Zwiebeln : Vertreiben Schädlinge"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
+      },
+      {
+        "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
+        "quote": "Schlechte Nachbarn Erbsen Gurken Kürbis Rote Bete Sellerie Sonnenblume Tomaten Zwiebel"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft. Timing (Anzucht-Wochen ohne Beleg) und Räumung (Zitat stützt nur das Aushärten) auf Schätzung herabgestuft; Nachbarn gegen BUND-Tabelle und Gartenjournal-Listen bestätigt.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

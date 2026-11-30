@@ -1,140 +1,422 @@
 {
- "art": "brassica-oleracea-rosenkohl",
- "taxon": "Brassica oleracea var. gemmifera",
- "synonyms": [
-  "Brassica oleracea convar. oleracea var. gemmifera"
- ],
- "name_de": "Rosenkohl",
- "family": "Brassicaceae",
- "lifecycle": "biennial",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": false,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "good",
-  "humus": "good"
- },
- "soil_note": "Tiefgründiger, nährstoffreicher, gut wasserhaltender Lehmboden; fester Boden fördert feste Röschen. Auf leichtem Sand fallen Röschen locker aus.",
- "ph": [
-  6.5,
-  7.5
- ],
- "height_cm": [
-  60,
-  100
- ],
- "spread_cm": [
-  60,
-  70
- ],
- "area_m2": 0.45,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -10,
-   2
+  "art": "brassica-oleracea-rosenkohl",
+  "taxon": "Brassica oleracea var. gemmifera",
+  "synonyms": [
+    "Brassica oleracea convar. oleracea var. gemmifera"
   ],
-  "transplant_weeks": [
-   -4,
-   6
-  ],
-  "direct_sow_weeks": null,
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   4,
-   6
-  ],
-  "min_soil_temp_c": 8
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint, etwa 10-14 Tage nach der Aussaat.",
-  "how": "Einzeln in 6-8-cm-Töpfe setzen (bis zu den Keimblättern einsetzen), danach hell und kühl bei 12-16 °C weiterkultivieren, damit die Pflanzen kompakt bleiben. Alternativ gleich in Multitopfplatten säen und nicht pikieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Flachwurzelnd und schnellwüchsig, nutzt den Platz zwischen jungen Kohlpflanzen."
-   },
-   {
-    "art": "apium-graveolens",
-    "name": "Sellerie",
-    "why": "Wird traditionell als Mischkultur gegen Kohlweißling genannt (Wirkung nicht belegt)."
-   }
-  ],
-  "bad": [
-   {
-    "art": "brassica-oleracea",
-    "name": "andere Kohlarten (Folgekultur)",
-    "why": "Gleiche Krankheiten und Schädlinge (Kohlhernie, Kohlfliege, Kohlweißling); mindestens 3-4 Jahre Anbaupause für Kohlgewächse auf derselben Fläche."
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte (Dezember bis Februar) Pflanzen samt Wurzeln ausgraben.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kohllaub kann zerkleinert kompostiert werden. Mit Kohlhernie befallene Pflanzen samt Wurzeln nicht kompostieren (Dauersporen bleiben jahrelang im Boden); über den Restmüll entsorgen und befallene Beete mehrere Jahre meiden."
- },
- "sources": {
-  "soil": "recherche",
-  "ph": "recherche",
-  "timing": "recherche",
-  "frost": "recherche",
-  "lifecycle": "recherche",
-  "location": "recherche",
-  "clearing": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts"
-  ],
+  "name_de": "Rosenkohl",
+  "family": "Brassicaceae",
+  "lifecycle": "biennial",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "good",
+    "humus": "good"
+  },
+  "soil_note": "Tiefgründiger, nährstoffreicher, humoser und gleichmäßig feuchter Boden in voller Sonne; leichter Sand führt zu lockeren Röschen, deshalb den Boden vor der Pflanzung festtreten. (Sand/Ton abgeleitet.)",
   "ph": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts"
+    6.0,
+    7.5
   ],
-  "timing": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
-   "https://extension.umd.edu/resource/brussels-sprouts"
+  "height_cm": [
+    60,
+    100
   ],
-  "frost": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
-   "https://extension.umd.edu/resource/brussels-sprouts"
+  "spread_cm": [
+    60,
+    70
   ],
-  "lifecycle": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
-   "https://extension.umd.edu/resource/brussels-sprouts"
+  "area_m2": 0.36,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -9,
+      0
+    ],
+    "transplant_weeks": [
+      -4,
+      4
+    ],
+    "direct_sow_weeks": null,
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      4,
+      6
+    ],
+    "min_soil_temp_c": 8
+  },
+  "harvest_windows": [
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        -3,
+        20
+      ]
+    }
   ],
-  "location": [
-   "https://www.gartenakademie.sachsen.de/download/8_Rosenkohl_-_Erntefrische_Vitamine_im_Winter.pdf",
-   "https://extension.umn.edu/vegetables/growing-brussels-sprouts",
-   "https://extension.umd.edu/resource/brussels-sprouts"
+  "days_to_harvest": [
+    150,
+    200
   ],
-  "clearing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf"
-  ]
- },
- "updated": "2026-11-29",
- "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
- }
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 150,
+    "winter_min_c": -10
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Zwei bis drei Wochen nach der Aussaat.",
+    "how": "Einzeln in Töpfchen mit Kompost-Erde pikieren und die Keimlinge dabei bis zu den Keimblättern tiefer setzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Gartenbohne",
+        "why": "Buschbohnen (und Stangenbohnen) stehen in der BUND-Mischkulturtabelle als gute Nachbarn der Kohlgewächse; die Cornell-Hinweise raten nur bei Stangenbohnen ab.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "spinacia-oleracea",
+        "name": "Spinat",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Tabelle gute Nachbarin der Kohlgewächse; auch als aromatische Begleitpflanze von Cornell genannt.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Kopf- und Pflücksalat sind in der BUND-Tabelle gute Nachbarn der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Erbsen stehen in der BUND-Tabelle in der Spalte guter Nachbarn der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Laut BUND-Tabelle gute Nachbarin der Kohlgewächse; die Cornell-Gartenhinweise raten dagegen ab (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "salvia-officinalis",
+        "name": "Salbei",
+        "why": "Aromatische Kräuter wie Dill, Sellerie, Kamille, Salbei, Pfefferminze und Rosmarin gelten laut Cornell-Gartenhinweisen als gute Begleiter von Kohlgewächsen.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "matricaria-chamomilla",
+        "name": "Echte Kamille",
+        "why": "Von Cornell als aromatische Begleitpflanze von Kohlgewächsen genannt.",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "svsger.de nennt Rote Bete unter den guten Nachbarn von Rosenkohl.",
+        "source": "recherche",
+        "quelle": "https://svsger.de/rosenkohl-anbauen/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea",
+        "name": "Andere Kohlarten",
+        "why": "Laut BUND-Tabelle ungünstig: Kohl neben Kohl teilt Schädlinge und die Kohlhernie, daher nicht im selben Beet und nicht als Vorkultur.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar; Cornell nennt Zwiebeln dagegen verträglich mit allen Kohlgewächsen (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Laut BUND-Tabelle ungünstiger Nachbar der Kohlgewächse (bei Kohlrabi dagegen als gut gelistet).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Die Cornell-Gartenhinweise raten davon ab, Erdbeeren neben Kohlgewächse zu setzen; die BUND-Tabelle führt sie dagegen in der Spalte guter Nachbarn der Kohlgewächse (widersprüchliche Quellen).",
+        "source": "recherche",
+        "quelle": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Ernte bis in den Winter, danach ganze Pflanze mit dem dicken Strunk ziehen. Nach der Ernte die ganze Pflanze samt Strunk und Wurzeln ziehen und die Wurzeln auf Knoten und Verdickungen prüfen (Kohlhernie). Gesunde Strünke und Blätter zerkleinern; dicke Strünke trocknen langsam, deshalb klein hacken.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Bei Kohlhernie-Verdacht Pflanzen samt Wurzeln nicht kompostieren, sondern in den Restmüll. Die Dauersporen halten im Boden viele Jahre (10 Jahre und länger) und überstehen auch das Kompostieren im Hausgarten. Auch kreuzblütige Unkräuter entfernen; Anbaupause 4 bis 6 Jahre einhalten."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "recherche",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://extension.umd.edu/resource/brussels-sprouts"
+    ],
+    "frost": [
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://extension.umd.edu/resource/brussels-sprouts"
+    ],
+    "soil": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/"
+    ],
+    "ph": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-brussels-sprouts-home-garden"
+    ],
+    "height_cm": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
+    ],
+    "area_m2": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/"
+    ],
+    "timing": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://blog.bingenheimersaatgut.de/rosenkohl",
+      "https://extension.umd.edu/resource/brussels-sprouts"
+    ],
+    "harvest_windows": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+      "https://extension.umd.edu/resource/brussels-sprouts"
+    ],
+    "days_to_harvest": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/"
+    ],
+    "pricking": [
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/"
+    ],
+    "companions": [
+      "https://svsger.de/rosenkohl-anbauen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf"
+    ],
+    "clearing": [
+      "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+      "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+      "https://svsger.de/rotkohl-anbauen/"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Rosenkohl ist zweijährig. Er bildet im ersten Jahr die Röschen und blüht erst im folgenden Frühjahr."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/brussels-sprouts",
+        "quote": "Biennial (a plant that requires two growing seasons to complete its life-cycle) but treated as an annual."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Frost winterhart bis minus 15 °C, darunter Vlies"
+      },
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "späte Sorten vertragen Fröste bis etwa minus 10 °C"
+      },
+      {
+        "url": "https://extension.umd.edu/resource/brussels-sprouts",
+        "quote": "Hardiness : Hardy (can withstand heavy frosts in spring and fall)."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Standort Sonnig, windgeschützt, lehmig-humos, pH 6,5–7,5"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Standort volle Sonne, humoser, gleichmäßig feuchter Boden"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Standort Sonnig, windgeschützt, lehmig-humos, pH 6,5–7,5"
+      },
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-brussels-sprouts-home-garden",
+        "quote": "An ideal soil pH is between 6 and 7."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Die Pflanzen werden 60 bis 100 cm hoch"
+      },
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Brussels sprouts are tall (sometimes 2 to 3 feet)"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Abstand 50–60 cm in der Reihe, 60–70 cm zwischen den Reihen"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Pflanzung Mitte Mai bis Mitte Juni, 50 cm in der Reihe, Reihen 60 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Aussaat Mitte April bis Mitte Mai, 1–2 cm tief Auspflanzen Ende Mai bis Mitte Juni"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/rosenkohl",
+        "quote": "Rosenkohl kann ab Mitte März bis Mitte Mai zur Vorkultur im Haus"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/rosenkohl",
+        "quote": "Die Jungpflanzen kommen ab Mitte April bis Anfang Juni ins Freiland."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/brussels-sprouts",
+        "quote": "Grow 4-6 week old transplants to plant in the garden 90 – 100 days before the first frost date."
+      }
+    ],
+    "harvest_windows": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Ernte Oktober bis Februar, teils bis März"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Ernte Mitte November bis März, nach dem ersten Frost am mildesten"
+      },
+      {
+        "url": "https://extension.umd.edu/resource/brussels-sprouts",
+        "quote": "Harvest sprouts after frosty weather for best flavor."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Kulturdauer 150–200 Tage je nach Sorte"
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Kulturdauer rund 160 Tage ab Pflanzung"
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Pikieren ja, nach zwei bis drei Wochen, bis zu den Keimblättern tiefer"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://svsger.de/rosenkohl-anbauen/",
+        "quote": "Gute Nachbarn Salat , Spinat , Sellerie , Rote Bete"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Spinat, Rhabarber, Sellerie, Buschbohnen, Kopfsalat, Gurken, Radieschen/Rettich, Pflücksalat, Mangold, Lauch/Porree, Erdbeeren, Erbsen, Endivien"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Andere Kohlarten, Zwiebeln, Knoblauch, Kartoffeln"
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Do not plant with tomatoes, pole beans or strawberries."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "They do well when planted with aromatic plants such as dill, celery, chamomile, sage, peppermint, and rosemary."
+      },
+      {
+        "url": "https://www.midway.k-state.edu/lawn-and-garden/vegetablegardening/documents/COMPANION%20-%20Cornell.pdf",
+        "quote": "Tomatoes and all Cole crops should be kept apart."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
+        "quote": "Außerdem Pflanzen, die für einen Befall mit der Kohlhernie anfällig sind, nur alle vier bis sechs Jahre auf gleicher Fläche anbauen. Bei aufgetretenem Befall außerdem alle kranken Pflanzen samt Wurzeln beseitigen, diese aber nicht kompostieren."
+      },
+      {
+        "url": "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
+        "quote": "The fungus persists in soil as thick-walled resting spores that can remain viable for 10 years or longer."
+      },
+      {
+        "url": "https://svsger.de/rotkohl-anbauen/",
+        "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate geprüft; Frost hardy bleibt (-10 bis -15 °C, UMD hardy), winter_min_c -10 als vorsichtiger Wert. min_soil_temp_c von 15 (optimale Keimtemperatur) auf 8 korrigiert, passend zu den anderen Kohlarten. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt).",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
+  }
 }

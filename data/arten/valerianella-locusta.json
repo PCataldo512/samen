@@ -4,8 +4,8 @@
  "synonyms": [
   "Valerianella olitoria"
  ],
- "name_de": "Feldsalat",
- "family": "Caprifoliaceae (Valerianaceae)",
+ "name_de": "Feldsalat (Rapunzel, Nüsslisalat)",
+ "family": "Caprifoliaceae",
  "lifecycle": "annual",
  "frost": "hardy",
  "location": {
@@ -20,94 +20,260 @@
   "clay": "ok",
   "humus": "good"
  },
- "soil_note": "Humoser, feinkrümeliger, mäßig nährstoffreicher Lehm bis Sandlehm; setzt sich auf lockerem, gut abgesetztem Boden. Frisch gedüngte Beete meiden (nitratreich).",
+ "soil_note": "Locker, mäßig nährstoffreich, sonnig bis halbschattig und nicht staunass; Lehmboden (biogaertnern.de) und leichter, humoser Boden (PFAF) sind geeignet. Schwachzehrer, keine frische Düngung. Ton als „ok“ eingestuft (abgeleitet aus der Staunässe-Warnung), Sand nach PFAF („fairly rich light soil“).",
  "ph": [
   6.0,
-  7.5
+  7.0
  ],
  "height_cm": [
-  10,
-  20
- ],
- "spread_cm": [
-  10,
+  5,
   15
  ],
- "area_m2": 0.03,
+ "spread_cm": [
+  8,
+  10
+ ],
+ "area_m2": 0.008,
  "timing": {
   "pre_cultivate": "no",
   "indoor_sow_weeks": null,
   "transplant_weeks": null,
   "direct_sow_weeks": null,
   "autumn_sow_weeks": [
-   -10,
-   -5
+   -9,
+   -1
   ],
   "weeks_to_transplant": null,
   "min_soil_temp_c": null
  },
+ "harvest_windows": [
+  {
+   "anchor": "first_frost",
+   "weeks": [
+    2,
+    25
+   ]
+  }
+ ],
+ "days_to_harvest": [
+  56,
+  70
+ ],
+ "climate_needs": {
+  "heat": "low",
+  "min_july_mean_c": null,
+  "min_frost_free_days": 0,
+  "winter_min_c": -15
+ },
  "pricking": {
   "needed": false,
-  "when": "Nicht nötig; Direktsaat.",
-  "how": "Saatbeet fein krümelig und fest andrücken, dünn säen und nur ca. 1 cm abdecken; bei Hitze im August leicht beschatten und feucht halten."
+  "when": "Nicht nötig; Feldsalat wird direkt ins Beet gesät.",
+  "how": "Bei zu dichtem Aufgang nicht vereinzeln, sondern als Rosetten dicht ernten."
+ },
+ "clearing": {
+  "method": "pull",
+  "note": "Rosetten bodennah abschneiden oder ganz ziehen; das Beet ist danach frei für die Frühjahrskultur. Beim Abräumen blühende Pflanzen entfernen, sonst sät sich Feldsalat selbst aus.",
+  "compost": "yes",
+  "compost_diseased": "no",
+  "compost_note": "Gesunde Reste kompostieren, Pflanzen mit Mehltau oder Fäule in den Hausmüll."
  },
  "companions": {
   "good": [
    {
     "art": "allium-cepa",
     "name": "Zwiebel",
-    "why": "Nachfolgekultur auf abgeerntetem Beet, nutzt den Platz im Spätsommer."
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
    },
    {
-    "art": "brassica-oleracea-gruenkohl",
-    "name": "Grünkohl",
-    "why": "Als Unterkultur im Herbst zwischen höheren Kohlpflanzen (Erfahrungswert)."
+    "art": "raphanus-sativus",
+    "name": "Radieschen",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "spinacia-oleracea",
+    "name": "Spinat",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "brassica-oleracea-kohlrabi",
+    "name": "Kohlrabi",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "allium-porrum",
+    "name": "Lauch",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "phaseolus-vulgaris",
+    "name": "Buschbohne",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "cichorium-endivia",
+    "name": "Endivie",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
+   },
+   {
+    "art": "brassica-oleracea-weisskohl",
+    "name": "Weißkohl",
+    "why": "Von biogaertnern.de als gute Nachbarin des Feldsalats gelistet.",
+    "source": "recherche",
+    "quelle": "https://www.biogaertnern.de/gemuese/feldsalat"
    }
   ],
   "bad": []
  },
- "clearing": {
-  "method": "cut_at_ground",
-  "note": "Rosetten bodennah abschneiden oder samt Wurzel entfernen; die Wurzeln können im Boden bleiben. Im Spätwinter vor dem Schossen abernten.",
-  "compost": "yes",
-  "compost_diseased": "hot_only",
-  "compost_note": "Gesunde Reste kompostierbar; bei Mehltau-/Pilzbefall nur heiß kompostieren oder entsorgen."
- },
  "sources": {
+  "lifecycle": "schaetzung",
+  "frost": "recherche",
+  "location": "schaetzung",
   "soil": "recherche",
   "ph": "recherche",
   "height_cm": "schaetzung",
   "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
+  "area_m2": "recherche",
   "timing": "recherche",
+  "harvest_windows": "recherche",
+  "days_to_harvest": "recherche",
+  "climate_needs": "schaetzung",
   "pricking": "schaetzung",
-  "companions": "schaetzung",
-  "clearing": "schaetzung",
-  "location": "schaetzung",
-  "frost": "recherche",
-  "lifecycle": "schaetzung"
+  "companions": "recherche",
+  "clearing": "schaetzung"
  },
  "quellen": {
+  "frost": [
+   "https://svsger.de/feldsalat-anbauen/"
+  ],
   "soil": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
-   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+   "https://www.biogaertnern.de/gemuese/feldsalat",
+   "https://svsger.de/feldsalat-anbauen/",
+   "https://pfaf.org/user/Plant.aspx?LatinName=Valerianella+locusta"
   ],
   "ph": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
-   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+   "https://www.biogaertnern.de/gemuese/feldsalat"
+  ],
+  "area_m2": [
+   "https://www.biogaertnern.de/gemuese/feldsalat"
   ],
   "timing": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
-   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+   "https://svsger.de/feldsalat-anbauen/"
   ],
-  "frost": [
-   "https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/(Web_P_GA_XP_Kat_UKat)/E3490165B41E59A7C12573010051E7DD/$FILE/Salat.pdf",
-   "https://publikationen.sachsen.de/bdb/artikel/11316/documents/16812"
+  "harvest_windows": [
+   "https://svsger.de/feldsalat-anbauen/"
+  ],
+  "days_to_harvest": [
+   "https://www.biogaertnern.de/gemuese/feldsalat"
+  ],
+  "companions": [
+   "https://www.biogaertnern.de/gemuese/feldsalat"
   ]
  },
- "updated": "2026-11-29",
+ "belege": {
+  "frost": [
+   {
+    "url": "https://svsger.de/feldsalat-anbauen/",
+    "quote": "Er verträgt Frost bis etwa −15 °C"
+   }
+  ],
+  "soil": [
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Boden lehmig pH-Wert 6-7"
+   },
+   {
+    "url": "https://svsger.de/feldsalat-anbauen/",
+    "quote": "Der Standort sollte sonnig bis halbschattig und vor allem nicht staunass sein."
+   },
+   {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Valerianella+locusta",
+    "quote": "it prefers a fairly rich light soil"
+   }
+  ],
+  "ph": [
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Boden lehmig pH-Wert 6-7"
+   }
+  ],
+  "area_m2": [
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Abstand: 8cm x 10 cm"
+   }
+  ],
+  "timing": [
+   {
+    "url": "https://svsger.de/feldsalat-anbauen/",
+    "quote": "Aussaat von August bis Oktober"
+   }
+  ],
+  "harvest_windows": [
+   {
+    "url": "https://svsger.de/feldsalat-anbauen/",
+    "quote": "von November bis in den April hinein frische Blattrosetten"
+   }
+  ],
+  "days_to_harvest": [
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Kulturdauer: beträgt ca.9Wochen"
+   }
+  ],
+  "companions": [
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   },
+   {
+    "url": "https://www.biogaertnern.de/gemuese/feldsalat",
+    "quote": "Gute Nachbarn: Blaukraut , Blumenkohl , Buschbohne , Endivie , Grünkohl , Kohlrabi , Lauch / Porree , Radieschen , Spinat , Weißkohl , Zwiebel"
+   }
+  ]
+ },
+ "updated": "2026-11-30",
  "review": {
-  "status": "entwurf",
-  "note": "Von KI aus den Tüten-Recherchen und Fachwissen zusammengestellt; Quellen-URLs stammen aus den Tüten und wurden nicht einzeln gegengelesen. Bitte prüfen."
+  "status": "recherchiert",
+  "note": "Zitate geprüft; die nicht abrufbaren obi.de-Belege entfernt, Lebensdauer auf Schätzung herabgestuft, Bodenhinweis angepasst. PFAF-URL erreichbar. Kalender (Aussaat Mitte Aug–Mitte Okt, Ernte Nov–Apr) plausibel für Nordelsass.",
+  "checked_by": "ki",
+  "checked_on": "2026-11-30"
  }
 }
