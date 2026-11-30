@@ -25,6 +25,8 @@ export type Climate = {
   /** true when the preset rests on thin data (few years); shown as "weniger sicher" */
   uncertain?: boolean
   sources?: Record<string, { url: string; quote: string }[]>
+  /** user has an unheated greenhouse / polytunnel (UI toggle, not part of presets) */
+  greenhouse?: boolean
 }
 
 const FALLBACK_REFERENCE: Climate = {
@@ -92,6 +94,31 @@ export function shiftMonths(months: number[], n: number): number[] {
   return [...new Set(months.map((m) => ((((m - 1 + n) % 12) + 12) % 12) + 1))].sort((a, b) => a - b)
 }
 
+/**
+ * Unheated greenhouse / polytunnel: season gain at each end, in days. Estimate at the low end of
+ * Penn State Extension ("transplant the crop about four to six weeks earlier", "up to six weeks after the first
+ * outdoor frost"), see GH_SOURCE. Applied per art only for the matching greenhouse_use modes.
+ */
+export const GH_SHIFT_DAYS = 28
+export const GH_SOURCE = 'https://extension.psu.edu/high-tunnel-production'
+
+const addDays = (mmdd: string, n: number) => {
+  const d = new Date(frostDate(mmdd).getTime() + n * DAY)
+  return `${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`
+}
+
+/** Frost anchors for one art: shifted when the greenhouse toggle is on and the art benefits (greenhouse_use.modes). */
+export function anchorsFor(art: ArtSummary | null, c: Climate): { lastFrost: string; firstFrost: string; spring: boolean; autumn: boolean } {
+  const m = c.greenhouse ? art?.greenhouseModes ?? [] : []
+  const spring = m.includes('early_spring') || m.includes('summer_heat')
+  const autumn = m.includes('autumn_winter') || m.includes('overwinter')
+  return {
+    lastFrost: spring ? addDays(c.lastFrost, -GH_SHIFT_DAYS) : c.lastFrost,
+    firstFrost: autumn ? addDays(c.firstFrost, GH_SHIFT_DAYS) : c.firstFrost,
+    spring, autumn,
+  }
+}
+
 /** Whole-month shift between a climate and the reference, based on last spring frost. */
 export function monthShift(c: Climate): number {
   const diffDays = (frostDate(c.lastFrost).getTime() - frostDate(REFERENCE_CLIMATE.lastFrost).getTime()) / DAY
@@ -103,7 +130,8 @@ export function harvestMonths(art: ArtSummary | null, c: Climate): number[] | nu
   const ws = art?.harvestWindows
   if (!ws?.length) return null
   const out = new Set<number>()
-  for (const w of ws) for (const m of weeksToMonths(frostDate(w.anchor === 'first_frost' ? c.firstFrost : c.lastFrost), w.weeks)) out.add(m)
+  const a = anchorsFor(art, c)
+  for (const w of ws) for (const m of weeksToMonths(frostDate(w.anchor === 'first_frost' ? (w.weeks && w.weeks[0] >= 20 ? c.firstFrost : a.firstFrost) : a.lastFrost), w.weeks)) out.add(m)
   return [...out].sort((a, b) => a - b)
 }
 
@@ -120,8 +148,9 @@ export function computeCalendar(packet: SeedSummary, art: ArtSummary | null, c: 
       computed: false,
     }
   }
-  const last = frostDate(c.lastFrost)
-  const first = frostDate(c.firstFrost)
+  const a = anchorsFor(art, c)
+  const last = frostDate(a.lastFrost)
+  const first = frostDate(a.firstFrost)
   const sowOutdoor = [...new Set([...weeksToMonths(last, t.direct_sow_weeks), ...weeksToMonths(first, t.autumn_sow_weeks)])].sort((a, b) => a - b)
   return {
     sowIndoor: t.pre_cultivate === 'no' ? [] : weeksToMonths(last, t.indoor_sow_weeks),

@@ -226,6 +226,10 @@ export type ArtSummary = {
   harvestWindows: HarvestWindow[] | null
   daysToHarvest: [number, number] | null
   climateNeeds: ClimateNeeds | null
+  /** schema v2.1: greenhouse modes and heat limit (null until researched) */
+  greenhouseModes: GreenhouseMode[] | null
+  heatStressC: number | null
+  heatEffect: string | null
   reviewStatus: 'entwurf' | 'platzhalter' | 'recherchiert' | 'geprueft' | null
   reviewCheckedOn?: string | null
   reviewBy?: 'ki' | 'mensch' | null

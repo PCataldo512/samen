@@ -177,6 +177,15 @@ Warnings for the chosen climate (`web/lib/advice.ts`):
 | Season too short outdoors | frost-free days (first_frost - last_frost) < `climate_needs.min_frost_free_days` |
 | Winter protection | `winter_min_c` of the plant is not null and > climate `winter_min_c` |
 | Pre-cultivation needed | `timing.pre_cultivate` = required (indoors or under glass) |
+| Too hot under glass in summer (greenhouse toggle on) | `temperature.heat_stress_c` set, `greenhouse_use.modes` without `summer_heat`/`not_useful` |
+
+Greenhouse toggle ("Ich habe ein unbeheiztes Gewächshaus / einen Folientunnel", localStorage
+`samen.greenhouse`): for an art whose `greenhouse_use.modes` contains `early_spring` or `summer_heat`,
+`last_frost` moves 28 days earlier; with `autumn_winter` or `overwinter`, `first_frost` moves 28 days
+later. This is an estimate at the low end of Penn State Extension
+(https://extension.psu.edu/high-tunnel-production: "transplant the crop about four to six weeks earlier",
+"up to six weeks after the first outdoor frost"). The shifted anchors also feed the season-length rule,
+and the greenhouse warning becomes an info ("Ins Gewächshaus").
 
 ## Size
 

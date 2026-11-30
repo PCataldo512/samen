@@ -45,7 +45,7 @@ function Sources({ c }: { c: Climate }) {
 }
 
 export function ClimateSelect() {
-  const { climate, setClimate, presets, selectorOpen: open, setSelectorOpen: setOpen } = useClimate()
+  const { climate, setClimate, presets, selectorOpen: open, setSelectorOpen: setOpen, greenhouse, setGreenhouse } = useClimate()
   const [last, setLast] = useState(climate.lastFrost)
   const [first, setFirst] = useState(climate.firstFrost)
   const [july, setJuly] = useState(climate.id === 'custom' && climate.july_mean_c != null ? String(climate.july_mean_c) : '')
@@ -92,10 +92,22 @@ export function ClimateSelect() {
         <span aria-hidden="true">❄</span>
         <span className="sr-only">Klima:</span>
         <span className="truncate">{climate.name}</span>
+        {greenhouse && <span title="mit unbeheiztem Gewächshaus" aria-label="mit Gewächshaus">⌂</span>}
         <span aria-hidden="true" className="text-xs">▾</span>
       </button>
       {open && (
         <div id={panelId} role="dialog" aria-label="Klima wählen" className="fixed inset-x-3 top-16 z-50 max-h-[80vh] overflow-y-auto rounded-xl border border-border bg-card p-3 shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-96">
+          <label className={'mb-3 flex cursor-pointer items-start gap-2 rounded-lg border p-2 text-sm ' + (greenhouse ? 'border-primary bg-secondary' : 'border-border')}>
+            <input type="checkbox" className="mt-0.5 size-4 accent-[var(--primary)]" checked={greenhouse} onChange={(e) => setGreenhouse(e.target.checked)} />
+            <span>
+              <span className="font-medium">Ich habe ein unbeheiztes Gewächshaus / einen Folientunnel</span>
+              <span className="block text-xs text-muted-foreground">
+                Kalender für passende Arten im Frühjahr ca. 4 Wochen früher und im Herbst ca. 4 Wochen länger (Schätzung nach{' '}
+                <a href="https://extension.psu.edu/high-tunnel-production" target="_blank" rel="noopener noreferrer" className="underline">Penn State Extension</a>
+                : 4–6 Wochen). Kühle Kulturen bekommen einen Hitzehinweis für den Sommer.
+              </span>
+            </span>
+          </label>
           <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">Wo gärtnerst du?</p>
           {[...groups.entries()].map(([country, list]) => (
             <div key={country} className="mt-2" role="group" aria-label={country}>

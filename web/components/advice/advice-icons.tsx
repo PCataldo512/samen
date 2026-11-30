@@ -6,6 +6,8 @@ export function AdviceIcon({ id, className = 'size-4' }: { id: Advice['id']; cla
   switch (id) {
     case 'greenhouse':
       return <svg {...P} className={className}><path d="M3 20V11l9-7 9 7v9z" /><path d="M12 4v16M3 14h18" /></svg>
+    case 'heat_glass':
+      return <svg {...P} className={className}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
     case 'season_short':
       return <svg {...P} className={className}><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" /></svg>
     case 'winter_protection':

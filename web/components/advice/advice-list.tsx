@@ -7,7 +7,7 @@ import { AdviceIcon, LEVEL_CLS } from './advice-icons'
 
 /** Advice that is worth a badge in lists (no generic info). */
 export function badgeAdvice(art: ArtSummary | null, c: Climate): Advice[] {
-  return adviceFor(art, c).filter((a) => a.id !== 'no_climate_data' && a.id !== 'pre_cultivate')
+  return adviceFor(art, c).filter((a) => a.id !== 'no_climate_data' && a.id !== 'pre_cultivate' && a.id !== 'heat_glass')
 }
 
 const LEVEL_LABEL = { info: 'Hinweis', warn: 'Achtung', critical: 'Wichtig' } as const
