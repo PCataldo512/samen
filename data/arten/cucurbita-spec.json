@@ -72,6 +72,35 @@
     "min_frost_free_days": 130,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 15,
+    "opt_c": [
+      21,
+      35
+    ],
+    "max_c": 38,
+    "days": [
+      5,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      18,
+      28
+    ],
+    "heat_stress_c": 35,
+    "heat_effect": "Blütenabwurf, v. a. weniger weibliche Blüten und schlechter Fruchtansatz bei anhaltender Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "summer_heat"
+    ],
+    "note": "Art unbestimmt (Schätzung nach Cucurbita pepo): Vorkultur unter Glas, in kühlen Sommern Tunnel/Gewächshausrand für mehr Wärme. Bei Hitze über 35 °C lüften, Bestäuber brauchen Zugang."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Kürbisse vertragen Wurzelstörungen schlecht.",
@@ -168,7 +197,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -192,6 +225,13 @@
       "https://www.gartenjournal.net/kuerbis-anbau",
       "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
       "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination",
+      "https://www.almanac.com/plant/winter-squash"
+    ],
+    "light": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
     ]
   },
   "belege": {
@@ -258,12 +298,28 @@
         "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
         "quote": "Schlechte Nachbarn Erbsen Gurken Kürbis Rote Bete Sellerie Sonnenblume Tomaten Zwiebel"
       }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Squash 60 70–95 95 100"
+      },
+      {
+        "url": "https://www.almanac.com/plant/winter-squash",
+        "quote": "The seeds should germinate in about a week with the right soil temperature (70ºF / 21°C or more)."
+      }
+    ],
+    "light": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
+        "quote": "Light: Full sun (6 or more hours of direct sunlight a day)"
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft. Timing (Anzucht-Wochen ohne Beleg) und Räumung (Zitat stützt nur das Aushärten) auf Schätzung herabgestuft; Nachbarn gegen BUND-Tabelle und Gartenjournal-Listen bestätigt.",
+    "note": "Zitate geprüft. Timing (Anzucht-Wochen ohne Beleg) und Räumung (Zitat stützt nur das Aushärten) auf Schätzung herabgestuft; Nachbarn gegen BUND-Tabelle und Gartenjournal-Listen bestätigt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 15 °C (OSU 60 °F = 15,6 °C); praktische Saat-Bodentemperatur 21 °C beibehalten. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

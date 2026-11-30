@@ -72,6 +72,34 @@
     "min_frost_free_days": 110,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 10,
+    "opt_c": [
+      18,
+      25
+    ],
+    "max_c": 35,
+    "days": [
+      7,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      21,
+      26
+    ],
+    "heat_stress_c": null,
+    "heat_effect": null
+  },
+  "greenhouse_use": {
+    "modes": [
+      "not_useful"
+    ],
+    "note": "Freilandkultur: wächst zu hoch und braucht keine Zusatzwärme. Höchstens im Topf ab April vorziehen."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Sonnenblumen mögen Wurzelstörungen nicht.",
@@ -133,7 +161,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "schaetzung",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -169,6 +201,13 @@
     "companions": [
       "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
       "https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/creating-a-three-sisters-garden"
+    ],
+    "light": [
+      "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+      "https://plantvillage.psu.edu/topics/sunflower/infos"
+    ],
+    "temperature": [
+      "https://plantvillage.psu.edu/topics/sunflower/infos"
     ]
   },
   "belege": {
@@ -265,12 +304,28 @@
         "url": "https://www.gartenjournal.net/gemuesegarten-gute-nachbarn",
         "quote": "Schlechte Nachbarn Erbsen Gurken Kürbis Rote Bete Sellerie Sonnenblume Tomaten Zwiebel"
       }
+    ],
+    "light": [
+      {
+        "url": "https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/",
+        "quote": "Sunflowers are fast-growing annual plants that are best located in full sun."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "They should be grown in an area that receives full sunlight"
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://plantvillage.psu.edu/topics/sunflower/infos",
+        "quote": "They grow best at temperatures between 21 and 25.5°C (70–78°F)."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft. Pikieren auf Schätzung herabgestuft (Zitate zu Feuchte und Saattiefe stützen 'nicht pikieren' nicht); Nachbarn gegen die Gartenjournal-Tabelle und Cornell bestätigt, übrige Felder bestätigt.",
+    "note": "Zitate geprüft. Pikieren auf Schätzung herabgestuft (Zitate zu Feuchte und Saattiefe stützen 'nicht pikieren' nicht); Nachbarn gegen die Gartenjournal-Tabelle und Cornell bestätigt, übrige Felder bestätigt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

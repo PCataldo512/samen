@@ -1,369 +1,438 @@
 {
- "art": "ocimum-basilicum",
- "taxon": "Ocimum basilicum",
- "synonyms": [],
- "name_de": "Basilikum",
- "family": "Lamiaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Humoser, durchlässiger, nährstoffreicher Boden (Lehm gut); schwere, nasse Böden meiden (Ton abgeleitet). Mittlerer Nährstoffbedarf, 3 l Kompost/m² vor Saat oder Pflanzung genügen; kein Stallmist vor der Kultur (Aroma), wenig Stickstoff.",
- "ph": [
-  6.0,
-  6.5
- ],
- "height_cm": [
-  30,
-  50
- ],
- "spread_cm": [
-  20,
-  25
- ],
- "area_m2": 0.05,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -6,
-   -3
+  "art": "ocimum-basilicum",
+  "taxon": "Ocimum basilicum",
+  "synonyms": [],
+  "name_de": "Basilikum",
+  "family": "Lamiaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "poor",
+    "humus": "good"
+  },
+  "soil_note": "Humoser, durchlässiger, nährstoffreicher Boden (Lehm gut); schwere, nasse Böden meiden (Ton abgeleitet). Mittlerer Nährstoffbedarf, 3 l Kompost/m² vor Saat oder Pflanzung genügen; kein Stallmist vor der Kultur (Aroma), wenig Stickstoff.",
+  "ph": [
+    6.0,
+    6.5
   ],
-  "transplant_weeks": [
-   0,
-   2
+  "height_cm": [
+    30,
+    50
   ],
-  "direct_sow_weeks": [
-   0,
-   6
+  "spread_cm": [
+    20,
+    25
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   4,
-   6
+  "area_m2": 0.05,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -6,
+      -3
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": [
+      0,
+      6
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      4,
+      6
+    ],
+    "min_soil_temp_c": 15
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        5,
+        22
+      ]
+    }
   ],
-  "min_soil_temp_c": 15
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    5,
-    22
-   ]
+  "days_to_harvest": [
+    60,
+    90
+  ],
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 17,
+    "min_frost_free_days": 110,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 12,
+    "opt_c": [
+      20,
+      29
+    ],
+    "max_c": null,
+    "days": [
+      10,
+      20
+    ],
+    "light": "light"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      20,
+      28
+    ],
+    "heat_stress_c": 35,
+    "heat_effect": "Schnelle Blüte, schwächeres Aroma; Blätter können welken"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Sehr wärmebedürftig (unter 10 °C Wachstumsstopp): unter Glas früher aussäen/pflanzen und üppiger. Ab ca. 35 °C lüften und leicht schattieren."
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Sobald die Sämlinge 2 echte Blattpaare haben.",
+    "how": "Einzeln in kleine Töpfe setzen und tief pflanzen. Lichtkeimer: Samen nur andrücken oder höchstens hauchdünn bedecken. Bei gekauftem Topfbasilikum 2-3 Pflanzen je neuen Topf vereinzeln."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Zwischen Tomaten gepflanzt, maskiert Basilikum die Tomaten vor Thripsen und mindert die Eiablage des Tabakschwärmers (Penn State Extension).",
+        "source": "recherche",
+        "quelle": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions"
+      },
+      {
+        "art": "capsicum-annuum",
+        "name": "Paprika",
+        "why": "Wird gern als Nachbar von Nachtschattengewächsen wie Tomate und Paprika gepflanzt.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Mehrere Quellen (Gartenrat, Biogartenbedarf, Utah State Extension, Leinetal24) nennen Basilikum als förderlichen Nachbarn der Gurke (ätherische Öle gegen Gurkenmehltau und Weiße Fliege). Nur der Utopia-Ratgeber zum Basilikum rät wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab. Die Quellenlage ist uneinheitlich, die Mehrheit spricht für gute Nachbarschaft.",
+        "source": "recherche",
+        "quelle": "https://gartenrat.de/gurken-mischkultur-nachbarn/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "Gibt Stoffe an den Boden ab, die viele Pflanzen, auch Basilikum, nicht vertragen.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      },
+      {
+        "art": "ruta-graveolens",
+        "name": "Weinraute",
+        "why": "Laut Utopia nicht zusammen mit Basilikum pflanzen.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      },
+      {
+        "art": "mentha-x-piperita",
+        "name": "Minze",
+        "why": "Rasch wuchernde Wurzeln können das Basilikum ersticken.",
+        "source": "recherche",
+        "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "harvest_whole",
+    "note": "Vor dem ersten Frost (Basilikum erträgt keinen Frost) die ganzen Triebe ernten. Reste nicht stehen lassen, sondern abräumen und den Boden bearbeiten; ein Teil lässt sich zu Stecklingen oder zum Eintopfen für die Fensterbank nutzen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Reste zerkleinert kompostieren. Bei Falschem Mehltau (schwarze Flecken) oder Fusarium-Welke in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "recherche",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/"
+    ],
+    "frost": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/"
+    ],
+    "location": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
+    ],
+    "soil": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
+    ],
+    "ph": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
+      "https://hgic.clemson.edu/factsheet/basil/"
+    ],
+    "spread_cm": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+    ],
+    "area_m2": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+    ],
+    "timing": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://hgic.clemson.edu/factsheet/basil/",
+      "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+      "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
+    ],
+    "days_to_harvest": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/"
+    ],
+    "pricking": [
+      "https://hgic.clemson.edu/factsheet/basil/",
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+    ],
+    "companions": [
+      "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
+      "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+      "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+      "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+      "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting"
+    ],
+    "clearing": [
+      "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+    ],
+    "germination": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+      "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
+    ],
+    "light": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/"
+    ],
+    "temperature": [
+      "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Hierzulande wird Basilikum in der Regel einjährig kultiviert"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
+        "quote": "Basil is a warm season annual and needs full sun for optimum growth."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "bereits leichter Frost schadet den Pflanzen"
+      },
+      {
+        "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+        "quote": "Basil is very sensitive to frost and cold weather."
+      }
+    ],
+    "location": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Sehr zu empfehlen ist der Anbau im Balkonkasten am Fenster oder auf der Terrasse."
+      },
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Aussaat ins Freiland ist möglich von Mitte Mai bis Ende Juni"
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
+        "quote": "Growing plants in pots on the patio is a good method to save space and get high productions."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Basilikum bevorzugt einen sonnigen Platz und einen humosen, durchlässigen Bo­ den."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
+        "quote": "Basil prefers fertile, well-drained loamy soils rich in organic matter."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
+        "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
+      },
+      {
+        "url": "https://hgic.clemson.edu/factsheet/basil/",
+        "quote": "to bring the soil pH to between 6.0 and 6.5."
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "20 x 25 cm, tief pflanzen"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "20 x 25 cm, tief pflanzen"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "ab Mitte April (Aussaat in Saatschalen)"
+      },
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "ab Mitte Mai (wenn keine Nachtfröste mehr zu erwarten sind)"
+      },
+      {
+        "url": "https://hgic.clemson.edu/factsheet/basil/",
+        "quote": "Seed are typically sown indoors four to six weeks ahead of the outdoor planting time."
+      },
+      {
+        "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+        "quote": "Soil temperature should be at least 60°."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
+        "quote": "Transplants take 4-6 weeks to grow to size and should be planted after frosts in mid to late May."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
+        "quote": "When planted from seed, most basil varieties take 60 to 90 days to mature."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://hgic.clemson.edu/factsheet/basil/",
+        "quote": "Once the seedlings have 2 sets of true leaves, individual plants should be potted into small containers for faster growth."
+      },
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Basilikum ist ein Lichtkeimer, daher dürfen die Samen höchstens leicht mit Erde abgedeckt werden."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
+        "quote": "Interplant basil with tomatoes, and the basil will help mask the tomato plants from thrips."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+        "quote": "Gärtner:innen wählen Basilikum gern als Nachbarn für Nachtschattengewächse , darunter beispielsweise Tomaten und Paprika."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+        "quote": "Kürbisgewächse wie Melonen, Kürbisse oder Gurken sind nicht als Nachbarn für Basilikum geeignet."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+        "quote": "Fenchel gibt chemische Stoffe an den Boden ab, die viele Pflanzen nicht vertragen, darunter Basilikum."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+        "quote": "Weinraute solltest du nicht mit Basilikum zusammen pflanzen."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
+        "quote": "Allerdings breiten sich die Wurzeln der Minze sehr rigoros und schnell aus, was dazu führen kann, dass das Basilikum erstickt."
+      },
+      {
+        "url": "https://gartenrat.de/gurken-mischkultur-nachbarn/",
+        "quote": "Förderlich ist auch das Basilikum. In diesem Fall sind es aber nicht die Blüten, sondern die speziellen ätherischen Öle, die dieses Kraut produziert."
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Basilikum : gut gegen Gurkenmehltau und Weiße Fliege"
+      },
+      {
+        "url": "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting",
+        "quote": "Basil attracts whiteflies, keeping them away from early-growing cucumbers and tomatoes."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+        "quote": "Plant when temperatures are mild with no cold nights in the forecast, and harvest before the first frost."
+      },
+      {
+        "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
+        "quote": "After the first frost, work under any harvest remains to avoid pathogen buildup, and plant a cover crop."
+      },
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Aus den Resten treibt die Pflanze noch einmal aus, dies ermöglicht eine zweite Ernte kurz vor den ersten Frösten."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "mindestens 12 °C 14 bis 20 Tage optimal sind 20 bis 25 °C"
+      },
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "Basilikum ist ein Lichtkeimer, daher dürfen die Samen höchstens leicht mit Erde abgedeckt werden."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
+        "quote": "Basil seeds germinate best when soil temperatures are 75-85°F and take about 10-14 days to sprout."
+      }
+    ],
+    "light": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
+        "quote": "Basil is a warm season annual and needs full sun for optimum growth."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
+        "quote": "optimal sind 20 bis 25 °C"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate, Companions (Tomate inkl. Tabakschwärmer bei Penn State, Paprika, Gurke, Fenchel, Weinraute, Minze bei Utopia) und Anker-Umrechnung (LWG-Termine = sicherer Anker) bestätigt. height_cm auf Schätzung herabgestuft, da nur die Obergrenze (bis 50 cm) belegt ist. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), heat_stress_c 35 durch kein Zitat gestützt, temperature daher Schätzung. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  60,
-  90
- ],
- "climate_needs": {
-  "heat": "high",
-  "min_july_mean_c": 17,
-  "min_frost_free_days": 110,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": true,
-  "when": "Sobald die Sämlinge 2 echte Blattpaare haben.",
-  "how": "Einzeln in kleine Töpfe setzen und tief pflanzen. Lichtkeimer: Samen nur andrücken oder höchstens hauchdünn bedecken. Bei gekauftem Topfbasilikum 2-3 Pflanzen je neuen Topf vereinzeln."
- },
- "companions": {
-  "good": [
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Zwischen Tomaten gepflanzt, maskiert Basilikum die Tomaten vor Thripsen und mindert die Eiablage des Tabakschwärmers (Penn State Extension).",
-    "source": "recherche",
-    "quelle": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions"
-   },
-   {
-    "art": "capsicum-annuum",
-    "name": "Paprika",
-    "why": "Wird gern als Nachbar von Nachtschattengewächsen wie Tomate und Paprika gepflanzt.",
-    "source": "recherche",
-    "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Mehrere Quellen (Gartenrat, Biogartenbedarf, Utah State Extension, Leinetal24) nennen Basilikum als förderlichen Nachbarn der Gurke (ätherische Öle gegen Gurkenmehltau und Weiße Fliege). Nur der Utopia-Ratgeber zum Basilikum rät wegen Wasser- und Nährstoffkonkurrenz von Kürbisgewächsen ab. Die Quellenlage ist uneinheitlich, die Mehrheit spricht für gute Nachbarschaft.",
-    "source": "recherche",
-    "quelle": "https://gartenrat.de/gurken-mischkultur-nachbarn/"
-   }
-  ],
-  "bad": [
-   {
-    "art": "foeniculum-vulgare",
-    "name": "Fenchel",
-    "why": "Gibt Stoffe an den Boden ab, die viele Pflanzen, auch Basilikum, nicht vertragen.",
-    "source": "recherche",
-    "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   },
-   {
-    "art": "ruta-graveolens",
-    "name": "Weinraute",
-    "why": "Laut Utopia nicht zusammen mit Basilikum pflanzen.",
-    "source": "recherche",
-    "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   },
-   {
-    "art": "mentha-x-piperita",
-    "name": "Minze",
-    "why": "Rasch wuchernde Wurzeln können das Basilikum ersticken.",
-    "source": "recherche",
-    "quelle": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/"
-   }
-  ]
- },
- "clearing": {
-  "method": "harvest_whole",
-  "note": "Vor dem ersten Frost (Basilikum erträgt keinen Frost) die ganzen Triebe ernten. Reste nicht stehen lassen, sondern abräumen und den Boden bearbeiten; ein Teil lässt sich zu Stecklingen oder zum Eintopfen für die Fensterbank nutzen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Reste zerkleinert kompostieren. Bei Falschem Mehltau (schwarze Flecken) oder Fusarium-Welke in den Restmüll."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "recherche",
-  "area_m2": "recherche",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "recherche",
-  "companions": "recherche",
-  "clearing": "recherche"
- },
- "quellen": {
-  "lifecycle": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/"
-  ],
-  "frost": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/"
-  ],
-  "location": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-   "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
-  ],
-  "soil": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-   "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
-  ],
-  "ph": [
-   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
-   "https://hgic.clemson.edu/factsheet/basil/"
-  ],
-  "spread_cm": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
-  ],
-  "area_m2": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
-  ],
-  "timing": [
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-   "https://hgic.clemson.edu/factsheet/basil/",
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-   "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden"
-  ],
-  "days_to_harvest": [
-   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/"
-  ],
-  "pricking": [
-   "https://hgic.clemson.edu/factsheet/basil/",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
-  ],
-  "companions": [
-   "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
-   "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-   "https://gartenrat.de/gurken-mischkultur-nachbarn/",
-   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-   "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting"
-  ],
-  "clearing": [
-   "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-   "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf"
-  ]
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Hierzulande wird Basilikum in der Regel einjährig kultiviert"
-   },
-   {
-    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
-    "quote": "Basil is a warm season annual and needs full sun for optimum growth."
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "bereits leichter Frost schadet den Pflanzen"
-   },
-   {
-    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-    "quote": "Basil is very sensitive to frost and cold weather."
-   }
-  ],
-  "location": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Sehr zu empfehlen ist der Anbau im Balkonkasten am Fenster oder auf der Terrasse."
-   },
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Aussaat ins Freiland ist möglich von Mitte Mai bis Ende Juni"
-   },
-   {
-    "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
-    "quote": "Growing plants in pots on the patio is a good method to save space and get high productions."
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Basilikum bevorzugt einen sonnigen Platz und einen humosen, durchlässigen Bo­ den."
-   },
-   {
-    "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
-    "quote": "Basil prefers fertile, well-drained loamy soils rich in organic matter."
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
-    "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
-   },
-   {
-    "url": "https://hgic.clemson.edu/factsheet/basil/",
-    "quote": "to bring the soil pH to between 6.0 and 6.5."
-   }
-  ],
-  "spread_cm": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "20 x 25 cm, tief pflanzen"
-   }
-  ],
-  "area_m2": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "20 x 25 cm, tief pflanzen"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "ab Mitte April (Aussaat in Saatschalen)"
-   },
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "ab Mitte Mai (wenn keine Nachtfröste mehr zu erwarten sind)"
-   },
-   {
-    "url": "https://hgic.clemson.edu/factsheet/basil/",
-    "quote": "Seed are typically sown indoors four to six weeks ahead of the outdoor planting time."
-   },
-   {
-    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-    "quote": "Soil temperature should be at least 60°."
-   },
-   {
-    "url": "https://extension.usu.edu/yardandgarden/research/basil-in-the-garden",
-    "quote": "Transplants take 4-6 weeks to grow to size and should be planted after frosts in mid to late May."
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-basil/",
-    "quote": "When planted from seed, most basil varieties take 60 to 90 days to mature."
-   }
-  ],
-  "pricking": [
-   {
-    "url": "https://hgic.clemson.edu/factsheet/basil/",
-    "quote": "Once the seedlings have 2 sets of true leaves, individual plants should be potted into small containers for faster growth."
-   },
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Basilikum ist ein Lichtkeimer, daher dürfen die Samen höchstens leicht mit Erde abgedeckt werden."
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://extension.psu.edu/herbs-make-good-plant-partners-and-companions",
-    "quote": "Interplant basil with tomatoes, and the basil will help mask the tomato plants from thrips."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-    "quote": "Gärtner:innen wählen Basilikum gern als Nachbarn für Nachtschattengewächse , darunter beispielsweise Tomaten und Paprika."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-    "quote": "Kürbisgewächse wie Melonen, Kürbisse oder Gurken sind nicht als Nachbarn für Basilikum geeignet."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-    "quote": "Fenchel gibt chemische Stoffe an den Boden ab, die viele Pflanzen nicht vertragen, darunter Basilikum."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-    "quote": "Weinraute solltest du nicht mit Basilikum zusammen pflanzen."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/diese-6-pflanzen-vertragen-sich-nicht-mit-basilikum_806272/",
-    "quote": "Allerdings breiten sich die Wurzeln der Minze sehr rigoros und schnell aus, was dazu führen kann, dass das Basilikum erstickt."
-   },
-   {
-    "url": "https://gartenrat.de/gurken-mischkultur-nachbarn/",
-    "quote": "Förderlich ist auch das Basilikum. In diesem Fall sind es aber nicht die Blüten, sondern die speziellen ätherischen Öle, die dieses Kraut produziert."
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Basilikum : gut gegen Gurkenmehltau und Weiße Fliege"
-   },
-   {
-    "url": "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting",
-    "quote": "Basil attracts whiteflies, keeping them away from early-growing cucumbers and tomatoes."
-   }
-  ],
-  "clearing": [
-   {
-    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-    "quote": "Plant when temperatures are mild with no cold nights in the forecast, and harvest before the first frost."
-   },
-   {
-    "url": "https://www.sare.org/publications/northeast-crop-production-harvest-manual/basil/",
-    "quote": "After the first frost, work under any harvest remains to avoid pathogen buildup, and plant a cover crop."
-   },
-   {
-    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2151-2020.pdf",
-    "quote": "Aus den Resten treibt die Pflanze noch einmal aus, dies ermöglicht eine zweite Ernte kurz vor den ersten Frösten."
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate, Companions (Tomate inkl. Tabakschwärmer bei Penn State, Paprika, Gurke, Fenchel, Weinraute, Minze bei Utopia) und Anker-Umrechnung (LWG-Termine = sicherer Anker) bestätigt. height_cm auf Schätzung herabgestuft, da nur die Obergrenze (bis 50 cm) belegt ist.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

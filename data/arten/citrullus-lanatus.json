@@ -71,6 +71,35 @@
     "min_frost_free_days": 100,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 16,
+    "opt_c": [
+      21,
+      35
+    ],
+    "max_c": 41,
+    "days": [
+      4,
+      8
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      24,
+      32
+    ],
+    "heat_stress_c": 35,
+    "heat_effect": "Wachstum und Fruchtansatz lassen nach"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Sehr wärmebedürftig: unter Glas oder Folie sicher reif, aber hoher Platzbedarf (Ranken hochbinden). Lüften ab ca. 35 °C, Bestäuber zulassen."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Kürbisgewächse bilden empfindliche Wurzeln.",
@@ -117,7 +146,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -155,6 +188,12 @@
     ],
     "companions": [
       "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden"
     ]
   },
   "belege": {
@@ -239,12 +278,28 @@
         "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
         "quote": "Kopfsalat, Kürbis, Gurken, Melonen, Kartoffeln"
       }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Watermelon 60 70–95 95 105"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Watermelon Not tested Little or no germination Not tested Not tested 12 5 4 3"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-watermelon-home-garden",
+        "quote": "Plant watermelons in full sun and fertile, well-drained soil with a soil pH of 5.5-7.0."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate gegen die Seiten und die gespeicherten Werte geprüft (elf Felder bestätigt). Schwelle für die Gewächshaus-Empfehlung auf 21 °C Juli-Mittel angehoben (geschätzt, LWG nennt Freiland in Mitteleuropa stark eingeschränkt) und Größenangaben als Wuchs am Boden gekennzeichnet.",
+    "note": "Alle Zitate gegen die Seiten und die gespeicherten Werte geprüft (elf Felder bestätigt). Schwelle für die Gewächshaus-Empfehlung auf 21 °C Juli-Mittel angehoben (geschätzt, LWG nennt Freiland in Mitteleuropa stark eingeschränkt) und Größenangaben als Wuchs am Boden gekennzeichnet. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Maximum auf 41 °C korrigiert (105 °F). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

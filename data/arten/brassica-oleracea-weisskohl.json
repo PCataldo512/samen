@@ -74,6 +74,35 @@
     "min_frost_free_days": 120,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 38,
+    "days": [
+      7,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      18
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Wachstum stockt, lockere Köpfe, Platzen und Schossen bei Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "autumn_winter"
+    ],
+    "note": "Gut für Frühkohl: Anzucht ab Februar und frühe Pflanzung unter Glas oder Vlies. Kohl ist kühle Kultur und verträgt leichten Frost (ca. -7 bis -9 °C), im ungeheizten Haus aber kein sicherer Winterplatz bei Dauerfrost (Vlies). Im Sommer unter Glas zu heiß (über ca. 25 °C Kopfbildung schlecht), außerdem belegt er das Beet viele Monate."
+  },
   "pricking": {
     "needed": true,
     "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
@@ -219,7 +248,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -265,6 +298,20 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://samen.de/blog/weisskohlanbau-haeufige-fehler-vermeiden.html",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://extension.umd.edu/resource/growing-cabbage-home-garden"
+    ],
+    "temperature": [
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
+    ],
+    "greenhouse_use": [
+      "https://samen.de/gemuese/kohl/weisskohl-im-gewaechshaus-optimaler-anbau-und-ernte/",
+      "https://extension.umd.edu/resource/growing-cabbage-home-garden"
     ]
   },
   "belege": {
@@ -397,12 +444,52 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://samen.de/blog/weisskohlanbau-haeufige-fehler-vermeiden.html",
+        "quote": "Keimtemperatur 15–20 °C Alle 12 Merkmale anzeigen Keimdauer 7-14 Tage Lichtkeimer nein – mit Erde bedecken"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-cabbage-home-garden",
+        "quote": "Full sun, requires direct light at least 6 hours/day; prefers 8 - 10 hours/day."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Cabbage Environmental Preferences Light : Sunny. Soil : Well-drained, high organic matter. Fertility : Rich. pH : 5.5 to 6.5 Temperature : Cool (60 to 65°F)."
+      },
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "timing plantings to avoid heat stress and bolting"
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://samen.de/gemuese/kohl/weisskohl-im-gewaechshaus-optimaler-anbau-und-ernte/",
+        "quote": "Ein ungeheiztes Gewächshaus ist bei stärkerem oder länger anhaltendem Frost kein verlässlich frostfreier Raum."
+      },
+      {
+        "url": "https://samen.de/gemuese/kohl/weisskohl-im-gewaechshaus-optimaler-anbau-und-ernte/",
+        "quote": "Im Sommer muss unter Glas ausreichend gelüftet und die Temperatur kontrolliert werden."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-cabbage-home-garden",
+        "quote": "It will withstand temperatures as low as 15° to 20°F."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft; Frost hardy für den Kopf im Freiland durch UMD und Virginia Tech gedeckt (Überwinterung nicht gemeint). Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch zu BUND ergänzt, svsger-Verweis entfernt); Sand/Ton als abgeleitet gekennzeichnet.",
+    "note": "Alle Zitate geprüft; Frost hardy für den Kopf im Freiland durch UMD und Virginia Tech gedeckt (Überwinterung nicht gemeint). Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch zu BUND ergänzt, svsger-Verweis entfernt); Sand/Ton als abgeleitet gekennzeichnet. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). heat_stress_c aus qualitativem Zitat, Temperatur auf Schätzung. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

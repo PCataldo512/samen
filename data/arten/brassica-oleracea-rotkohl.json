@@ -71,6 +71,35 @@
     "min_frost_free_days": 110,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      18
+    ],
+    "max_c": 38,
+    "days": [
+      7,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      18
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Wachstum stockt, lockere oder aufplatzende Köpfe bei Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "autumn_winter"
+    ],
+    "note": "Wie Weißkohl: Anzucht und früher Satz unter Glas oder Vlies im Frühjahr, kühle Kultur mit Frostverträglichkeit; ungeheiztes Haus ist kein sicherer Winterplatz bei Dauerfrost. Im Sommer unter Glas zu heiß, und die Köpfe brauchen viele Monate Platz."
+  },
   "pricking": {
     "needed": true,
     "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
@@ -195,7 +224,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -243,6 +276,16 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html"
+    ],
+    "temperature": [
+      "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html"
     ]
   },
   "belege": {
@@ -373,12 +416,38 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Keimtemperatur 15–18 °C Keimdauer 7-14 Tage Lichtkeimer nein – mit Erde bedecken"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://samen.de/blog/rotkohl-anbauen-vom-setzling-zur-perfekten-ernte.html",
+        "quote": "Standort sonnig bis halbschattig"
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "Cabbage Environmental Preferences Light : Sunny. Soil : Well-drained, high organic matter. Fertility : Rich. pH : 5.5 to 6.5 Temperature : Cool (60 to 65°F)."
+      },
+      {
+        "url": "https://ext.vt.edu/content/pubs_ext_vt_edu/en/426/426-403/426-403.html",
+        "quote": "timing plantings to avoid heat stress and bolting"
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft; Frost hardy für den Kopf im Freiland durch UMD und Virginia Tech (-9 bis -6 °C) gedeckt, samen.de meint die Überwinterung. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch zu BUND ergänzt); Sand/Ton als abgeleitet gekennzeichnet.",
+    "note": "Alle Zitate geprüft; Frost hardy für den Kopf im Freiland durch UMD und Virginia Tech (-9 bis -6 °C) gedeckt, samen.de meint die Überwinterung. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch zu BUND ergänzt); Sand/Ton als abgeleitet gekennzeichnet. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). opt_c an samen.de (15-18 °C) angepasst; heat_stress_c qualitativ, Temperatur auf Schätzung. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

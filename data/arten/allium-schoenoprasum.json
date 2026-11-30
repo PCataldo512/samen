@@ -1,239 +1,299 @@
 {
- "art": "allium-schoenoprasum",
- "taxon": "Allium schoenoprasum",
- "synonyms": [],
- "name_de": "Schnittlauch",
- "family": "Amaryllidaceae",
- "lifecycle": "perennial",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Frischer bis feuchter, humoser, nährstoffreicher Boden; Staunässe vermeiden (Wurzelfäule). Sand trocknet zu schnell aus, schwerer Ton staunässt – mit Kompost verbessern (Sand/Ton geschätzt).",
- "ph": [
-  6.0,
-  7.5
- ],
- "height_cm": [
-  10,
-  40
- ],
- "spread_cm": [
-  20,
-  25
- ],
- "area_m2": 0.03,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -12,
-   -10
+  "art": "allium-schoenoprasum",
+  "taxon": "Allium schoenoprasum",
+  "synonyms": [],
+  "name_de": "Schnittlauch",
+  "family": "Amaryllidaceae",
+  "lifecycle": "perennial",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Frischer bis feuchter, humoser, nährstoffreicher Boden; Staunässe vermeiden (Wurzelfäule). Sand trocknet zu schnell aus, schwerer Ton staunässt – mit Kompost verbessern (Sand/Ton geschätzt).",
+  "ph": [
+    6.0,
+    7.5
   ],
-  "transplant_weeks": [
-   -4,
-   2
+  "height_cm": [
+    10,
+    40
   ],
-  "direct_sow_weeks": [
-   -8,
-   6
+  "spread_cm": [
+    20,
+    25
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   6,
-   8
+  "area_m2": 0.03,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -12,
+      -10
+    ],
+    "transplant_weeks": [
+      -4,
+      2
+    ],
+    "direct_sow_weeks": [
+      -8,
+      6
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      6,
+      8
+    ],
+    "min_soil_temp_c": 15
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        4,
+        24
+      ]
+    }
   ],
-  "min_soil_temp_c": 15
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    4,
-    24
-   ]
+  "days_to_harvest": null,
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": null,
+    "winter_min_c": -28
+  },
+  "germination": {
+    "min_c": null,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": null,
+    "days": [
+      10,
+      21
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      22
+    ],
+    "heat_stress_c": null,
+    "heat_effect": "Laub wird bei Hitze und Trockenheit hart und gelb; kein harter Grenzwert"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "autumn_winter"
+    ],
+    "note": "Schnittlauch treibt im kühlen Gewächshaus im Herbst/Winter nach Eintopfen eines Horstes (Antreiben) und startet im Frühjahr früher. Im Sommer braucht er kein Glas."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht nötig; bei Anzucht in Töpfen büschelweise (mehrere Sämlinge zusammen) pflanzen.",
+    "how": "Mehrere Keimlinge als Büschel in Töpfe oder ins Beet setzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Gilt als Wächterpflanze, die Möhrenfliegen vertreibt (naturadb); die Wirkung ist umstritten.",
+        "source": "recherche",
+        "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Soll bei Erdbeeren Pilzkrankheiten verhindern (naturadb; Gartenlore, schwache Quelle).",
+        "source": "recherche",
+        "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Soll bei Gurken Pilzkrankheiten verhindern (naturadb; Gartenlore, schwache Quelle).",
+        "source": "recherche",
+        "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+      }
+    ],
+    "bad": []
+  },
+  "clearing": {
+    "method": "perennial_cutback",
+    "note": "Nach der Blüte oder im Spätsommer auf 3–5 cm zurückschneiden, damit frisch nachwächst; Horste alle 3–4 Jahre im Frühjahr oder Herbst teilen. Ausgeblühte Stängel nicht stehen lassen, wenn Selbstaussaat unerwünscht ist.",
+    "compost": "yes",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Schnittreste kompostieren; bei Rostpilzbefall in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "schaetzung",
+    "height_cm": "recherche",
+    "spread_cm": "recherche",
+    "area_m2": "schaetzung",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "schaetzung",
+    "climate_needs": "recherche",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung",
+    "germination": "schaetzung",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "recherche"
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+        "quote": "Chives are a bulbous perennial used as ornamental or culinary herbs."
+      },
+      {
+        "url": "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "quote": "These herbaceous perennials grow well in sun or partial shade"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "bis -28 °C (bis Klimazone 5)"
+      },
+      {
+        "url": "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf",
+        "quote": "Die Pflanze ist winterhart, mehrjährig und vermehrt sich sowohl durch"
+      }
+    ],
+    "location": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+        "quote": "They can also be potted up and grown on a patio or in a sunny window indoors."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "Schnittlauch bevorzugt einen sonnigen bis halbschattigen Standort mit frischem bis feuchtem, humosem und nährstoffreichem Boden."
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+        "quote": "Root rot may occur in poorly drained soil."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "Höhe: 10 - 40 cm Breite: 20 - 25 cm"
+      }
+    ],
+    "spread_cm": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "Höhe: 10 - 40 cm Breite: 20 - 25 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+        "quote": "Seeds can be started indoors eight to ten weeks before the last frost date or directly sown in full sun after the last frost date."
+      },
+      {
+        "url": "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf",
+        "quote": "Die Aussaat von Schnittlauch erfolgt am besten von März bis Juni direkt"
+      }
+    ],
+    "climate_needs": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "bis -28 °C (bis Klimazone 5)"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+        "quote": "Möhrenfliegen vertreibt und bei Erdbeeren und Gurken Pilzkrankheiten verhindert."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://www.gartenjournal.net/schnittlauch-saeen",
+        "quote": "Bei optimalen Bedingungen und Temperaturen um 18°C zeigen sich die ersten Keimlinge nach etwa 14 Tagen."
+      }
+    ],
+    "light": [
+      {
+        "url": "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "quote": "These herbaceous perennials grow well in sun or partial shade"
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://www.rhs.org.uk/herbs/chives/grow-your-own",
+        "quote": "To extend the harvesting period, pot up a clump and bring it indoors over winter, keeping it on a sunny windowsill."
+      }
+    ]
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+      "https://www.rhs.org.uk/herbs/chives/grow-your-own"
+    ],
+    "frost": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+      "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf"
+    ],
+    "location": [
+      "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/"
+    ],
+    "soil": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
+      "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/"
+    ],
+    "height_cm": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+    ],
+    "spread_cm": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+    ],
+    "timing": [
+      "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
+      "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf"
+    ],
+    "climate_needs": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+    ],
+    "companions": [
+      "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
+    ],
+    "germination": [
+      "https://www.gartenjournal.net/schnittlauch-saeen"
+    ],
+    "light": [
+      "https://www.rhs.org.uk/herbs/chives/grow-your-own"
+    ],
+    "greenhouse_use": [
+      "https://www.rhs.org.uk/herbs/chives/grow-your-own"
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft; Möhren-Quote nennt jetzt die Möhrenfliege (vorher fehlte der Partner im Zitat), nicht belegte Verweise auf Wikipedia/LWG entfernt. Erdbeere/Gurke stützen sich nur auf eine schwache Quelle; Liste der schlechten Nachbarn bleibt leer (nichts gefunden). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Keimung: nur 18 °C/14 Tage belegt, min/max/Dunkelkeimer ungestützt (min/max null, neutral), Keimung auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": null,
- "climate_needs": {
-  "heat": "low",
-  "min_july_mean_c": null,
-  "min_frost_free_days": null,
-  "winter_min_c": -28
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht nötig; bei Anzucht in Töpfen büschelweise (mehrere Sämlinge zusammen) pflanzen.",
-  "how": "Mehrere Keimlinge als Büschel in Töpfe oder ins Beet setzen."
- },
- "companions": {
-  "good": [
-   {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Gilt als Wächterpflanze, die Möhrenfliegen vertreibt (naturadb); die Wirkung ist umstritten.",
-    "source": "recherche",
-    "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-   },
-   {
-    "art": "fragaria-x-ananassa",
-    "name": "Erdbeere",
-    "why": "Soll bei Erdbeeren Pilzkrankheiten verhindern (naturadb; Gartenlore, schwache Quelle).",
-    "source": "recherche",
-    "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Soll bei Gurken Pilzkrankheiten verhindern (naturadb; Gartenlore, schwache Quelle).",
-    "source": "recherche",
-    "quelle": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-   }
-  ],
-  "bad": []
- },
- "clearing": {
-  "method": "perennial_cutback",
-  "note": "Nach der Blüte oder im Spätsommer auf 3–5 cm zurückschneiden, damit frisch nachwächst; Horste alle 3–4 Jahre im Frühjahr oder Herbst teilen. Ausgeblühte Stängel nicht stehen lassen, wenn Selbstaussaat unerwünscht ist.",
-  "compost": "yes",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Schnittreste kompostieren; bei Rostpilzbefall in den Restmüll."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "recherche",
-  "spread_cm": "recherche",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "schaetzung",
-  "climate_needs": "recherche",
-  "pricking": "schaetzung",
-  "companions": "recherche",
-  "clearing": "schaetzung"
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-    "quote": "Chives are a bulbous perennial used as ornamental or culinary herbs."
-   },
-   {
-    "url": "https://www.rhs.org.uk/herbs/chives/grow-your-own",
-    "quote": "These herbaceous perennials grow well in sun or partial shade"
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "bis -28 °C (bis Klimazone 5)"
-   },
-   {
-    "url": "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf",
-    "quote": "Die Pflanze ist winterhart, mehrjährig und vermehrt sich sowohl durch"
-   }
-  ],
-  "location": [
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-    "quote": "They can also be potted up and grown on a patio or in a sunny window indoors."
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "Schnittlauch bevorzugt einen sonnigen bis halbschattigen Standort mit frischem bis feuchtem, humosem und nährstoffreichem Boden."
-   },
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-    "quote": "Root rot may occur in poorly drained soil."
-   }
-  ],
-  "height_cm": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "Höhe: 10 - 40 cm Breite: 20 - 25 cm"
-   }
-  ],
-  "spread_cm": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "Höhe: 10 - 40 cm Breite: 20 - 25 cm"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-    "quote": "Seeds can be started indoors eight to ten weeks before the last frost date or directly sown in full sun after the last frost date."
-   },
-   {
-    "url": "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf",
-    "quote": "Die Aussaat von Schnittlauch erfolgt am besten von März bis Juni direkt"
-   }
-  ],
-  "climate_needs": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "bis -28 °C (bis Klimazone 5)"
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-    "quote": "Möhrenfliegen vertreibt und bei Erdbeeren und Gurken Pilzkrankheiten verhindert."
-   }
-  ]
- },
- "quellen": {
-  "lifecycle": [
-   "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-   "https://www.rhs.org.uk/herbs/chives/grow-your-own"
-  ],
-  "frost": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf"
-  ],
-  "location": [
-   "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/"
-  ],
-  "soil": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/",
-   "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/"
-  ],
-  "height_cm": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-  ],
-  "spread_cm": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-  ],
-  "timing": [
-   "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/",
-   "https://kim.uni-hohenheim.de/fileadmin/einrichtungen/kim-relaunch/dateien/formulare/Literaturverwaltung_Saatgutbibliothek/Schnittlauch_fertig.pdf"
-  ],
-  "climate_needs": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-  ],
-  "companions": [
-   "https://www.naturadb.de/pflanzen/allium-schoenoprasum/"
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate geprüft; Möhren-Quote nennt jetzt die Möhrenfliege (vorher fehlte der Partner im Zitat), nicht belegte Verweise auf Wikipedia/LWG entfernt. Erdbeere/Gurke stützen sich nur auf eine schwache Quelle; Liste der schlechten Nachbarn bleibt leer (nichts gefunden).",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

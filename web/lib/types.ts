@@ -136,6 +136,8 @@ export type ClimateNeeds = {
   winter_min_c: number | null
 }
 
+export type GreenhouseMode = 'summer_heat' | 'early_spring' | 'autumn_winter' | 'overwinter' | 'not_useful'
+
 export type ArtRecord = {
   art: string
   taxon: string
@@ -164,6 +166,17 @@ export type ArtRecord = {
   harvest_windows?: HarvestWindow[]
   days_to_harvest?: [number, number] | null
   climate_needs?: ClimateNeeds
+  /** schema v2.1 (optional until the sweep is done) */
+  germination?: {
+    min_c: number | null
+    opt_c: [number, number] | null
+    max_c: number | null
+    days: [number, number] | null
+    light: 'light' | 'dark' | 'neutral' | null
+  } | null
+  light?: 'full_sun' | 'sun_partial' | 'partial_shade' | null
+  temperature?: { growth_opt_c: [number, number] | null; heat_stress_c: number | null; heat_effect?: string | null } | null
+  greenhouse_use?: { modes: GreenhouseMode[]; note: string } | null
   pricking: { needed: boolean; when: string; how: string }
   companions: { good: Companion[]; bad: Companion[] }
   clearing: {

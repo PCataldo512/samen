@@ -1,372 +1,441 @@
 {
- "art": "pisum-sativum",
- "taxon": "Pisum sativum",
- "synonyms": [],
- "name_de": "Erbse",
- "family": "Fabaceae",
- "lifecycle": "annual",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Tiefgründige, schnell erwärmbare Böden mit guter Wasserspeicherfähigkeit (humose Lößböden, sandige Lehme, humose lehmige Sande); Staunässe vermeiden. Kein Stickstoffdünger. Ton 'ok' ist eine Ableitung aus der Staunässe-Empfindlichkeit.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  40,
-  150
- ],
- "spread_cm": [
-  15,
-  30
- ],
- "area_m2": 0.02,
- "timing": {
-  "pre_cultivate": "no",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
-  "direct_sow_weeks": [
-   -10,
-   -3
+  "art": "pisum-sativum",
+  "taxon": "Pisum sativum",
+  "synonyms": [],
+  "name_de": "Erbse",
+  "family": "Fabaceae",
+  "lifecycle": "annual",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Tiefgründige, schnell erwärmbare Böden mit guter Wasserspeicherfähigkeit (humose Lößböden, sandige Lehme, humose lehmige Sande); Staunässe vermeiden. Kein Stickstoffdünger. Ton 'ok' ist eine Ableitung aus der Staunässe-Empfindlichkeit.",
+  "ph": [
+    6.0,
+    7.0
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": null,
-  "min_soil_temp_c": 8
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    0,
-    8
-   ]
+  "height_cm": [
+    40,
+    150
+  ],
+  "spread_cm": [
+    15,
+    30
+  ],
+  "area_m2": 0.02,
+  "timing": {
+    "pre_cultivate": "no",
+    "indoor_sow_weeks": null,
+    "transplant_weeks": null,
+    "direct_sow_weeks": [
+      -10,
+      -3
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": null,
+    "min_soil_temp_c": 8
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        0,
+        8
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    50,
+    70
+  ],
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": null,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      10,
+      24
+    ],
+    "max_c": 29,
+    "days": [
+      6,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      13,
+      21
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Blütenansatz und damit Hülsenansatz nehmen ab, Ertragseinbußen bei Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring"
+    ],
+    "note": "Frühstart: Anzucht in Töpfen im ungeheizten Gewächshaus oder Frühbeet ab Februar; die Pflanzen sind frosthart. Zum Fruchten besser ins Freie, da hohe Sorten Rankhilfe und viel Platz brauchen. Im Sommer unter Glas zu heiß: weniger Blüten und Hülsen."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Entfällt.",
+    "how": "Direktsaat 3–5 cm tief in Reihen; Wurzeln beim Verpflanzen nicht verletzen; Vorkultur nur in Einzeltöpfen ohne Pikieren."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Als gute Nachbarin der Erbse gelistet; der gemischte Anbau fördert das gegenseitige Wachstum.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Kopfsalat",
+        "why": "Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "anethum-graveolens",
+        "name": "Dill",
+        "why": "Als gute Nachbarin der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "allium-porrum",
+        "name": "Lauch",
+        "why": "Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Als ungünstiger Nachbar der Erbse gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Bohne",
+        "why": "Stangen- und Buschbohnen sind als ungünstige Nachbarn gelistet; Leguminosen teilen Krankheiten.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Ackerbohne",
+        "why": "Als ungünstiger Nachbar gelistet (andere Leguminose).",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "leave_roots",
+    "note": "Nach der Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie geben Stickstoff an die Nachkultur ab.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch zurückführen. Erbsen sind nicht mit sich selbst und nicht mit anderen Leguminosen verträglich: lange Anbaupause einhalten."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://homegarden.cahnr.uconn.edu/peas",
+      "https://pflanzjahr.de/erbsen-anbauen/"
+    ],
+    "frost": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+      "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/"
+    ],
+    "location": [
+      "https://pflanzjahr.de/erbsen-anbauen/",
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden"
+    ],
+    "soil": [
+      "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+    ],
+    "ph": [
+      "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+      "https://homegarden.cahnr.uconn.edu/peas"
+    ],
+    "height_cm": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden"
+    ],
+    "area_m2": [
+      "https://pflanzjahr.de/erbsen-anbauen/"
+    ],
+    "timing": [
+      "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
+      "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+      "https://homegarden.cahnr.uconn.edu/peas"
+    ],
+    "days_to_harvest": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden"
+    ],
+    "pricking": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden"
+    ],
+    "companions": [
+      "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ],
+    "clearing": [
+      "https://www.oekogarten-voelklingen.de/themen/gemuese-im-oekogarten/erbsen/",
+      "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+      "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+    ],
+    "germination": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://homegarden.cahnr.uconn.edu/peas"
+    ],
+    "temperature": [
+      "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+      "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://homegarden.cahnr.uconn.edu/peas",
+        "quote": "Peas are a cool season annual vegetable plant in the family Fabaceae"
+      },
+      {
+        "url": "https://pflanzjahr.de/erbsen-anbauen/",
+        "quote": "Typ einjährig; Wuchshöhe und Stützbedarf nach Sorte"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Hardiness: Hardy annual. They can withstand heavy frosts in spring and fall"
+      },
+      {
+        "url": "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
+        "quote": "Frostempfindlicher als Ackerbohne, vertragen bis -4 °C"
+      }
+    ],
+    "location": [
+      {
+        "url": "https://pflanzjahr.de/erbsen-anbauen/",
+        "quote": "Für den Kübelanbau eignen sich eher niedrige Sorten und ein großes, breites Gefäß mit Wasserabzug."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Full sun; requires direct light at least 6 hours/day"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "Tiefgründige, schnell erwärmbare Böden mit guter Wasserspeicherfähigkeit sind gut geeignet für den Erbsenanbau."
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "Das sind humose Lößböden, sandige Lehme und humose, lehmige Sande."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "PH-Werte zwischen 6 und 7 sind günstig."
+      },
+      {
+        "url": "https://homegarden.cahnr.uconn.edu/peas",
+        "quote": "Soil pH should be in the 6.0-6.8 range."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Determinate cultivars (crop is ready for harvest at the same time) are bushy and less than 3 ft. in height; indeterminate cultivars (crop is harvested over several weeks) will grow to over 5 ft. in height."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://pflanzjahr.de/erbsen-anbauen/",
+        "quote": "Pflanzen pro m² rechnerisch 50 bei 5 × 40 cm, ohne Wege und Randverluste"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
+        "quote": "Aussaat Anfang März – Ende April"
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "Grünerbsen werden ab einer Bodentemperatur von etwa 8°C gesät."
+      },
+      {
+        "url": "https://homegarden.cahnr.uconn.edu/peas",
+        "quote": "Pea seeds can be direct sown as soon as the soil becomes workable in the early spring."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Days to maturity: 50 to 70 from direct seeding."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "When transplanting seedlings be careful not to break off tender roots."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Dill , Fenchel , Gurken , Kohl , Kohlrabi , Kopfsalat , Mais , Möhre , Paprika , Radies , Rettich , Ringelblumen , Rote Bete , Zucchini"
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Ackerbohnen , Buschbohnen , Kartoffeln , Knoblauch, Lauch , Mangold , Stangenbohnen , Tomaten , Zwiebeln"
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Möhren : der gemischte Anbau fördert gegenseitiges Wachstum"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Rüben, Radieschen/Rettich, Kopfsalat,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Lauch/Porree, Knoblauch, Kartoffeln"
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://www.oekogarten-voelklingen.de/themen/gemuese-im-oekogarten/erbsen/",
+        "quote": "Die Wurzeln lassen wir aus diesem Grunde im Boden, damit die Knöllchenbakterien nicht mit der Wurzel herausgezogen werden."
+      },
+      {
+        "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+        "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "Erbsen sind nicht mit sich selbst und nicht mit anderen Leguminosen verträglich."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Peas are hardy, but seed germination is delayed when soil temperatures are below 40°F."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Pea 40 40–75 75 85 Pepper 60 65–95 85 95"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://homegarden.cahnr.uconn.edu/peas",
+        "quote": "Peas should be planted in full sun or light shade"
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
+        "quote": "Plant growth is favored by intermediate temperatures (65° - 70°F)"
+      },
+      {
+        "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
+        "quote": "Trockenheit und Hitze bei der Blüte vermindern den Blütenansatz (und damit den Hülsen- und Samenansatz)"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate und Stützung geprüft. Das BUND-Zitat nannte Kohlrabi und Dill nicht, daher Quelle dieser Partner auf die Biogartenbedarf-Tabelle gesetzt; nicht belegte Wirkung des Dills entfernt. Erntefenster (Schätzung) auf Woche 0-8 verschoben (Märzsaat braucht länger als 50 Tage). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). heat_stress_c qualitativ (FiBL), Temperatur auf Schätzung; opt_c/growth_opt_c-Untergrenzen nicht exakt belegt. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  50,
-  70
- ],
- "climate_needs": {
-  "heat": "low",
-  "min_july_mean_c": null,
-  "min_frost_free_days": null,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": false,
-  "when": "Entfällt.",
-  "how": "Direktsaat 3–5 cm tief in Reihen; Wurzeln beim Verpflanzen nicht verletzen; Vorkultur nur in Einzeltöpfen ohne Pikieren."
- },
- "companions": {
-  "good": [
-   {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Als gute Nachbarin der Erbse gelistet; der gemischte Anbau fördert das gegenseitige Wachstum.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "brassica-oleracea-kohlrabi",
-    "name": "Kohlrabi",
-    "why": "Als gute Nachbarin der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Kopfsalat",
-    "why": "Als gute Nachbarin der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Als gute Nachbarin der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "raphanus-sativus",
-    "name": "Radieschen",
-    "why": "Als gute Nachbarin der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "anethum-graveolens",
-    "name": "Dill",
-    "why": "Als gute Nachbarin der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   }
-  ],
-  "bad": [
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Als ungünstiger Nachbar der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "allium-porrum",
-    "name": "Lauch",
-    "why": "Als ungünstiger Nachbar der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "allium-sativum",
-    "name": "Knoblauch",
-    "why": "Als ungünstiger Nachbar der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Als ungünstiger Nachbar der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Als ungünstiger Nachbar der Erbse gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Bohne",
-    "why": "Stangen- und Buschbohnen sind als ungünstige Nachbarn gelistet; Leguminosen teilen Krankheiten.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "vicia-faba",
-    "name": "Ackerbohne",
-    "why": "Als ungünstiger Nachbar gelistet (andere Leguminose).",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   }
-  ]
- },
- "clearing": {
-  "method": "leave_roots",
-  "note": "Nach der Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie geben Stickstoff an die Nachkultur ab.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch zurückführen. Erbsen sind nicht mit sich selbst und nicht mit anderen Leguminosen verträglich: lange Anbaupause einhalten."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "recherche",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "recherche",
-  "companions": "recherche",
-  "clearing": "recherche"
- },
- "quellen": {
-  "lifecycle": [
-   "https://homegarden.cahnr.uconn.edu/peas",
-   "https://pflanzjahr.de/erbsen-anbauen/"
-  ],
-  "frost": [
-   "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-   "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/"
-  ],
-  "location": [
-   "https://pflanzjahr.de/erbsen-anbauen/",
-   "https://extension.umd.edu/resource/growing-green-peas-home-garden"
-  ],
-  "soil": [
-   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
-  ],
-  "ph": [
-   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-   "https://homegarden.cahnr.uconn.edu/peas"
-  ],
-  "height_cm": [
-   "https://extension.umd.edu/resource/growing-green-peas-home-garden"
-  ],
-  "area_m2": [
-   "https://pflanzjahr.de/erbsen-anbauen/"
-  ],
-  "timing": [
-   "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
-   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-   "https://homegarden.cahnr.uconn.edu/peas"
-  ],
-  "days_to_harvest": [
-   "https://extension.umd.edu/resource/growing-green-peas-home-garden"
-  ],
-  "pricking": [
-   "https://extension.umd.edu/resource/growing-green-peas-home-garden"
-  ],
-  "companions": [
-   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-  ],
-  "clearing": [
-   "https://www.oekogarten-voelklingen.de/themen/gemuese-im-oekogarten/erbsen/",
-   "https://heimatwurzel.de/huelsenfruechte-anbauen/",
-   "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf"
-  ]
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://homegarden.cahnr.uconn.edu/peas",
-    "quote": "Peas are a cool season annual vegetable plant in the family Fabaceae"
-   },
-   {
-    "url": "https://pflanzjahr.de/erbsen-anbauen/",
-    "quote": "Typ einjährig; Wuchshöhe und Stützbedarf nach Sorte"
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-    "quote": "Hardiness: Hardy annual. They can withstand heavy frosts in spring and fall"
-   },
-   {
-    "url": "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
-    "quote": "Frostempfindlicher als Ackerbohne, vertragen bis -4 °C"
-   }
-  ],
-  "location": [
-   {
-    "url": "https://pflanzjahr.de/erbsen-anbauen/",
-    "quote": "Für den Kübelanbau eignen sich eher niedrige Sorten und ein großes, breites Gefäß mit Wasserabzug."
-   },
-   {
-    "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-    "quote": "Full sun; requires direct light at least 6 hours/day"
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-    "quote": "Tiefgründige, schnell erwärmbare Böden mit guter Wasserspeicherfähigkeit sind gut geeignet für den Erbsenanbau."
-   },
-   {
-    "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-    "quote": "Das sind humose Lößböden, sandige Lehme und humose, lehmige Sande."
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-    "quote": "PH-Werte zwischen 6 und 7 sind günstig."
-   },
-   {
-    "url": "https://homegarden.cahnr.uconn.edu/peas",
-    "quote": "Soil pH should be in the 6.0-6.8 range."
-   }
-  ],
-  "height_cm": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-    "quote": "Determinate cultivars (crop is ready for harvest at the same time) are bushy and less than 3 ft. in height; indeterminate cultivars (crop is harvested over several weeks) will grow to over 5 ft. in height."
-   }
-  ],
-  "area_m2": [
-   {
-    "url": "https://pflanzjahr.de/erbsen-anbauen/",
-    "quote": "Pflanzen pro m² rechnerisch 50 bei 5 × 40 cm, ohne Wege und Randverluste"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://www.oekolandbau.de/forschung/oeko-forschungsergebnisse/boel-forschungsergebnisse/forschungsergebnisse-im-bereich-pflanzenbau/erbsen-erfolgreich-anbauen/",
-    "quote": "Aussaat Anfang März – Ende April"
-   },
-   {
-    "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-    "quote": "Grünerbsen werden ab einer Bodentemperatur von etwa 8°C gesät."
-   },
-   {
-    "url": "https://homegarden.cahnr.uconn.edu/peas",
-    "quote": "Pea seeds can be direct sown as soon as the soil becomes workable in the early spring."
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-    "quote": "Days to maturity: 50 to 70 from direct seeding."
-   }
-  ],
-  "pricking": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-green-peas-home-garden",
-    "quote": "When transplanting seedlings be careful not to break off tender roots."
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Dill , Fenchel , Gurken , Kohl , Kohlrabi , Kopfsalat , Mais , Möhre , Paprika , Radies , Rettich , Ringelblumen , Rote Bete , Zucchini"
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Ackerbohnen , Buschbohnen , Kartoffeln , Knoblauch, Lauch , Mangold , Stangenbohnen , Tomaten , Zwiebeln"
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Möhren : der gemischte Anbau fördert gegenseitiges Wachstum"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Rüben, Radieschen/Rettich, Kopfsalat,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Lauch/Porree, Knoblauch, Kartoffeln"
-   }
-  ],
-  "clearing": [
-   {
-    "url": "https://www.oekogarten-voelklingen.de/themen/gemuese-im-oekogarten/erbsen/",
-    "quote": "Die Wurzeln lassen wir aus diesem Grunde im Boden, damit die Knöllchenbakterien nicht mit der Wurzel herausgezogen werden."
-   },
-   {
-    "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
-    "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
-   },
-   {
-    "url": "https://www.fibl.org/fileadmin/documents/shop/1514-gruenerbsenanbau.pdf",
-    "quote": "Erbsen sind nicht mit sich selbst und nicht mit anderen Leguminosen verträglich."
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate und Stützung geprüft. Das BUND-Zitat nannte Kohlrabi und Dill nicht, daher Quelle dieser Partner auf die Biogartenbedarf-Tabelle gesetzt; nicht belegte Wirkung des Dills entfernt. Erntefenster (Schätzung) auf Woche 0-8 verschoben (Märzsaat braucht länger als 50 Tage).",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

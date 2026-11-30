@@ -1,405 +1,479 @@
 {
- "art": "phaseolus-vulgaris",
- "taxon": "Phaseolus vulgaris",
- "synonyms": [
-  "Phaseolus nanus"
- ],
- "name_de": "Gartenbohne (Busch- und Stangenbohne)",
- "family": "Fabaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": false,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Mittelschwerer, sandig-lehmiger, lockerer und humusreicher Boden bringt die besten Erträge; Stangenbohnen brauchen tiefgründigen Boden, schwere Böden sind weniger geeignet. Kaum düngen (bindet Stickstoff selbst, sonst anfällig), Wasserbedarf besonders in Blüte und Hülsenbildung. Ton 'poor' und Sand 'ok' aus dieser Beschreibung abgeleitet.",
- "ph": [
-  5.8,
-  7.0
- ],
- "height_cm": [
-  50,
-  300
- ],
- "spread_cm": [
-  20,
-  40
- ],
- "area_m2": 0.09,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -2,
-   -1
+  "art": "phaseolus-vulgaris",
+  "taxon": "Phaseolus vulgaris",
+  "synonyms": [
+    "Phaseolus nanus"
   ],
-  "transplant_weeks": [
-   0,
-   1
+  "name_de": "Gartenbohne (Busch- und Stangenbohne)",
+  "family": "Fabaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": false,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "poor",
+    "humus": "good"
+  },
+  "soil_note": "Mittelschwerer, sandig-lehmiger, lockerer und humusreicher Boden bringt die besten Erträge; Stangenbohnen brauchen tiefgründigen Boden, schwere Böden sind weniger geeignet. Kaum düngen (bindet Stickstoff selbst, sonst anfällig), Wasserbedarf besonders in Blüte und Hülsenbildung. Ton 'poor' und Sand 'ok' aus dieser Beschreibung abgeleitet.",
+  "ph": [
+    5.8,
+    7.0
   ],
-  "direct_sow_weeks": [
-   0,
-   7
+  "height_cm": [
+    50,
+    300
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   2,
-   3
+  "spread_cm": [
+    20,
+    40
   ],
-  "min_soil_temp_c": 10
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    10,
-    22
-   ]
+  "area_m2": 0.09,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -2,
+      -1
+    ],
+    "transplant_weeks": [
+      0,
+      1
+    ],
+    "direct_sow_weeks": [
+      0,
+      7
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      2,
+      3
+    ],
+    "min_soil_temp_c": 10
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        10,
+        22
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    55,
+    85
+  ],
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 100,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 10,
+    "opt_c": [
+      16,
+      29
+    ],
+    "max_c": 35,
+    "days": [
+      7,
+      11
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      18,
+      30
+    ],
+    "heat_stress_c": 32,
+    "heat_effect": "Blütenabwurf bei anhaltender Hitze"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring"
+    ],
+    "note": "Nur für Vorkultur im Topf oder frühe Sätze sinnvoll; im Sommer ist es unter Glas zu heiß (Blütenabwurf ab ca. 32 °C) und der Platz wird blockiert."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Entfällt.",
+    "how": "Direktsaat 2–3 cm tief ab Mitte Mai bevorzugen. Bei Vorkultur mehrere Körner je Topf säen und den ganzen Ballen ohne Vereinzeln nach den Eisheiligen auspflanzen."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "satureja-hortensis",
+        "name": "Bohnenkraut",
+        "why": "Vertreibt laut Mischkulturtabelle Bohnenfliege und Schwarze Bohnenlaus; wächst direkt neben den Bohnen.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Als gute Nachbarin der Stangenbohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "Als gute Nachbarin der Stangenbohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Kopfsalat",
+        "why": "Als gute Nachbarin der Stangenbohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "Als gute Nachbarin der Stangenbohne gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "zea-mays",
+        "name": "Mais",
+        "why": "Bohnen eignen sich laut BZL in Mischkultur mit Mais (dient als Rankhilfe) und Kürbis; Bohnen liefern Stickstoff.",
+        "source": "recherche",
+        "quelle": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
+      },
+      {
+        "art": "cucurbita-pepo-kuerbis",
+        "name": "Kürbis",
+        "why": "Klassische Dreier-Mischkultur mit Mais und Bohne; BZL nennt Kürbis als geeignete Mischkultur.",
+        "source": "recherche",
+        "quelle": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Als gute Nachbarin der Buschbohne in der BUND-Tabelle gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "Zwiebel-, Lauch- und Knoblauchgewächse gehören nicht in die Nachbarschaft von Bohnen.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
+      },
+      {
+        "art": "allium-porrum",
+        "name": "Lauch",
+        "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Gleiche Familie, teilt Krankheiten; als ungünstiger Nachbar gelistet, Anbaupause einhalten.",
+        "source": "recherche",
+        "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
+      },
+      {
+        "art": "vicia-faba",
+        "name": "Ackerbohne",
+        "why": "Dicke Bohnen gehören nicht in die Nachbarschaft von Buschbohnen.",
+        "source": "recherche",
+        "quelle": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
+      }
+    ]
+  },
+  "clearing": {
+    "method": "leave_roots",
+    "note": "Nach der letzten Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie geben beim Absterben Stickstoff an die Nachkultur ab. Rankhilfe abbauen, Beet mulchen oder Gründüngung säen.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch zurückführen; bei Brennflecken- oder Fettfleckenkrankheit in den Restmüll. Anbaupause von mindestens 4 Jahren zu Erbsen und anderen Hülsenfrüchten."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+      "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+    ],
+    "frost": [
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
+    ],
+    "location": [
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+      "https://pflanzjahr.de/bohnen-anbauen/"
+    ],
+    "soil": [
+      "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+    ],
+    "ph": [
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
+    ],
+    "height_cm": [
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
+    ],
+    "area_m2": [
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
+    ],
+    "timing": [
+      "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
+      "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+      "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
+    ],
+    "days_to_harvest": [
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+      "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/"
+    ],
+    "pricking": [
+      "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
+    ],
+    "companions": [
+      "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+      "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ],
+    "clearing": [
+      "https://kraft-der-wildpflanzen.de/freie-beete-nach-buschbohnen-nutzen-diese-nachkulturen-profitieren-vom/",
+      "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+      "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
+    ],
+    "germination": [
+      "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+      "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/"
+    ],
+    "light": [
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
+    ],
+    "temperature": [
+      "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+      "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "Snap beans (Phaseolus vulgaris) are an annual vegetable."
+      },
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "Sie ist einjährig und wächst je nach Wuchsform"
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Bohnen sind sehr frostempfindlich, insbesondere die Stangenbohnen."
+      },
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "Snap beans are a warm-season crop that needs to be direct-sown in the garden once all danger of frost is past"
+      }
+    ],
+    "location": [
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Aussaat Mitte Mai bis Mitte Juli (bei einer Bodentemperatur von mehr als zehn Grad Celsius)"
+      },
+      {
+        "url": "https://pflanzjahr.de/bohnen-anbauen/",
+        "quote": "Kübel: Passende Sorten in ausreichend großen Gefäßen mit Abzugslöchern anbauen."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "Ein mittelschwerer (sandig-lehmig), lockerer sowie humusreicher Boden bringt die besten Erträge."
+      },
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "schwere Böden sind für sie weniger geeignet"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "Beans require full sun and well-draining soil with a pH between 5.8 and 7.0."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Die sich windenden Stangenbohnen erreichen eine Höhe von zwei bis drei Metern, wohingegen Buschbohnen nur 50 bis 60 Zentimeter hoch werden."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Horstsaat (*): 6 bis 8 Samen/Stange, Stangenabstand: 80 Zentimeter x 80 Zentimeter"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
+        "quote": "Dann drei bis vier Korn je Töpfchen und nach den Eisheiligen als Ballen pflanzen."
+      },
+      {
+        "url": "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
+        "quote": "Etwa zwei Wochen vor dem geplanten Auspflanzen legst du die Samen in Töpfe."
+      },
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Aussaat Mitte Mai bis Mitte Juli (bei einer Bodentemperatur von mehr als zehn Grad Celsius)"
+      },
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "Zum Keimen benötigen Fisolen eine Bodentemperatur von mindestens 8 bis 10 Grad Cel"
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "50 to 55 days for bush beans versus 55 to 70 days or more for pole beans"
+      },
+      {
+        "url": "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
+        "quote": "Bei Stangenbohnen sind es 65 bis 112 Tage."
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
+        "quote": "setzen den ganzen Ballen ohne Vereinzeln ins Pflanzloch und etwas tiefer, als er im Topf stand"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Stangenbohnen I LEG Chicoree, Endiven, Feldsalat , Gurken , Kohl , Kohlrabi , Kopfsalat , Radicchio , Radies , Rettich , Sellerie , Spinat , Zucchini"
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Bohnenkraut : vertreibt Bohnenfliege und Bohnenlaus, Duftstoffe fördern Wachstum und Aroma"
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
+        "quote": "Erbsen , Fenchel , Knoblauch, Lauch"
+      },
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "eignen sich Bohnen ideal als Vorfrucht oder in Mischkultur mit Mais, Kürbis, oder Kartoffeln."
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
+        "quote": "Nicht in die Nachbarschaft gehören Zwiebeln, Lauch und Knoblauch, Fenchel, Erbsen und Dicke Bohnen."
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Sellerie, Rüben, Rhabarber, Radies/"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Rettich, Rote Beete, Pflücksalat, Mangold,"
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://kraft-der-wildpflanzen.de/freie-beete-nach-buschbohnen-nutzen-diese-nachkulturen-profitieren-vom/",
+        "quote": "Wenn du die Bohnenpflanzen nach der Ernte entfernst, bleiben die Wurzeln und die daran haftenden Knöllchen im Boden."
+      },
+      {
+        "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+        "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
+      },
+      {
+        "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
+        "quote": "Nur nach sich selbst sowie nach anderen Leguminosen – wie zum Beispiel Erbsen und Linsen – sollte eine Anbaupause von mindestens vier Jahren eingehalten werden."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "Zum Keimen benötigen Fisolen eine Bodentemperatur von mindestens 8 bis 10 Grad Celsius."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Asparagus 50 60–85 75 95 Bean 60 60–85 80 95"
+      },
+      {
+        "url": "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
+        "quote": "Bei 12 °C brauchen Gartenbohnen etwa 30 Tage bis zur Keimung, bei 20 °C etwa 11 Tage."
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "Beans require full sun and well-draining soil with a pH between 5.8 and 7.0."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
+        "quote": "Am besten gedeihen sie bei durchschnittlichen Temperaturen von 18 bis 30 Grad Celsius während der Wachstumsperiode"
+      },
+      {
+        "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+        "quote": "Snap beans have perfect flowers (contain both male and female parts) and are self-pollinating, but blossom drop can occur during periods of excessive heat."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate und Stützung geprüft; Kalender für Nordelsass plausibel. Für die Gute-Nachbarin-Angabe Rote Bete fehlte der Beleg, BUND-Zitat mit Nennung ergänzt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), heat_stress_c 32 nur aus qualitativem Zitat (Blütenabwurf bei Hitze), temperature daher Schätzung; OSU nennt Keim-Minimum 60 °F (16 °C), AGES 8-10 °C: Minimum 10 °C nach AGES übernommen (Quellen uneinig). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  55,
-  85
- ],
- "climate_needs": {
-  "heat": "medium",
-  "min_july_mean_c": null,
-  "min_frost_free_days": 100,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": false,
-  "when": "Entfällt.",
-  "how": "Direktsaat 2–3 cm tief ab Mitte Mai bevorzugen. Bei Vorkultur mehrere Körner je Topf säen und den ganzen Ballen ohne Vereinzeln nach den Eisheiligen auspflanzen."
- },
- "companions": {
-  "good": [
-   {
-    "art": "satureja-hortensis",
-    "name": "Bohnenkraut",
-    "why": "Vertreibt laut Mischkulturtabelle Bohnenfliege und Schwarze Bohnenlaus; wächst direkt neben den Bohnen.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Als gute Nachbarin der Stangenbohne gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "brassica-oleracea-kohlrabi",
-    "name": "Kohlrabi",
-    "why": "Als gute Nachbarin der Stangenbohne gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Kopfsalat",
-    "why": "Als gute Nachbarin der Stangenbohne gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "apium-graveolens",
-    "name": "Sellerie",
-    "why": "Als gute Nachbarin der Stangenbohne gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "zea-mays",
-    "name": "Mais",
-    "why": "Bohnen eignen sich laut BZL in Mischkultur mit Mais (dient als Rankhilfe) und Kürbis; Bohnen liefern Stickstoff.",
-    "source": "recherche",
-    "quelle": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
-   },
-   {
-    "art": "cucurbita-pepo-kuerbis",
-    "name": "Kürbis",
-    "why": "Klassische Dreier-Mischkultur mit Mais und Bohne; BZL nennt Kürbis als geeignete Mischkultur.",
-    "source": "recherche",
-    "quelle": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
-   },
-   {
-    "art": "beta-vulgaris-rote-bete",
-    "name": "Rote Bete",
-    "why": "Als gute Nachbarin der Buschbohne in der BUND-Tabelle gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   }
-  ],
-  "bad": [
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "Zwiebel-, Lauch- und Knoblauchgewächse gehören nicht in die Nachbarschaft von Bohnen.",
-    "source": "recherche",
-    "quelle": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
-   },
-   {
-    "art": "allium-porrum",
-    "name": "Lauch",
-    "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "allium-sativum",
-    "name": "Knoblauch",
-    "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "foeniculum-vulgare",
-    "name": "Fenchel",
-    "why": "Als ungünstiger Nachbar von Bohnen gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "pisum-sativum",
-    "name": "Erbse",
-    "why": "Gleiche Familie, teilt Krankheiten; als ungünstiger Nachbar gelistet, Anbaupause einhalten.",
-    "source": "recherche",
-    "quelle": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/"
-   },
-   {
-    "art": "vicia-faba",
-    "name": "Ackerbohne",
-    "why": "Dicke Bohnen gehören nicht in die Nachbarschaft von Buschbohnen.",
-    "source": "recherche",
-    "quelle": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
-   }
-  ]
- },
- "clearing": {
-  "method": "leave_roots",
-  "note": "Nach der letzten Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen; sie geben beim Absterben Stickstoff an die Nachkultur ab. Rankhilfe abbauen, Beet mulchen oder Gründüngung säen.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kraut zerkleinert kompostieren oder als Mulch zurückführen; bei Brennflecken- oder Fettfleckenkrankheit in den Restmüll. Anbaupause von mindestens 4 Jahren zu Erbsen und anderen Hülsenfrüchten."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "recherche",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "recherche",
-  "companions": "recherche",
-  "clearing": "recherche"
- },
- "quellen": {
-  "lifecycle": [
-   "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
-  ],
-  "frost": [
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-   "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
-  ],
-  "location": [
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-   "https://pflanzjahr.de/bohnen-anbauen/"
-  ],
-  "soil": [
-   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
-  ],
-  "ph": [
-   "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen"
-  ],
-  "height_cm": [
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
-  ],
-  "area_m2": [
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
-  ],
-  "timing": [
-   "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
-   "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-   "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole"
-  ],
-  "days_to_harvest": [
-   "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-   "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/"
-  ],
-  "pricking": [
-   "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/"
-  ],
-  "companions": [
-   "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-   "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
-   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-  ],
-  "clearing": [
-   "https://kraft-der-wildpflanzen.de/freie-beete-nach-buschbohnen-nutzen-diese-nachkulturen-profitieren-vom/",
-   "https://heimatwurzel.de/huelsenfruechte-anbauen/",
-   "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen"
-  ]
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-    "quote": "Snap beans (Phaseolus vulgaris) are an annual vegetable."
-   },
-   {
-    "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
-    "quote": "Sie ist einjährig und wächst je nach Wuchsform"
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Bohnen sind sehr frostempfindlich, insbesondere die Stangenbohnen."
-   },
-   {
-    "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-    "quote": "Snap beans are a warm-season crop that needs to be direct-sown in the garden once all danger of frost is past"
-   }
-  ],
-  "location": [
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Aussaat Mitte Mai bis Mitte Juli (bei einer Bodentemperatur von mehr als zehn Grad Celsius)"
-   },
-   {
-    "url": "https://pflanzjahr.de/bohnen-anbauen/",
-    "quote": "Kübel: Passende Sorten in ausreichend großen Gefäßen mit Abzugslöchern anbauen."
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
-    "quote": "Ein mittelschwerer (sandig-lehmig), lockerer sowie humusreicher Boden bringt die besten Erträge."
-   },
-   {
-    "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
-    "quote": "schwere Böden sind für sie weniger geeignet"
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-    "quote": "Beans require full sun and well-draining soil with a pH between 5.8 and 7.0."
-   }
-  ],
-  "height_cm": [
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Die sich windenden Stangenbohnen erreichen eine Höhe von zwei bis drei Metern, wohingegen Buschbohnen nur 50 bis 60 Zentimeter hoch werden."
-   }
-  ],
-  "area_m2": [
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Horstsaat (*): 6 bis 8 Samen/Stange, Stangenabstand: 80 Zentimeter x 80 Zentimeter"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
-    "quote": "Dann drei bis vier Korn je Töpfchen und nach den Eisheiligen als Ballen pflanzen."
-   },
-   {
-    "url": "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
-    "quote": "Etwa zwei Wochen vor dem geplanten Auspflanzen legst du die Samen in Töpfe."
-   },
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Aussaat Mitte Mai bis Mitte Juli (bei einer Bodentemperatur von mehr als zehn Grad Celsius)"
-   },
-   {
-    "url": "https://ages.at/pflanze/biodiversitaet/huelsenfrucht-im-fokus/fisole",
-    "quote": "Zum Keimen benötigen Fisolen eine Bodentemperatur von mindestens 8 bis 10 Grad Cel"
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
-    "quote": "50 to 55 days for bush beans versus 55 to 70 days or more for pole beans"
-   },
-   {
-    "url": "https://samen.de/gemuese/huelsenfruechte/bohnen-von-der-aussaat-bis-zur-ernte/",
-    "quote": "Bei Stangenbohnen sind es 65 bis 112 Tage."
-   }
-  ],
-  "pricking": [
-   {
-    "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
-    "quote": "setzen den ganzen Ballen ohne Vereinzeln ins Pflanzloch und etwas tiefer, als er im Topf stand"
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Stangenbohnen I LEG Chicoree, Endiven, Feldsalat , Gurken , Kohl , Kohlrabi , Kopfsalat , Radicchio , Radies , Rettich , Sellerie , Spinat , Zucchini"
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Bohnenkraut : vertreibt Bohnenfliege und Bohnenlaus, Duftstoffe fördern Wachstum und Aroma"
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
-    "quote": "Erbsen , Fenchel , Knoblauch, Lauch"
-   },
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "eignen sich Bohnen ideal als Vorfrucht oder in Mischkultur mit Mais, Kürbis, oder Kartoffeln."
-   },
-   {
-    "url": "https://www.gartengemuesekiosk.de/buschbohnen-anbauen/",
-    "quote": "Nicht in die Nachbarschaft gehören Zwiebeln, Lauch und Knoblauch, Fenchel, Erbsen und Dicke Bohnen."
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Sellerie, Rüben, Rhabarber, Radies/"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Rettich, Rote Beete, Pflücksalat, Mangold,"
-   }
-  ],
-  "clearing": [
-   {
-    "url": "https://kraft-der-wildpflanzen.de/freie-beete-nach-buschbohnen-nutzen-diese-nachkulturen-profitieren-vom/",
-    "quote": "Wenn du die Bohnenpflanzen nach der Ernte entfernst, bleiben die Wurzeln und die daran haftenden Knöllchen im Boden."
-   },
-   {
-    "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
-    "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
-   },
-   {
-    "url": "https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/bohnen-selbst-im-garten-anbauen",
-    "quote": "Nur nach sich selbst sowie nach anderen Leguminosen – wie zum Beispiel Erbsen und Linsen – sollte eine Anbaupause von mindestens vier Jahren eingehalten werden."
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate und Stützung geprüft; Kalender für Nordelsass plausibel. Für die Gute-Nachbarin-Angabe Rote Bete fehlte der Beleg, BUND-Zitat mit Nennung ergänzt.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

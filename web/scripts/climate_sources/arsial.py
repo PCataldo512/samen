@@ -18,20 +18,20 @@ OK_FLAG = 'dato esatto'  # every other validity label is left out
 VARS = {'TEMPARIA2M_MING': 'tn', 'TEMPARIA2M_MEDG': 'tm', 'TEMPARIA2M_MAXG': 'tx'}
 
 
-def _get(url, path, tries=6):
+def _get(url, path, tries=2):
     """Download url to path (the CKAN server often answers 500/502 for big files: retry)."""
     if os.path.exists(path) and os.path.getsize(path) > 2000:
         return path
     for i in range(tries):
         try:
-            data = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'samen-climate/1.0'}), timeout=240).read()
+            data = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'samen-climate/1.0'}), timeout=25).read()
             if len(data) > 2000 and not data.lstrip().startswith((b'<!DOCTYPE', b'<html')):
                 with open(path, 'wb') as fh:
                     fh.write(data)
                 return path
         except Exception:
             pass
-        time.sleep(5 * (i + 1))
+        time.sleep(2)
     return None
 
 

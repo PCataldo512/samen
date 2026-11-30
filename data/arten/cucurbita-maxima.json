@@ -72,6 +72,34 @@
     "min_frost_free_days": 100,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 15,
+    "opt_c": [
+      21,
+      35
+    ],
+    "max_c": 38,
+    "days": [
+      5,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      20,
+      28
+    ],
+    "heat_stress_c": 35,
+    "heat_effect": "Blütenabwurf, v. a. weniger weibliche Blüten und schlechter Fruchtansatz bei anhaltender Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring"
+    ],
+    "note": "Nur zur Vorkultur/Frühstart unter Glas sinnvoll; Ranker brauchen viel Platz, daher im Freiland anbauen. Im Gewächshaus im Hochsommer zu heiß und Bestäubung nur bei offener Lüftung."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Kürbisgewächse vertragen das Umsetzen schlecht.",
@@ -175,7 +203,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -215,6 +247,13 @@
     "companions": [
       "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
       "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination",
+      "https://www.almanac.com/plant/winter-squash"
+    ],
+    "light": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/"
     ]
   },
   "belege": {
@@ -307,12 +346,28 @@
         "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
         "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
       }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Squash 60 70–95 95 100"
+      },
+      {
+        "url": "https://www.almanac.com/plant/winter-squash",
+        "quote": "The seeds should germinate in about a week with the right soil temperature (70ºF / 21°C or more)."
+      }
+    ],
+    "light": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/",
+        "quote": "Light: Full sun (6 or more hours of direct sunlight a day)"
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate gegen die Seiten geprüft (BUND-Zeile Kürbis im PDF kontrolliert). area_m2 von 2,0 auf 1,5 m² für Hokkaido-Typen gesenkt (LWG 1 Pflanze/m², Toom 1-3 m²) und im Hinweis begründet; LWG-Pflanzabstand von timing zu area_m2 verschoben.",
+    "note": "Zitate gegen die Seiten geprüft (BUND-Zeile Kürbis im PDF kontrolliert). area_m2 von 2,0 auf 1,5 m² für Hokkaido-Typen gesenkt (LWG 1 Pflanze/m², Toom 1-3 m²) und im Hinweis begründet; LWG-Pflanzabstand von timing zu area_m2 verschoben. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 15 °C (OSU 60 °F = 15,6 °C, Saat ab 15 °C). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

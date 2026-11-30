@@ -31,7 +31,7 @@ machine-readable. Free text is German.
     "direct_sow_weeks": null,              // spring/summer outdoor sowing, relative to last_frost
     "autumn_sow_weeks": null,              // late-summer/autumn sowing, relative to first_frost
     "weeks_to_transplant": [6, 8],
-    "min_soil_temp_c": 12
+    "min_soil_temp_c": 12                  // practical minimum soil temperature for sowing (may be above germination.min_c)
   },
 
   // Harvest windows in the user's climate. Each window is relative to one anchor.
@@ -47,6 +47,31 @@ machine-readable. Free text is German.
     "min_july_mean_c": 18,                  // below this July mean temperature, recommend a greenhouse/tunnel; null = no limit
     "min_frost_free_days": 110,             // frost-free days needed outdoors from planting to the end of the main harvest
     "winter_min_c": null                    // lowest temperature the plant survives (perennials, overwintering sowings); null = not overwintered
+  },
+
+  // Germination (schema v2.1). Soil temperature in °C.
+  "germination": {
+    "min_c": 10,                            // below this hardly any germination
+    "opt_c": [20, 25],                      // optimum range
+    "max_c": 35,                            // above this germination fails or drops sharply; null = no relevant limit known
+    "days": [6, 12],                        // days to emergence at optimum temperature
+    "light": "neutral"                      // light (Lichtkeimer: do not cover / cover thinly) | dark (Dunkelkeimer) | neutral
+  },
+  // Light need at the growing site.
+  "light": "full_sun",                      // full_sun (6+ h direct sun) | sun_partial (sun to partial shade) | partial_shade (3-6 h)
+  // Air temperature for growth (°C).
+  "temperature": {
+    "growth_opt_c": [20, 27],               // optimum daytime air temperature
+    "heat_stress_c": 32,                    // above this: flower drop, bolting, bitterness, poor fruit set ...; null = no relevant limit
+    "heat_effect": "German text"            // what happens above heat_stress_c (e.g. "Blütenabwurf, schlechter Fruchtansatz")
+  },
+  // How an (unheated) greenhouse or polytunnel helps this crop. Cool-season crops are not "impossible" under glass:
+  // they are grown there in autumn, winter and early spring, not in summer.
+  "greenhouse_use": {
+    "modes": ["summer_heat"],               // any of: summer_heat (needs the extra warmth in summer) | early_spring (earlier start)
+                                            //   | autumn_winter (autumn/winter crop under glass) | overwinter (overwinters safely under glass)
+                                            //   | not_useful
+    "note": "German text"                   // practical hint, e.g. "im Sommer zu heiß: Blütenabwurf; Lüften für Bestäuber"
   },
 
   "pricking": { "needed": true, "when": "German text", "how": "German text" },

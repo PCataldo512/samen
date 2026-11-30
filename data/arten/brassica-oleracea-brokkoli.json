@@ -74,6 +74,35 @@
     "min_frost_free_days": 80,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 38,
+    "days": [
+      5,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      24
+    ],
+    "heat_stress_c": 24,
+    "heat_effect": "Ertrag und Qualität sinken, lockere offene Köpfe, Blüte setzt vorzeitig ein"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "autumn_winter"
+    ],
+    "note": "Frühe Sätze (Pflanzung ab März) unter Glas oder Minitunnel ernten früher; ab Herbst Schutz vor starkem Frost. Kühle Kultur, Frost bis etwa -2 °C ohne ernsten Schaden. Im Sommer unter Glas zu heiß (über ca. 24 °C), Köpfe locker oder Blüte."
+  },
   "pricking": {
     "needed": true,
     "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
@@ -212,7 +241,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -250,6 +283,19 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://www.gartengemuesekiosk.de/brokkoli-anbauen/",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden"
+    ],
+    "temperature": [
+      "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden"
+    ],
+    "greenhouse_use": [
+      "https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/brokkoli/"
     ]
   },
   "belege": {
@@ -372,12 +418,48 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/brokkoli-anbauen/",
+        "quote": "Bodentemperatur zum Keimen 15 bis 20 °C, Keimdauer etwa eine Woche"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden",
+        "quote": "Broccoli is a cool season vegetable that prefers sunny locations and fertile, well-drained soil."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden",
+        "quote": "Broccoli grows best and produces highest yields when temperatures do not exceed 75°F and is not seriously damaged by temperatures down to 28°F."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden",
+        "quote": "Avoid growing during the heat of summer as yield and quality are reduced."
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/brokkoli/",
+        "quote": "Wenn du die zeitigen Frühjahrssätze, die Mitte März gepflanzt werden, im Gewächshaus oder in einem Mini-Tunnel anbaust, sind sie richtig früh im Jahr erntebereit."
+      },
+      {
+        "url": "https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/brokkoli/",
+        "quote": "Wenn stärkere Fröste (unter -5 °C) drohen, solltest du die Pflanzen mit Vlies oder Folientunneln schützen."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft; Beleg-Zitate stützen die Werte. pH auf 5,8–7,0 korrigiert (Virginia Tech 5,8–6,5, LWK Kalk auf pH 7); Begleiter-Begründungen bereinigt (Delaware-Behauptung ohne Beleg und Erdbeer-Widerspruch zur BUND-Tabelle ergänzt). Frost half_hardy bleibt (USU -2 °C, Wurzelwerk Schutz unter -5 °C).",
+    "note": "Alle Zitate geprüft; Beleg-Zitate stützen die Werte. pH auf 5,8–7,0 korrigiert (Virginia Tech 5,8–6,5, LWK Kalk auf pH 7); Begleiter-Begründungen bereinigt (Delaware-Behauptung ohne Beleg und Erdbeer-Widerspruch zur BUND-Tabelle ergänzt). Frost half_hardy bleibt (USU -2 °C, Wurzelwerk Schutz unter -5 °C). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

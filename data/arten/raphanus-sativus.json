@@ -1,226 +1,290 @@
 {
- "art": "raphanus-sativus",
- "taxon": "Raphanus sativus",
- "synonyms": [
-  "Raphanus sativus var. sativus"
- ],
- "name_de": "Radieschen",
- "family": "Brassicaceae",
- "lifecycle": "annual",
- "frost": "half_hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Lockerer, durchlässiger, gleichmäßig feuchter Boden; schwere oder verdichtete Böden mit Kompost lockern, sonst bleiben die Knollen klein und werden scharf. Kein frischer Stickstoffüberschuss.",
- "ph": [
-  6.0,
-  6.5
- ],
- "height_cm": [
-  15,
-  25
- ],
- "spread_cm": [
-  3,
-  5
- ],
- "area_m2": 0.005,
- "timing": {
-  "pre_cultivate": "no",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
-  "direct_sow_weeks": [
-   -9,
-   6
+  "art": "raphanus-sativus",
+  "taxon": "Raphanus sativus",
+  "synonyms": [
+    "Raphanus sativus var. sativus"
   ],
-  "autumn_sow_weeks": [
-   -9,
-   -4
-  ],
-  "weeks_to_transplant": null,
-  "min_soil_temp_c": null
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    -5,
-    10
-   ]
+  "name_de": "Radieschen",
+  "family": "Brassicaceae",
+  "lifecycle": "annual",
+  "frost": "half_hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
   },
-  {
-   "anchor": "first_frost",
-   "weeks": [
-    -5,
-    0
-   ]
+  "soil": {
+    "sand": "good",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Lockerer, durchlässiger, gleichmäßig feuchter Boden; schwere oder verdichtete Böden mit Kompost lockern, sonst bleiben die Knollen klein und werden scharf. Kein frischer Stickstoffüberschuss.",
+  "ph": [
+    6.0,
+    6.5
+  ],
+  "height_cm": [
+    15,
+    25
+  ],
+  "spread_cm": [
+    3,
+    5
+  ],
+  "area_m2": 0.005,
+  "timing": {
+    "pre_cultivate": "no",
+    "indoor_sow_weeks": null,
+    "transplant_weeks": null,
+    "direct_sow_weeks": [
+      -9,
+      6
+    ],
+    "autumn_sow_weeks": [
+      -9,
+      -4
+    ],
+    "weeks_to_transplant": null,
+    "min_soil_temp_c": 4
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        -5,
+        10
+      ]
+    },
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        -5,
+        0
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    21,
+    42
+  ],
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": null,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      25
+    ],
+    "max_c": 35,
+    "days": [
+      3,
+      6
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      10,
+      18
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Knollen werden scharf und holzig, Schossen"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "autumn_winter",
+      "early_spring"
+    ],
+    "note": "Kühle Schnellkultur: im unbeheizten Gewächshaus/Tunnel Aussaat Feb.-März und Sept.-Okt. (Ernte nach 3-6 Wochen). Im Sommer unter Glas zu heiß (über ca. 25 °C scharf, holzig, Schossen), dort nicht anbauen."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht nötig, Direktsaat.",
+    "how": "Bei zu dichtem Aufgang auf ca. 3–5 cm in der Reihe vereinzeln (Illinois Extension: 1/2–1 inch bei Frühjahrssorten, enger Stand ergibt kleine Knollen)."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "daucus-carota",
+        "name": "Möhre",
+        "why": "Radieschen keimen schnell und markieren die Reihen langsam keimender Möhren; werden vor ihnen geerntet (UMD Extension). Auch in der BUND-Tabelle bei Möhren als guter Nachbar genannt.",
+        "source": "recherche",
+        "quelle": "https://extension.umd.edu/resource/growing-radishes-home-garden"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Salat",
+        "why": "Radieschen dienen als Markiersaat zwischen langsamer keimendem Salat (UMD Extension); schnelle Zwischenkultur.",
+        "source": "recherche",
+        "quelle": "https://extension.umd.edu/resource/growing-radishes-home-garden"
+      }
+    ],
+    "bad": [
+      {
+        "art": "brassica-oleracea",
+        "name": "Kohl (Kohlgewächse)",
+        "why": "Als Kreuzblütler teilt das Radieschen Schädlinge und Krankheiten mit Kohl (Kohlhernie, Erdflöhe); nicht nach Kohlgewächsen anbauen (SARE, nur Fruchtfolge). Achtung: Die BUND-Tabelle listet Kohlgewächse dagegen als guten Nachbarn, und Radieschen gelten als Fangpflanze für Erdflöhe – die Quellen widersprechen sich.",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Beim Ernten komplett herausziehen; nicht erntereife, geschossene Pflanzen ebenfalls entfernen und die Lücke zügig neu besäen oder bepflanzen.",
+    "compost": "yes",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Reste kompostieren; bei Kohlhernie oder Befall mit Kohlfliegenmaden in den Restmüll."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "schaetzung",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "schaetzung",
+    "spread_cm": "schaetzung",
+    "area_m2": "schaetzung",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Hardiness: Hardy annual. They can withstand heavy frosts in spring and fall."
+      }
+    ],
+    "location": [
+      {
+        "url": "https://extension.illinois.edu/gardening/radish",
+        "quote": "Spring radishes also can be planted in late winter in a protected cold frame, window box, or container in the house or on the patio."
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
+        "quote": "Radishes grow best in full sun to part shade and a well-drained loamy or sandy soil."
+      },
+      {
+        "url": "https://utopia.de/ratgeber/radieschen-anpflanzen-pflegen-und-ernten_94846/",
+        "quote": "Radieschen brauchen einen lockeren Boden. Durch die Zugabe von Humus schafft du ideale Keimbedingungen."
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/",
+        "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://extension.illinois.edu/gardening/radish",
+        "quote": "Spring radishes should be planted from as early as the soil can be worked until mid-spring."
+      },
+      {
+        "url": "https://extension.illinois.edu/gardening/radish",
+        "quote": "Additional sowings of spring types can begin in late summer, to mature in the cooler, more moist days of fall."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Days to maturity: 25 - 35."
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
+        "quote": "They are fast growing vegetables, ready to harvest in 3-6 weeks"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Radishes germinate and grow very quickly and are sometimes used to mark the rows of slower germinating crops, such as carrots, beets, lettuce, and kohlrabi."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Radishes germinate and grow very quickly and are sometimes used to mark the rows of slower germinating crops, such as carrots, beets, lettuce, and kohlrabi."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Radish 40 45–90 85 95"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Radish Not tested 29 11 6 4 3 3"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Full sun requires direct light at least 6 hours/day"
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
+        "quote": "Storage roots become spicy hot and woody with rising temperatures."
+      }
+    ]
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://extension.umd.edu/resource/growing-radishes-home-garden"
+    ],
+    "location": [
+      "https://extension.illinois.edu/gardening/radish"
+    ],
+    "soil": [
+      "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
+      "https://utopia.de/ratgeber/radieschen-anpflanzen-pflegen-und-ernten_94846/"
+    ],
+    "ph": [
+      "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/"
+    ],
+    "timing": [
+      "https://extension.illinois.edu/gardening/radish"
+    ],
+    "days_to_harvest": [
+      "https://extension.umd.edu/resource/growing-radishes-home-garden",
+      "https://plants.ces.ncsu.edu/plants/raphanus-sativus/"
+    ],
+    "companions": [
+      "https://extension.umd.edu/resource/growing-radishes-home-garden"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://extension.umd.edu/resource/growing-radishes-home-garden"
+    ],
+    "temperature": [
+      "https://extension.umd.edu/resource/growing-radishes-home-garden"
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate geprüft; pH auf 6,0–6,5 (UC IPM) und Kulturdauer auf 21–42 Tage korrigiert, Frostklasse auf Schätzung herabgestuft (Quelle sagt hardy, Tüte -3 °C). Kohl-Eintrag als Volkswissen markiert, da SARE nur die Fruchtfolge betrifft und BUND widerspricht. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). heat_stress_c qualitativ, Temperatur auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  21,
-  42
- ],
- "climate_needs": {
-  "heat": "low",
-  "min_july_mean_c": null,
-  "min_frost_free_days": null,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht nötig, Direktsaat.",
-  "how": "Bei zu dichtem Aufgang auf ca. 3–5 cm in der Reihe vereinzeln (Illinois Extension: 1/2–1 inch bei Frühjahrssorten, enger Stand ergibt kleine Knollen)."
- },
- "companions": {
-  "good": [
-   {
-    "art": "daucus-carota",
-    "name": "Möhre",
-    "why": "Radieschen keimen schnell und markieren die Reihen langsam keimender Möhren; werden vor ihnen geerntet (UMD Extension). Auch in der BUND-Tabelle bei Möhren als guter Nachbar genannt.",
-    "source": "recherche",
-    "quelle": "https://extension.umd.edu/resource/growing-radishes-home-garden"
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Salat",
-    "why": "Radieschen dienen als Markiersaat zwischen langsamer keimendem Salat (UMD Extension); schnelle Zwischenkultur.",
-    "source": "recherche",
-    "quelle": "https://extension.umd.edu/resource/growing-radishes-home-garden"
-   }
-  ],
-  "bad": [
-   {
-    "art": "brassica-oleracea",
-    "name": "Kohl (Kohlgewächse)",
-    "why": "Als Kreuzblütler teilt das Radieschen Schädlinge und Krankheiten mit Kohl (Kohlhernie, Erdflöhe); nicht nach Kohlgewächsen anbauen (SARE, nur Fruchtfolge). Achtung: Die BUND-Tabelle listet Kohlgewächse dagegen als guten Nachbarn, und Radieschen gelten als Fangpflanze für Erdflöhe – die Quellen widersprechen sich.",
-    "source": "volkswissen",
-    "quelle": null
-   }
-  ]
- },
- "clearing": {
-  "method": "pull",
-  "note": "Beim Ernten komplett herausziehen; nicht erntereife, geschossene Pflanzen ebenfalls entfernen und die Lücke zügig neu besäen oder bepflanzen.",
-  "compost": "yes",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Reste kompostieren; bei Kohlhernie oder Befall mit Kohlfliegenmaden in den Restmüll."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "schaetzung",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "recherche",
-  "clearing": "schaetzung"
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
-    "quote": "Hardiness: Hardy annual. They can withstand heavy frosts in spring and fall."
-   }
-  ],
-  "location": [
-   {
-    "url": "https://extension.illinois.edu/gardening/radish",
-    "quote": "Spring radishes also can be planted in late winter in a protected cold frame, window box, or container in the house or on the patio."
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
-    "quote": "Radishes grow best in full sun to part shade and a well-drained loamy or sandy soil."
-   },
-   {
-    "url": "https://utopia.de/ratgeber/radieschen-anpflanzen-pflegen-und-ernten_94846/",
-    "quote": "Radieschen brauchen einen lockeren Boden. Durch die Zugabe von Humus schafft du ideale Keimbedingungen."
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/",
-    "quote": "The soil should be kept at a pH level of 6.0 to 6.5."
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://extension.illinois.edu/gardening/radish",
-    "quote": "Spring radishes should be planted from as early as the soil can be worked until mid-spring."
-   },
-   {
-    "url": "https://extension.illinois.edu/gardening/radish",
-    "quote": "Additional sowings of spring types can begin in late summer, to mature in the cooler, more moist days of fall."
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
-    "quote": "Days to maturity: 25 - 35."
-   },
-   {
-    "url": "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
-    "quote": "They are fast growing vegetables, ready to harvest in 3-6 weeks"
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
-    "quote": "Radishes germinate and grow very quickly and are sometimes used to mark the rows of slower germinating crops, such as carrots, beets, lettuce, and kohlrabi."
-   },
-   {
-    "url": "https://extension.umd.edu/resource/growing-radishes-home-garden",
-    "quote": "Radishes germinate and grow very quickly and are sometimes used to mark the rows of slower germinating crops, such as carrots, beets, lettuce, and kohlrabi."
-   }
-  ]
- },
- "quellen": {
-  "lifecycle": [
-   "https://extension.umd.edu/resource/growing-radishes-home-garden"
-  ],
-  "location": [
-   "https://extension.illinois.edu/gardening/radish"
-  ],
-  "soil": [
-   "https://plants.ces.ncsu.edu/plants/raphanus-sativus/",
-   "https://utopia.de/ratgeber/radieschen-anpflanzen-pflegen-und-ernten_94846/"
-  ],
-  "ph": [
-   "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/"
-  ],
-  "timing": [
-   "https://extension.illinois.edu/gardening/radish"
-  ],
-  "days_to_harvest": [
-   "https://extension.umd.edu/resource/growing-radishes-home-garden",
-   "https://plants.ces.ncsu.edu/plants/raphanus-sativus/"
-  ],
-  "companions": [
-   "https://extension.umd.edu/resource/growing-radishes-home-garden"
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate geprüft; pH auf 6,0–6,5 (UC IPM) und Kulturdauer auf 21–42 Tage korrigiert, Frostklasse auf Schätzung herabgestuft (Quelle sagt hardy, Tüte -3 °C). Kohl-Eintrag als Volkswissen markiert, da SARE nur die Fruchtfolge betrifft und BUND widerspricht.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

@@ -53,7 +53,7 @@ export function ClimateCalendar({ packet, art }: { packet: SeedSummary | null; a
             <div><dt className="inline text-muted-foreground">Jungpflanzenalter: </dt><dd className="inline">{t.weeks_to_transplant[0]}–{t.weeks_to_transplant[1]} Wochen</dd></div>
           )}
           {t.min_soil_temp_c != null && (
-            <div><dt className="inline text-muted-foreground">Mindest-Bodentemperatur: </dt><dd className="inline">{t.min_soil_temp_c} °C</dd></div>
+            <div><dt className="inline text-muted-foreground">Aussaat ab Bodentemperatur: </dt><dd className="inline">{t.min_soil_temp_c} °C</dd></div>
           )}
         </dl>
       )}

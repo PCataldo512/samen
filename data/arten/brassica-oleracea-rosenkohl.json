@@ -71,6 +71,34 @@
     "min_frost_free_days": 150,
     "winter_min_c": -10
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 38,
+    "days": [
+      7,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      21
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Lockere Röschen, bitter und anfälliger für Läuse bei Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "not_useful"
+    ],
+    "note": "Nicht sinnvoll: Pflanze wird hoch, steht rund 6 Monate und ist bis etwa -15 °C winterhart, bleibt also im Freien. Unter Glas im Sommer zu heiß (Röschen locker, bitter). Nur die Anzucht im Frühbeet oder Haus lohnt sich."
+  },
   "pricking": {
     "needed": true,
     "when": "Zwei bis drei Wochen nach der Aussaat.",
@@ -202,7 +230,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -256,6 +288,22 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+      "https://blog.bingenheimersaatgut.de/rosenkohl",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/"
+    ],
+    "temperature": [
+      "https://yardandgarden.extension.iastate.edu/how-to/growing-brussels-sprouts-home-garden",
+      "https://extension.umd.edu/resource/brussels-sprouts"
+    ],
+    "greenhouse_use": [
+      "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+      "https://blog.bingenheimersaatgut.de/rosenkohl"
     ]
   },
   "belege": {
@@ -410,12 +458,52 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Bodentemperatur zum Keimen 15 bis 20 °C, Keimdauer ein bis zwei Wochen"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/rosenkohl",
+        "quote": "Die o ptimale Keimtemperatur der Samen liegt zwischen 15 °C und 20 °C."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Rosenkohl braucht zwei Dinge, an denen sich nicht sparen lässt: volle Sonne und Platz."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-brussels-sprouts-home-garden",
+        "quote": "Cole crops are cool-season vegetables that grow best at temperatures between 60° and 70°F and can withstand light frosts without injury."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/brussels-sprouts",
+        "quote": "Plants maturing in hot and dry conditions may develop bitterness or fail to form compact sprouts."
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/rosenkohl-anbauen/",
+        "quote": "Frost winterhart bis minus 15 °C, darunter Vlies"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/rosenkohl",
+        "quote": "Auf dem Balkon ist der Anbau aufgrund der Hitze nicht ideal."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft; Frost hardy bleibt (-10 bis -15 °C, UMD hardy), winter_min_c -10 als vorsichtiger Wert. min_soil_temp_c von 15 (optimale Keimtemperatur) auf 8 korrigiert, passend zu den anderen Kohlarten. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt).",
+    "note": "Alle Zitate geprüft; Frost hardy bleibt (-10 bis -15 °C, UMD hardy), winter_min_c -10 als vorsichtiger Wert. min_soil_temp_c von 15 (optimale Keimtemperatur) auf 8 korrigiert, passend zu den anderen Kohlarten. Begleiter-Begründungen bereinigt (Delaware ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). heat_stress_c qualitativ und Gewächshausnutzen nicht direkt belegt, beides Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

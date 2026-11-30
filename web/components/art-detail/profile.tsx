@@ -3,7 +3,7 @@ import { Fact, Section } from '@/components/seed-detail/section'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
 import {
   CLEARING_LABELS, COMPOST_DISEASED_LABELS, COMPOST_LABELS, RATING_LABELS, SOIL_LABELS,
-  type ArtRecord, type Companion, type Rating, type SoilType,
+  type ArtRecord, type Companion, type GreenhouseMode, type Rating, type SoilType,
 } from '@/lib/types'
 
 export const Pending = () => <p className="text-sm italic text-muted-foreground">Profil folgt</p>
@@ -59,6 +59,52 @@ export function ClimateNeedsBlock({ art }: { art: ArtRecord }) {
         {rows.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}
       </dl>
       <Belege art={art} keys={['climate_needs', 'harvest_windows', 'days_to_harvest']} />
+    </Section>
+  )
+}
+
+const GERM_LIGHT = { light: 'Lichtkeimer – nicht oder nur hauchdünn bedecken', dark: 'Dunkelkeimer – gut mit Erde bedecken', neutral: 'normal bedecken' } as const
+const LIGHT = { full_sun: 'volle Sonne (6+ h)', sun_partial: 'Sonne bis Halbschatten', partial_shade: 'Halbschatten (3–6 h)' } as const
+export const GH_MODE: Record<GreenhouseMode, string> = {
+  summer_heat: 'Sommer (Wärme)', early_spring: 'früher Start im Frühjahr', autumn_winter: 'Herbst-/Winterkultur',
+  overwinter: 'Überwinterung', not_useful: 'kaum Vorteil',
+}
+const tr = (r: [number, number], u = '°C') => (r[0] === r[1] ? `${fmt(r[0])} ${u}` : `${fmt(r[0])}–${fmt(r[1])} ${u}`)
+
+/** Keimung, Licht & Temperatur (schema v2.1); falls back to timing.min_soil_temp_c. */
+export function GrowthBlock({ art }: { art: ArtRecord }) {
+  const g = art.germination
+  const t = art.temperature
+  const sowSoil = art.timing?.min_soil_temp_c ?? null
+  const germ: [string, React.ReactNode][] = []
+  if (g?.min_c != null) germ.push(['Keimt ab', `${fmt(g.min_c)} °C Boden`])
+  if (sowSoil != null && sowSoil !== g?.min_c) germ.push(['Aussaat ab', `${fmt(sowSoil)} °C Boden`])
+  if (g?.opt_c) germ.push(['Optimal', tr(g.opt_c)])
+  if (g?.max_c != null) germ.push(['Keimt kaum über', `${fmt(g.max_c)} °C`])
+  if (g?.days) germ.push(['Keimdauer', tr(g.days, 'Tage')])
+  const grow: [string, React.ReactNode][] = []
+  if (art.light) grow.push(['Licht', LIGHT[art.light]])
+  if (t?.growth_opt_c) grow.push(['Wachstum optimal', tr(t.growth_opt_c)])
+  if (t?.heat_stress_c != null) grow.push(['Hitzestress ab', `${fmt(t.heat_stress_c)} °C`])
+  if (!germ.length && !grow.length) return null
+  return (
+    <Section title="Keimung, Licht & Temperatur">
+      {germ.length > 0 && (
+        <>
+          <h3 className="mb-2 text-sm font-semibold">Keimung<Title art={art} keys={['germination']}>{''}</Title></h3>
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{germ.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}</dl>
+          {g?.light && <p className="mt-2 text-sm">{GERM_LIGHT[g.light]}</p>}
+        </>
+      )}
+      {grow.length > 0 && (
+        <>
+          <h3 className="mb-2 mt-4 text-sm font-semibold">Licht & Temperatur<Title art={art} keys={['light', 'temperature']}>{''}</Title></h3>
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{grow.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}</dl>
+          {t?.heat_effect && <p className="mt-2 text-sm"><span className="text-muted-foreground">Bei Hitze: </span>{t.heat_effect}</p>}
+        </>
+      )}
+      <Quellen art={art} keys={['germination', 'light', 'temperature']} />
+      <Belege art={art} keys={['germination', 'light', 'temperature']} />
     </Section>
   )
 }
@@ -160,15 +206,21 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
       </Section>
       <Section title="Standort">
         <ul className="flex flex-wrap gap-2 text-sm">
-          {LOC.map(([k, l]) => (
-            <li key={k} className={`rounded-full border px-3 py-1 ${art.location[k] ? 'border-green-600/40 bg-green-100 text-green-900 dark:bg-green-900/30 dark:text-green-100' : 'text-muted-foreground line-through'}`}>
-              {art.location[k] ? '✓' : '✗'} {l}
-            </li>
-          ))}
+          {LOC.map(([k, l]) => {
+            const gh = k === 'greenhouse' ? art.greenhouse_use : null
+            const on = gh ? !gh.modes.includes('not_useful') : art.location[k]
+            const label = gh && on ? `${l}: ${gh.modes.map((m) => GH_MODE[m]).join(', ')}` : l
+            return (
+              <li key={k} className={`rounded-full border px-3 py-1 ${on ? 'border-green-600/40 bg-green-100 text-green-900 dark:bg-green-900/30 dark:text-green-100' : 'text-muted-foreground line-through'}`}>
+                {on ? '✓' : '✗'} {label}
+              </li>
+            )
+          })}
         </ul>
+        {art.greenhouse_use?.note && <p className="mt-3 text-sm"><span className="text-muted-foreground">Gewächshaus / Folientunnel: </span>{art.greenhouse_use.note}</p>}
         <SourceBadge kind={art.sources?.location} className="!ml-0 mt-2" />
-        <Quellen art={art} keys={['location']} />
-        <Belege art={art} keys={['location']} />
+        <Quellen art={art} keys={['location', 'greenhouse_use']} />
+        <Belege art={art} keys={['location', 'greenhouse_use']} />
       </Section>
       <Section title="Pikieren">
         {art.pricking.needed ? (

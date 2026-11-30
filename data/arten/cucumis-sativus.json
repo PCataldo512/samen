@@ -72,6 +72,35 @@
     "min_frost_free_days": 70,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 16,
+    "opt_c": [
+      20,
+      25
+    ],
+    "max_c": 41,
+    "days": [
+      5,
+      8
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      22,
+      28
+    ],
+    "heat_stress_c": 32,
+    "heat_effect": "Bitterkeit, schlechter Fruchtansatz"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Klassische Gewächshausgurke: wärmer und feuchter, früher Ernte. Ab ca. 32 °C und bei Trockenheit bitter: schattieren, lüften, gießen; Bestäuber oder parthenokarpe Sorten."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Kürbisgewächse vertragen das Umsetzen schlecht.",
@@ -175,7 +204,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -225,6 +258,16 @@
       "https://gartenrat.de/gurken-mischkultur-nachbarn/",
       "https://www.biogartenbedarf.de/mischkultur-im-biogarten/",
       "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting"
+    ],
+    "germination": [
+      "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://extension.umd.edu/resource/growing-cucumbers-home-garden"
+    ],
+    "temperature": [
+      "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers"
     ]
   },
   "belege": {
@@ -355,12 +398,34 @@
         "url": "https://extension.usu.edu/utah4h/research/creating-sustainable-school-and-home-gardens-companion-planting",
         "quote": "Basil attracts whiteflies, keeping them away from early-growing cucumbers and tomatoes."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://de.wikibooks.org/wiki/Handbuch_Gem%C3%BCsebau/_Gurke",
+        "quote": "Die Keimtemperatur liegt im Bereich zwischen 18 und 28°C, der optimale Bereich liegt zwischen 20 und 25 °C die Keimdauer beträgt ungefähr eine Woche."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cucumber 60 60–95 95 105"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-cucumbers-home-garden",
+        "quote": "Full sun requires direct light at least 6 hours/day; prefers 8 - 10 hours/day."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers",
+        "quote": "Bitterness in cucumbers is a temporary issue caused by plant stress, such as temperatures below 60°F or above 90°F, drought conditions, or poor nutrition."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate gegen die Seiten geprüft, BUND-Spalten (gut/schlecht) im PDF kontrolliert (alle 21 Felder-Einträge bestätigt). Höhe/Breite als unaufgebunden gekennzeichnet; Begründungen der widersprüchlichen Begleiter (Tomate, Basilikum) ehrlicher formuliert.",
+    "note": "Zitate gegen die Seiten geprüft, BUND-Spalten (gut/schlecht) im PDF kontrolliert (alle 21 Felder-Einträge bestätigt). Höhe/Breite als unaufgebunden gekennzeichnet; Begründungen der widersprüchlichen Begleiter (Tomate, Basilikum) ehrlicher formuliert. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 16 °C nach OSU (60 °F), Wikibooks nennt Bereich 18-28 °C und an anderer Stelle 12 °C; Maximum 41 °C (OSU 105 °F) widerspricht Wikibooks-Bereich bis 28 °C (Quellen uneinig). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

@@ -74,6 +74,35 @@
     "min_frost_free_days": 70,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 38,
+    "days": [
+      6,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      12,
+      20
+    ],
+    "heat_stress_c": 25,
+    "heat_effect": "Knollen werden holzig, Pflanze schosst"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "autumn_winter"
+    ],
+    "note": "Sehr gut im Gewächshaus: Anzucht ab Januar, Pflanzung ab Februar/März, Ernte ab Mai. Nicht unter 12 °C vorziehen (Herzlosigkeit). Herbstsatz bis Mitte Juli säen. Im Hochsommer unter Glas zu heiß und trocken (holzig, Schossen); danach Tomate, Paprika oder Salat."
+  },
   "pricking": {
     "needed": true,
     "when": "Im Keimblattstadium, etwa 2 bis 3 Wochen nach der Aussaat.",
@@ -212,7 +241,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "recherche"
   },
   "quellen": {
     "frost": [
@@ -254,6 +287,18 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/"
+    ],
+    "greenhouse_use": [
+      "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+      "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten"
     ]
   },
   "belege": {
@@ -374,12 +419,42 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Bodentemperatur zum Keimen 15 bis 20 °C, Keimdauer ein bis zwei Wochen"
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die Keimtemperatur beträgt 16-20 °C , dann keimen die Samen nach 6-10 Tagen ."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Standort sonnig, im Hochsommer auch halbschattig"
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/kohlrabi-anbauen/",
+        "quote": "Die erste Aussaat Mitte Januar bis Mitte Februar steht im Haus unter der Pflanzenleuchte und wird bis Ende März geschützt gepflanzt, ins Gewächshaus oder unter den Vliestunnel, Ernte ab Mai."
+      },
+      {
+        "url": "https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten",
+        "quote": "Die Pflanzung im Freiland beginnt bereits im März, im Gewächshaus sogar schon im Februar."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft, die 15 Begleiter stützen sich auf BUND, gartengemuesekiosk, Delaware bzw. Cornell (Widersprüche bei Tomate, Zwiebel, Kartoffel, Bohnen genannt). Unbelegte Begründungen (Sellerie-Bodenschichten, Salat) gestrichen, Pikier-Hinweis nach Bingenheimer korrigiert (nicht unter 12 °C, sonst Herzlosigkeit).",
+    "note": "Alle Zitate geprüft, die 15 Begleiter stützen sich auf BUND, gartengemuesekiosk, Delaware bzw. Cornell (Widersprüche bei Tomate, Zwiebel, Kartoffel, Bohnen genannt). Unbelegte Begründungen (Sellerie-Bodenschichten, Salat) gestrichen, Pikier-Hinweis nach Bingenheimer korrigiert (nicht unter 12 °C, sonst Herzlosigkeit). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

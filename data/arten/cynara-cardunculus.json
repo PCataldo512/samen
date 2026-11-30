@@ -71,6 +71,35 @@
     "min_frost_free_days": 150,
     "winter_min_c": -10
   },
+  "germination": {
+    "min_c": null,
+    "opt_c": [
+      21,
+      27
+    ],
+    "max_c": null,
+    "days": [
+      8,
+      12
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      18,
+      24
+    ],
+    "heat_stress_c": 27,
+    "heat_effect": "Jungpflanzen verlieren die Vernalisation, bleiben vegetativ und blühen nicht"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring",
+      "overwinter"
+    ],
+    "note": "Aussaat im Februar/März im Gewächshaus, Kaltrahmen/Tunnel für Abhärtung und Kälteprägung (Vernalisation, ca. 3 Wochen unter 10 °C) nötig; nicht überhitzen. Frostfreie Überwinterung im Topf möglich; im Hochsommer unter Glas zu heiß."
+  },
   "pricking": {
     "needed": true,
     "when": "Sobald die Sämlinge kräftig sind (etwa 2–3 echte Blätter).",
@@ -131,7 +160,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "schaetzung",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -170,6 +203,18 @@
       "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
       "https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/b6a056fe/Gourmetgem%C3%BCse%20Artischocke.pdf",
       "https://www.gartenjournal.net/artischocken-ueberwintern"
+    ],
+    "germination": [
+      "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide"
+    ],
+    "light": [
+      "https://extension.umaine.edu/publications/2075e/"
+    ],
+    "temperature": [
+      "https://extension.umaine.edu/publications/2075e/"
+    ],
+    "greenhouse_use": [
+      "https://extension.umaine.edu/publications/2075e/"
     ]
   },
   "belege": {
@@ -278,12 +323,36 @@
         "url": "https://www.gartenjournal.net/artischocken-ueberwintern",
         "quote": "Ab Anfang April, wenn keine Frostgefahr mehr besteht, sollten Sie den Winterschutz entfernen."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide",
+        "quote": "Germination temperature: 70 F to 80 F Days to emergence: 8 to 12"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.umaine.edu/publications/2075e/",
+        "quote": "Following germination, seedlings should be grown at 75°F (day) and 65°F (night) in full sunlight."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.umaine.edu/publications/2075e/",
+        "quote": "Avoid temperatures greater than 80°F, as high temperatures can cause de-vernalization of the plant"
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://extension.umaine.edu/publications/2075e/",
+        "quote": "Cold frames may be used to combine hardening-off with vernalization, provided they are not allowed to overheat."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft. Klimabedarf (nur Winterhärte belegt) und beide Nachbarn (RHS nennt weder Radieschen noch Salat) auf Schätzung bzw. Volkswissen herabgestuft; Zeitplan, Boden und Räumung bestätigt.",
+    "note": "Zitate geprüft. Klimabedarf (nur Winterhärte belegt) und beide Nachbarn (RHS nennt weder Radieschen noch Salat) auf Schätzung bzw. Volkswissen herabgestuft; Zeitplan, Boden und Räumung bestätigt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). min_c/max_c ungestützt (Cornell nennt nur Optimum 21-27 °C), auf null. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

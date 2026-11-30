@@ -72,6 +72,35 @@
     "min_frost_free_days": 110,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 17,
+    "opt_c": [
+      21,
+      35
+    ],
+    "max_c": 38,
+    "days": [
+      5,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      22,
+      30
+    ],
+    "heat_stress_c": 36,
+    "heat_effect": "Blütenabwurf, v. a. weniger weibliche Blüten und schlechter Fruchtansatz bei anhaltender Hitze und Trockenheit"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Wärmebedürftigste Kürbisart: in kühlen Sommern profitiert sie von Folientunnel/Gewächshausrand (Wärme, Reife). Vorkultur ab Anfang Mai; Triebe ausleiten, Seiten lüften für Bestäuber."
+  },
   "pricking": {
     "needed": false,
     "when": "Nicht pikieren; Kürbisgewächse vertragen das Umsetzen schlecht.",
@@ -175,7 +204,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -216,6 +249,13 @@
     "companions": [
       "https://toom.de/selbermachen/garten-freizeit/pflanzen/gemuese-anbauen/kuerbis-pflanzen/",
       "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ],
+    "germination": [
+      "https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html",
+      "https://www.almanac.com/plant/winter-squash"
+    ],
+    "light": [
+      "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/"
     ]
   },
   "belege": {
@@ -306,12 +346,32 @@
         "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
         "quote": "Kürbis Bohnen, Mais, Kohlrabi, Erbsen, Zwiebeln Gurken, Tomaten"
       }
+    ],
+    "germination": [
+      {
+        "url": "https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html",
+        "quote": "minimum 62°F (17°C) for treated seeds and 70°F (21°C) for untreated seeds"
+      },
+      {
+        "url": "https://www.almanac.com/plant/winter-squash",
+        "quote": "The seeds should germinate in about a week with the right soil temperature (70ºF / 21°C or more)."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Squash 60 70–95 95 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/cucurbita-moschata/",
+        "quote": "Light: Full sun (6 or more hours of direct sunlight a day)"
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate gegen die Seiten geprüft. days_to_harvest auf 120-130 Tage korrigiert (nur Wikibooks stützt Zahlen, das NC-State-Zitat nennt keine); Höhe als Wuchs an Rankhilfe gekennzeichnet.",
+    "note": "Zitate gegen die Seiten geprüft. days_to_harvest auf 120-130 Tage korrigiert (nur Wikibooks stützt Zahlen, das NC-State-Zitat nennt keine); Höhe als Wuchs an Rankhilfe gekennzeichnet. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), opt_c/max_c nach OSU-Zeile Squash (21-35 / 38 °C), Minimum 17 °C nach Johnny's. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

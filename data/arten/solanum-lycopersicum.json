@@ -72,6 +72,35 @@
     "min_frost_free_days": 130,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 10,
+    "opt_c": [
+      16,
+      29
+    ],
+    "max_c": 35,
+    "days": [
+      6,
+      8
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      20,
+      26
+    ],
+    "heat_stress_c": 32,
+    "heat_effect": "Blütenabwurf, schlechter Fruchtansatz; Schwellenwert ca. 32 °C geschätzt"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Unbeheizt früher pflanzbar (ab Anfang/Mitte Mai) und vor Regen und Krautfäule geschützt. Ab ca. 32 °C Blütenabwurf: lüften, schattieren; Türen/Seiten offen für Bestäuber."
+  },
   "pricking": {
     "needed": true,
     "when": "Etwa drei Wochen nach der Aussaat, sobald nach den Keimblättern das erste echte Blattpaar erscheint.",
@@ -189,7 +218,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -233,6 +266,15 @@
     "clearing": [
       "https://www.gardeningknowhow.com/edible/tomato/tomato-plants-after-harvest",
       "https://yardandgarden.extension.iastate.edu/faq/can-i-ripen-green-tomatoes-indoors-frost"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+    ],
+    "temperature": [
+      "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
     ]
   },
   "belege": {
@@ -369,12 +411,38 @@
         "url": "https://yardandgarden.extension.iastate.edu/faq/can-i-ripen-green-tomatoes-indoors-frost",
         "quote": "Just before the first frost, remove all mature, greenish white fruit from the vines."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Tomato 50 60–85 85 95"
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Tomato Little or no germination Little or no germination 43 14 8 6 6 9"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Tomatoes need full sun and prefer moist, loamy and slightly acidic soil with a pH of 5.8 to 6.8."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "They also prefer temperatures between 70 to 75 degrees Fahrenheit."
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/",
+        "quote": "Plant as early as possible, as North Carolina's hot summers can cause blossoms to drop before setting fruit."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft und bestätigt. Anzucht von -9..-6 auf -8..-6 Wochen korrigiert (Clemson 6-8 Wochen vor mittlerem letzten Frost, Wikibooks Ende März); Pflanzzeit passt zum Sicherheitsanker.",
+    "note": "Zitate geprüft und bestätigt. Anzucht von -9..-6 auf -8..-6 Wochen korrigiert (Clemson 6-8 Wochen vor mittlerem letzten Frost, Wikibooks Ende März); Pflanzzeit passt zum Sicherheitsanker. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), heat_stress_c 32 nur aus qualitativem Zitat, temperature daher Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

@@ -1,233 +1,265 @@
 {
- "art": "mischung-kuechenkraeuter",
- "taxon": "Mischung Küchenkräuter (Petroselinum crispum, Ocimum basilicum, Allium schoenoprasum, Eruca sativa, Anethum graveolens)",
- "synonyms": [],
- "name_de": "Küchenkräuter-Mischung",
- "family": "Mischung (Apiaceae, Lamiaceae, Amaryllidaceae, Brassicaceae)",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "ok",
-  "humus": "good"
- },
- "soil_note": "Kombiprofil der fünf Komponenten (Petersilie, Basilikum, Schnittlauch, Rucola, Dill), bewusst konservativ nach der anspruchsvollsten Komponente gewählt: Frost- und Wärmeanspruch nach Basilikum (frostempfindlich, erst nach den Eisheiligen ins Freie, Nächte über 10 °C), Aussaat- und Keimdauer nach Petersilie (Keimung 3–4 Wochen), pH nach Basilikum (6,5–7). Boden: locker, humos, frisch, kalkhaltig, ohne Staunässe (Petersilie, Schnittlauch). Lebensdauer „einjährig“ gilt für Basilikum, Rucola und Dill; Schnittlauch ist eine Staude, Petersilie zweijährig. Sand/Ton „ok“ aus der Staunässe- und Humus-Aussage abgeleitet. Hinweis zur Herkunft der Angaben: Lebensdauer, Frostempfindlichkeit, pH, Pikieren und Flächenbedarf sind Mischungswerte (Schätzung, überwiegend nach Basilikum bzw. der anspruchsvollsten Komponente), keine Aussagen einer Quelle über die ganze Mischung. Der Boden stützt sich nur auf Petersilie und Schnittlauch, der Zeitplan nur auf Basilikum, Petersilie und Dill; Rucola ist durch keine Quelle belegt.",
- "ph": [
-  6.5,
-  7.0
- ],
- "height_cm": [
-  20,
-  60
- ],
- "spread_cm": [
-  15,
-  30
- ],
- "area_m2": 0.05,
- "timing": {
-  "pre_cultivate": "optional",
-  "indoor_sow_weeks": [
-   -7,
-   -2
+  "art": "mischung-kuechenkraeuter",
+  "taxon": "Mischung Küchenkräuter (Petroselinum crispum, Ocimum basilicum, Allium schoenoprasum, Eruca sativa, Anethum graveolens)",
+  "synonyms": [],
+  "name_de": "Küchenkräuter-Mischung",
+  "family": "Mischung (Apiaceae, Lamiaceae, Amaryllidaceae, Brassicaceae)",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "ok",
+    "humus": "good"
+  },
+  "soil_note": "Kombiprofil der fünf Komponenten (Petersilie, Basilikum, Schnittlauch, Rucola, Dill), bewusst konservativ nach der anspruchsvollsten Komponente gewählt: Frost- und Wärmeanspruch nach Basilikum (frostempfindlich, erst nach den Eisheiligen ins Freie, Nächte über 10 °C), Aussaat- und Keimdauer nach Petersilie (Keimung 3–4 Wochen), pH nach Basilikum (6,5–7). Boden: locker, humos, frisch, kalkhaltig, ohne Staunässe (Petersilie, Schnittlauch). Lebensdauer „einjährig“ gilt für Basilikum, Rucola und Dill; Schnittlauch ist eine Staude, Petersilie zweijährig. Sand/Ton „ok“ aus der Staunässe- und Humus-Aussage abgeleitet. Hinweis zur Herkunft der Angaben: Lebensdauer, Frostempfindlichkeit, pH, Pikieren und Flächenbedarf sind Mischungswerte (Schätzung, überwiegend nach Basilikum bzw. der anspruchsvollsten Komponente), keine Aussagen einer Quelle über die ganze Mischung. Der Boden stützt sich nur auf Petersilie und Schnittlauch, der Zeitplan nur auf Basilikum, Petersilie und Dill; Rucola ist durch keine Quelle belegt.",
+  "ph": [
+    6.5,
+    7.0
   ],
-  "transplant_weeks": [
-   0,
-   3
+  "height_cm": [
+    20,
+    60
   ],
-  "direct_sow_weeks": [
-   0,
-   8
+  "spread_cm": [
+    15,
+    30
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   6,
-   8
+  "area_m2": 0.05,
+  "timing": {
+    "pre_cultivate": "optional",
+    "indoor_sow_weeks": [
+      -7,
+      -2
+    ],
+    "transplant_weeks": [
+      0,
+      3
+    ],
+    "direct_sow_weeks": [
+      0,
+      8
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      6,
+      8
+    ],
+    "min_soil_temp_c": 10
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        3,
+        22
+      ]
+    }
   ],
-  "min_soil_temp_c": 10
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    3,
-    22
-   ]
+  "days_to_harvest": [
+    42,
+    84
+  ],
+  "climate_needs": {
+    "heat": "medium",
+    "min_july_mean_c": 16,
+    "min_frost_free_days": 100,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 10,
+    "opt_c": [
+      18,
+      22
+    ],
+    "max_c": 30,
+    "days": [
+      7,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      15,
+      25
+    ],
+    "heat_stress_c": 30,
+    "heat_effect": "Schossen und Blütenansatz, Aroma und Blattqualität lassen nach (Mischung: Werte aus Basilikum, Petersilie, Schnittlauch, Dill gemittelt)"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "early_spring"
+    ],
+    "note": "Mischung: wärmebedürftige Anteile (Basilikum) profitieren im Frühjahr vom Gewächshaus; im Hochsommer unter Glas zu heiß, dann ins Freie oder gut lüften. Schätzung aus den Bestandteilen."
+  },
+  "pricking": {
+    "needed": true,
+    "when": "Bei Vorkultur von Basilikum etwa vier Wochen nach der Aussaat, sobald die ersten Laubblätter erscheinen.",
+    "how": "Mit einem Pikierstab einzeln in Töpfe setzen. Die übrigen Komponenten (Petersilie, Dill, Rucola, Schnittlauch) werden direkt gesät und nicht pikiert."
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Einjährige Komponenten (Basilikum, Dill, Rucola) nach der Ernte oder vor dem ersten Frost ziehen; Schnittlauch- und Petersilienhorste können stehen bleiben.",
+    "compost": "yes",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Reste kompostieren, kranke Pflanzen in den Hausmüll."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Petersilie steht in der BUND-Tabelle bei den guten Nachbarn der Tomate (Basilikum: Penn State Extension, nicht geprüft).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "Nach BUND gute Nachbarn der Petersilie.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "Nach BUND gute Nachbarin der Petersilie.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Dill steht in der BUND-Tabelle bei den guten Nachbarn der Gurke.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "Dill ist laut BUND mit Fenchel unverträglich; Fenchel sollte vom Kräuterbeet getrennt stehen.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "lactuca-sativa",
+        "name": "Kopfsalat",
+        "why": "Petersilie ist laut BUND ein schlechter Nachbar des Kopfsalats; Dill steht in derselben Tabelle dagegen bei den guten Nachbarn des Kopfsalats. Für die Mischung gilt der Konflikt also je nach Komponente.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "sources": {
+    "lifecycle": "schaetzung",
+    "frost": "schaetzung",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "schaetzung",
+    "height_cm": "schaetzung",
+    "spread_cm": "schaetzung",
+    "area_m2": "schaetzung",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "schaetzung",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung",
+    "germination": "schaetzung",
+    "light": "schaetzung",
+    "temperature": "schaetzung",
+    "greenhouse_use": "schaetzung"
+  },
+  "quellen": {
+    "soil": [
+      "https://svsger.de/petersilie-anbauen/",
+      "https://svsger.de/schnittlauch-anbauen/"
+    ],
+    "timing": [
+      "https://svsger.de/basilikum-anbauen/",
+      "https://svsger.de/petersilie-anbauen/",
+      "https://svsger.de/dill-anbauen/"
+    ],
+    "companions": [
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+    ]
+  },
+  "belege": {
+    "soil": [
+      {
+        "url": "https://svsger.de/petersilie-anbauen/",
+        "quote": "Ideal ist ein lockerer, humoser, kalkhaltiger Boden, der Feuchtigkeit hält, aber keine Staunässe bildet."
+      },
+      {
+        "url": "https://svsger.de/schnittlauch-anbauen/",
+        "quote": "Schnittlauch ist eine winterharte Staude für sonnige bis halbschattige Plätze mit humosem, frischem Boden."
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://svsger.de/basilikum-anbauen/",
+        "quote": "Vorkultur ab Ende März, Direktsaat erst ab Ende Mai."
+      },
+      {
+        "url": "https://svsger.de/basilikum-anbauen/",
+        "quote": "Die Vorkultur auf der Fensterbank beginnt ab Ende März bis Anfang Mai"
+      },
+      {
+        "url": "https://svsger.de/petersilie-anbauen/",
+        "quote": "Beste Aussaat im Freiland ab Anfang April , für die Wintervorräte im Juli und August ."
+      },
+      {
+        "url": "https://svsger.de/dill-anbauen/",
+        "quote": "Dill wird direkt ins Beet gesät , von April bis Juli"
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Karotten/Möhren, Gurken, Erbsen, Kopf"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Fenchel, Estragon, Kümmel,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Erbsen, Pfefferminze, Mais, Lauch/Porree Petersilie"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Karotten/Möhren, Gurken, Erbsen, Kopf"
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Alle Zitate per Skript geprüft. Da die Tüte eine Mischung ist, wurden Lebensdauer, Frost, pH, Pikieren und Flächenbedarf (nur aus Basilikum/Petersilie belegt) auf Schätzung herabgestuft; Boden und Zeitplan bleiben mit Komponentenhinweis, Kopfsalat-Konflikt (Petersilie schlecht, Dill gut) ergänzt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  42,
-  84
- ],
- "climate_needs": {
-  "heat": "medium",
-  "min_july_mean_c": 16,
-  "min_frost_free_days": 100,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": true,
-  "when": "Bei Vorkultur von Basilikum etwa vier Wochen nach der Aussaat, sobald die ersten Laubblätter erscheinen.",
-  "how": "Mit einem Pikierstab einzeln in Töpfe setzen. Die übrigen Komponenten (Petersilie, Dill, Rucola, Schnittlauch) werden direkt gesät und nicht pikiert."
- },
- "clearing": {
-  "method": "pull",
-  "note": "Einjährige Komponenten (Basilikum, Dill, Rucola) nach der Ernte oder vor dem ersten Frost ziehen; Schnittlauch- und Petersilienhorste können stehen bleiben.",
-  "compost": "yes",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Reste kompostieren, kranke Pflanzen in den Hausmüll."
- },
- "companions": {
-  "good": [
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Petersilie steht in der BUND-Tabelle bei den guten Nachbarn der Tomate (Basilikum: Penn State Extension, nicht geprüft).",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "raphanus-sativus",
-    "name": "Radieschen",
-    "why": "Nach BUND gute Nachbarn der Petersilie.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "fragaria-x-ananassa",
-    "name": "Erdbeere",
-    "why": "Nach BUND gute Nachbarin der Petersilie.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Dill steht in der BUND-Tabelle bei den guten Nachbarn der Gurke.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   }
-  ],
-  "bad": [
-   {
-    "art": "foeniculum-vulgare",
-    "name": "Fenchel",
-    "why": "Dill ist laut BUND mit Fenchel unverträglich; Fenchel sollte vom Kräuterbeet getrennt stehen.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "lactuca-sativa",
-    "name": "Kopfsalat",
-    "why": "Petersilie ist laut BUND ein schlechter Nachbar des Kopfsalats; Dill steht in derselben Tabelle dagegen bei den guten Nachbarn des Kopfsalats. Für die Mischung gilt der Konflikt also je nach Komponente.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   }
-  ]
- },
- "sources": {
-  "lifecycle": "schaetzung",
-  "frost": "schaetzung",
-  "location": "schaetzung",
-  "soil": "recherche",
-  "ph": "schaetzung",
-  "height_cm": "schaetzung",
-  "spread_cm": "schaetzung",
-  "area_m2": "schaetzung",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "schaetzung",
-  "climate_needs": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "recherche",
-  "clearing": "schaetzung"
- },
- "quellen": {
-  "soil": [
-   "https://svsger.de/petersilie-anbauen/",
-   "https://svsger.de/schnittlauch-anbauen/"
-  ],
-  "timing": [
-   "https://svsger.de/basilikum-anbauen/",
-   "https://svsger.de/petersilie-anbauen/",
-   "https://svsger.de/dill-anbauen/"
-  ],
-  "companions": [
-   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-  ]
- },
- "belege": {
-  "soil": [
-   {
-    "url": "https://svsger.de/petersilie-anbauen/",
-    "quote": "Ideal ist ein lockerer, humoser, kalkhaltiger Boden, der Feuchtigkeit hält, aber keine Staunässe bildet."
-   },
-   {
-    "url": "https://svsger.de/schnittlauch-anbauen/",
-    "quote": "Schnittlauch ist eine winterharte Staude für sonnige bis halbschattige Plätze mit humosem, frischem Boden."
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://svsger.de/basilikum-anbauen/",
-    "quote": "Vorkultur ab Ende März, Direktsaat erst ab Ende Mai."
-   },
-   {
-    "url": "https://svsger.de/basilikum-anbauen/",
-    "quote": "Die Vorkultur auf der Fensterbank beginnt ab Ende März bis Anfang Mai"
-   },
-   {
-    "url": "https://svsger.de/petersilie-anbauen/",
-    "quote": "Beste Aussaat im Freiland ab Anfang April , für die Wintervorräte im Juli und August ."
-   },
-   {
-    "url": "https://svsger.de/dill-anbauen/",
-    "quote": "Dill wird direkt ins Beet gesät , von April bis Juli"
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Petersilie Tomaten, Radieschen/Rettich, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Karotten/Möhren, Gurken, Erbsen, Kopf"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Fenchel, Estragon, Kümmel,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Erbsen, Pfefferminze, Mais, Lauch/Porree Petersilie"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Karotten/Möhren, Gurken, Erbsen, Kopf"
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Alle Zitate per Skript geprüft. Da die Tüte eine Mischung ist, wurden Lebensdauer, Frost, pH, Pikieren und Flächenbedarf (nur aus Basilikum/Petersilie belegt) auf Schätzung herabgestuft; Boden und Zeitplan bleiben mit Komponentenhinweis, Kopfsalat-Konflikt (Petersilie schlecht, Dill gut) ergänzt.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

@@ -9,7 +9,7 @@ import { SourceBadge } from '@/components/seed-detail/source-badge'
 import { ClimateCalendar } from '@/components/art-detail/climate-calendar'
 import { ReviewPanel } from '@/components/art-detail/review-panel'
 import { AdviceList } from '@/components/advice/advice-list'
-import { ClimateNeedsBlock, CompanionsSection, Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
+import { ClimateNeedsBlock, GrowthBlock, CompanionsSection, Pending, ProfileSections, Quellen, ReviewNotice } from '@/components/art-detail/profile'
 
 export const dynamicParams = false
 
@@ -96,6 +96,7 @@ export default async function ArtPage({ params }: Props) {
         {rec && !placeholder ? <><SourceBadge kind={rec.sources?.timing} className="!ml-0 mt-2" /><Quellen art={rec} keys={['timing']} /></> : <Pending />}
       </Section>}
 
+      {rec && !placeholder && <GrowthBlock art={rec} />}
       {rec && !placeholder && <ClimateNeedsBlock art={rec} />}
 
       {rec && placeholder ? (

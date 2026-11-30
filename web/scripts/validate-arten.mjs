@@ -25,6 +25,7 @@ const errors = []
 const warns = []
 const err = (f, m) => errors.push(`${f}: ${m}`)
 const warn = (f, m) => warns.push(`${f}: ${m}`)
+const pair = (v) => Array.isArray(v) && v.length === 2 && v.every((x) => typeof x === 'number') && v[0] <= v[1]
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0
 const range = (f, k, v, { nullable = true, lo = -Infinity, hi = Infinity } = {}) => {
   if (v === null || v === undefined) return nullable || err(f, `${k} required`)
@@ -108,6 +109,33 @@ for (const file of files) {
     if (!E.compost.includes(C.compost)) err(f, `clearing.compost ${C.compost}`)
     if (!E.compostD.includes(C.compost_diseased)) err(f, `clearing.compost_diseased ${C.compost_diseased}`)
     if (!isStr(C.note) || !isStr(C.compost_note)) err(f, 'clearing.note/compost_note')
+  }
+  // ---------- schema v2.1: germination, light, temperature, greenhouse_use (warnings until the sweep is done)
+  if (!PH) {
+    const G = a.germination
+    if (G == null) warn(f, 'v2.1: germination missing')
+    else {
+      for (const k of ['min_c', 'max_c']) if (G[k] != null && typeof G[k] !== 'number') err(f, `germination.${k}`)
+      for (const k of ['opt_c', 'days']) if (G[k] != null && !pair(G[k])) err(f, `germination.${k} must be [min,max]`)
+      if (G.light != null && !['light', 'dark', 'neutral'].includes(G.light)) err(f, `germination.light ${G.light}`)
+      if (typeof G.min_c === 'number' && pair(G.opt_c) && G.min_c > G.opt_c[0]) err(f, 'germination.min_c > opt_c')
+    }
+    if (a.light == null) warn(f, 'v2.1: light missing')
+    else if (!['full_sun', 'sun_partial', 'partial_shade'].includes(a.light)) err(f, `light ${a.light}`)
+    const Tm = a.temperature
+    if (Tm == null) warn(f, 'v2.1: temperature missing')
+    else {
+      if (Tm.growth_opt_c != null && !pair(Tm.growth_opt_c)) err(f, 'temperature.growth_opt_c must be [min,max]')
+      if (Tm.heat_stress_c != null && typeof Tm.heat_stress_c !== 'number') err(f, 'temperature.heat_stress_c')
+      if (Tm.heat_stress_c != null && !isStr(Tm.heat_effect)) err(f, 'temperature.heat_effect required with heat_stress_c')
+    }
+    const GU = a.greenhouse_use
+    if (GU == null) warn(f, 'v2.1: greenhouse_use missing')
+    else {
+      const M = ['summer_heat', 'early_spring', 'autumn_winter', 'overwinter', 'not_useful']
+      if (!Array.isArray(GU.modes) || !GU.modes.length || GU.modes.some((m) => !M.includes(m))) err(f, `greenhouse_use.modes ${JSON.stringify(GU.modes)}`)
+      if (!isStr(GU.note)) err(f, 'greenhouse_use.note')
+    }
   }
   for (const [k, v] of Object.entries(a.sources ?? {})) {
     if (!(k in a)) err(f, `sources.${k}: no such field`)

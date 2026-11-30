@@ -69,6 +69,35 @@
     "min_frost_free_days": 140,
     "winter_min_c": null
   },
+  "germination": {
+    "min_c": 16,
+    "opt_c": [
+      21,
+      27
+    ],
+    "max_c": 35,
+    "days": [
+      8,
+      12
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      18,
+      27
+    ],
+    "heat_stress_c": 32,
+    "heat_effect": "Schlechter Fruchtansatz, Blütenabwurf"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat",
+      "early_spring"
+    ],
+    "note": "Wärmeliebend: unter Glas früher pflanzbar und sicherer reif. Ab ca. 32 °C schlechter Fruchtansatz: im Sommer lüften und leicht schattieren."
+  },
   "pricking": {
     "needed": true,
     "when": "Sobald die Keimlinge neben den Keimblättern ihre ersten Laubblätter zeigen.",
@@ -186,7 +215,11 @@
     "climate_needs": "schaetzung",
     "pricking": "recherche",
     "companions": "recherche",
-    "clearing": "schaetzung"
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "frost": [
@@ -215,6 +248,16 @@
     "companions": [
       "https://www.gartenjournal.net/paprika-unterpflanzen",
       "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html"
+    ],
+    "germination": [
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
+    ],
+    "light": [
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
+    ],
+    "temperature": [
+      "https://extensionpubs.unl.edu/publication/g1879/html/view"
     ]
   },
   "belege": {
@@ -331,12 +374,42 @@
         "url": "https://www.fuersie.de/lifestyle/gemuesegarten-3-nachbarn-die-schlecht-fuer-paprika-sind-12160.html",
         "quote": "Zucchini und Paprika sind im Beet alles andere als empfehlenswert."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Pepper 60 65–95 85 95"
+      },
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "For good germination, keep the soil moderately moist and at a temperature of 70° to 80°F."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Pepper Little or no germination Little or no germination Little or no germination 25 12 8 8 9"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "Planting Site Plant pepper plants in full sun."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "The best temperatures for growing transplants are from 65° to 80°F during the day and 60° to 70°F at night."
+      },
+      {
+        "url": "https://extensionpubs.unl.edu/publication/g1879/html/view",
+        "quote": "either too low (less than 55°F) or too high (above 75°F at night or 90°F during the day) temperatures in the garden"
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft und bestätigt, Nachbarn mit BUND-Tabelle abgeglichen. Flächenbedarf von 0,35 auf 0,5 m² korrigiert (Quelle: 18-24 Zoll x 3 Fuß = 0,4-0,55 m²).",
+    "note": "Zitate geprüft und bestätigt, Nachbarn mit BUND-Tabelle abgeglichen. Flächenbedarf von 0,35 auf 0,5 m² korrigiert (Quelle: 18-24 Zoll x 3 Fuß = 0,4-0,55 m²). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

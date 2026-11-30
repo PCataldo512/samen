@@ -1,359 +1,443 @@
 {
- "art": "spinacia-oleracea",
- "taxon": "Spinacia oleracea",
- "synonyms": [],
- "name_de": "Spinat",
- "family": "Amaranthaceae",
- "lifecycle": "annual",
- "frost": "hardy",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": true,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "ok",
-  "loam": "good",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Humoser, tiefgründiger, durchlässiger, gut wasserhaltender Boden; Spinat gedeiht laut Clemson Extension am besten auf fruchtbarem, humusreichem sandigem Lehm. Auf schwerem Boden wächst er schlecht, saure Böden werden schlecht vertragen (pH 6,0–7,0). Überwinterung nur auf gut dränierten Böden.",
- "ph": [
-  6.0,
-  7.0
- ],
- "height_cm": [
-  20,
-  30
- ],
- "spread_cm": [
-  10,
-  20
- ],
- "area_m2": 0.012,
- "timing": {
-  "pre_cultivate": "no",
-  "indoor_sow_weeks": null,
-  "transplant_weeks": null,
-  "direct_sow_weeks": [
-   -10,
-   -2
-  ],
-  "autumn_sow_weeks": [
-   -9,
-   -1
-  ],
-  "weeks_to_transplant": null,
-  "min_soil_temp_c": 4
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    -4,
-    4
-   ]
+  "art": "spinacia-oleracea",
+  "taxon": "Spinacia oleracea",
+  "synonyms": [],
+  "name_de": "Spinat",
+  "family": "Amaranthaceae",
+  "lifecycle": "annual",
+  "frost": "hardy",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": true,
+    "indoor_only": false
   },
-  {
-   "anchor": "first_frost",
-   "weeks": [
-    -3,
-    6
-   ]
+  "soil": {
+    "sand": "ok",
+    "loam": "good",
+    "clay": "poor",
+    "humus": "good"
   },
-  {
-   "anchor": "first_frost",
-   "weeks": [
+  "soil_note": "Humoser, tiefgründiger, durchlässiger, gut wasserhaltender Boden; Spinat gedeiht laut Clemson Extension am besten auf fruchtbarem, humusreichem sandigem Lehm. Auf schwerem Boden wächst er schlecht, saure Böden werden schlecht vertragen (pH 6,0–7,0). Überwinterung nur auf gut dränierten Böden.",
+  "ph": [
+    6.0,
+    7.0
+  ],
+  "height_cm": [
     20,
-    26
-   ]
+    30
+  ],
+  "spread_cm": [
+    10,
+    20
+  ],
+  "area_m2": 0.012,
+  "timing": {
+    "pre_cultivate": "no",
+    "indoor_sow_weeks": null,
+    "transplant_weeks": null,
+    "direct_sow_weeks": [
+      -10,
+      -2
+    ],
+    "autumn_sow_weeks": [
+      -9,
+      -1
+    ],
+    "weeks_to_transplant": null,
+    "min_soil_temp_c": 4
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        -4,
+        4
+      ]
+    },
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        -3,
+        6
+      ]
+    },
+    {
+      "anchor": "first_frost",
+      "weeks": [
+        20,
+        26
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    28,
+    55
+  ],
+  "climate_needs": {
+    "heat": "low",
+    "min_july_mean_c": null,
+    "min_frost_free_days": 0,
+    "winter_min_c": -10
+  },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 25,
+    "days": [
+      7,
+      14
+    ],
+    "light": "dark"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      5,
+      18
+    ],
+    "heat_stress_c": 24,
+    "heat_effect": "Schosst bei Hitze und langen Tagen, Blätter werden bitter und klein"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "autumn_winter",
+      "overwinter",
+      "early_spring"
+    ],
+    "note": "Ideal im ungeheizten Gewächshaus oder Folientunnel: Aussaat ab September, Ernte im Herbst und Winter, überwintert und treibt im März neu; Frühjahrssaat ab Februar. Verträgt Frost, wächst bei Kälte langsam. Im Sommer über ca. 24 °C und bei langen Tagen schosst er sofort, daher nicht im Sommerhaus."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Nicht nötig; Spinat wird direkt ins Beet gesät und verträgt Verpflanzen schlecht.",
+    "how": "Bei dichtem Aufgang auf 3–5 cm in der Reihe vereinzeln."
+  },
+  "clearing": {
+    "method": "pull",
+    "note": "Nach der Ernte ganze Pflanzen ziehen oder bodennah abschneiden; überwinternde Pflanzen im Frühjahr nach der letzten Ernte abräumen, bevor sie schießen.",
+    "compost": "yes",
+    "compost_diseased": "no",
+    "compost_note": "Gesunde Reste kompostieren; Pflanzen mit Falschem Mehltau in den Hausmüll."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "raphanus-sativus",
+        "name": "Radieschen",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea-kohlrabi",
+        "name": "Kohlrabi",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "phaseolus-vulgaris",
+        "name": "Stangenbohne",
+        "why": "In der BUND-Tabelle (Stangenbohnen) und bei svsger.de (Bohnen) als gute Nachbarin gelistet; Gartenwiki.ch führt Hülsenfrüchte dagegen als schlechte Nachbarn (gemeinsame Krankheitsanfälligkeit). Quellen widersprechen sich.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "apium-graveolens",
+        "name": "Sellerie",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "brassica-oleracea",
+        "name": "Kohl (Kohlgewächse)",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "fragaria-x-ananassa",
+        "name": "Erdbeere",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ],
+    "bad": [
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "In der BUND-Tabelle als schlechte Nachbarin gelistet; auch svsger.de nennt sie (gleiche Familie, Konkurrenz um Nährstoffe).",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      },
+      {
+        "art": "beta-vulgaris-mangold",
+        "name": "Mangold",
+        "why": "In der BUND-Tabelle als schlechter Nachbar gelistet; auch svsger.de nennt ihn.",
+        "source": "recherche",
+        "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
+      }
+    ]
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "schaetzung",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "schaetzung",
+    "companions": "recherche",
+    "clearing": "schaetzung",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "schaetzung",
+    "greenhouse_use": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "frost": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden",
+      "https://svsger.de/spinat-anbauen/"
+    ],
+    "soil": [
+      "https://www.gartenwiki.ch/Spinat.html",
+      "https://hgic.clemson.edu/factsheet/spinach/"
+    ],
+    "ph": [
+      "https://hgic.clemson.edu/factsheet/spinach/"
+    ],
+    "height_cm": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "area_m2": [
+      "https://svsger.de/spinat-anbauen/",
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "timing": [
+      "https://www.gartenwiki.ch/Spinat.html",
+      "https://svsger.de/spinat-anbauen/",
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "days_to_harvest": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "companions": [
+      "https://svsger.de/spinat-anbauen/",
+      "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+      "https://www.gartenwiki.ch/Spinat.html"
+    ],
+    "germination": [
+      "https://svsger.de/spinat-anbauen/",
+      "https://www.gartenwiki.ch/Spinat.html"
+    ],
+    "light": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "temperature": [
+      "https://www.gartenwiki.ch/Spinat.html",
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ],
+    "greenhouse_use": [
+      "https://extension.umd.edu/resource/growing-spinach-home-garden"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Hardy annual; can withstand heavy frosts in spring and fall."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Hardy annual; can withstand heavy frosts in spring and fall."
+      },
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "Winterharte Sorten überstehen Frost bis etwa minus 10 °C"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "humoser, tiefgründiger, gut wasserhaltender Boden"
+      },
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "Auf schwerem Boden wächst Spinat schlecht"
+      },
+      {
+        "url": "https://hgic.clemson.edu/factsheet/spinach/",
+        "quote": "fertile sandy loam high in organic matter"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://hgic.clemson.edu/factsheet/spinach/",
+        "quote": "Spinach is sensitive to acidic soils; therefore, follow the results of a soil test to maintain a soil pH between 6.0 and 7.0."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "It grows to a height of 8-12 inches."
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "2–3 cm tief säen, Reihenabstand 20–25 cm."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Spacing : 3 inches apart in rows"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "Will man Spinat überwintern, sollte er Ende August bis Mitte September gesät werden."
+      },
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "Säst du von Mitte August bis Mitte September, erntest du ab Oktober."
+      },
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "Ab ca. 4–5 °C, ideal 15–20 °C, über 25 °C schlechte Keimung"
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "In mild areas, spinach sown in late fall will overwinter and make new growth in the spring."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Days to maturity: 28 - 55 from seed."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kartoffeln, Erdbeeren Rote Beete, Mangold"
+      },
+      {
+        "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
+        "quote": "Kartoffeln, Erdbeeren Rote Beete, Mangold"
+      },
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "einzige Ausnahme bilden die Hülsenfrüchte"
+      },
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "Schlechte Nachbarn Rote Bete , Mangold (gleiche Familie)"
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://svsger.de/spinat-anbauen/",
+        "quote": "Keimtemperatur Ab ca. 4–5 °C, ideal 15–20 °C, über 25 °C schlechte Keimung"
+      },
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "Keimdauer [Tage] 10-14 Keimtemperatur [°C] 15°C Keimart Dunkelkeimer"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Tolerates partial shade (4-6 hours of direct light/day) but grows well with full sun in spring and fall."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://www.gartenwiki.ch/Spinat.html",
+        "quote": "Spinat verträgt grosse Hitze im Sommer schlecht und schosst dann."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Both types will bolt (send up a flowerstalk) as daylength and temperature increase in spring."
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "Spinach tolerates frost so it is a good crop for the fall garden and with protection can be harvested into December."
+      },
+      {
+        "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
+        "quote": "In mild areas, spinach sown in late fall will overwinter and make new growth in the spring."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate und Kalender (Frühjahrs-, Herbst- und Überwinterungsernte) geprüft; Bohnen-Widerspruch (BUND/svsger gut, Gartenwiki schlecht) offengelegt und belegt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). heat_stress_c und growth_opt_c qualitativ bzw. ungestützt, Temperatur auf Schätzung. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  28,
-  55
- ],
- "climate_needs": {
-  "heat": "low",
-  "min_july_mean_c": null,
-  "min_frost_free_days": 0,
-  "winter_min_c": -10
- },
- "pricking": {
-  "needed": false,
-  "when": "Nicht nötig; Spinat wird direkt ins Beet gesät und verträgt Verpflanzen schlecht.",
-  "how": "Bei dichtem Aufgang auf 3–5 cm in der Reihe vereinzeln."
- },
- "clearing": {
-  "method": "pull",
-  "note": "Nach der Ernte ganze Pflanzen ziehen oder bodennah abschneiden; überwinternde Pflanzen im Frühjahr nach der letzten Ernte abräumen, bevor sie schießen.",
-  "compost": "yes",
-  "compost_diseased": "no",
-  "compost_note": "Gesunde Reste kompostieren; Pflanzen mit Falschem Mehltau in den Hausmüll."
- },
- "companions": {
-  "good": [
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "raphanus-sativus",
-    "name": "Radieschen",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "brassica-oleracea-kohlrabi",
-    "name": "Kohlrabi",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "phaseolus-vulgaris",
-    "name": "Stangenbohne",
-    "why": "In der BUND-Tabelle (Stangenbohnen) und bei svsger.de (Bohnen) als gute Nachbarin gelistet; Gartenwiki.ch führt Hülsenfrüchte dagegen als schlechte Nachbarn (gemeinsame Krankheitsanfälligkeit). Quellen widersprechen sich.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "apium-graveolens",
-    "name": "Sellerie",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "brassica-oleracea",
-    "name": "Kohl (Kohlgewächse)",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "fragaria-x-ananassa",
-    "name": "Erdbeere",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "In der BUND-Mischkulturtabelle als gute Nachbarin des Spinats gelistet.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   }
-  ],
-  "bad": [
-   {
-    "art": "beta-vulgaris-rote-bete",
-    "name": "Rote Bete",
-    "why": "In der BUND-Tabelle als schlechte Nachbarin gelistet; auch svsger.de nennt sie (gleiche Familie, Konkurrenz um Nährstoffe).",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   },
-   {
-    "art": "beta-vulgaris-mangold",
-    "name": "Mangold",
-    "why": "In der BUND-Tabelle als schlechter Nachbar gelistet; auch svsger.de nennt ihn.",
-    "source": "recherche",
-    "quelle": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf"
-   }
-  ]
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "schaetzung",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "recherche",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "schaetzung",
-  "companions": "recherche",
-  "clearing": "schaetzung"
- },
- "quellen": {
-  "lifecycle": [
-   "https://extension.umd.edu/resource/growing-spinach-home-garden"
-  ],
-  "frost": [
-   "https://extension.umd.edu/resource/growing-spinach-home-garden",
-   "https://svsger.de/spinat-anbauen/"
-  ],
-  "soil": [
-   "https://www.gartenwiki.ch/Spinat.html",
-   "https://hgic.clemson.edu/factsheet/spinach/"
-  ],
-  "ph": [
-   "https://hgic.clemson.edu/factsheet/spinach/"
-  ],
-  "height_cm": [
-   "https://extension.umd.edu/resource/growing-spinach-home-garden"
-  ],
-  "area_m2": [
-   "https://svsger.de/spinat-anbauen/",
-   "https://extension.umd.edu/resource/growing-spinach-home-garden"
-  ],
-  "timing": [
-   "https://www.gartenwiki.ch/Spinat.html",
-   "https://svsger.de/spinat-anbauen/",
-   "https://extension.umd.edu/resource/growing-spinach-home-garden"
-  ],
-  "days_to_harvest": [
-   "https://extension.umd.edu/resource/growing-spinach-home-garden"
-  ],
-  "companions": [
-   "https://svsger.de/spinat-anbauen/",
-   "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-   "https://www.gartenwiki.ch/Spinat.html"
-  ]
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "Hardy annual; can withstand heavy frosts in spring and fall."
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "Hardy annual; can withstand heavy frosts in spring and fall."
-   },
-   {
-    "url": "https://svsger.de/spinat-anbauen/",
-    "quote": "Winterharte Sorten überstehen Frost bis etwa minus 10 °C"
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://www.gartenwiki.ch/Spinat.html",
-    "quote": "humoser, tiefgründiger, gut wasserhaltender Boden"
-   },
-   {
-    "url": "https://www.gartenwiki.ch/Spinat.html",
-    "quote": "Auf schwerem Boden wächst Spinat schlecht"
-   },
-   {
-    "url": "https://hgic.clemson.edu/factsheet/spinach/",
-    "quote": "fertile sandy loam high in organic matter"
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://hgic.clemson.edu/factsheet/spinach/",
-    "quote": "Spinach is sensitive to acidic soils; therefore, follow the results of a soil test to maintain a soil pH between 6.0 and 7.0."
-   }
-  ],
-  "height_cm": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "It grows to a height of 8-12 inches."
-   }
-  ],
-  "area_m2": [
-   {
-    "url": "https://svsger.de/spinat-anbauen/",
-    "quote": "2–3 cm tief säen, Reihenabstand 20–25 cm."
-   },
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "Spacing : 3 inches apart in rows"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://www.gartenwiki.ch/Spinat.html",
-    "quote": "Will man Spinat überwintern, sollte er Ende August bis Mitte September gesät werden."
-   },
-   {
-    "url": "https://svsger.de/spinat-anbauen/",
-    "quote": "Säst du von Mitte August bis Mitte September, erntest du ab Oktober."
-   },
-   {
-    "url": "https://svsger.de/spinat-anbauen/",
-    "quote": "Ab ca. 4–5 °C, ideal 15–20 °C, über 25 °C schlechte Keimung"
-   },
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "In mild areas, spinach sown in late fall will overwinter and make new growth in the spring."
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://extension.umd.edu/resource/growing-spinach-home-garden",
-    "quote": "Days to maturity: 28 - 55 from seed."
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Tomaten, Stangenbohnen, Sellerie, Rüben, Rhabarber, Radieschen/Rettich, Kohlrabi,"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Rhabarber, Radieschen/Rettich, Kohlrabi, Kohlgewächse, Kartoffeln, Erdbeeren"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Kartoffeln, Erdbeeren Rote Beete, Mangold"
-   },
-   {
-    "url": "https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf",
-    "quote": "Kartoffeln, Erdbeeren Rote Beete, Mangold"
-   },
-   {
-    "url": "https://www.gartenwiki.ch/Spinat.html",
-    "quote": "einzige Ausnahme bilden die Hülsenfrüchte"
-   },
-   {
-    "url": "https://svsger.de/spinat-anbauen/",
-    "quote": "Schlechte Nachbarn Rote Bete , Mangold (gleiche Familie)"
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate und Kalender (Frühjahrs-, Herbst- und Überwinterungsernte) geprüft; Bohnen-Widerspruch (BUND/svsger gut, Gartenwiki schlecht) offengelegt und belegt.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

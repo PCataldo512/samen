@@ -1,374 +1,456 @@
 {
- "art": "vigna-unguiculata-sesquipedalis",
- "taxon": "Vigna unguiculata subsp. sesquipedalis",
- "synonyms": [
-  "Vigna sesquipedalis"
- ],
- "name_de": "Spargelbohne (Meterbohne)",
- "family": "Fabaceae",
- "lifecycle": "annual",
- "frost": "tender",
- "location": {
-  "outdoor": true,
-  "greenhouse": true,
-  "container": false,
-  "indoor_only": false
- },
- "soil": {
-  "sand": "good",
-  "loam": "ok",
-  "clay": "poor",
-  "humus": "good"
- },
- "soil_note": "Locker, durchlässig, tiefgründig und nährstoffreich; wächst laut Hortica besser in Sand als in Lehm, Trockenheit wird eher vertragen als Staunässe. Bodentemperatur dauerhaft mindestens 16 °C. Ton 'poor' aus 'besser in Sand als in Lehm' abgeleitet.",
- "ph": [
-  5.5,
-  7.5
- ],
- "height_cm": [
-  200,
-  300
- ],
- "spread_cm": [
-  25,
-  30
- ],
- "area_m2": 0.28,
- "timing": {
-  "pre_cultivate": "required",
-  "indoor_sow_weeks": [
-   -6,
-   -3
+  "art": "vigna-unguiculata-sesquipedalis",
+  "taxon": "Vigna unguiculata subsp. sesquipedalis",
+  "synonyms": [
+    "Vigna sesquipedalis"
   ],
-  "transplant_weeks": [
-   0,
-   2
+  "name_de": "Spargelbohne (Meterbohne)",
+  "family": "Fabaceae",
+  "lifecycle": "annual",
+  "frost": "tender",
+  "location": {
+    "outdoor": true,
+    "greenhouse": true,
+    "container": false,
+    "indoor_only": false
+  },
+  "soil": {
+    "sand": "good",
+    "loam": "ok",
+    "clay": "poor",
+    "humus": "good"
+  },
+  "soil_note": "Locker, durchlässig, tiefgründig und nährstoffreich; wächst laut Hortica besser in Sand als in Lehm, Trockenheit wird eher vertragen als Staunässe. Bodentemperatur dauerhaft mindestens 16 °C. Ton 'poor' aus 'besser in Sand als in Lehm' abgeleitet.",
+  "ph": [
+    5.5,
+    7.5
   ],
-  "direct_sow_weeks": [
-   0,
-   3
+  "height_cm": [
+    200,
+    300
   ],
-  "autumn_sow_weeks": null,
-  "weeks_to_transplant": [
-   4,
-   6
+  "spread_cm": [
+    25,
+    30
   ],
-  "min_soil_temp_c": 16
- },
- "harvest_windows": [
-  {
-   "anchor": "last_frost",
-   "weeks": [
-    8,
-    20
-   ]
+  "area_m2": 0.28,
+  "timing": {
+    "pre_cultivate": "required",
+    "indoor_sow_weeks": [
+      -6,
+      -3
+    ],
+    "transplant_weeks": [
+      0,
+      2
+    ],
+    "direct_sow_weeks": [
+      0,
+      3
+    ],
+    "autumn_sow_weeks": null,
+    "weeks_to_transplant": [
+      4,
+      6
+    ],
+    "min_soil_temp_c": 16
+  },
+  "harvest_windows": [
+    {
+      "anchor": "last_frost",
+      "weeks": [
+        8,
+        20
+      ]
+    }
+  ],
+  "days_to_harvest": [
+    60,
+    84
+  ],
+  "climate_needs": {
+    "heat": "high",
+    "min_july_mean_c": 22,
+    "min_frost_free_days": null,
+    "winter_min_c": null
+  },
+  "germination": {
+    "min_c": 16,
+    "opt_c": [
+      24,
+      30
+    ],
+    "max_c": null,
+    "days": [
+      10,
+      14
+    ],
+    "light": "neutral"
+  },
+  "light": "full_sun",
+  "temperature": {
+    "growth_opt_c": [
+      21,
+      27
+    ],
+    "heat_stress_c": null,
+    "heat_effect": null
+  },
+  "greenhouse_use": {
+    "modes": [
+      "summer_heat"
+    ],
+    "note": "In Mitteleuropa meist nur unter Glas sicher: wächst unter 20 °C kaum. Hitze macht ihr nichts aus, aber auf Spinnmilben achten; Bestäubung durch Rütteln fördern."
+  },
+  "pricking": {
+    "needed": false,
+    "when": "Entfällt.",
+    "how": "Besser je Pflanze ein eigener kleiner Topf, damit beim Auspflanzen die Wurzeln nicht gestört werden; nur auspflanzen, wenn die Nächte nicht mehr zu kühl sind."
+  },
+  "companions": {
+    "good": [
+      {
+        "art": "cucumis-sativus",
+        "name": "Gurke",
+        "why": "Als gute Nachbarin der Spargelbohne genannt; Bohne nicht zu hoch über niedrigere Kulturen ranken lassen.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "solanum-lycopersicum",
+        "name": "Tomate",
+        "why": "Als gute Nachbarin der Spargelbohne genannt, sofern sie nicht beschattet wird.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "solanum-tuberosum",
+        "name": "Kartoffel",
+        "why": "Als gute Nachbarin der Spargelbohne genannt.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "beta-vulgaris-rote-bete",
+        "name": "Rote Bete",
+        "why": "Als gute Nachbarin der Spargelbohne genannt.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "brassica-oleracea-weisskohl",
+        "name": "Kohl",
+        "why": "Als gute Nachbarin der Spargelbohne genannt.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "satureja-hortensis",
+        "name": "Bohnenkraut",
+        "why": "Mischkultur mit Bohnenkraut soll gegen Schädlinge helfen.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      }
+    ],
+    "bad": [
+      {
+        "art": "pisum-sativum",
+        "name": "Erbse",
+        "why": "Andere Hülsenfrüchte, etwa Erbsen, sind weniger gut für die Mischkultur geeignet.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "allium-porrum",
+        "name": "Lauch",
+        "why": "Lauchgemüse ist als weniger geeigneter Nachbar genannt.",
+        "source": "recherche",
+        "quelle": "https://hortica.de/meterbohnen-anbauen/"
+      },
+      {
+        "art": "allium-cepa",
+        "name": "Zwiebel",
+        "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "allium-sativum",
+        "name": "Knoblauch",
+        "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      },
+      {
+        "art": "foeniculum-vulgare",
+        "name": "Fenchel",
+        "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
+        "source": "volkswissen",
+        "quelle": null
+      }
+    ]
+  },
+  "clearing": {
+    "method": "leave_roots",
+    "note": "Nach der Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen. Als Schwachzehrer folgt danach Gründüngung oder ein Starkzehrer mit Kompost.",
+    "compost": "chopped",
+    "compost_diseased": "no",
+    "compost_note": "Gesundes Kraut zerkleinert kompostieren oder mulchen; Rankhilfe und Schnüre entfernen."
+  },
+  "sources": {
+    "lifecycle": "recherche",
+    "frost": "recherche",
+    "location": "recherche",
+    "soil": "recherche",
+    "ph": "recherche",
+    "height_cm": "recherche",
+    "spread_cm": "schaetzung",
+    "area_m2": "recherche",
+    "timing": "recherche",
+    "harvest_windows": "schaetzung",
+    "days_to_harvest": "recherche",
+    "climate_needs": "schaetzung",
+    "pricking": "recherche",
+    "companions": "recherche",
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "recherche"
+  },
+  "quellen": {
+    "lifecycle": [
+      "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
+      "https://hortica.de/meterbohnen-anbauen/"
+    ],
+    "frost": [
+      "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+      "https://www.epicgardening.com/yardlong-bean/"
+    ],
+    "location": [
+      "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
+      "https://www.gartengemuesekiosk.de/product/meterbohne/"
+    ],
+    "soil": [
+      "https://hortica.de/meterbohnen-anbauen/",
+      "https://www.garten-wissen.com/pflanzen/spargelbohne/"
+    ],
+    "ph": [
+      "https://www.epicgardening.com/yardlong-bean/"
+    ],
+    "height_cm": [
+      "https://hortica.de/meterbohnen-anbauen/",
+      "https://www.garten-wissen.com/pflanzen/spargelbohne/"
+    ],
+    "area_m2": [
+      "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/"
+    ],
+    "timing": [
+      "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
+      "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+      "https://hortica.de/meterbohnen-anbauen/"
+    ],
+    "days_to_harvest": [
+      "https://www.gartengemuesekiosk.de/product/meterbohne/",
+      "https://hortica.de/meterbohnen-anbauen/",
+      "https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/spargelbohne-metro/"
+    ],
+    "pricking": [
+      "https://hortica.de/meterbohnen-anbauen/"
+    ],
+    "companions": [
+      "https://hortica.de/meterbohnen-anbauen/"
+    ],
+    "clearing": [
+      "https://hortica.de/meterbohnen-anbauen/",
+      "https://heimatwurzel.de/huelsenfruechte-anbauen/"
+    ],
+    "germination": [
+      "https://www.epicgardening.com/yardlong-bean/"
+    ],
+    "light": [
+      "https://www.epicgardening.com/yardlong-bean/"
+    ],
+    "temperature": [
+      "https://www.epicgardening.com/yardlong-bean/",
+      "https://hortica.de/meterbohnen-anbauen/"
+    ],
+    "greenhouse_use": [
+      "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
+      "https://hortica.de/meterbohnen-anbauen/"
+    ]
+  },
+  "belege": {
+    "lifecycle": [
+      {
+        "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
+        "quote": "Die einjährige Pflanze liebt es warm und sonnig."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Sie ist einjährig und hat nur eine kurze Kulturdauer."
+      }
+    ],
+    "frost": [
+      {
+        "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+        "quote": "Höhe 200-300cm Licht Sonne Winterfest nein Pflege mittel"
+      },
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "If the temperature drops below 50 degrees for long periods of time, you run a risk of damaging your crop"
+      }
+    ],
+    "location": [
+      {
+        "url": "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
+        "quote": "Lange Bohnen sollten also immer in einem Gewächshaus angebaut werden."
+      },
+      {
+        "url": "https://www.gartengemuesekiosk.de/product/meterbohne/",
+        "quote": "Der Anbau im Gewächshaus ist optimal, an einem geschützten Platz gelingt sie auch im Freiland"
+      }
+    ],
+    "soil": [
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Normale Gartenerde ist ausreichend, solange sie locker und tiefgründig ist."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Meterbohnen wachsen besser in Sand als in Lehmböden."
+      },
+      {
+        "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+        "quote": "Als Mittelzehrer gedeiht sie am besten in nährstoff- und humusreicher Erde"
+      }
+    ],
+    "ph": [
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "The yardlong bean can tolerate acidic soils but does best when it’s in the 5.5-7.5 pH range."
+      }
+    ],
+    "height_cm": [
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Kletternde Meterbohnen können 2 bis 3 m hoch werden."
+      },
+      {
+        "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+        "quote": "Blütezeit Mai Höhe 200-300cm Licht Sonne"
+      }
+    ],
+    "area_m2": [
+      {
+        "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
+        "quote": "Abstand: Reihe 100 cm, Pflanze 25–30 cm"
+      }
+    ],
+    "timing": [
+      {
+        "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
+        "quote": "Vorkultur Ende April zur Pflanzung (im Gewächshaus) Ende Mai oder Direktsaat im Freiland ab Mitte Mai"
+      },
+      {
+        "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+        "quote": "Die Spargelbohne wird Anfang April unter Glas, am besten in einem beheizten Gewächshaus, ausgesät."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "wenn die Pflanzen kräftig gewachsen sind, Mitte Mai auspflanzen"
+      },
+      {
+        "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
+        "quote": "Die Bodentemperatur sollte stets mindestens 16 °C betragen."
+      }
+    ],
+    "days_to_harvest": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/product/meterbohne/",
+        "quote": "die Ernte beginnt etwa zehn Wochen nach der Aussaat"
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Kulturdauer etwa 12 Wochen"
+      },
+      {
+        "url": "https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/spargelbohne-metro/",
+        "quote": "Ernte: nach ca. 60 Tagen"
+      }
+    ],
+    "pricking": [
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Das Auspflanzen ist später einfacher, wenn für jede Bohnenpflanze ein einzelner Topf verwendet wird."
+      }
+    ],
+    "companions": [
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Die Spargelbohne wächst gut zusammen mit Gurken, Kohl, Erdbeeren, Rote Bete, Kartoffeln oder Tomaten."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Weniger gut geeignet für die Pflege in Mischkultur sind jedoch andere Hülsenfrüchte, wie etwa Erbsen oder Lauchgemüse."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Hinweis: Eine Mischkultur mit Bohnenkraut soll allerdings auch gegen Schädlinge helfen."
+      }
+    ],
+    "clearing": [
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Meterbohnen sind Schwachzehrer. In der Fruchtfolge werden sie nach Mittelzehrern angebaut."
+      },
+      {
+        "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
+        "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
+      }
+    ],
+    "germination": [
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "The soil temperature needs to be at least 65 degrees to germinate"
+      },
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "The seeds will emerge in 10 to 14 days, and after about an 80 day growing season"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "Chinese long bean also needs full sun."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://www.epicgardening.com/yardlong-bean/",
+        "quote": "the plant does its best growing once outside temperatures consistently hit the 70-80 degree range."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "wärmebedürftig, stellt bei unter 20 Grad Wachstum ein"
+      }
+    ],
+    "greenhouse_use": [
+      {
+        "url": "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
+        "quote": "Lange Bohnen sollten also immer in einem Gewächshaus angebaut werden."
+      },
+      {
+        "url": "https://hortica.de/meterbohnen-anbauen/",
+        "quote": "Ein Anbau im Gewächshaus ist zwar möglich, ist jedoch wegen der Gefahr von Spinnmilben aufwändiger als der Freilandanbau."
+      }
+    ]
+  },
+  "updated": "2026-11-30",
+  "review": {
+    "status": "recherchiert",
+    "note": "Zitate und Stützung geprüft; Hortica als einzige Quelle bestätigt. Englische Suche ergab nur Blogs ohne Belege, daher Zwiebel/Knoblauch/Fenchel nur als volkswissen ergänzt. min_july_mean_c von 20 auf 22 angehoben und als Schätzung geführt, damit der Gewächshaus-Hinweis im Nordelsass (Juli 20,6 °C) erscheint. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 16 °C (Hortica: Boden mindestens 16 °C), Epic Gardening nennt 65 °F (18 °C): Quellen uneinig, niedrigerer Wert gewählt; growth_opt_c auf 21-27 °C (70-80 °F) gesetzt; optimale Keimtemperatur über 24 °C nur teilweise gestützt. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "checked_by": "ki",
+    "checked_on": "2026-11-30"
   }
- ],
- "days_to_harvest": [
-  60,
-  84
- ],
- "climate_needs": {
-  "heat": "high",
-  "min_july_mean_c": 22,
-  "min_frost_free_days": null,
-  "winter_min_c": null
- },
- "pricking": {
-  "needed": false,
-  "when": "Entfällt.",
-  "how": "Besser je Pflanze ein eigener kleiner Topf, damit beim Auspflanzen die Wurzeln nicht gestört werden; nur auspflanzen, wenn die Nächte nicht mehr zu kühl sind."
- },
- "companions": {
-  "good": [
-   {
-    "art": "cucumis-sativus",
-    "name": "Gurke",
-    "why": "Als gute Nachbarin der Spargelbohne genannt; Bohne nicht zu hoch über niedrigere Kulturen ranken lassen.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "solanum-lycopersicum",
-    "name": "Tomate",
-    "why": "Als gute Nachbarin der Spargelbohne genannt, sofern sie nicht beschattet wird.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "solanum-tuberosum",
-    "name": "Kartoffel",
-    "why": "Als gute Nachbarin der Spargelbohne genannt.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "beta-vulgaris-rote-bete",
-    "name": "Rote Bete",
-    "why": "Als gute Nachbarin der Spargelbohne genannt.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "brassica-oleracea-weisskohl",
-    "name": "Kohl",
-    "why": "Als gute Nachbarin der Spargelbohne genannt.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "satureja-hortensis",
-    "name": "Bohnenkraut",
-    "why": "Mischkultur mit Bohnenkraut soll gegen Schädlinge helfen.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   }
-  ],
-  "bad": [
-   {
-    "art": "pisum-sativum",
-    "name": "Erbse",
-    "why": "Andere Hülsenfrüchte, etwa Erbsen, sind weniger gut für die Mischkultur geeignet.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "allium-porrum",
-    "name": "Lauch",
-    "why": "Lauchgemüse ist als weniger geeigneter Nachbar genannt.",
-    "source": "recherche",
-    "quelle": "https://hortica.de/meterbohnen-anbauen/"
-   },
-   {
-    "art": "allium-cepa",
-    "name": "Zwiebel",
-    "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
-    "source": "volkswissen",
-    "quelle": null
-   },
-   {
-    "art": "allium-sativum",
-    "name": "Knoblauch",
-    "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
-    "source": "volkswissen",
-    "quelle": null
-   },
-   {
-    "art": "foeniculum-vulgare",
-    "name": "Fenchel",
-    "why": "In englischsprachigen Gartenseiten als ungünstiger Bohnen-Nachbar genannt; ohne belastbare Studie (Volkswissen).",
-    "source": "volkswissen",
-    "quelle": null
-   }
-  ]
- },
- "clearing": {
-  "method": "leave_roots",
-  "note": "Nach der Ernte die Pflanzen bodennah abschneiden und die Wurzeln mit den Knöllchen im Boden lassen. Als Schwachzehrer folgt danach Gründüngung oder ein Starkzehrer mit Kompost.",
-  "compost": "chopped",
-  "compost_diseased": "no",
-  "compost_note": "Gesundes Kraut zerkleinert kompostieren oder mulchen; Rankhilfe und Schnüre entfernen."
- },
- "sources": {
-  "lifecycle": "recherche",
-  "frost": "recherche",
-  "location": "recherche",
-  "soil": "recherche",
-  "ph": "recherche",
-  "height_cm": "recherche",
-  "spread_cm": "schaetzung",
-  "area_m2": "recherche",
-  "timing": "recherche",
-  "harvest_windows": "schaetzung",
-  "days_to_harvest": "recherche",
-  "climate_needs": "schaetzung",
-  "pricking": "recherche",
-  "companions": "recherche",
-  "clearing": "recherche"
- },
- "quellen": {
-  "lifecycle": [
-   "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
-   "https://hortica.de/meterbohnen-anbauen/"
-  ],
-  "frost": [
-   "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-   "https://www.epicgardening.com/yardlong-bean/"
-  ],
-  "location": [
-   "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
-   "https://www.gartengemuesekiosk.de/product/meterbohne/"
-  ],
-  "soil": [
-   "https://hortica.de/meterbohnen-anbauen/",
-   "https://www.garten-wissen.com/pflanzen/spargelbohne/"
-  ],
-  "ph": [
-   "https://www.epicgardening.com/yardlong-bean/"
-  ],
-  "height_cm": [
-   "https://hortica.de/meterbohnen-anbauen/",
-   "https://www.garten-wissen.com/pflanzen/spargelbohne/"
-  ],
-  "area_m2": [
-   "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/"
-  ],
-  "timing": [
-   "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
-   "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-   "https://hortica.de/meterbohnen-anbauen/"
-  ],
-  "days_to_harvest": [
-   "https://www.gartengemuesekiosk.de/product/meterbohne/",
-   "https://hortica.de/meterbohnen-anbauen/",
-   "https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/spargelbohne-metro/"
-  ],
-  "pricking": [
-   "https://hortica.de/meterbohnen-anbauen/"
-  ],
-  "companions": [
-   "https://hortica.de/meterbohnen-anbauen/"
-  ],
-  "clearing": [
-   "https://hortica.de/meterbohnen-anbauen/",
-   "https://heimatwurzel.de/huelsenfruechte-anbauen/"
-  ]
- },
- "belege": {
-  "lifecycle": [
-   {
-    "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
-    "quote": "Die einjährige Pflanze liebt es warm und sonnig."
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Sie ist einjährig und hat nur eine kurze Kulturdauer."
-   }
-  ],
-  "frost": [
-   {
-    "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-    "quote": "Höhe 200-300cm Licht Sonne Winterfest nein Pflege mittel"
-   },
-   {
-    "url": "https://www.epicgardening.com/yardlong-bean/",
-    "quote": "If the temperature drops below 50 degrees for long periods of time, you run a risk of damaging your crop"
-   }
-  ],
-  "location": [
-   {
-    "url": "https://www.gartensaatgut.de/so-bauen-sie-gemuese-an/anbau-und-aussaat-von-spargelbohne/",
-    "quote": "Lange Bohnen sollten also immer in einem Gewächshaus angebaut werden."
-   },
-   {
-    "url": "https://www.gartengemuesekiosk.de/product/meterbohne/",
-    "quote": "Der Anbau im Gewächshaus ist optimal, an einem geschützten Platz gelingt sie auch im Freiland"
-   }
-  ],
-  "soil": [
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Normale Gartenerde ist ausreichend, solange sie locker und tiefgründig ist."
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Meterbohnen wachsen besser in Sand als in Lehmböden."
-   },
-   {
-    "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-    "quote": "Als Mittelzehrer gedeiht sie am besten in nährstoff- und humusreicher Erde"
-   }
-  ],
-  "ph": [
-   {
-    "url": "https://www.epicgardening.com/yardlong-bean/",
-    "quote": "The yardlong bean can tolerate acidic soils but does best when it’s in the 5.5-7.5 pH range."
-   }
-  ],
-  "height_cm": [
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Kletternde Meterbohnen können 2 bis 3 m hoch werden."
-   },
-   {
-    "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-    "quote": "Blütezeit Mai Höhe 200-300cm Licht Sonne"
-   }
-  ],
-  "area_m2": [
-   {
-    "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
-    "quote": "Abstand: Reihe 100 cm, Pflanze 25–30 cm"
-   }
-  ],
-  "timing": [
-   {
-    "url": "https://www.gartenfreunde.de/gartenpraxis/pflanzenportraets/gartenschatz-spargelbohne/",
-    "quote": "Vorkultur Ende April zur Pflanzung (im Gewächshaus) Ende Mai oder Direktsaat im Freiland ab Mitte Mai"
-   },
-   {
-    "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-    "quote": "Die Spargelbohne wird Anfang April unter Glas, am besten in einem beheizten Gewächshaus, ausgesät."
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "wenn die Pflanzen kräftig gewachsen sind, Mitte Mai auspflanzen"
-   },
-   {
-    "url": "https://www.garten-wissen.com/pflanzen/spargelbohne/",
-    "quote": "Die Bodentemperatur sollte stets mindestens 16 °C betragen."
-   }
-  ],
-  "days_to_harvest": [
-   {
-    "url": "https://www.gartengemuesekiosk.de/product/meterbohne/",
-    "quote": "die Ernte beginnt etwa zehn Wochen nach der Aussaat"
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Kulturdauer etwa 12 Wochen"
-   },
-   {
-    "url": "https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/spargelbohne-metro/",
-    "quote": "Ernte: nach ca. 60 Tagen"
-   }
-  ],
-  "pricking": [
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Das Auspflanzen ist später einfacher, wenn für jede Bohnenpflanze ein einzelner Topf verwendet wird."
-   }
-  ],
-  "companions": [
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Die Spargelbohne wächst gut zusammen mit Gurken, Kohl, Erdbeeren, Rote Bete, Kartoffeln oder Tomaten."
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Weniger gut geeignet für die Pflege in Mischkultur sind jedoch andere Hülsenfrüchte, wie etwa Erbsen oder Lauchgemüse."
-   },
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Hinweis: Eine Mischkultur mit Bohnenkraut soll allerdings auch gegen Schädlinge helfen."
-   }
-  ],
-  "clearing": [
-   {
-    "url": "https://hortica.de/meterbohnen-anbauen/",
-    "quote": "Meterbohnen sind Schwachzehrer. In der Fruchtfolge werden sie nach Mittelzehrern angebaut."
-   },
-   {
-    "url": "https://heimatwurzel.de/huelsenfruechte-anbauen/",
-    "quote": "Besonders stark wird der Effekt, wenn du gesunde Wurzeln im Boden lässt und das Kraut als Mulch oder Kompost zurückführst."
-   }
-  ]
- },
- "updated": "2026-11-30",
- "review": {
-  "status": "recherchiert",
-  "note": "Zitate und Stützung geprüft; Hortica als einzige Quelle bestätigt. Englische Suche ergab nur Blogs ohne Belege, daher Zwiebel/Knoblauch/Fenchel nur als volkswissen ergänzt. min_july_mean_c von 20 auf 22 angehoben und als Schätzung geführt, damit der Gewächshaus-Hinweis im Nordelsass (Juli 20,6 °C) erscheint.",
-  "checked_by": "ki",
-  "checked_on": "2026-11-30"
- }
 }

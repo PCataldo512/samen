@@ -73,6 +73,30 @@ honestly marked as an estimate. Read `SCHEMA.md` first.
 - Companion slugs that are not in `LISTE.txt`: use a plausible genus-species slug
   (`solanum-tuberosum`). Validator warnings about them are fine.
 
+## Sweep v2.1: germination, light, temperature, greenhouse_use
+
+Add the four fields from `SCHEMA.md` to an existing, already researched record. Do not change other fields,
+except `timing.min_soil_temp_c` when it contradicts a good germination source (say so in your report).
+
+- **germination**: seed company cultivation guides and seed testing sources are good here (Bingenheimer,
+  Dreschflegel, Kiepenkerl, Sperli, Rühlemann's, Johnny's Seeds "Days to emergence / soil temperature" tables,
+  university extension tables such as "soil temperature conditions for vegetable seed germination", e.g. UC / Harrington
+  data reproduced by Oregon State, Penn State, Cornell). `days` = days to emergence at optimum temperature.
+  `light`: Lichtkeimer/Dunkelkeimer as stated by a source; `neutral` only when a source says so or the crop is
+  clearly covered normally (then `schaetzung` is fine).
+- **light**: "volle Sonne", "sonnig bis halbschattig", "full sun", "tolerates partial shade".
+- **temperature**: optimum growing temperature and the heat limit with its effect (bolting, flower drop, poor
+  pollination, bitterness, tipburn). Cool-season crops almost always have a heat limit; for heat lovers give the
+  limit above which fruit set fails (e.g. tomato pollen above ~32-35 °C) or null.
+- **greenhouse_use**: which modes make sense in an unheated greenhouse/polytunnel in Central Europe, and the
+  practical note (summer heat under glass, pollinators need open vents, space occupied for months). Sources on
+  winter/autumn cultivation under glass or in tunnels (e.g. Bayerische Gartenakademie, LWG, Landwirtschaftskammer,
+  RHS, university high-tunnel guides) are the best evidence. Mostly `schaetzung` is acceptable here if the note is
+  derived from the temperature data, but say so.
+- Add `sources`, `quellen`, `belege` entries for each of the four keys, verbatim quotes as before, then run the
+  self-check. Leave `review.status` as `recherchiert`, update `updated` and add to `review.note` "v2.1 ergänzt (Keimung,
+  Licht, Temperatur, Gewächshaus), Gegenprüfung ausstehend".
+
 ## Self-check before reporting
 
 ```

@@ -74,6 +74,34 @@
     "min_frost_free_days": 100,
     "winter_min_c": -15
   },
+  "germination": {
+    "min_c": 4,
+    "opt_c": [
+      15,
+      20
+    ],
+    "max_c": 38,
+    "days": [
+      5,
+      10
+    ],
+    "light": "neutral"
+  },
+  "light": "sun_partial",
+  "temperature": {
+    "growth_opt_c": [
+      4,
+      21
+    ],
+    "heat_stress_c": 24,
+    "heat_effect": "Wachstum und Qualität sinken, Blätter werden bitter"
+  },
+  "greenhouse_use": {
+    "modes": [
+      "autumn_winter"
+    ],
+    "note": "Sehr winterhart (bis etwa -15 °C), braucht im Freien meist kein Gewächshaus; unter Glas nur zum geschützten Ernten bei Dauerfrost oder Schnee. Im Sommer unter Glas zu heiß (über ca. 24 °C, bitter) und Weiße Fliege; Pflanze belegt viele Monate Platz."
+  },
   "pricking": {
     "needed": true,
     "when": "Etwa 10 bis 14 Tage nach der Aussaat, sobald die Keimblätter ausgebreitet sind und das erste echte Blatt erscheint.",
@@ -205,7 +233,11 @@
     "climate_needs": "schaetzung",
     "pricking": "schaetzung",
     "companions": "recherche",
-    "clearing": "recherche"
+    "clearing": "recherche",
+    "germination": "recherche",
+    "light": "recherche",
+    "temperature": "recherche",
+    "greenhouse_use": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -251,6 +283,18 @@
       "https://www.landwirtschaftskammer.de/landwirtschaft/pflanzenschutz/hausgarten/gemuese/kohlhernie.htm",
       "https://ipm.ucanr.edu/agriculture/cole-crops/clubroot/",
       "https://svsger.de/rotkohl-anbauen/"
+    ],
+    "germination": [
+      "https://www.gartengemuesekiosk.de/gruenkohl-anbauen/",
+      "https://plantvillage.psu.edu/topics/kale/infos",
+      "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination"
+    ],
+    "light": [
+      "https://content.ces.ncsu.edu/publication/kale"
+    ],
+    "temperature": [
+      "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden",
+      "https://plantvillage.psu.edu/topics/kale/infos"
     ]
   },
   "belege": {
@@ -378,12 +422,46 @@
         "url": "https://svsger.de/rotkohl-anbauen/",
         "quote": "deuten auf Kohlhernie hin – diese entsorgst du über den Restmüll."
       }
+    ],
+    "germination": [
+      {
+        "url": "https://www.gartengemuesekiosk.de/gruenkohl-anbauen/",
+        "quote": "Bodentemperatur zum Keimen 15 bis 20 °C, Keimdauer rund eine Woche"
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/kale/infos",
+        "quote": "The optimum soil temperature for germination is between 12 and 24°C (55–75°F)."
+      },
+      {
+        "url": "https://extension.oregonstate.edu/gardening/techniques/soil-temperature-conditions-vegetable-seed-germination",
+        "quote": "Cabbage 40 45–5 85 100"
+      }
+    ],
+    "light": [
+      {
+        "url": "https://content.ces.ncsu.edu/publication/kale",
+        "quote": "Kale will grow in full sun to part shade."
+      }
+    ],
+    "temperature": [
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden",
+        "quote": "Kale grows best when temperatures do not exceed 75°F."
+      },
+      {
+        "url": "https://plantvillage.psu.edu/topics/kale/infos",
+        "quote": "The plant will grow best at temperatures between 4 and 21°C (40–50°F) allowing it to be grown in both Spring and Fall."
+      },
+      {
+        "url": "https://extension.usu.edu/yardandgarden/research/kale-in-the-garden",
+        "quote": "High summer temperatures reduce growth, decrease quality, and cause bitter or off flavors to develop."
+      }
     ]
   },
   "updated": "2026-11-30",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft; Winterhärte (-15 °C) und Erntefenster Okt–Mär passen. days_to_harvest 50–75 ist der NC-State-Wert für Blatternte ab Aussaat, die Winterernte steht in harvest_windows. Begleiter-Begründungen bereinigt (Delaware-Behauptung ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt).",
+    "note": "Alle Zitate geprüft; Winterhärte (-15 °C) und Erntefenster Okt–Mär passen. days_to_harvest 50–75 ist der NC-State-Wert für Blatternte ab Aussaat, die Winterernte steht in harvest_windows. Begleiter-Begründungen bereinigt (Delaware-Behauptung ohne Beleg gestrichen, Erdbeer-Widerspruch ergänzt). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). growth_opt_c an PSU (4-21 °C) angepasst. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }
