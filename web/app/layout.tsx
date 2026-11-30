@@ -25,7 +25,9 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/icon.svg`, type: 'image/svg+xml' },
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/icon-light-32x32.png`, type: 'image/png', sizes: '32x32' },
     ],
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/apple-icon.png`,
   },
 }
 
