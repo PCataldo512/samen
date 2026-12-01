@@ -77,8 +77,8 @@ export function GrowthBlock({ art }: { art: ArtRecord }) {
   const t = art.temperature
   const sowSoil = art.timing?.min_soil_temp_c ?? null
   const germ: [string, React.ReactNode][] = []
-  if (g?.min_c != null) germ.push(['Keimt ab', `${fmt(g.min_c)} °C Boden`])
-  if (sowSoil != null && sowSoil !== g?.min_c) germ.push(['Aussaat ab', `${fmt(sowSoil)} °C Boden`])
+  if (g?.min_c != null) germ.push(['Keimt ab', `${fmt(g.min_c)} °C`])
+  if (sowSoil != null && sowSoil !== g?.min_c) germ.push(['Aussaat ab', `${fmt(sowSoil)} °C`])
   if (g?.opt_c) germ.push(['Optimal', tr(g.opt_c)])
   if (g?.max_c != null) germ.push(['Keimt kaum über', `${fmt(g.max_c)} °C`])
   if (g?.days) germ.push(['Keimdauer', tr(g.days, 'Tage')])
@@ -91,14 +91,22 @@ export function GrowthBlock({ art }: { art: ArtRecord }) {
     <Section title="Keimung, Licht & Temperatur">
       {germ.length > 0 && (
         <>
-          <h3 className="mb-2 text-sm font-semibold">Keimung<Title art={art} keys={['germination']}>{''}</Title></h3>
+          <h3 className="mb-2 text-sm font-semibold">Keimung <span className="font-normal text-muted-foreground">(Boden-/Substrattemperatur)</span><Title art={art} keys={['germination']}>{''}</Title></h3>
           <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{germ.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}</dl>
           {g?.light && <p className="mt-2 text-sm">{GERM_LIGHT[g.light]}</p>}
+          <ul className="mt-2 space-y-0.5 text-sm text-muted-foreground">
+            {art.timing?.pre_cultivate !== 'no' && (
+              <li><span className="font-medium text-foreground">Drinnen vorziehen:</span> Raumtemperatur ≈ Substrattemperatur (Anzuchterde ist meist 1–2 °C kühler als die Luft, weil Wasser verdunstet).</li>
+            )}
+            {(art.timing?.direct_sow_weeks || art.timing?.autumn_sow_weeks) && (
+              <li><span className="font-medium text-foreground">Direktsaat:</span> Im Frühjahr ist der Boden deutlich kälter als die Luft. Ein Bodenthermometer in Saattiefe hilft.</li>
+            )}
+          </ul>
         </>
       )}
       {grow.length > 0 && (
         <>
-          <h3 className="mb-2 mt-4 text-sm font-semibold">Licht & Temperatur<Title art={art} keys={['light', 'temperature']}>{''}</Title></h3>
+          <h3 className="mb-2 mt-4 text-sm font-semibold">Wachstum <span className="font-normal text-muted-foreground">(Licht und Lufttemperatur)</span><Title art={art} keys={['light', 'temperature']}>{''}</Title></h3>
           <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{grow.map(([k, v]) => <Fact key={k} label={k}>{v}</Fact>)}</dl>
           {t?.heat_effect && <p className="mt-2 text-sm"><span className="text-muted-foreground">Bei Hitze: </span>{t.heat_effect}</p>}
         </>
