@@ -37,6 +37,13 @@ for (const a of arten) {
   check(a.aggregates && 'temp_min_c' in a.aggregates, `art ${a.art}: aggregates missing`)
 }
 
+const klima = JSON.parse(read('klima.json'))
+check(klima.presets.length === index.counts.klima, 'counts.klima mismatch')
+for (const k of klima.presets) {
+  check(/^[a-z0-9-]+$/.test(k.id), `klima: bad id ${k.id}`)
+  for (const f of ['lastFrost', 'firstFrost']) check(/^\d\d-\d\d$/.test(k[f]), `klima ${k.id}: ${f} not MM-DD`)
+}
+
 const csv = read('inventar.csv').toString('utf8')
 check(csv.startsWith('﻿'), 'inventar.csv: BOM missing')
 const header = csv.slice(1).split('\r\n')[0].split(';')

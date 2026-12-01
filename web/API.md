@@ -11,7 +11,18 @@ Base URL: `https://pcataldo512.github.io/samen/api/v1/`
 | `arten.json` | Array of species records (schema: `SCHEMA.md`) plus `packets` (ids, variety, brand, expiry) and `aggregates` derived from the packets |
 | `tueten.json` | Array of all seed packets, raw `data/<id>.json` records including the `art` link |
 | `inventar.csv` | The packets as the 46-column inventory list of gewaechshaus M2: UTF-8 with BOM, `;`, CRLF, one row per packet, `id` = packet id |
+| `klima.json` | Climate presets: `rule`, `method` (data source and licence), `presets[]` with `id`, `lastFrost`/`firstFrost` (MM-DD calendar anchors), `mean_last_frost`, `july_mean_c`, `winter_min_c`, `zone`, `station`, `sources` |
 | `SCHEMA.md` | Species schema and climate model |
+
+## Recommended client setup (server/backend)
+
+- Sync in a background job, never during a user request: poll `index.json` every few hours (daily is enough;
+  data changes only on push). Use `If-None-Match`/ETag when your HTTP client supports it.
+- On change, download the files, verify every sha256, then replace your local copy in **one transaction**.
+  On any error keep the last good copy, the app must keep working when GitHub Pages is unreachable.
+- Store the raw JSON (or the fields you need) in your own database and let the app read only from there.
+- Pin to `api/v1/`, ignore unknown fields and unknown enum values, log them instead of failing.
+- Read only. This database is never written by clients; corrections go through GitHub pull requests.
 
 ## Sync recipe
 
@@ -35,6 +46,26 @@ Base URL: `https://pcataldo512.github.io/samen/api/v1/`
 - Schema v2.1 fields on researched species (may be absent or `null` on older or placeholder records): `germination` (`min_c`, `opt_c`, `max_c`, `days`, `light` — soil/substrate temperature), `light`, `temperature` (`growth_opt_c`, `heat_stress_c`, `heat_effect` — air temperature), `greenhouse_use` (`modes`, `note`). See `SCHEMA.md`.
 - `aggregates` are computed from the species' packets. Ranges are `[lowest, highest]` across those packets, and spacings are the median.
 
+## Calendar algorithm (compute dates for any climate)
+
+The site computes all dates from two anchors per climate (`klima.json` preset, or the user's own dates):
+
+- `date = anchor + weeks × 7 days`. Week ranges `[a, b]` are inclusive.
+- `timing.indoor_sow_weeks`, `transplant_weeks`, `direct_sow_weeks` and `harvest_windows` with `anchor: "last_frost"` use `lastFrost`.
+- `timing.autumn_sow_weeks` and `harvest_windows` with `anchor: "first_frost"` use `firstFrost`
+  (week values above ~20 reach into the next spring).
+- `timing.pre_cultivate = "no"`: ignore `indoor_sow_weeks`.
+- Unheated greenhouse/polytunnel (estimate, 4 weeks): if `greenhouse_use.modes` contains `early_spring` or `summer_heat`,
+  use `lastFrost − 28 days`. If it contains `autumn_winter` or `overwinter`, use `firstFrost + 28 days`, except for
+  `first_frost` harvest windows starting at week ≥ 20 (spring harvest after winter), which keep `firstFrost`.
+- Warnings: see "Climate model" in `SCHEMA.md` (`climate_needs.min_july_mean_c` vs `july_mean_c`,
+  frost-free days vs `min_frost_free_days`, `winter_min_c`, heat under glass via `temperature.heat_stress_c`).
+
+Example: `vicia-faba` in `fr-nordelsass` (`lastFrost` 05-07): `indoor_sow_weeks [-13, -10]` →
+5 Feb – 26 Feb.
+
+The packet's printed months (`tueten.json`) come from the packet's origin climate (often Italy) and are not used for calendars.
+
 ## Mapping hints for gewaechshaus (plants_species)
 
 | gewaechshaus | samen-datenbank v1 |
@@ -45,6 +76,10 @@ Base URL: `https://pcataldo512.github.io/samen/api/v1/`
 | `spacing_cm`, `row_spacing_cm` | `aggregates.plant_spacing_cm`, `aggregates.row_spacing_cm` |
 | `temp_min_c`, `temp_max_c` | `aggregates.temp_min_c[1]`, `aggregates.temp_max_c[0]` (the narrowest range all packets agree on) |
 | `rh_min_pct`, `rh_max_pct` | `aggregates.rh_min_pct[1]`, `aggregates.rh_max_pct[0]` |
-| `plants_companion` | `arten[].companions.good/bad[].art` (one-sided claims; mostly `schaetzung`) |
+| `plants_companion` | `arten[].companions.good/bad[].art` (one-sided claims, check each entry's `source`; store both directions yourself if you need symmetry) |
+| sowing/planting plan | `arten[].timing`, `harvest_windows`, `days_to_harvest` + a `klima.json` preset (see "Calendar algorithm") |
+| space planning | `aggregates.plant_spacing_cm` × `row_spacing_cm`, else `arten[].area_m2`; `height_cm`, `spread_cm` |
+| germination / climate control | `germination` (soil/substrate °C), `temperature.growth_opt_c` and `heat_stress_c` (air °C), `light` |
+| greenhouse season | `greenhouse_use.modes` and `note` |
 
 Check locally: `node scripts/gen-api.mjs` writes `public/api/v1/`, and `node scripts/test-api.mjs` checks the contract.

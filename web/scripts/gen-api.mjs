@@ -113,6 +113,8 @@ const files = {
   'arten.json': JSON.stringify(arten.map(artWithAggregates), null, 1) + '\n',
   'tueten.json': JSON.stringify(packets, null, 1) + '\n',
   'inventar.csv': inventarCsv(packets),
+  // climate presets (anchors for the calendar, July mean, winter minimum, zone, station, sources/licences)
+  'klima.json': JSON.stringify(readJson(path.join(WEB, 'lib', 'climate-presets.json')), null, 1) + '\n',
 }
 for (const [name, body] of Object.entries(files)) fs.writeFileSync(path.join(OUT, name), body)
 fs.copyFileSync(path.join(DATA, 'arten', 'SCHEMA.md'), path.join(OUT, 'SCHEMA.md'))
@@ -127,7 +129,7 @@ const index = {
     Object.entries(files).map(([name, body]) => [name, { bytes: Buffer.byteLength(body), sha256: sha(body) }]),
   ),
   // arten includes placeholder records (review.status "platzhalter", no packets, null profile fields); platzhalter counts them.
-  counts: { tueten: packets.length, arten: arten.length, platzhalter: arten.filter((a) => a.review?.status === 'platzhalter').length },
+  counts: { klima: readJson(path.join(WEB, 'lib', 'climate-presets.json')).presets.length, tueten: packets.length, arten: arten.length, platzhalter: arten.filter((a) => a.review?.status === 'platzhalter').length },
   // Combined hash: if this is unchanged, nothing changed. Cheap poll target for clients.
   data_sha256: sha(Object.values(files).join('')),
 }
