@@ -1,5 +1,6 @@
 import { ReviewNotice } from './profile'
 import Link from 'next/link'
+import { areaLabel } from '@/lib/climate'
 import { COMPOST_DISEASED_LABELS, COMPOST_LABELS, RATING_LABELS, SOIL_LABELS, type ArtRecord, type SoilType } from '@/lib/types'
 
 /** Compact art profile for the packet page. */
@@ -9,7 +10,7 @@ export function ArtProfileSummary({ art }: { art: ArtRecord }) {
   const r = (x: [number, number]) => (x[0] === x[1] ? `${x[0]}` : `${x[0]}–${x[1]}`)
   const rows: [string, string][] = [
     ['Boden', `${best.length ? `gut: ${best.join(', ')}` : RATING_LABELS.ok}${poor.length ? `; ungeeignet: ${poor.join(', ')}` : ''}${art.ph ? ` · pH ${art.ph[0]}–${art.ph[1]}` : ''}`],
-    ['Größe', `${r(art.height_cm)} cm hoch, ${art.area_m2} m² je Pflanze`],
+    ['Größe', `${r(art.height_cm)} cm hoch, ${areaLabel(art.area_m2)} je Pflanze`],
     ['Pikieren', art.pricking.needed ? 'nötig' : 'nicht nötig'],
     ['Gute Nachbarn', art.companions.good.map((c) => c.name).join(', ') || '–'],
     ['Schlechte Nachbarn', art.companions.bad.map((c) => c.name).join(', ') || '–'],

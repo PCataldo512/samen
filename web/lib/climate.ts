@@ -176,6 +176,19 @@ export function areaPerPlant(packet: SeedSummary, art: ArtSummary | null): numbe
   return art?.areaM2 ?? null
 }
 
+/** Side of the equivalent square in cm (rounded to 5 cm from 20 cm up). */
+export function areaSideCm(m2: number): number {
+  const s = Math.sqrt(m2) * 100
+  return s < 20 ? Math.max(1, Math.round(s)) : Math.round(s / 5) * 5
+}
+
+/** "0,06 m² (≈ 25 × 25 cm)": m² with 2 significant digits, plus the equivalent square. */
+export function areaLabel(m2: number): string {
+  const n = m2.toLocaleString('de-DE', { maximumSignificantDigits: 2 })
+  const s = areaSideCm(m2)
+  return `${n} m² (≈ ${s} × ${s} cm)`
+}
+
 /** Frost-free days between safe last frost and first frost. */
 export function frostFreeDays(c: Climate): number {
   return Math.round((frostDate(c.firstFrost).getTime() - frostDate(c.lastFrost).getTime()) / DAY)

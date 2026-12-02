@@ -24,10 +24,10 @@ export const metadata: Metadata = {
     'Sammlung von Saatgut-Tüten mit Anbauinformationen: Aussaat, Ernte, Abstände, Keimung und Kalender für Gemüse, Kräuter und Blumen.',
   icons: {
     icon: [
-      { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/icon.svg`, type: 'image/svg+xml' },
-      { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/icon-light-32x32.png`, type: 'image/png', sizes: '32x32' },
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/samen-icon.svg?v=2`, type: 'image/svg+xml' },
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/samen-icon-32.png?v=2`, type: 'image/png', sizes: '32x32' },
     ],
-    apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/apple-icon.png`,
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/samen-apple-icon.png?v=2`,
   },
 }
 

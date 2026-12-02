@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { cn } from 'cn'
-import { areaPerPlant, type CalendarMonths } from '@/lib/climate'
+import { areaPerPlant, areaSideCm, type CalendarMonths } from '@/lib/climate'
 import { familyColor } from '@/lib/family-colors'
 import { withBase } from '@/lib/url'
 import { useClimate } from '@/components/climate/climate-context'
@@ -114,7 +114,7 @@ export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }
               <span>
                 {art.heightCm && <>Höhe max. {art.heightCm[1]} cm</>}
                 {art.heightCm && area != null && ' · '}
-                {area != null && <>{num(area)} m²/Pflanze</>}
+                {area != null && <>≈ {areaSideCm(area)} × {areaSideCm(area)} cm/Pflanze</>}
               </span>
               {art.soil && (
                 <span className="flex gap-0.5" role="img" aria-label={'Boden: ' + (Object.keys(SOIL_LABELS) as SoilType[]).map((s) => `${SOIL_LABELS[s]} ${RATING_LABELS[art.soil![s]]}`).join(', ')}>
@@ -127,7 +127,7 @@ export function ArtCard({ group, cal }: { group: ArtGroup; cal: CalendarMonths }
               )}
             </div>
           ) : (
-            <p className="text-xs italic text-muted-foreground">Profil folgt{area != null && ` · ${num(area)} m²/Pflanze`}</p>
+            <p className="text-xs italic text-muted-foreground">Profil folgt{area != null && ` · ≈ ${areaSideCm(area)} × ${areaSideCm(area)} cm/Pflanze`}</p>
           )}
         </div>
       </div>

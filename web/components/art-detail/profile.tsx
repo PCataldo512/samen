@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Fact, Section } from '@/components/seed-detail/section'
 import { SourceBadge } from '@/components/seed-detail/source-badge'
+import { areaLabel, areaSideCm } from '@/lib/climate'
 import {
   CLEARING_LABELS, COMPOST_DISEASED_LABELS, COMPOST_LABELS, RATING_LABELS, SOIL_LABELS,
   type ArtRecord, type Companion, type GreenhouseMode, type Rating, type SoilType,
@@ -206,10 +207,16 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
         <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           <Fact label="Höhe">{rng(art.height_cm, 'cm')}<SourceBadge kind={art.sources?.height_cm} /></Fact>
           <Fact label="Breite">{rng(art.spread_cm, 'cm')}<SourceBadge kind={art.sources?.spread_cm} /></Fact>
-          <Fact label="Platz je Pflanze">{fmt(art.area_m2)} m²<SourceBadge kind={art.sources?.area_m2} /></Fact>
+          <Fact label="Platz je Pflanze">{areaLabel(art.area_m2)}<SourceBadge kind={art.sources?.area_m2} /></Fact>
           <Fact label="Pflanzen pro m²">{perPlant ? `≈ ${fmt(perPlant)}` : '–'}</Fact>
           {art.root_depth_cm && <Fact label="Wurzeltiefe (Hauptwurzelzone)">{rng(art.root_depth_cm, 'cm')}<SourceBadge kind={art.sources?.root_depth_cm} /></Fact>}
         </dl>
+        {art.area_m2 > 0 && areaSideCm(art.area_m2) < art.spread_cm[1] && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            Platz je Pflanze = Abstand in der Reihe × Reihenabstand, als Quadrat umgerechnet. In der Reihe stehen die Pflanzen enger,
+            als sie breit werden, und wachsen zusammen; der breitere Reihenabstand gibt ihnen den Platz.
+          </p>
+        )}
         <Quellen art={art} keys={['height_cm', 'spread_cm', 'area_m2', 'root_depth_cm']} />
         <Belege art={art} keys={['height_cm', 'spread_cm', 'area_m2', 'root_depth_cm']} />
       </Section>
