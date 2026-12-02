@@ -34,6 +34,10 @@
     150
   ],
   "area_m2": 1.5,
+  "root_depth_cm": [
+    45,
+    60
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -210,7 +214,8 @@
     "germination": "recherche",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "schaetzung"
+    "greenhouse_use": "schaetzung",
+    "root_depth_cm": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -249,6 +254,9 @@
     ],
     "light": [
       "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
+    ],
+    "root_depth_cm": [
+      "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf"
     ]
   },
   "belege": {
@@ -359,12 +367,22 @@
         "url": "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/",
         "quote": "Light: Full sun (6 or more hours of direct sunlight a day)"
       }
+    ],
+    "root_depth_cm": [
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "Shallow (12-18”) Moderately deep (18-24”) Deep (>24”)"
+      },
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "bush & pole beans beet cantaloupe carrot chard cucumber eggplant kale mustard peas peppers summer squash turnip"
+      }
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate auf den Seiten geprüft und mit den Werten abgeglichen; Stangenbohne bei den Nachbarn auf die Gartenjournal-Quelle umgestellt, da das BUND-Zitat aus der Gurken-Zeile stammte. Übrige Felder bestätigt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 15 °C (OSU 60 °F = 15,6 °C); praktische Saat-Bodentemperatur 21 °C beibehalten. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "note": "Alle Zitate auf den Seiten geprüft und mit den Werten abgeglichen; Stangenbohne bei den Nachbarn auf die Gartenjournal-Quelle umgestellt, da das BUND-Zitat aus der Gurken-Zeile stammte. Übrige Felder bestätigt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 15 °C (OSU 60 °F = 15,6 °C); praktische Saat-Bodentemperatur 21 °C beibehalten. Lichtbedarf geschätzt. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

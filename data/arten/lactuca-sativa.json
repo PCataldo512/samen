@@ -32,6 +32,10 @@
     30
   ],
   "area_m2": 0.08,
+  "root_depth_cm": [
+    30,
+    45
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -226,7 +230,8 @@
     "germination": "recherche",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "schaetzung"
+    "greenhouse_use": "schaetzung",
+    "root_depth_cm": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -273,6 +278,9 @@
     ],
     "temperature": [
       "https://extension.umd.edu/resource/growing-lettuce-home-garden"
+    ],
+    "root_depth_cm": [
+      "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf"
     ]
   },
   "belege": {
@@ -437,12 +445,22 @@
         "url": "https://extension.umd.edu/resource/growing-lettuce-home-garden",
         "quote": "Increasing day-length and high summer temperatures usually cause seedstalk formation (bolting) and bitter flavor."
       }
+    ],
+    "root_depth_cm": [
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "Shallow (12-18”) Moderately deep (18-24”) Deep (>24”)"
+      },
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "garlic leek lettuce onion parsley potato radish spinach strawberry"
+      }
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate per Skript und inhaltlich geprüft (BUND-Tabelle stützt Gut/Schlecht-Einstufungen); Kalender für Nordelsass plausibel (Anzucht Feb–Mär, Wintersalat Sept., Ernte ab Ende März). Keine Korrekturen nötig. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Widerspruch Keimung max: ProSpecieRara \"keimt nicht bei mehr als 18 °C\" (Saatgut/Thermodormanz) vs. OSU (Keimung noch bei 30 °C, bei 35 °C kaum); max_c 30 nach OSU. heat_stress_c qualitativ, Temperatur auf Schätzung. v2.1 gegengeprüft.",
+    "note": "Alle Zitate per Skript und inhaltlich geprüft (BUND-Tabelle stützt Gut/Schlecht-Einstufungen); Kalender für Nordelsass plausibel (Anzucht Feb–Mär, Wintersalat Sept., Ernte ab Ende März). Keine Korrekturen nötig. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Widerspruch Keimung max: ProSpecieRara \"keimt nicht bei mehr als 18 °C\" (Saatgut/Thermodormanz) vs. OSU (Keimung noch bei 30 °C, bei 35 °C kaum); max_c 30 nach OSU. heat_stress_c qualitativ, Temperatur auf Schätzung. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

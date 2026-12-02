@@ -34,6 +34,10 @@
     30
   ],
   "area_m2": 0.09,
+  "root_depth_cm": [
+    30,
+    45
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -245,7 +249,8 @@
     "germination": "recherche",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "recherche"
+    "greenhouse_use": "recherche",
+    "root_depth_cm": "schaetzung"
   },
   "quellen": {
     "frost": [
@@ -451,10 +456,10 @@
       }
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate geprüft, die 15 Begleiter stützen sich auf BUND, gartengemuesekiosk, Delaware bzw. Cornell (Widersprüche bei Tomate, Zwiebel, Kartoffel, Bohnen genannt). Unbelegte Begründungen (Sellerie-Bodenschichten, Salat) gestrichen, Pikier-Hinweis nach Bingenheimer korrigiert (nicht unter 12 °C, sonst Herzlosigkeit). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "note": "Alle Zitate geprüft, die 15 Begleiter stützen sich auf BUND, gartengemuesekiosk, Delaware bzw. Cornell (Widersprüche bei Tomate, Zwiebel, Kartoffel, Bohnen genannt). Unbelegte Begründungen (Sellerie-Bodenschichten, Salat) gestrichen, Pikier-Hinweis nach Bingenheimer korrigiert (nicht unter 12 °C, sonst Herzlosigkeit). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Lichtbedarf geschätzt. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

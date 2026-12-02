@@ -79,6 +79,7 @@ The packet's printed months (`tueten.json`) come from the packet's origin climat
 | `plants_companion` | `arten[].companions.good/bad[].art` (one-sided claims, check each entry's `source`; store both directions yourself if you need symmetry) |
 | sowing/planting plan | `arten[].timing`, `harvest_windows`, `days_to_harvest` + a `klima.json` preset (see "Calendar algorithm") |
 | space planning | `aggregates.plant_spacing_cm` × `row_spacing_cm`, else `arten[].area_m2`; `height_cm`, `spread_cm` |
+| bed / container depth, watering | `arten[].root_depth_cm` (main root zone `[min, max]` cm, schema v2.2; absent or `null` until researched) |
 | germination / climate control | `germination` (soil/substrate °C), `temperature.growth_opt_c` and `heat_stress_c` (air °C), `light` |
 | greenhouse season | `greenhouse_use.modes` and `note` |
 

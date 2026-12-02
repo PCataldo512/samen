@@ -97,6 +97,20 @@ except `timing.min_soil_temp_c` when it contradicts a good germination source (s
   self-check. Leave `review.status` as `recherchiert`, update `updated` and add to `review.note` "v2.1 ergänzt (Keimung,
   Licht, Temperatur, Gewächshaus), Gegenprüfung ausstehend".
 
+## Sweep v2.2: root_depth_cm
+
+`root_depth_cm` = `[min, max]` of the **main root zone** in open garden soil (most of the roots, where water is taken
+up), not the deepest single root. Good sources: university extension tables of vegetable rooting depth
+(shallow/medium/deep with inch or cm ranges, e.g. UC ANR, Oregon State, Colorado State, Texas A&M, Utah State),
+irrigation guides (FAO-56 Table 22 "maximum root depth" is a *maximum*: use only together with a main-zone source,
+or as `schaetzung`), German Gartenakademie/LWG/Landwirtschaftskammer pages ("Flachwurzler", "Tiefwurzler", "Wurzeltiefe").
+Convert inches with 1 in = 2.54 cm and round to 5 cm. **Reference scale** (used for all current records): UC ANR "Vegetable Characteristics"
+(https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf): shallow 12-18" = `[30, 45]`, moderately deep 18-24" =
+`[45, 60]`, deep >24" = `[60, 90]`. Prefer it whenever the crop is listed, so all values share one definition.
+Do not use "effective root zone" tables (top 50 % of roots, e.g. UNL G2189): they measure something smaller. A class-only source ("shallow-rooted") supports a value only
+together with the same source's range for that class. Otherwise `schaetzung`. Add `sources`/`quellen`/`belege`
+for `root_depth_cm`, update `updated`, append " v2.2 ergänzt (Wurzeltiefe)." to `review.note`.
+
 ## Self-check before reporting
 
 ```

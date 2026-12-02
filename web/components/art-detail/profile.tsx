@@ -208,9 +208,10 @@ export function ProfileSections({ art, known }: { art: ArtRecord; known: Set<str
           <Fact label="Breite">{rng(art.spread_cm, 'cm')}<SourceBadge kind={art.sources?.spread_cm} /></Fact>
           <Fact label="Platz je Pflanze">{fmt(art.area_m2)} m²<SourceBadge kind={art.sources?.area_m2} /></Fact>
           <Fact label="Pflanzen pro m²">{perPlant ? `≈ ${fmt(perPlant)}` : '–'}</Fact>
+          {art.root_depth_cm && <Fact label="Wurzeltiefe (Hauptwurzelzone)">{rng(art.root_depth_cm, 'cm')}<SourceBadge kind={art.sources?.root_depth_cm} /></Fact>}
         </dl>
-        <Quellen art={art} keys={['height_cm', 'spread_cm', 'area_m2']} />
-        <Belege art={art} keys={['height_cm', 'spread_cm', 'area_m2']} />
+        <Quellen art={art} keys={['height_cm', 'spread_cm', 'area_m2', 'root_depth_cm']} />
+        <Belege art={art} keys={['height_cm', 'spread_cm', 'area_m2', 'root_depth_cm']} />
       </Section>
       <Section title="Standort">
         <ul className="flex flex-wrap gap-2 text-sm">

@@ -32,6 +32,10 @@
     240
   ],
   "area_m2": 0.6,
+  "root_depth_cm": [
+    45,
+    60
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -208,7 +212,8 @@
     "germination": "recherche",
     "light": "recherche",
     "temperature": "recherche",
-    "greenhouse_use": "schaetzung"
+    "greenhouse_use": "schaetzung",
+    "root_depth_cm": "recherche"
   },
   "quellen": {
     "lifecycle": [
@@ -268,6 +273,9 @@
     ],
     "temperature": [
       "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers"
+    ],
+    "root_depth_cm": [
+      "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf"
     ]
   },
   "belege": {
@@ -420,12 +428,22 @@
         "url": "https://extension.oregonstate.edu/gardening/vegetables/grow-your-own-cucumbers",
         "quote": "Bitterness in cucumbers is a temporary issue caused by plant stress, such as temperatures below 60°F or above 90°F, drought conditions, or poor nutrition."
       }
+    ],
+    "root_depth_cm": [
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "Shallow (12-18”) Moderately deep (18-24”) Deep (>24”)"
+      },
+      {
+        "url": "https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf",
+        "quote": "bush & pole beans beet cantaloupe carrot chard cucumber eggplant kale mustard peas peppers summer squash turnip"
+      }
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate gegen die Seiten geprüft, BUND-Spalten (gut/schlecht) im PDF kontrolliert (alle 21 Felder-Einträge bestätigt). Höhe/Breite als unaufgebunden gekennzeichnet; Begründungen der widersprüchlichen Begleiter (Tomate, Basilikum) ehrlicher formuliert. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 16 °C nach OSU (60 °F), Wikibooks nennt Bereich 18-28 °C und an anderer Stelle 12 °C; Maximum 41 °C (OSU 105 °F) widerspricht Wikibooks-Bereich bis 28 °C (Quellen uneinig). Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "note": "Zitate gegen die Seiten geprüft, BUND-Spalten (gut/schlecht) im PDF kontrolliert (alle 21 Felder-Einträge bestätigt). Höhe/Breite als unaufgebunden gekennzeichnet; Begründungen der widersprüchlichen Begleiter (Tomate, Basilikum) ehrlicher formuliert. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum 16 °C nach OSU (60 °F), Wikibooks nennt Bereich 18-28 °C und an anderer Stelle 12 °C; Maximum 41 °C (OSU 105 °F) widerspricht Wikibooks-Bereich bis 28 °C (Quellen uneinig). Lichtbedarf geschätzt. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

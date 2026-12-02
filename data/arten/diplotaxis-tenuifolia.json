@@ -34,6 +34,10 @@
     30
   ],
   "area_m2": 0.03,
+  "root_depth_cm": [
+    30,
+    45
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -161,7 +165,8 @@
     "germination": "schaetzung",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "recherche"
+    "greenhouse_use": "recherche",
+    "root_depth_cm": "schaetzung"
   },
   "belege": {
     "lifecycle": [
@@ -299,10 +304,10 @@
       "https://www.rhs.org.uk/vegetables/rocket/grow-your-own"
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Alle Zitate stützen die Werte; Frostfestigkeit (hardy, bis -15 °C laut gartenjournal) bleibt trotz abweichender Quellen bestehen, Aussaatfenster passen zu LWG Bayern und Utopia. Nachbarn (Salat gut, Kohl/Radieschen schlecht) durch Utopia belegt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Keimwerte Schätzung (min 8 ungestützt); heat_stress_c qualitativ, Temperatur auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "note": "Alle Zitate stützen die Werte; Frostfestigkeit (hardy, bis -15 °C laut gartenjournal) bleibt trotz abweichender Quellen bestehen, Aussaatfenster passen zu LWG Bayern und Utopia. Nachbarn (Salat gut, Kohl/Radieschen schlecht) durch Utopia belegt. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Keimwerte Schätzung (min 8 ungestützt); heat_stress_c qualitativ, Temperatur auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

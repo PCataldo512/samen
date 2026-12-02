@@ -32,6 +32,10 @@
     25
   ],
   "area_m2": 0.03,
+  "root_depth_cm": [
+    30,
+    45
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -155,7 +159,8 @@
     "germination": "schaetzung",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "recherche"
+    "greenhouse_use": "recherche",
+    "root_depth_cm": "schaetzung"
   },
   "belege": {
     "lifecycle": [
@@ -289,10 +294,10 @@
       "https://www.rhs.org.uk/herbs/chives/grow-your-own"
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate geprüft; Möhren-Quote nennt jetzt die Möhrenfliege (vorher fehlte der Partner im Zitat), nicht belegte Verweise auf Wikipedia/LWG entfernt. Erdbeere/Gurke stützen sich nur auf eine schwache Quelle; Liste der schlechten Nachbarn bleibt leer (nichts gefunden). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Keimung: nur 18 °C/14 Tage belegt, min/max/Dunkelkeimer ungestützt (min/max null, neutral), Keimung auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft.",
+    "note": "Zitate geprüft; Möhren-Quote nennt jetzt die Möhrenfliege (vorher fehlte der Partner im Zitat), nicht belegte Verweise auf Wikipedia/LWG entfernt. Erdbeere/Gurke stützen sich nur auf eine schwache Quelle; Liste der schlechten Nachbarn bleibt leer (nichts gefunden). v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus). Keimung: nur 18 °C/14 Tage belegt, min/max/Dunkelkeimer ungestützt (min/max null, neutral), Keimung auf Schätzung. Lichtbedarf geschätzt. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

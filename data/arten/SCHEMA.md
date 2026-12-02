@@ -22,6 +22,9 @@ machine-readable. Free text is German.
   "height_cm": [100, 200],
   "spread_cm": [50, 70],
   "area_m2": 0.5,
+  // Main root zone in open garden soil (where most roots take up water and nutrients), not the maximum depth single
+  // roots can reach. Used for bed/container depth and watering. Schema v2.2.
+  "root_depth_cm": [45, 60],
 
   // Weeks relative to the climate anchors (see "Climate model"); negative = before.
   "timing": {
@@ -128,7 +131,7 @@ page and an API record. It is a normal JSON file with the same keys as above:
 - Filled: `art`, `taxon`, `synonyms`, `name_de`, `family`, `lifecycle`, `frost` (well-known botanical
   facts) and `companions`. Companion entries may mirror relations stated in other species files
   (same `source`/`quelle`; `why` says where it was taken from).
-- `null`: `location`, `soil`, `soil_note`, `ph`, `height_cm`, `spread_cm`, `area_m2`, `timing`,
+- `null`: `location`, `soil`, `soil_note`, `ph`, `height_cm`, `spread_cm`, `area_m2`, `root_depth_cm`, `timing`,
   `days_to_harvest`, `climate_needs`, `pricking`, `clearing`. `harvest_windows` is `[]`.
 - Every entry in `sources` is `schaetzung` (never `recherche`), `quellen` and `belege` are empty.
 - `review` = `{ "status": "platzhalter", "note": "Platzhalter: noch keine Tüte und nicht recherchiert. ...", "checked_by": "ki", "checked_on": "<date>" }`.

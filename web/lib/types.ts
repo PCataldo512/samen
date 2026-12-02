@@ -153,6 +153,8 @@ export type ArtRecord = {
   height_cm: [number, number]
   spread_cm: [number, number]
   area_m2: number
+  /** v2.2: main root zone in cm [min, max] */
+  root_depth_cm?: [number, number] | null
   timing: {
     pre_cultivate: 'required' | 'optional' | 'no'
     indoor_sow_weeks: WeekRange

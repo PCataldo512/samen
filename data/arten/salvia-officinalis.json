@@ -32,6 +32,10 @@
     40
   ],
   "area_m2": 0.12,
+  "root_depth_cm": [
+    30,
+    45
+  ],
   "timing": {
     "pre_cultivate": "optional",
     "indoor_sow_weeks": [
@@ -162,7 +166,8 @@
     "germination": "recherche",
     "light": "recherche",
     "temperature": "schaetzung",
-    "greenhouse_use": "schaetzung"
+    "greenhouse_use": "schaetzung",
+    "root_depth_cm": "schaetzung"
   },
   "quellen": {
     "lifecycle": [
@@ -379,10 +384,10 @@
       }
     ]
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "review": {
     "status": "recherchiert",
-    "note": "Zitate, Werte und Companions (Oregano gut; Basilikum, Petersilie, Schnittlauch weniger geeignet, inkl. Begründung auf toom) gegen die Seiten geprüft; Timing bezieht sich auf die Eisheiligen und braucht keine Umrechnung. Nichts herabgestuft. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum war Untergrenze des Optimums, jetzt unbekannt (null); Quelle nennt 18-22 °C als Keimtemperatur. v2.1 gegengeprüft.",
+    "note": "Zitate, Werte und Companions (Oregano gut; Basilikum, Petersilie, Schnittlauch weniger geeignet, inkl. Begründung auf toom) gegen die Seiten geprüft; Timing bezieht sich auf die Eisheiligen und braucht keine Umrechnung. Nichts herabgestuft. v2.1 ergänzt (Keimung, Licht, Temperatur, Gewächshaus), Keim-Minimum war Untergrenze des Optimums, jetzt unbekannt (null); Quelle nennt 18-22 °C als Keimtemperatur. v2.1 gegengeprüft. v2.2 ergänzt (Wurzeltiefe).",
     "checked_by": "ki",
     "checked_on": "2026-11-30"
   }

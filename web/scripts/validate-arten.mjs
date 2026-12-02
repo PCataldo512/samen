@@ -137,6 +137,11 @@ for (const file of files) {
       if (!isStr(GU.note)) err(f, 'greenhouse_use.note')
     }
   }
+  // ---------- schema v2.2: root_depth_cm (warning until the sweep is done)
+  if (!PH) {
+    if (a.root_depth_cm == null) warn(f, 'v2.2: root_depth_cm missing')
+    else if (!pair(a.root_depth_cm) || a.root_depth_cm[0] <= 0 || a.root_depth_cm[1] > 300) err(f, `root_depth_cm ${JSON.stringify(a.root_depth_cm)}`)
+  }
   for (const [k, v] of Object.entries(a.sources ?? {})) {
     if (!(k in a)) err(f, `sources.${k}: no such field`)
     if (!E.src.includes(v)) err(f, `sources.${k} = ${v}`)
